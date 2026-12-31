@@ -1,6 +1,7 @@
 {
   "books": [
     {"subject": "Mathematics", "grade": 12, "path": ""},
-    {"subject": "Physical Sciences", "grade": 12, "path": "physical-sciences/grade-12/"}
+    {"subject": "Physical Sciences", "grade": 12, "path": "physical-sciences/grade-12/"},
+    {"subject": "Mathematics", "grade": 11, "path": "maths/grade-11/"}
   ]
 }
