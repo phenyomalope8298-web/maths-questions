@@ -19,6 +19,16 @@
       "subject": "Physical Sciences",
       "grade": 11,
       "path": "physical-sciences/grade-11/"
+    },
+    {
+      "subject": "Mathematics",
+      "grade": 10,
+      "path": "maths/grade-10/"
+    },
+    {
+      "subject": "Physical Sciences",
+      "grade": 10,
+      "path": "physical-sciences/grade-10/"
     }
   ]
 }
