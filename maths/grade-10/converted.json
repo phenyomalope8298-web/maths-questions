@@ -1,0 +1,1100 @@
+{
+ "questions": [
+  {
+   "id": 1,
+   "text": "The Venn diagram shows the sets $\\mathbb{N}$, $\\mathbb{N}_0$ and $\\mathbb{Z}$. Where does $-\\frac{12}{3}$ belong?",
+   "fields": [
+    {
+     "label": "Smallest set it belongs to (N, N0, Z or outside)",
+     "type": "text",
+     "accepted": [
+      "Z",
+      "integers"
+     ]
+    }
+   ],
+   "solution": "$-\\frac{12}{3}=-4$, which is an integer.",
+   "image": "tikzpicture/71a8cd6821e69a5a2bf295f8d8f2b709.png"
+  },
+  {
+   "id": 2,
+   "text": "The Venn diagram shows the sets $\\mathbb{N}$, $\\mathbb{N}_0$ and $\\mathbb{Z}$. Which statement is true? (i) Every integer is a natural number. (ii) Every natural number is a whole number. (iii) There are no decimals in the whole numbers. Type i, ii or iii.",
+   "fields": [
+    {
+     "label": "True statement",
+     "type": "text",
+     "accepted": [
+      "ii",
+      "2"
+     ]
+    }
+   ],
+   "solution": "(ii) is true: every natural number is also a whole number. Negative integers are not natural numbers, so (i) is false. The book marks (iii) as false.",
+   "image": "tikzpicture/71a8cd6821e69a5a2bf295f8d8f2b709.png",
+   "review": "Statement (iii) is arguably also true; the book accepts only (ii)."
+  },
+  {
+   "id": 3,
+   "text": "The Venn diagram shows the sets $\\mathbb{N}$, $\\mathbb{N}_0$ and $\\mathbb{Z}$. Where does $-\\frac{1}{2}$ belong?",
+   "fields": [
+    {
+     "label": "Smallest set it belongs to (N, N0, Z or outside)",
+     "type": "text",
+     "accepted": [
+      "outside"
+     ]
+    }
+   ],
+   "solution": "$-\\frac12$ is not an integer, so it lies outside all three sets.",
+   "image": "tikzpicture/71a8cd6821e69a5a2bf295f8d8f2b709.png"
+  },
+  {
+   "id": 4,
+   "text": "The Venn diagram shows the sets $\\mathbb{N}$, $\\mathbb{N}_0$ and $\\mathbb{Z}$. Which statement is true? (i) Every integer is a natural number. (ii) Every whole number is an integer. (iii) There are no decimals in the whole numbers. Type i, ii or iii.",
+   "fields": [
+    {
+     "label": "True statement",
+     "type": "text",
+     "accepted": [
+      "ii",
+      "2"
+     ]
+    }
+   ],
+   "solution": "(ii) is true: every whole number is also an integer. Negative integers are not natural numbers, so (i) is false. The book marks (iii) as false.",
+   "image": "tikzpicture/71a8cd6821e69a5a2bf295f8d8f2b709.png",
+   "review": "Statement (iii) is arguably also true; the book accepts only (ii)."
+  },
+  {
+   "id": 5,
+   "text": "Is $-\\sqrt3$ real, non-real or undefined?",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "real"
+     ]
+    }
+   ],
+   "solution": "There is no root of a negative number and no division by zero."
+  },
+  {
+   "id": 6,
+   "text": "Is $\\frac{0}{\\sqrt2}$ real, non-real or undefined?",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "real"
+     ]
+    }
+   ],
+   "solution": "There is no root of a negative number and no division by zero."
+  },
+  {
+   "id": 7,
+   "text": "Is $\\sqrt{-9}$ real, non-real or undefined?",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "non-real",
+      "nonreal",
+      "non real"
+     ]
+    }
+   ],
+   "solution": "It has a square root of a negative number."
+  },
+  {
+   "id": 8,
+   "text": "Is $\\frac{-\\sqrt7}{0}$ real, non-real or undefined?",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "undefined"
+     ]
+    }
+   ],
+   "solution": "It divides by zero."
+  },
+  {
+   "id": 9,
+   "text": "Is $-\\sqrt{-16}$ real, non-real or undefined?",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "non-real",
+      "nonreal",
+      "non real"
+     ]
+    }
+   ],
+   "solution": "It has a square root of a negative number."
+  },
+  {
+   "id": 10,
+   "text": "Is $\\sqrt2$ real, non-real or undefined?",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "real"
+     ]
+    }
+   ],
+   "solution": "There is no root of a negative number and no division by zero."
+  },
+  {
+   "id": 11,
+   "text": "Classify $-\\frac13$. If it is rational, also tick every other set it belongs to.",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "rational"
+     ]
+    },
+    {
+     "label": "Also belongs to",
+     "type": "multi",
+     "options": [
+      "natural",
+      "whole",
+      "integer",
+      "none of these"
+     ],
+     "accepted": [
+      "none of these"
+     ]
+    }
+   ],
+   "solution": "$-\\frac13$ is rational."
+  },
+  {
+   "id": 12,
+   "text": "Classify $0{,}651268962154862\\ldots$. If it is rational, also tick every other set it belongs to.",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "irrational"
+     ]
+    },
+    {
+     "label": "Also belongs to",
+     "type": "multi",
+     "options": [
+      "natural",
+      "whole",
+      "integer",
+      "none of these"
+     ],
+     "accepted": [
+      "none of these"
+     ]
+    }
+   ],
+   "solution": "$0{,}651268962154862\\ldots$ is irrational."
+  },
+  {
+   "id": 13,
+   "text": "Classify $\\frac{\\sqrt9}{3}$. If it is rational, also tick every other set it belongs to.",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "rational"
+     ]
+    },
+    {
+     "label": "Also belongs to",
+     "type": "multi",
+     "options": [
+      "natural",
+      "whole",
+      "integer",
+      "none of these"
+     ],
+     "accepted": [
+      "natural",
+      "whole",
+      "integer"
+     ]
+    }
+   ],
+   "solution": "$\\frac{\\sqrt9}{3}$ is rational. It equals 1."
+  },
+  {
+   "id": 14,
+   "text": "Classify $\\pi^2$. If it is rational, also tick every other set it belongs to.",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "irrational"
+     ]
+    },
+    {
+     "label": "Also belongs to",
+     "type": "multi",
+     "options": [
+      "natural",
+      "whole",
+      "integer",
+      "none of these"
+     ],
+     "accepted": [
+      "none of these"
+     ]
+    }
+   ],
+   "solution": "$\\pi^2$ is irrational."
+  },
+  {
+   "id": 15,
+   "text": "Classify $\\pi^4$. If it is rational, also tick every other set it belongs to.",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "irrational"
+     ]
+    },
+    {
+     "label": "Also belongs to",
+     "type": "multi",
+     "options": [
+      "natural",
+      "whole",
+      "integer",
+      "none of these"
+     ],
+     "accepted": [
+      "none of these"
+     ]
+    }
+   ],
+   "solution": "$\\pi^4$ is irrational."
+  },
+  {
+   "id": 16,
+   "text": "Classify $\\sqrt[3]{19}$. If it is rational, also tick every other set it belongs to.",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "irrational"
+     ]
+    },
+    {
+     "label": "Also belongs to",
+     "type": "multi",
+     "options": [
+      "natural",
+      "whole",
+      "integer",
+      "none of these"
+     ],
+     "accepted": [
+      "none of these"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt[3]{19}$ is irrational."
+  },
+  {
+   "id": 17,
+   "text": "Classify $(\\sqrt[3]{1})^7$. If it is rational, also tick every other set it belongs to.",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "rational"
+     ]
+    },
+    {
+     "label": "Also belongs to",
+     "type": "multi",
+     "options": [
+      "natural",
+      "whole",
+      "integer",
+      "none of these"
+     ],
+     "accepted": [
+      "natural",
+      "whole",
+      "integer"
+     ]
+    }
+   ],
+   "solution": "$(\\sqrt[3]{1})^7$ is rational. It equals 1."
+  },
+  {
+   "id": 18,
+   "text": "Classify $\\pi+3$. If it is rational, also tick every other set it belongs to.",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "irrational"
+     ]
+    },
+    {
+     "label": "Also belongs to",
+     "type": "multi",
+     "options": [
+      "natural",
+      "whole",
+      "integer",
+      "none of these"
+     ],
+     "accepted": [
+      "none of these"
+     ]
+    }
+   ],
+   "solution": "$\\pi+3$ is irrational."
+  },
+  {
+   "id": 19,
+   "text": "Classify $\\pi+0{,}858408346$. If it is rational, also tick every other set it belongs to.",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "irrational"
+     ]
+    },
+    {
+     "label": "Also belongs to",
+     "type": "multi",
+     "options": [
+      "natural",
+      "whole",
+      "integer",
+      "none of these"
+     ],
+     "accepted": [
+      "none of these"
+     ]
+    }
+   ],
+   "solution": "$\\pi+0{,}858408346$ is irrational."
+  },
+  {
+   "id": 20,
+   "text": "$a$ and $b$ are integers ($b\\neq0$) and $c$ is irrational. Is $\\frac56$ rational or irrational?",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "rational"
+     ]
+    }
+   ],
+   "solution": "$\\frac56$ is rational."
+  },
+  {
+   "id": 21,
+   "text": "$a$ and $b$ are integers ($b\\neq0$) and $c$ is irrational. Is $\\frac a3$ rational or irrational?",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "rational"
+     ]
+    }
+   ],
+   "solution": "$\\frac a3$ is rational."
+  },
+  {
+   "id": 22,
+   "text": "$a$ and $b$ are integers ($b\\neq0$) and $c$ is irrational. Is $\\frac{-2}{b}$ rational or irrational?",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "rational"
+     ]
+    }
+   ],
+   "solution": "$\\frac{-2}{b}$ is rational."
+  },
+  {
+   "id": 23,
+   "text": "$a$ and $b$ are integers ($b\\neq0$) and $c$ is irrational. Is $\\frac1c$ rational or irrational?",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "irrational"
+     ]
+    }
+   ],
+   "solution": "$\\frac1c$ is irrational."
+  },
+  {
+   "id": 24,
+   "text": "If $a=1$, is $\\frac{a}{14}$ rational or irrational?",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "rational"
+     ]
+    }
+   ],
+   "solution": "$\\frac{1}{14}$ is rational."
+  },
+  {
+   "id": 25,
+   "text": "If $a=-10$, is $\\frac{a}{14}$ rational or irrational?",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "rational"
+     ]
+    }
+   ],
+   "solution": "$\\frac{-10}{14}$ is rational."
+  },
+  {
+   "id": 26,
+   "text": "If $a=\\sqrt2$, is $\\frac{a}{14}$ rational or irrational?",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "irrational"
+     ]
+    }
+   ],
+   "solution": "$\\frac{\\sqrt2}{14}$ is irrational."
+  },
+  {
+   "id": 27,
+   "text": "If $a=2{,}1$, is $\\frac{a}{14}$ rational or irrational?",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "rational"
+     ]
+    }
+   ],
+   "solution": "$\\frac{2{,}1}{14}$ is rational."
+  },
+  {
+   "id": 28,
+   "text": "Tick all that are natural numbers.",
+   "fields": [
+    {
+     "label": "Your choice",
+     "type": "multi",
+     "options": [
+      "$-3$",
+      "$0$",
+      "$\\sqrt{-1}$",
+      "$-8\\frac45$",
+      "$-\\sqrt8$",
+      "$\\frac{22}{7}$",
+      "$\\frac{14}{0}$",
+      "$7$",
+      "$1{,}\\overline{34}$",
+      "$3{,}3231089\\ldots$",
+      "$3+\\sqrt2$",
+      "$9\\frac7{10}$",
+      "$\\pi$",
+      "$11$"
+     ],
+     "accepted": [
+      "$7$",
+      "$11$"
+     ]
+    }
+   ],
+   "solution": "Correct choices: $7$, $11$."
+  },
+  {
+   "id": 29,
+   "text": "Tick all that are irrational numbers.",
+   "fields": [
+    {
+     "label": "Your choice",
+     "type": "multi",
+     "options": [
+      "$-3$",
+      "$0$",
+      "$\\sqrt{-1}$",
+      "$-8\\frac45$",
+      "$-\\sqrt8$",
+      "$\\frac{22}{7}$",
+      "$\\frac{14}{0}$",
+      "$7$",
+      "$1{,}\\overline{34}$",
+      "$3{,}3231089\\ldots$",
+      "$3+\\sqrt2$",
+      "$9\\frac7{10}$",
+      "$\\pi$",
+      "$11$"
+     ],
+     "accepted": [
+      "$-\\sqrt8$",
+      "$3{,}3231089\\ldots$",
+      "$3+\\sqrt2$",
+      "$\\pi$"
+     ]
+    }
+   ],
+   "solution": "Correct choices: $-\\sqrt8$, $3{,}3231089\\ldots$, $3+\\sqrt2$, $\\pi$."
+  },
+  {
+   "id": 30,
+   "text": "Tick all that are non-real numbers.",
+   "fields": [
+    {
+     "label": "Your choice",
+     "type": "multi",
+     "options": [
+      "$-3$",
+      "$0$",
+      "$\\sqrt{-1}$",
+      "$-8\\frac45$",
+      "$-\\sqrt8$",
+      "$\\frac{22}{7}$",
+      "$\\frac{14}{0}$",
+      "$7$",
+      "$1{,}\\overline{34}$",
+      "$3{,}3231089\\ldots$",
+      "$3+\\sqrt2$",
+      "$9\\frac7{10}$",
+      "$\\pi$",
+      "$11$"
+     ],
+     "accepted": [
+      "$\\sqrt{-1}$"
+     ]
+    }
+   ],
+   "solution": "Correct choices: $\\sqrt{-1}$."
+  },
+  {
+   "id": 31,
+   "text": "Tick all that are rational numbers.",
+   "fields": [
+    {
+     "label": "Your choice",
+     "type": "multi",
+     "options": [
+      "$-3$",
+      "$0$",
+      "$\\sqrt{-1}$",
+      "$-8\\frac45$",
+      "$-\\sqrt8$",
+      "$\\frac{22}{7}$",
+      "$\\frac{14}{0}$",
+      "$7$",
+      "$1{,}\\overline{34}$",
+      "$3{,}3231089\\ldots$",
+      "$3+\\sqrt2$",
+      "$9\\frac7{10}$",
+      "$\\pi$",
+      "$11$"
+     ],
+     "accepted": [
+      "$-3$",
+      "$0$",
+      "$-8\\frac45$",
+      "$\\frac{22}{7}$",
+      "$7$",
+      "$1{,}\\overline{34}$",
+      "$9\\frac7{10}$",
+      "$11$"
+     ]
+    }
+   ],
+   "solution": "Correct choices: $-3$, $0$, $-8\\frac45$, $\\frac{22}{7}$, $7$, $1{,}\\overline{34}$, $9\\frac7{10}$, $11$."
+  },
+  {
+   "id": 32,
+   "text": "Tick all that are integers.",
+   "fields": [
+    {
+     "label": "Your choice",
+     "type": "multi",
+     "options": [
+      "$-3$",
+      "$0$",
+      "$\\sqrt{-1}$",
+      "$-8\\frac45$",
+      "$-\\sqrt8$",
+      "$\\frac{22}{7}$",
+      "$\\frac{14}{0}$",
+      "$7$",
+      "$1{,}\\overline{34}$",
+      "$3{,}3231089\\ldots$",
+      "$3+\\sqrt2$",
+      "$9\\frac7{10}$",
+      "$\\pi$",
+      "$11$"
+     ],
+     "accepted": [
+      "$-3$",
+      "$0$",
+      "$7$",
+      "$11$"
+     ]
+    }
+   ],
+   "solution": "Correct choices: $-3$, $0$, $7$, $11$.",
+   "review": "The book's answer leaves out 0; corrected here."
+  },
+  {
+   "id": 33,
+   "text": "Tick all that are undefined.",
+   "fields": [
+    {
+     "label": "Your choice",
+     "type": "multi",
+     "options": [
+      "$-3$",
+      "$0$",
+      "$\\sqrt{-1}$",
+      "$-8\\frac45$",
+      "$-\\sqrt8$",
+      "$\\frac{22}{7}$",
+      "$\\frac{14}{0}$",
+      "$7$",
+      "$1{,}\\overline{34}$",
+      "$3{,}3231089\\ldots$",
+      "$3+\\sqrt2$",
+      "$9\\frac7{10}$",
+      "$\\pi$",
+      "$11$"
+     ],
+     "accepted": [
+      "$\\frac{14}{0}$"
+     ]
+    }
+   ],
+   "solution": "Correct choices: $\\frac{14}{0}$."
+  },
+  {
+   "id": 34,
+   "text": "Write the next three digits of $1{,}1\\dot5$ after those shown, and classify it.",
+   "fields": [
+    {
+     "label": "Next three digits",
+     "type": "text",
+     "accepted": [
+      "555"
+     ]
+    },
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "rational"
+     ]
+    }
+   ],
+   "solution": "The digits repeat, so the next three are 555 and the number is rational."
+  },
+  {
+   "id": 35,
+   "text": "Is $2{,}121314\\ldots$ rational or irrational? Assume no block of digits ever repeats.",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "irrational"
+     ]
+    }
+   ],
+   "solution": "It neither terminates nor repeats, so it is irrational."
+  },
+  {
+   "id": 36,
+   "text": "Is $1{,}242244246\\ldots$ rational or irrational? Assume no block of digits ever repeats.",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "irrational"
+     ]
+    }
+   ],
+   "solution": "It neither terminates nor repeats, so it is irrational."
+  },
+  {
+   "id": 37,
+   "text": "Is $3{,}324354\\ldots$ rational or irrational? Assume no block of digits ever repeats.",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "irrational"
+     ]
+    }
+   ],
+   "solution": "It neither terminates nor repeats, so it is irrational."
+  },
+  {
+   "id": 38,
+   "text": "Write the next three digits of $3{,}3243\\dot5\\dot4$ after those shown, and classify it.",
+   "fields": [
+    {
+     "label": "Next three digits",
+     "type": "text",
+     "accepted": [
+      "545"
+     ]
+    },
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "rational"
+     ]
+    }
+   ],
+   "solution": "The digits repeat, so the next three are 545 and the number is rational."
+  },
+  {
+   "id": 39,
+   "text": "Write as a fraction: $0{,}1$",
+   "fields": [
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "1/10"
+     ]
+    }
+   ],
+   "solution": "$0{,}1=\\frac{1}{10}=1/10$"
+  },
+  {
+   "id": 40,
+   "text": "Write as a fraction: $0{,}12$",
+   "fields": [
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "3/25"
+     ]
+    }
+   ],
+   "solution": "$0{,}12=\\frac{12}{100}=3/25$"
+  },
+  {
+   "id": 41,
+   "text": "Write as a fraction: $0{,}58$",
+   "fields": [
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "29/50"
+     ]
+    }
+   ],
+   "solution": "$0{,}58=\\frac{58}{100}=29/50$"
+  },
+  {
+   "id": 42,
+   "text": "Write as a fraction: $0{,}2589$",
+   "fields": [
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "2589/10000"
+     ]
+    }
+   ],
+   "solution": "$0{,}2589=\\frac{2589}{10000}=2589/10000$"
+  },
+  {
+   "id": 43,
+   "text": "Use recurring notation: $0{,}1111111\\ldots$ Put the repeating digits in brackets, e.g. 0,(3).",
+   "fields": [
+    {
+     "label": "Decimal",
+     "type": "text",
+     "accepted": [
+      "0,(1)",
+      "0.(1)"
+     ]
+    }
+   ],
+   "solution": "$0{,}\\overline{1}$"
+  },
+  {
+   "id": 44,
+   "text": "Use recurring notation: $0{,}1212121212\\ldots$ Put the repeating digits in brackets, e.g. 0,(3).",
+   "fields": [
+    {
+     "label": "Decimal",
+     "type": "text",
+     "accepted": [
+      "0,(12)",
+      "0.(12)"
+     ]
+    }
+   ],
+   "solution": "$0{,}\\overline{12}$"
+  },
+  {
+   "id": 45,
+   "text": "Use recurring notation: $0{,}123123123123\\ldots$ Put the repeating digits in brackets, e.g. 0,(3).",
+   "fields": [
+    {
+     "label": "Decimal",
+     "type": "text",
+     "accepted": [
+      "0,(123)",
+      "0.(123)"
+     ]
+    }
+   ],
+   "solution": "$0{,}\\overline{123}$"
+  },
+  {
+   "id": 46,
+   "text": "Use recurring notation: $0{,}11414541454145\\ldots$ Put the repeating digits in brackets, e.g. 0,(3).",
+   "fields": [
+    {
+     "label": "Decimal",
+     "type": "text",
+     "accepted": [
+      "0,11(4145)",
+      "0.11(4145)"
+     ]
+    }
+   ],
+   "solution": "$0{,}11\\overline{4145}$"
+  },
+  {
+   "id": 47,
+   "text": "Write $\\frac{25}{45}$ as a recurring decimal. Put the repeating digits in brackets, e.g. 0,(3).",
+   "fields": [
+    {
+     "label": "Decimal",
+     "type": "text",
+     "accepted": [
+      "0,(5)",
+      "0.(5)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{25}{45}=0{,}\\overline{5}$"
+  },
+  {
+   "id": 48,
+   "text": "Write $\\frac{10}{18}$ as a recurring decimal. Put the repeating digits in brackets, e.g. 0,(3).",
+   "fields": [
+    {
+     "label": "Decimal",
+     "type": "text",
+     "accepted": [
+      "0,(5)",
+      "0.(5)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{10}{18}=0{,}\\overline{5}$"
+  },
+  {
+   "id": 49,
+   "text": "Write $\\frac{7}{33}$ as a recurring decimal. Put the repeating digits in brackets, e.g. 0,(3).",
+   "fields": [
+    {
+     "label": "Decimal",
+     "type": "text",
+     "accepted": [
+      "0,(21)",
+      "0.(21)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{7}{33}=0{,}\\overline{21}$"
+  },
+  {
+   "id": 50,
+   "text": "Write $\\frac23$ as a recurring decimal. Put the repeating digits in brackets, e.g. 0,(3).",
+   "fields": [
+    {
+     "label": "Decimal",
+     "type": "text",
+     "accepted": [
+      "0,(6)",
+      "0.(6)"
+     ]
+    }
+   ],
+   "solution": "$\\frac23=0{,}\\overline{6}$"
+  },
+  {
+   "id": 51,
+   "text": "Write $1\\frac3{11}$ as a recurring decimal. Put the repeating digits in brackets, e.g. 0,(3).",
+   "fields": [
+    {
+     "label": "Decimal",
+     "type": "text",
+     "accepted": [
+      "1,(27)",
+      "1.(27)"
+     ]
+    }
+   ],
+   "solution": "$1\\frac3{11}=1{,}\\overline{27}$"
+  },
+  {
+   "id": 52,
+   "text": "Write $4\\frac56$ as a recurring decimal. Put the repeating digits in brackets, e.g. 0,(3).",
+   "fields": [
+    {
+     "label": "Decimal",
+     "type": "text",
+     "accepted": [
+      "4,8(3)",
+      "4.8(3)"
+     ]
+    }
+   ],
+   "solution": "$4\\frac56=4{,}8\\overline{3}$"
+  },
+  {
+   "id": 53,
+   "text": "Write $2\\frac19$ as a recurring decimal. Put the repeating digits in brackets, e.g. 0,(3).",
+   "fields": [
+    {
+     "label": "Decimal",
+     "type": "text",
+     "accepted": [
+      "2,(1)",
+      "2.(1)"
+     ]
+    }
+   ],
+   "solution": "$2\\frac19=2{,}\\overline{1}$"
+  },
+  {
+   "id": 54,
+   "text": "Write as a fraction: $0{,}\\overline{5}$",
+   "fields": [
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "5/9"
+     ]
+    }
+   ],
+   "solution": "Let $x=0{,}\\overline{5}$. Then $10x-x=5$, so $9x=5$ and $x=\\frac{5}{9}$."
+  },
+  {
+   "id": 55,
+   "text": "Write as a fraction: $0{,}6\\overline{3}$",
+   "fields": [
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "19/30"
+     ]
+    }
+   ],
+   "solution": "Let $x=0{,}6\\overline{3}$. Then $100x-10x=57$, so $90x=57$ and $x=\\frac{19}{30}$."
+  },
+  {
+   "id": 56,
+   "text": "Write as a fraction: $0{,}\\overline{4}$",
+   "fields": [
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "4/9"
+     ]
+    }
+   ],
+   "solution": "Let $x=0{,}\\overline{4}$. Then $10x-x=4$, so $9x=4$ and $x=\\frac{4}{9}$."
+  },
+  {
+   "id": 57,
+   "text": "Write as a fraction: $5{,}\\overline{31}$",
+   "fields": [
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "526/99"
+     ]
+    }
+   ],
+   "solution": "Let $x=5{,}\\overline{31}$. Then $100x-x=526$, so $99x=526$ and $x=\\frac{526}{99}$."
+  },
+  {
+   "id": 58,
+   "text": "Write as a fraction: $4{,}\\overline{93}$",
+   "fields": [
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "163/33"
+     ]
+    }
+   ],
+   "solution": "Let $x=4{,}\\overline{93}$. Then $100x-x=489$, so $99x=489$ and $x=\\frac{163}{33}$."
+  },
+  {
+   "id": 59,
+   "text": "Write as a fraction: $3{,}\\overline{93}$",
+   "fields": [
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "130/33"
+     ]
+    }
+   ],
+   "solution": "Let $x=3{,}\\overline{93}$. Then $100x-x=390$, so $99x=390$ and $x=\\frac{130}{33}$."
+  }
+ ]
+}
