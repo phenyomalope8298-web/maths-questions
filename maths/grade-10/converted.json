@@ -1716,6 +1716,1130 @@
     }
    ],
    "solution": "Ascending order: H, F, D, E, A, B, G, C, I."
+  },
+  {
+   "id": 96,
+   "text": "Expand and simplify: $2y(y+4)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "2*y^2 + 8*y"
+     ]
+    }
+   ],
+   "solution": "$2 y^{2} + 8 y$"
+  },
+  {
+   "id": 97,
+   "text": "Expand and simplify: $(y+5)(y+2)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "y^2 + 7*y + 10"
+     ]
+    }
+   ],
+   "solution": "$y^{2} + 7 y + 10$"
+  },
+  {
+   "id": 98,
+   "text": "Expand and simplify: $(2-t)(1-2t)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "2*t^2 - 5*t + 2"
+     ]
+    }
+   ],
+   "solution": "$2 t^{2} - 5 t + 2$"
+  },
+  {
+   "id": 99,
+   "text": "Expand and simplify: $(x-4)(x+4)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "x^2 - 16"
+     ]
+    }
+   ],
+   "solution": "$x^{2} - 16$"
+  },
+  {
+   "id": 100,
+   "text": "Expand and simplify: $-(4-x)(x+4)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "x^2 - 16"
+     ]
+    }
+   ],
+   "solution": "$x^{2} - 16$"
+  },
+  {
+   "id": 101,
+   "text": "Expand and simplify: $-(a+b)(b-a)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "a^2 - b^2"
+     ]
+    }
+   ],
+   "solution": "$a^{2} - b^{2}$"
+  },
+  {
+   "id": 102,
+   "text": "Expand and simplify: $(2p+9)(3p+1)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "6*p^2 + 29*p + 9"
+     ]
+    }
+   ],
+   "solution": "$6 p^{2} + 29 p + 9$"
+  },
+  {
+   "id": 103,
+   "text": "Expand and simplify: $(3k-2)(k+6)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "3*k^2 + 16*k - 12"
+     ]
+    }
+   ],
+   "solution": "$3 k^{2} + 16 k - 12$"
+  },
+  {
+   "id": 104,
+   "text": "Expand and simplify: $(s+6)^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "s^2 + 12*s + 36"
+     ]
+    }
+   ],
+   "solution": "$s^{2} + 12 s + 36$"
+  },
+  {
+   "id": 105,
+   "text": "Expand and simplify: $-(7-x)(7+x)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "x^2 - 49"
+     ]
+    }
+   ],
+   "solution": "$x^{2} - 49$"
+  },
+  {
+   "id": 106,
+   "text": "Expand and simplify: $(3x-1)(3x+1)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "9*x^2 - 1"
+     ]
+    }
+   ],
+   "solution": "$9 x^{2} - 1$"
+  },
+  {
+   "id": 107,
+   "text": "Expand and simplify: $(7k+2)(3-2k)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "-14*k^2 + 17*k + 6"
+     ]
+    }
+   ],
+   "solution": "$- 14 k^{2} + 17 k + 6$"
+  },
+  {
+   "id": 108,
+   "text": "Expand and simplify: $(1-4x)^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "16*x^2 - 8*x + 1"
+     ]
+    }
+   ],
+   "solution": "$16 x^{2} - 8 x + 1$"
+  },
+  {
+   "id": 109,
+   "text": "Expand and simplify: $(-3-y)(5-y)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "y^2 - 2*y - 15"
+     ]
+    }
+   ],
+   "solution": "$y^{2} - 2 y - 15$"
+  },
+  {
+   "id": 110,
+   "text": "Expand and simplify: $(8-x)(8+x)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "64 - x^2"
+     ]
+    }
+   ],
+   "solution": "$64 - x^{2}$"
+  },
+  {
+   "id": 111,
+   "text": "Expand and simplify: $(9+x)^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "x^2 + 18*x + 81"
+     ]
+    }
+   ],
+   "solution": "$x^{2} + 18 x + 81$"
+  },
+  {
+   "id": 112,
+   "text": "Expand and simplify: $(-7y+11)(-12y+3)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "84*y^2 - 153*y + 33"
+     ]
+    }
+   ],
+   "solution": "$84 y^{2} - 153 y + 33$"
+  },
+  {
+   "id": 113,
+   "text": "Expand and simplify: $(g-5)^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "g^2 - 10*g + 25"
+     ]
+    }
+   ],
+   "solution": "$g^{2} - 10 g + 25$"
+  },
+  {
+   "id": 114,
+   "text": "Expand and simplify: $(d+9)^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "d^2 + 18*d + 81"
+     ]
+    }
+   ],
+   "solution": "$d^{2} + 18 d + 81$"
+  },
+  {
+   "id": 115,
+   "text": "Expand and simplify: $(6d+7)(6d-7)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "36*d^2 - 49"
+     ]
+    }
+   ],
+   "solution": "$36 d^{2} - 49$"
+  },
+  {
+   "id": 116,
+   "text": "Expand and simplify: $(5z+1)(5z-1)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "25*z^2 - 1"
+     ]
+    }
+   ],
+   "solution": "$25 z^{2} - 1$"
+  },
+  {
+   "id": 117,
+   "text": "Expand and simplify: $(1-3h)(1+3h)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "1 - 9*h^2"
+     ]
+    }
+   ],
+   "solution": "$1 - 9 h^{2}$"
+  },
+  {
+   "id": 118,
+   "text": "Expand and simplify: $(2p+3)(2p+2)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "4*p^2 + 10*p + 6"
+     ]
+    }
+   ],
+   "solution": "$4 p^{2} + 10 p + 6$"
+  },
+  {
+   "id": 119,
+   "text": "Expand and simplify: $(8a+4)(a+7)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "8*a^2 + 60*a + 28"
+     ]
+    }
+   ],
+   "solution": "$8 a^{2} + 60 a + 28$"
+  },
+  {
+   "id": 120,
+   "text": "Expand and simplify: $(5r+4)(2r+4)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "10*r^2 + 28*r + 16"
+     ]
+    }
+   ],
+   "solution": "$10 r^{2} + 28 r + 16$"
+  },
+  {
+   "id": 121,
+   "text": "Expand and simplify: $(w+1)(w-1)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "w^2 - 1"
+     ]
+    }
+   ],
+   "solution": "$w^{2} - 1$"
+  },
+  {
+   "id": 122,
+   "text": "Expand and simplify: $(g+11)(g-11)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "g^2 - 121"
+     ]
+    }
+   ],
+   "solution": "$g^{2} - 121$"
+  },
+  {
+   "id": 123,
+   "text": "Expand and simplify: $(4b-2)(2b-4)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "8*b^2 - 20*b + 8"
+     ]
+    }
+   ],
+   "solution": "$8 b^{2} - 20 b + 8$"
+  },
+  {
+   "id": 124,
+   "text": "Expand and simplify: $(4b-3)(2b-1)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "8*b^2 - 10*b + 3"
+     ]
+    }
+   ],
+   "solution": "$8 b^{2} - 10 b + 3$"
+  },
+  {
+   "id": 125,
+   "text": "Expand and simplify: $(6x-4)(3x+6)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "18*x^2 + 24*x - 24"
+     ]
+    }
+   ],
+   "solution": "$18 x^{2} + 24 x - 24$"
+  },
+  {
+   "id": 126,
+   "text": "Expand and simplify: $(3w-2)(2w+7)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "6*w^2 + 17*w - 14"
+     ]
+    }
+   ],
+   "solution": "$6 w^{2} + 17 w - 14$"
+  },
+  {
+   "id": 127,
+   "text": "Expand and simplify: $(2t-3)^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "4*t^2 - 12*t + 9"
+     ]
+    }
+   ],
+   "solution": "$4 t^{2} - 12 t + 9$"
+  },
+  {
+   "id": 128,
+   "text": "Expand and simplify: $(5p-8)^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "25*p^2 - 80*p + 64"
+     ]
+    }
+   ],
+   "solution": "$25 p^{2} - 80 p + 64$"
+  },
+  {
+   "id": 129,
+   "text": "Expand and simplify: $(4y+5)^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "16*y^2 + 40*y + 25"
+     ]
+    }
+   ],
+   "solution": "$16 y^{2} + 40 y + 25$"
+  },
+  {
+   "id": 130,
+   "text": "Expand and simplify: $(2y^{6}+3y^{5})(-5y-12)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "-10*y^7 - 39*y^6 - 36*y^5"
+     ]
+    }
+   ],
+   "solution": "$- 10 y^{7} - 39 y^{6} - 36 y^{5}$"
+  },
+  {
+   "id": 131,
+   "text": "Expand and simplify: $9(8y^{2}-2y+3)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "72*y^2 - 18*y + 27"
+     ]
+    }
+   ],
+   "solution": "$72 y^{2} - 18 y + 27$"
+  },
+  {
+   "id": 132,
+   "text": "Expand and simplify: $(-2y^{2}-4y+11)(5y-12)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "-10*y^3 + 4*y^2 + 103*y - 132"
+     ]
+    }
+   ],
+   "solution": "$- 10 y^{3} + 4 y^{2} + 103 y - 132$"
+  },
+  {
+   "id": 133,
+   "text": "Expand and simplify: $(7y^{2}-6y-8)(-2y+2)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "-14*y^3 + 26*y^2 + 4*y - 16"
+     ]
+    }
+   ],
+   "solution": "$- 14 y^{3} + 26 y^{2} + 4 y - 16$"
+  },
+  {
+   "id": 134,
+   "text": "Expand and simplify: $(10y+3)(-2y^{2}-11y+2)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "-20*y^3 - 116*y^2 - 13*y + 6"
+     ]
+    }
+   ],
+   "solution": "$- 20 y^{3} - 116 y^{2} - 13 y + 6$"
+  },
+  {
+   "id": 135,
+   "text": "Expand and simplify: $(-12y-3)(2y^{2}-11y+3)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "-24*y^3 + 126*y^2 - 3*y - 9"
+     ]
+    }
+   ],
+   "solution": "$- 24 y^{3} + 126 y^{2} - 3 y - 9$"
+  },
+  {
+   "id": 136,
+   "text": "Expand and simplify: $(-10)(2y^{2}+8y+3)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "-20*y^2 - 80*y - 30"
+     ]
+    }
+   ],
+   "solution": "$- 20 y^{2} - 80 y - 30$"
+  },
+  {
+   "id": 137,
+   "text": "Expand and simplify: $(7y+3)(7y^{2}+3y+10)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "49*y^3 + 42*y^2 + 79*y + 30"
+     ]
+    }
+   ],
+   "solution": "$49 y^{3} + 42 y^{2} + 79 y + 30$"
+  },
+  {
+   "id": 138,
+   "text": "Expand and simplify: $(a+2b)(a^{2}+b^{2}+2ab)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "a^3 + 4*a^2*b + 5*a*b^2 + 2*b^3"
+     ]
+    }
+   ],
+   "solution": "$a^{3} + 4 a^{2} b + 5 a b^{2} + 2 b^{3}$"
+  },
+  {
+   "id": 139,
+   "text": "Expand and simplify: $(x+y)(x^{2}-xy+y^{2})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "x^3 + y^3"
+     ]
+    }
+   ],
+   "solution": "$x^{3} + y^{3}$"
+  },
+  {
+   "id": 140,
+   "text": "Expand and simplify: $3m(9m^{2}+2)+5m^{2}(5m+6)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "52*m^3 + 30*m^2 + 6*m"
+     ]
+    }
+   ],
+   "solution": "$52 m^{3} + 30 m^{2} + 6 m$"
+  },
+  {
+   "id": 141,
+   "text": "Expand and simplify: $4x^{2}(10x^{3}+4)+4x^{3}(2x^{2}+6)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "48*x^5 + 24*x^3 + 16*x^2"
+     ]
+    }
+   ],
+   "solution": "$48 x^{5} + 24 x^{3} + 16 x^{2}$"
+  },
+  {
+   "id": 142,
+   "text": "Expand and simplify: $3k^{3}(k^{2}+3)+2k^{2}(6k^{3}+7)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "15*k^5 + 9*k^3 + 14*k^2"
+     ]
+    }
+   ],
+   "solution": "$15 k^{5} + 9 k^{3} + 14 k^{2}$"
+  },
+  {
+   "id": 143,
+   "text": "Expand and simplify: $(3x+2)(3x-2)(9x^{2}-4)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "81*x^4 - 72*x^2 + 16"
+     ]
+    }
+   ],
+   "solution": "$81 x^{4} - 72 x^{2} + 16$",
+   "review": "The book's answer is wrong; corrected here."
+  },
+  {
+   "id": 144,
+   "text": "Expand and simplify: $(-6y^{4}+11y^{2}+3y)(y+4)(y-4)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "-6*y^6 + 107*y^4 + 3*y^3 - 176*y^2 - 48*y"
+     ]
+    }
+   ],
+   "solution": "$- 6 y^{6} + 107 y^{4} + 3 y^{3} - 176 y^{2} - 48 y$"
+  },
+  {
+   "id": 145,
+   "text": "Expand and simplify: $(x+2)(x-3)(x^{2}+2x-3)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "x^4 + x^3 - 11*x^2 - 9*x + 18"
+     ]
+    }
+   ],
+   "solution": "$x^{4} + x^{3} - 11 x^{2} - 9 x + 18$"
+  },
+  {
+   "id": 146,
+   "text": "Expand and simplify: $(a+2)^{2}-(2a-4)^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "-3*a^2 + 20*a - 12"
+     ]
+    }
+   ],
+   "solution": "$- 3 a^{2} + 20 a - 12$"
+  },
+  {
+   "id": 147,
+   "text": "Expand and simplify: $(2x+3)^{2}-(x-2)^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "3*x^2 + 16*x + 5"
+     ]
+    }
+   ],
+   "solution": "$3 x^{2} + 16 x + 5$"
+  },
+  {
+   "id": 148,
+   "text": "Expand and simplify: $(2a^{2}-a-1)(a^{2}+3a+2)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "2*a^4 + 5*a^3 - 5*a - 2"
+     ]
+    }
+   ],
+   "solution": "$2 a^{4} + 5 a^{3} - 5 a - 2$"
+  },
+  {
+   "id": 149,
+   "text": "Expand and simplify: $(y^{2}+4y-1)(1-4y-y^{2})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "-y^4 - 8*y^3 - 14*y^2 + 8*y - 1"
+     ]
+    }
+   ],
+   "solution": "$- y^{4} - 8 y^{3} - 14 y^{2} + 8 y - 1$"
+  },
+  {
+   "id": 150,
+   "text": "Expand and simplify: $2(x-2y)(x^{2}+xy+y^{2})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "2*x^3 - 2*x^2*y - 2*x*y^2 - 4*y^3"
+     ]
+    }
+   ],
+   "solution": "$2 x^{3} - 2 x^{2} y - 2 x y^{2} - 4 y^{3}$",
+   "review": "The book's answer is wrong; corrected here."
+  },
+  {
+   "id": 151,
+   "text": "Expand and simplify: $3(a-3b)(a^{2}+3ab-b^{2})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "3*a^3 - 30*a*b^2 + 9*b^3"
+     ]
+    }
+   ],
+   "solution": "$3 a^{3} - 30 a b^{2} + 9 b^{3}$"
+  },
+  {
+   "id": 152,
+   "text": "Expand and simplify: $(2a-b)(2a+b)(2a^{2}-3ab+b^{2})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "8*a^4 - 12*a^3*b + 2*a^2*b^2 + 3*a*b^3 - b^4"
+     ]
+    }
+   ],
+   "solution": "$8 a^{4} - 12 a^{3} b + 2 a^{2} b^{2} + 3 a b^{3} - b^{4}$"
+  },
+  {
+   "id": 153,
+   "text": "Expand and simplify: $2(3x+y)(3x-y)-(3x-y)^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "9*x^2 + 6*x*y - 3*y^2"
+     ]
+    }
+   ],
+   "solution": "$9 x^{2} + 6 x y - 3 y^{2}$"
+  },
+  {
+   "id": 154,
+   "text": "Expand and simplify: $(x+y)(x-3y)+(2x-y)^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "5*x^2 - 6*x*y - 2*y^2"
+     ]
+    }
+   ],
+   "solution": "$5 x^{2} - 6 x y - 2 y^{2}$"
+  },
+  {
+   "id": 155,
+   "text": "Expand and simplify: $(\\frac{x}{3}-\\frac{3}{x})(\\frac{x}{4}+\\frac{4}{x})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "x^2/12 + 7/12 - 12/x^2"
+     ]
+    }
+   ],
+   "solution": "$\\frac{x^{2}}{12} + \\frac{7}{12} - \\frac{12}{x^{2}}$",
+   "review": "The book's answer is wrong; corrected here."
+  },
+  {
+   "id": 156,
+   "text": "Expand and simplify: $(x-\\frac{2}{x})(\\frac{x}{3}+\\frac{4}{x})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "x^2/3 + 10/3 - 8/x^2"
+     ]
+    }
+   ],
+   "solution": "$\\frac{x^{2}}{3} + \\frac{10}{3} - \\frac{8}{x^{2}}$"
+  },
+  {
+   "id": 157,
+   "text": "Expand and simplify: $\\frac{1}{2}(10x-12y)+\\frac{1}{3}(15x-18y)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "10*x - 12*y"
+     ]
+    }
+   ],
+   "solution": "$10 x - 12 y$"
+  },
+  {
+   "id": 158,
+   "text": "Expand and simplify: $\\frac{1}{2}a(4a+6b)+\\frac{1}{4}(8a+12b)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "2*a^2 + 3*a*b + 2*a + 3*b"
+     ]
+    }
+   ],
+   "solution": "$2 a^{2} + 3 a b + 2 a + 3 b$"
+  },
+  {
+   "id": 159,
+   "text": "Find $b$ if $(x+b)(x-1)=x^2+3x-4$.",
+   "fields": [
+    {
+     "label": "b",
+     "type": "text",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "$-b=-4$, so $b=4$."
+  },
+  {
+   "id": 160,
+   "text": "Find $g$ if $(x-2)(x+g)=x^2-6x+8$.",
+   "fields": [
+    {
+     "label": "g",
+     "type": "text",
+     "accepted": [
+      "-4"
+     ]
+    }
+   ],
+   "solution": "$-2g=8$, so $g=-4$."
+  },
+  {
+   "id": 161,
+   "text": "In $(x-4)(x+k)=x^2+bx+c$: tick the values of $k$ that make $b$ positive.",
+   "fields": [
+    {
+     "label": "Values of k",
+     "type": "multi",
+     "options": [
+      "$-3$",
+      "$-1$",
+      "$0$",
+      "$3$",
+      "$5$"
+     ],
+     "accepted": [
+      "$5$"
+     ]
+    }
+   ],
+   "solution": "$b=k-4>0$, so $k>4$."
+  },
+  {
+   "id": 162,
+   "text": "In $(x-4)(x+k)=x^2+bx+c$: tick the values of $k$ that make $c$ positive.",
+   "fields": [
+    {
+     "label": "Values of k",
+     "type": "multi",
+     "options": [
+      "$-3$",
+      "$-1$",
+      "$0$",
+      "$3$",
+      "$5$"
+     ],
+     "accepted": [
+      "$-3$",
+      "$-1$"
+     ]
+    }
+   ],
+   "solution": "$c=-4k>0$, so $k<0$."
+  },
+  {
+   "id": 163,
+   "text": "In $(x-4)(x+k)=x^2+bx+c$: for which values of $k$ is $c$ positive? Answer like k>1 or k<1.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "k<0"
+     ]
+    }
+   ],
+   "solution": "$-4k>0$, so $k<0$."
+  },
+  {
+   "id": 164,
+   "text": "In $(x-4)(x+k)=x^2+bx+c$: for which values of $k$ is $b$ positive? Answer like k>1 or k<1.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "k>4"
+     ]
+    }
+   ],
+   "solution": "$k-4>0$, so $k>4$."
+  },
+  {
+   "id": 165,
+   "text": "Expand: $(x+\\frac{4}{x})^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "x^2 + 8 + 16/x^2"
+     ]
+    }
+   ],
+   "solution": "$x^{2} + 8 + \\frac{16}{x^{2}}$"
+  },
+  {
+   "id": 166,
+   "text": "Given $(x+\\frac4x)^2=14$, find $x^2+\\frac{16}{x^2}$ without solving for $x$.",
+   "fields": [
+    {
+     "label": "Value",
+     "type": "text",
+     "accepted": [
+      "6"
+     ]
+    }
+   ],
+   "solution": "$14-8=6$"
+  },
+  {
+   "id": 167,
+   "text": "Expand: $(a+\\frac{1}{a})^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "a^2 + 2 + a^(-2)"
+     ]
+    }
+   ],
+   "solution": "$a^{2} + 2 + \\frac{1}{a^{2}}$"
+  },
+  {
+   "id": 168,
+   "text": "Given $a+\\frac1a=3$, find $(a+\\frac1a)^2$.",
+   "fields": [
+    {
+     "label": "Value",
+     "type": "text",
+     "accepted": [
+      "9"
+     ]
+    }
+   ],
+   "solution": "$3^2=9$"
+  },
+  {
+   "id": 169,
+   "text": "Given $a-\\frac1a=3$, find $(a+\\frac1a)^2$ without solving for $a$.",
+   "fields": [
+    {
+     "label": "Value",
+     "type": "text",
+     "accepted": [
+      "13"
+     ]
+    }
+   ],
+   "solution": "$(a+\\frac1a)^2=(a-\\frac1a)^2+4=13$"
+  },
+  {
+   "id": 170,
+   "text": "Expand: $(3y+\\frac{1}{2y})^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "9*y^2 + 3 + 1/(4*y^2)"
+     ]
+    }
+   ],
+   "solution": "$9 y^{2} + 3 + \\frac{1}{4 y^{2}}$"
+  },
+  {
+   "id": 171,
+   "text": "Given $3y+\\frac{1}{2y}=4$, find $(3y+\\frac{1}{2y})^2$.",
+   "fields": [
+    {
+     "label": "Value",
+     "type": "text",
+     "accepted": [
+      "16"
+     ]
+    }
+   ],
+   "solution": "$4^2=16$"
+  },
+  {
+   "id": 172,
+   "text": "Expand: $(a+\\frac{1}{3a})^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "a^2 + 2/3 + 1/(9*a^2)"
+     ]
+    }
+   ],
+   "solution": "$a^{2} + \\frac{2}{3} + \\frac{1}{9 a^{2}}$"
+  },
+  {
+   "id": 173,
+   "text": "Expand: $(a+\\frac{1}{3a})(a^{2}-\\frac{1}{3}+\\frac{1}{9a^{2}})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "a^3 + 1/(27*a^3)"
+     ]
+    }
+   ],
+   "solution": "$a^{3} + \\frac{1}{27 a^{3}}$"
+  },
+  {
+   "id": 174,
+   "text": "Given $a+\\frac{1}{3a}=2$, find $a^3+\\frac{1}{27a^3}$ without solving for $a$.",
+   "fields": [
+    {
+     "label": "Value",
+     "type": "text",
+     "accepted": [
+      "6"
+     ]
+    }
+   ],
+   "solution": "$2\\times(2^2-1)=6$"
   }
  ]
 }
