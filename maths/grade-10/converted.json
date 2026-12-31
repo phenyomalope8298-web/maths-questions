@@ -1095,6 +1095,627 @@
     }
    ],
    "solution": "Let $x=3{,}\\overline{93}$. Then $100x-x=390$, so $99x=390$ and $x=\\frac{130}{33}$."
+  },
+  {
+   "id": 60,
+   "text": "Round $12{,}56637061\\ldots$ to 3 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "12,566",
+      "12.566"
+     ]
+    }
+   ],
+   "solution": "$12{,}56637061\\ldots\\approx 12{,}566$"
+  },
+  {
+   "id": 61,
+   "text": "Round $3{,}31662479\\ldots$ to 3 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "3,317",
+      "3.317"
+     ]
+    }
+   ],
+   "solution": "$3{,}31662479\\ldots\\approx 3{,}317$"
+  },
+  {
+   "id": 62,
+   "text": "Round $0{,}2666666\\ldots$ to 3 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "0,267",
+      "0.267"
+     ]
+    }
+   ],
+   "solution": "$0{,}2666666\\ldots\\approx 0{,}267$"
+  },
+  {
+   "id": 63,
+   "text": "Round $1{,}912931183\\ldots$ to 3 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "1,913",
+      "1.913"
+     ]
+    }
+   ],
+   "solution": "$1{,}912931183\\ldots\\approx 1{,}913$"
+  },
+  {
+   "id": 64,
+   "text": "Round $6{,}32455532\\ldots$ to 3 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "6,325",
+      "6.325"
+     ]
+    }
+   ],
+   "solution": "$6{,}32455532\\ldots\\approx 6{,}325$"
+  },
+  {
+   "id": 65,
+   "text": "Round $0{,}05555555\\ldots$ to 3 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "0,056",
+      "0.056"
+     ]
+    }
+   ],
+   "solution": "$0{,}05555555\\ldots\\approx 0{,}056$"
+  },
+  {
+   "id": 66,
+   "text": "Round $345{,}04399906$ to 4 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "345,0440",
+      "345.0440",
+      "345,044",
+      "345.044"
+     ]
+    }
+   ],
+   "solution": "$345{,}04399906\\approx 345{,}0440$"
+  },
+  {
+   "id": 67,
+   "text": "Round $1361{,}72980445$ to 2 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "1361,73",
+      "1361.73"
+     ]
+    }
+   ],
+   "solution": "$1361{,}72980445\\approx 1361{,}73$"
+  },
+  {
+   "id": 68,
+   "text": "Round $728{,}00905239$ to 6 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "728,009052",
+      "728.009052"
+     ]
+    }
+   ],
+   "solution": "$728{,}00905239\\approx 728{,}009052$"
+  },
+  {
+   "id": 69,
+   "text": "Round $\\frac{1}{27}$ to 4 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "0,0370",
+      "0.0370",
+      "0,037",
+      "0.037"
+     ]
+    }
+   ],
+   "solution": "$\\frac{1}{27}\\approx 0{,}0370$"
+  },
+  {
+   "id": 70,
+   "text": "Round $\\frac{45}{99}$ to 5 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "0,45455",
+      "0.45455"
+     ]
+    }
+   ],
+   "solution": "$\\frac{45}{99}\\approx 0{,}45455$"
+  },
+  {
+   "id": 71,
+   "text": "Round $\\frac{1}{12}$ to 2 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "0,08",
+      "0.08"
+     ]
+    }
+   ],
+   "solution": "$\\frac{1}{12}\\approx 0{,}08$"
+  },
+  {
+   "id": 72,
+   "text": "Use the diagram. Calculate the area of the square $ABDE$ to 2 decimal places.",
+   "fields": [
+    {
+     "label": "Area",
+     "type": "text",
+     "accepted": [
+      "9,87",
+      "9.87"
+     ]
+    }
+   ],
+   "solution": "$A=\\pi^2\\approx 9{,}87$",
+   "image": "tikzpicture/4c51f3c776ad8f9abf6706b63943779f.png"
+  },
+  {
+   "id": 73,
+   "text": "Use the diagram. Calculate the area of triangle $BCD$ to 2 decimal places.",
+   "fields": [
+    {
+     "label": "Area",
+     "type": "text",
+     "accepted": [
+      "4,93",
+      "4.93"
+     ]
+    }
+   ],
+   "solution": "$A=\\frac12\\pi^2\\approx 4{,}93$",
+   "image": "tikzpicture/4c51f3c776ad8f9abf6706b63943779f.png"
+  },
+  {
+   "id": 74,
+   "text": "Use the diagram. Use your rounded areas of $ABDE$ and $BCD$ to find the area of $ABCDE$.",
+   "fields": [
+    {
+     "label": "Area",
+     "type": "text",
+     "accepted": [
+      "14,80",
+      "14.80",
+      "14,8",
+      "14.8"
+     ]
+    }
+   ],
+   "solution": "$9{,}87+4{,}93=14{,}80$",
+   "image": "tikzpicture/4c51f3c776ad8f9abf6706b63943779f.png"
+  },
+  {
+   "id": 75,
+   "text": "Use the diagram. Calculate the area of $ABCDE$ without rounding early. Give your final answer to 4 decimal places.",
+   "fields": [
+    {
+     "label": "Area",
+     "type": "text",
+     "accepted": [
+      "14,8044",
+      "14.8044"
+     ]
+    }
+   ],
+   "solution": "$\\frac32\\pi^2\\approx 14{,}8044$",
+   "image": "tikzpicture/4c51f3c776ad8f9abf6706b63943779f.png"
+  },
+  {
+   "id": 76,
+   "text": "Given $i=\\frac{r}{600}$, $r=7{,}4$, $n=96$ and $P=200\\,000$. Calculate $i$ to 2 decimal places.",
+   "fields": [
+    {
+     "label": "i",
+     "type": "text",
+     "accepted": [
+      "0,01",
+      "0.01"
+     ]
+    }
+   ],
+   "solution": "$i=\\frac{7{,}4}{600}=0{,}01233\\ldots\\approx0{,}01$"
+  },
+  {
+   "id": 77,
+   "text": "Given $i=\\frac{r}{600}$, $r=7{,}4$, $n=96$ and $P=200\\,000$. Using $i=0{,}01$, calculate $A=P(1+i)^n$ to 2 decimal places.",
+   "fields": [
+    {
+     "label": "A",
+     "type": "text",
+     "accepted": [
+      "519854,59",
+      "519854.59"
+     ]
+    }
+   ],
+   "solution": "$A=200\\,000(1{,}01)^{96}=519854{,}59$"
+  },
+  {
+   "id": 78,
+   "text": "Given $i=\\frac{r}{600}$, $r=7{,}4$, $n=96$ and $P=200\\,000$. Calculate $A=P(1+i)^n$ without rounding $i$. Then find how much bigger it is than the answer with $i=0{,}01$.",
+   "fields": [
+    {
+     "label": "A",
+     "type": "text",
+     "accepted": [
+      "648768,22",
+      "648768.22"
+     ]
+    },
+    {
+     "label": "Difference",
+     "type": "text",
+     "accepted": [
+      "128913,63",
+      "128913.63"
+     ]
+    }
+   ],
+   "solution": "$A=648768{,}22$, so the difference is $128913{,}63$."
+  },
+  {
+   "id": 79,
+   "text": "One person can carry 3 boxes. How many people are needed to carry 31 boxes?",
+   "fields": [
+    {
+     "label": "People",
+     "type": "text",
+     "accepted": [
+      "11"
+     ]
+    }
+   ],
+   "solution": "$31\\div3=10{,}33\\ldots$, so round up to 11."
+  },
+  {
+   "id": 80,
+   "text": "7 tickets cost R35,20. How much does one ticket cost?",
+   "fields": [
+    {
+     "label": "Cost in rand",
+     "type": "text",
+     "accepted": [
+      "5,03",
+      "5.03"
+     ]
+    }
+   ],
+   "solution": "$35{,}20\\div7\\approx$ R5,03"
+  },
+  {
+   "id": 81,
+   "text": "Without a calculator: between which two consecutive integers does $\\sqrt{18}$ lie?",
+   "fields": [
+    {
+     "label": "Smaller",
+     "type": "text",
+     "accepted": [
+      "4"
+     ]
+    },
+    {
+     "label": "Larger",
+     "type": "text",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "$4^2=16$ and $5^2=25$."
+  },
+  {
+   "id": 82,
+   "text": "Without a calculator: between which two consecutive integers does $\\sqrt{29}$ lie?",
+   "fields": [
+    {
+     "label": "Smaller",
+     "type": "text",
+     "accepted": [
+      "5"
+     ]
+    },
+    {
+     "label": "Larger",
+     "type": "text",
+     "accepted": [
+      "6"
+     ]
+    }
+   ],
+   "solution": "$5^2=25$ and $6^2=36$."
+  },
+  {
+   "id": 83,
+   "text": "Without a calculator: between which two consecutive integers does $\\sqrt[3]{5}$ lie?",
+   "fields": [
+    {
+     "label": "Smaller",
+     "type": "text",
+     "accepted": [
+      "1"
+     ]
+    },
+    {
+     "label": "Larger",
+     "type": "text",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "$1^3=1$ and $2^3=8$."
+  },
+  {
+   "id": 84,
+   "text": "Without a calculator: between which two consecutive integers does $\\sqrt[3]{79}$ lie?",
+   "fields": [
+    {
+     "label": "Smaller",
+     "type": "text",
+     "accepted": [
+      "4"
+     ]
+    },
+    {
+     "label": "Larger",
+     "type": "text",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "$4^3=64$ and $5^3=125$."
+  },
+  {
+   "id": 85,
+   "text": "Without a calculator: between which two consecutive integers does $\\sqrt{155}$ lie?",
+   "fields": [
+    {
+     "label": "Smaller",
+     "type": "text",
+     "accepted": [
+      "12"
+     ]
+    },
+    {
+     "label": "Larger",
+     "type": "text",
+     "accepted": [
+      "13"
+     ]
+    }
+   ],
+   "solution": "$12^2=144$ and $13^2=169$."
+  },
+  {
+   "id": 86,
+   "text": "Without a calculator: between which two consecutive integers does $\\sqrt{57}$ lie?",
+   "fields": [
+    {
+     "label": "Smaller",
+     "type": "text",
+     "accepted": [
+      "7"
+     ]
+    },
+    {
+     "label": "Larger",
+     "type": "text",
+     "accepted": [
+      "8"
+     ]
+    }
+   ],
+   "solution": "$7^2=49$ and $8^2=64$."
+  },
+  {
+   "id": 87,
+   "text": "Without a calculator: between which two consecutive integers does $\\sqrt{71}$ lie?",
+   "fields": [
+    {
+     "label": "Smaller",
+     "type": "text",
+     "accepted": [
+      "8"
+     ]
+    },
+    {
+     "label": "Larger",
+     "type": "text",
+     "accepted": [
+      "9"
+     ]
+    }
+   ],
+   "solution": "$8^2=64$ and $9^2=81$."
+  },
+  {
+   "id": 88,
+   "text": "Without a calculator: between which two consecutive integers does $\\sqrt[3]{123}$ lie?",
+   "fields": [
+    {
+     "label": "Smaller",
+     "type": "text",
+     "accepted": [
+      "4"
+     ]
+    },
+    {
+     "label": "Larger",
+     "type": "text",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "$4^3=64$ and $5^3=125$."
+  },
+  {
+   "id": 89,
+   "text": "Without a calculator: between which two consecutive integers does $\\sqrt[3]{90}$ lie?",
+   "fields": [
+    {
+     "label": "Smaller",
+     "type": "text",
+     "accepted": [
+      "4"
+     ]
+    },
+    {
+     "label": "Larger",
+     "type": "text",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "$4^3=64$ and $5^3=125$."
+  },
+  {
+   "id": 90,
+   "text": "Without a calculator: between which two consecutive integers does $\\sqrt[3]{81}$ lie?",
+   "fields": [
+    {
+     "label": "Smaller",
+     "type": "text",
+     "accepted": [
+      "4"
+     ]
+    },
+    {
+     "label": "Larger",
+     "type": "text",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "$4^3=64$ and $5^3=125$."
+  },
+  {
+   "id": 91,
+   "text": "Without a calculator, estimate $\\sqrt{10}$ to 1 decimal place.",
+   "fields": [
+    {
+     "label": "Estimate",
+     "type": "text",
+     "accepted": [
+      "3,2",
+      "3.2",
+      "3,1",
+      "3.1"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt{10}\\approx 3{,}2$"
+  },
+  {
+   "id": 92,
+   "text": "Without a calculator, estimate $\\sqrt{82}$ to 1 decimal place.",
+   "fields": [
+    {
+     "label": "Estimate",
+     "type": "text",
+     "accepted": [
+      "9,1",
+      "9.1"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt{82}\\approx 9{,}1$"
+  },
+  {
+   "id": 93,
+   "text": "Without a calculator, estimate $\\sqrt{15}$ to 1 decimal place.",
+   "fields": [
+    {
+     "label": "Estimate",
+     "type": "text",
+     "accepted": [
+      "3,9",
+      "3.9"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt{15}\\approx 3{,}9$"
+  },
+  {
+   "id": 94,
+   "text": "Without a calculator, estimate $\\sqrt{90}$ to 1 decimal place.",
+   "fields": [
+    {
+     "label": "Estimate",
+     "type": "text",
+     "accepted": [
+      "9,5",
+      "9.5"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt{90}\\approx 9{,}5$",
+   "review": "The book gives 3,5, which is wrong; corrected here."
+  },
+  {
+   "id": 95,
+   "text": "Without a calculator, put these in ascending order: A: $\\frac{27}{7}$, B: $\\sqrt{19}$, C: $2\\pi$, D: $0{,}45$, E: $0{,}\\overline{45}$, F: $-\\sqrt{\\frac94}$, G: $6$, H: $-\\sqrt8$, I: $\\sqrt{51}$. Type the letters in order.",
+   "fields": [
+    {
+     "label": "Order",
+     "type": "text",
+     "accepted": [
+      "HFDEABGCI",
+      "H,F,D,E,A,B,G,C,I",
+      "H;F;D;E;A;B;G;C;I"
+     ]
+    }
+   ],
+   "solution": "Ascending order: H, F, D, E, A, B, G, C, I."
   }
  ]
 }
