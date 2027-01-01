@@ -1,0 +1,410 @@
+{
+  "attribution": "Source: Siyavula Education, Everything Maths, Grade 11 Mathematics (CC BY 4.0), free at www.siyavula.com. Adapted to interactive fields and worked solutions.",
+  "questions": [
+    {
+      "id": 1,
+      "text": "Select every category that applies to $\\sqrt{7}$.",
+      "fields": [
+        {
+          "id": "classification",
+          "type": "multi",
+          "label": "Select all applicable categories",
+          "options": [
+            "Natural",
+            "Whole",
+            "Integer",
+            "Rational",
+            "Irrational",
+            "Real",
+            "Non-real"
+          ],
+          "accepted": [
+            "Irrational",
+            "Real"
+          ]
+        }
+      ],
+      "solution": "7 is a positive integer that is not a perfect square, so its square root is irrational. It lies on the real number line.\n\n**Answer:** Irrational, Real."
+    },
+    {
+      "id": 2,
+      "text": "Select every category that applies to $0{,}01$.",
+      "fields": [
+        {
+          "id": "classification",
+          "type": "multi",
+          "label": "Select all applicable categories",
+          "options": [
+            "Natural",
+            "Whole",
+            "Integer",
+            "Rational",
+            "Irrational",
+            "Real",
+            "Non-real"
+          ],
+          "accepted": [
+            "Rational",
+            "Real"
+          ]
+        }
+      ],
+      "solution": "$0{,}01=\\frac{1}{100}$. It is a quotient of integers with a nonzero denominator, so it is rational and real.\n\n**Answer:** Rational, Real."
+    },
+    {
+      "id": 3,
+      "text": "Select every category that applies to $16\\frac{2}{5}$.",
+      "fields": [
+        {
+          "id": "classification",
+          "type": "multi",
+          "label": "Select all applicable categories",
+          "options": [
+            "Natural",
+            "Whole",
+            "Integer",
+            "Rational",
+            "Irrational",
+            "Real",
+            "Non-real"
+          ],
+          "accepted": [
+            "Rational",
+            "Real"
+          ]
+        }
+      ],
+      "solution": "$16\\frac{2}{5}=\\frac{82}{5}$. It is rational and real, but not an integer.\n\n**Answer:** Rational, Real."
+    },
+    {
+      "id": 4,
+      "text": "Select every category that applies to $\\sqrt{6\\frac{1}{4}}$.",
+      "fields": [
+        {
+          "id": "classification",
+          "type": "multi",
+          "label": "Select all applicable categories",
+          "options": [
+            "Natural",
+            "Whole",
+            "Integer",
+            "Rational",
+            "Irrational",
+            "Real",
+            "Non-real"
+          ],
+          "accepted": [
+            "Rational",
+            "Real"
+          ]
+        }
+      ],
+      "solution": "$\\sqrt{6\\frac14}=\\sqrt{\\frac{25}{4}}=\\frac52$. This is a rational real number, not an integer.\n\n**Answer:** Rational, Real."
+    },
+    {
+      "id": 5,
+      "text": "Select every category that applies to $0$. Use the convention that natural numbers begin at 1.",
+      "fields": [
+        {
+          "id": "classification",
+          "type": "multi",
+          "label": "Select all applicable categories",
+          "options": [
+            "Natural",
+            "Whole",
+            "Integer",
+            "Rational",
+            "Irrational",
+            "Real",
+            "Non-real"
+          ],
+          "accepted": [
+            "Whole",
+            "Integer",
+            "Rational",
+            "Real"
+          ]
+        }
+      ],
+      "solution": "Using this textbook's convention, natural numbers start at 1. Zero is whole and is an integer; $0=\\frac01$ makes it rational. All rational numbers are real.\n\n**Answer:** Whole, Integer, Rational, Real."
+    },
+    {
+      "id": 6,
+      "text": "Select every category that applies to $2\\pi$.",
+      "fields": [
+        {
+          "id": "classification",
+          "type": "multi",
+          "label": "Select all applicable categories",
+          "options": [
+            "Natural",
+            "Whole",
+            "Integer",
+            "Rational",
+            "Irrational",
+            "Real",
+            "Non-real"
+          ],
+          "accepted": [
+            "Irrational",
+            "Real"
+          ]
+        }
+      ],
+      "solution": "$\\pi$ is irrational and real. Multiplying it by a nonzero rational number (2) preserves irrationality. Therefore $2\\pi$ is irrational and real.\n\n**Answer:** Irrational, Real.",
+      "review": "Corrected the original memo's non-real classification: 2π is real."
+    },
+    {
+      "id": 7,
+      "text": "Select every category that applies to $-5{,}3\\dot{8}$.",
+      "fields": [
+        {
+          "id": "classification",
+          "type": "multi",
+          "label": "Select all applicable categories",
+          "options": [
+            "Natural",
+            "Whole",
+            "Integer",
+            "Rational",
+            "Irrational",
+            "Real",
+            "Non-real"
+          ],
+          "accepted": [
+            "Rational",
+            "Real"
+          ]
+        }
+      ],
+      "solution": "The digit 8 repeats. Let $u=0{,}3888\\ldots$. Then $10u=3{,}8888\\ldots$ and $100u=38{,}8888\\ldots$, so $90u=35$ and $u=\\frac7{18}$. Thus $-5{,}3\\dot8=-\\frac{97}{18}$, which is rational and real.\n\n**Answer:** Rational, Real."
+    },
+    {
+      "id": 8,
+      "text": "Select every category that applies to $\\frac{1-\\sqrt2}{2}$.",
+      "fields": [
+        {
+          "id": "classification",
+          "type": "multi",
+          "label": "Select all applicable categories",
+          "options": [
+            "Natural",
+            "Whole",
+            "Integer",
+            "Rational",
+            "Irrational",
+            "Real",
+            "Non-real"
+          ],
+          "accepted": [
+            "Irrational",
+            "Real"
+          ]
+        }
+      ],
+      "solution": "$\\sqrt2$ is irrational. Subtracting it from 1 and dividing by the nonzero rational number 2 gives an irrational number. The expression is real.\n\n**Answer:** Irrational, Real."
+    },
+    {
+      "id": 9,
+      "text": "Select every category that applies to $-\\sqrt{-3}$.",
+      "fields": [
+        {
+          "id": "classification",
+          "type": "multi",
+          "label": "Select all applicable categories",
+          "options": [
+            "Natural",
+            "Whole",
+            "Integer",
+            "Rational",
+            "Irrational",
+            "Real",
+            "Non-real"
+          ],
+          "accepted": [
+            "Non-real"
+          ]
+        }
+      ],
+      "solution": "A negative number does not have a real square root. In the complex numbers the expression is $-i\\sqrt3$, so it is non-real.\n\n**Answer:** Non-real."
+    },
+    {
+      "id": 10,
+      "text": "Select every category that applies to $(\\pi)^2$.",
+      "fields": [
+        {
+          "id": "classification",
+          "type": "multi",
+          "label": "Select all applicable categories",
+          "options": [
+            "Natural",
+            "Whole",
+            "Integer",
+            "Rational",
+            "Irrational",
+            "Real",
+            "Non-real"
+          ],
+          "accepted": [
+            "Irrational",
+            "Real"
+          ]
+        }
+      ],
+      "solution": "$\\pi$ is transcendental (it is not a root of any nonzero polynomial with integer coefficients). If $\\pi^2$ were rational, say $\\frac mn$, then $\\pi$ would satisfy $n x^2-m=0$, a contradiction. Hence $\\pi^2$ is irrational and real.\n\n**Answer:** Irrational, Real."
+    },
+    {
+      "id": 11,
+      "text": "Select every category that applies to $-\\frac9{11}$.",
+      "fields": [
+        {
+          "id": "classification",
+          "type": "multi",
+          "label": "Select all applicable categories",
+          "options": [
+            "Natural",
+            "Whole",
+            "Integer",
+            "Rational",
+            "Irrational",
+            "Real",
+            "Non-real"
+          ],
+          "accepted": [
+            "Rational",
+            "Real"
+          ]
+        }
+      ],
+      "solution": "$-\\frac9{11}$ is a quotient of integers with a nonzero denominator. It is rational and therefore real, but not an integer.\n\n**Answer:** Rational, Real."
+    },
+    {
+      "id": 12,
+      "text": "Select every category that applies to $\\sqrt[3]{-8}$.",
+      "fields": [
+        {
+          "id": "classification",
+          "type": "multi",
+          "label": "Select all applicable categories",
+          "options": [
+            "Natural",
+            "Whole",
+            "Integer",
+            "Rational",
+            "Irrational",
+            "Real",
+            "Non-real"
+          ],
+          "accepted": [
+            "Integer",
+            "Rational",
+            "Real"
+          ]
+        }
+      ],
+      "solution": "$(-2)^3=-8$, so $\\sqrt[3]{-8}=-2$. This is a negative integer, a rational number and a real number.\n\n**Answer:** Integer, Rational, Real."
+    },
+    {
+      "id": 13,
+      "text": "Select every category that applies to $\\frac{22}{7}$.",
+      "fields": [
+        {
+          "id": "classification",
+          "type": "multi",
+          "label": "Select all applicable categories",
+          "options": [
+            "Natural",
+            "Whole",
+            "Integer",
+            "Rational",
+            "Irrational",
+            "Real",
+            "Non-real"
+          ],
+          "accepted": [
+            "Rational",
+            "Real"
+          ]
+        }
+      ],
+      "solution": "$\\frac{22}{7}$ is a quotient of integers with a nonzero denominator. It is rational and real, and is not equal to $\\pi$.\n\n**Answer:** Rational, Real."
+    },
+    {
+      "id": 14,
+      "text": "Select every category that applies to $2{,}45897\\ldots$. Assume the decimal continues indefinitely without a repeating pattern.",
+      "fields": [
+        {
+          "id": "classification",
+          "type": "multi",
+          "label": "Select all applicable categories",
+          "options": [
+            "Natural",
+            "Whole",
+            "Integer",
+            "Rational",
+            "Irrational",
+            "Real",
+            "Non-real"
+          ],
+          "accepted": [
+            "Irrational",
+            "Real"
+          ]
+        }
+      ],
+      "solution": "The decimal is specified to continue forever without a repeating pattern. A nonterminating, nonrepeating decimal is irrational and real.\n\n**Answer:** Irrational, Real.",
+      "review": "The original decimal prefix alone does not determine rationality. Explicitly stated the nonrepeating continuation assumed by the source memo."
+    },
+    {
+      "id": 15,
+      "text": "Select every category that applies to $0{,}\\overline{65}$.",
+      "fields": [
+        {
+          "id": "classification",
+          "type": "multi",
+          "label": "Select all applicable categories",
+          "options": [
+            "Natural",
+            "Whole",
+            "Integer",
+            "Rational",
+            "Irrational",
+            "Real",
+            "Non-real"
+          ],
+          "accepted": [
+            "Rational",
+            "Real"
+          ]
+        }
+      ],
+      "solution": "Let $x=0{,}\\overline{65}$. Then $100x=65{,}\\overline{65}$, so $99x=65$ and $x=\\frac{65}{99}$. This is rational and real.\n\n**Answer:** Rational, Real."
+    },
+    {
+      "id": 16,
+      "text": "Select every category that applies to $\\sqrt[5]{-32}$.",
+      "fields": [
+        {
+          "id": "classification",
+          "type": "multi",
+          "label": "Select all applicable categories",
+          "options": [
+            "Natural",
+            "Whole",
+            "Integer",
+            "Rational",
+            "Irrational",
+            "Real",
+            "Non-real"
+          ],
+          "accepted": [
+            "Integer",
+            "Rational",
+            "Real"
+          ]
+        }
+      ],
+      "solution": "$(-2)^5=-32$, so $\\sqrt[5]{-32}=-2$. It is an integer, rational and real.\n\n**Answer:** Integer, Rational, Real."
+    }
+  ]
+}

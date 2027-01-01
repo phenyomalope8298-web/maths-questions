@@ -1,0 +1,79 @@
+{
+  "questions": [
+    {
+      "id": "g10-ch1-ex1.1-q1",
+      "text": "Simplify the fraction and write your answer in simplest form or as an exact decimal: $-\\frac{3}{6}$",
+      "fields": [
+        {
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "-1/2",
+            "-0.5"
+          ],
+          "tolerance": 0.001,
+          "unit": ""
+        }
+      ],
+      "solution": "Divide both the numerator and denominator by their highest common factor, 3:\n$$-\\frac{3 \\div 3}{6 \\div 3} = -\\frac{1}{2} = -0.5$$"
+    },
+    {
+      "id": "g10-ch1-ex1.1-q2",
+      "text": "Given the straight-line equation $y = -4x - 4$, identify the gradient $m$ and the y-intercept $c$.",
+      "fields": [
+        {
+          "label": "m",
+          "type": "number",
+          "accepted": [
+            "-4"
+          ],
+          "tolerance": 0,
+          "unit": ""
+        },
+        {
+          "label": "c",
+          "type": "number",
+          "accepted": [
+            "-4"
+          ],
+          "tolerance": 0,
+          "unit": ""
+        }
+      ],
+      "solution": "Compare $y = -4x - 4$ with the standard straight-line form $y = mx + c$:\n- The coefficient of $x$ is $m = -4$.\n- The constant term is $c = -4$."
+    },
+    {
+      "id": "g10-ch1-ex1.1-q3",
+      "text": "Calculate the value of $\\sqrt{144} - 5$ and express your answer rounded to the nearest whole number.",
+      "fields": [
+        {
+          "label": "Value",
+          "type": "number",
+          "accepted": [
+            "7"
+          ],
+          "tolerance": 0,
+          "unit": ""
+        }
+      ],
+      "solution": "First evaluate the square root: $\\sqrt{144} = 12$.\nThen subtract 5:\n$$12 - 5 = 7$$"
+    },
+    {
+      "id": "g10-ch1-ex1.1-q4",
+      "text": "Convert $\\frac{2}{3}$ to a decimal rounded to two decimal places.",
+      "fields": [
+        {
+          "label": "Decimal",
+          "type": "number",
+          "accepted": [
+            "0.67",
+            "2/3"
+          ],
+          "tolerance": 0.01,
+          "unit": ""
+        }
+      ],
+      "solution": "Divide 2 by 3:\n$$\\frac{2}{3} = 0.6666\\ldots \\approx 0.67$$"
+    }
+  ]
+}
