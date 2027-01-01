@@ -9677,6 +9677,1166 @@
     }
    ],
    "solution": "$x\\approx 1{,}49$"
+  },
+  {
+   "id": 628,
+   "text": "Simplify (take the letters as positive): $(8x)^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "512x^3"
+     ]
+    }
+   ],
+   "solution": "$512x^{3}$"
+  },
+  {
+   "id": 629,
+   "text": "Simplify (take the letters as positive): $t^{3}\\times 2t^{0}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "2t^3"
+     ]
+    }
+   ],
+   "solution": "$2t^{3}$"
+  },
+  {
+   "id": 630,
+   "text": "Simplify (take the letters as positive): $5^{2x+y}\\times 5^{3(x+z)}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "5^(5x+y+3z)"
+     ]
+    }
+   ],
+   "solution": "$5^{5x+y+3z}$"
+  },
+  {
+   "id": 631,
+   "text": "Simplify (take the letters as positive): $15^{3x}\\times 15^{12x}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "15^(15x)"
+     ]
+    }
+   ],
+   "solution": "$15^{15x}$"
+  },
+  {
+   "id": 632,
+   "text": "Simplify (take the letters as positive): $\\frac{7^{y+7}}{7^{y+6}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "7"
+     ]
+    }
+   ],
+   "solution": "$7$"
+  },
+  {
+   "id": 633,
+   "text": "Simplify (take the letters as positive): $3(d^{4})(7d^{3})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "21d^7"
+     ]
+    }
+   ],
+   "solution": "$21d^{7}$"
+  },
+  {
+   "id": 634,
+   "text": "Simplify (take the letters as positive): $(\\frac{1}{7}a^{2}\\times b^{9})(6a^{6}\\times b^{2})(-3a^{7}\\times b)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "-18a^15b^12/7"
+     ]
+    }
+   ],
+   "solution": "$-18a^{15}b^{12}/7$"
+  },
+  {
+   "id": 635,
+   "text": "Simplify (take the letters as positive): $(b^{k+1})^k$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "b^(k^2+k)"
+     ]
+    }
+   ],
+   "solution": "$b^{k^{2}+k}$"
+  },
+  {
+   "id": 636,
+   "text": "Simplify (take the letters as positive): $\\frac{24c^{8}\\times m^{7}}{6c^{2}\\times m^{5}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "4c^6m^2"
+     ]
+    }
+   ],
+   "solution": "$4c^{6}m^{2}$"
+  },
+  {
+   "id": 637,
+   "text": "Simplify (take the letters as positive): $\\frac{2(x^{4})^{3}}{x^{12}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "$2$"
+  },
+  {
+   "id": 638,
+   "text": "Simplify (take the letters as positive): $\\frac{a^{6}\\times b^{5}}{7(a^{8}\\times b^{3})^{2}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "1/(7a^10b)"
+     ]
+    }
+   ],
+   "solution": "$1/(7a^{10}b)$"
+  },
+  {
+   "id": 639,
+   "text": "Simplify (take the letters as positive): $(\\frac{a^{7}}{b^{4}})^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "a^14/b^8"
+     ]
+    }
+   ],
+   "solution": "$a^{14}/b^{8}$"
+  },
+  {
+   "id": 640,
+   "text": "Simplify (take the letters as positive): $\\frac{6^{5p}}{9^p}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "2^(5p)*3^(3p)"
+     ]
+    }
+   ],
+   "solution": "$2^{5p}\\times 3^{3p}$"
+  },
+  {
+   "id": 641,
+   "text": "Simplify (take the letters as positive): $m^{-2t}\\times (3m^t)^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "27m^t"
+     ]
+    }
+   ],
+   "solution": "$27m^t$"
+  },
+  {
+   "id": 642,
+   "text": "Simplify (take the letters as positive): $\\frac{3x^{-3}}{(3x)^{2}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "1/(3x^5)"
+     ]
+    }
+   ],
+   "solution": "$1/(3x^{5})$"
+  },
+  {
+   "id": 643,
+   "text": "Simplify (take the letters as positive): $\\frac{5^{b-3}}{5^{b+1}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "1/625"
+     ]
+    }
+   ],
+   "solution": "$1/625$"
+  },
+  {
+   "id": 644,
+   "text": "Simplify (take the letters as positive): $\\frac{2^{a-2}\\times 3^{a+3}}{6^a}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "27/4"
+     ]
+    }
+   ],
+   "solution": "$27/4$"
+  },
+  {
+   "id": 645,
+   "text": "Simplify (take the letters as positive): $\\frac{3^n\\times 9^{n-3}}{27^{n-1}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "1/27"
+     ]
+    }
+   ],
+   "solution": "$1/27$"
+  },
+  {
+   "id": 646,
+   "text": "Simplify: $\\frac{3^{3}}{9^{3}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "1/27"
+     ]
+    }
+   ],
+   "solution": "$1/27$"
+  },
+  {
+   "id": 647,
+   "text": "Simplify (take the letters as positive): $\\frac{x^{-1}}{x^{4}\\times y^{-2}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "y^2/x^5"
+     ]
+    }
+   ],
+   "solution": "$y^{2}/x^{5}$"
+  },
+  {
+   "id": 648,
+   "text": "Simplify: $\\frac{(-1)^{4}}{(-2)^{-3}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "-8"
+     ]
+    }
+   ],
+   "solution": "$-8$"
+  },
+  {
+   "id": 649,
+   "text": "Simplify (take the letters as positive): $(\\frac{2x^{2a}}{y^{-b}})^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "8x^(6a)*y^(3b)"
+     ]
+    }
+   ],
+   "solution": "$8x^{6a}\\times y^{3b}$"
+  },
+  {
+   "id": 650,
+   "text": "Simplify (take the letters as positive): $\\frac{2^{3x-1}\\times 8^{x+1}}{4^{2x-2}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "4^(x+3)"
+     ]
+    }
+   ],
+   "solution": "$4^{x+3}$"
+  },
+  {
+   "id": 651,
+   "text": "Simplify (take the letters as positive): $\\frac{6^{2x}\\times 11^{2x}}{22^{2x-1}\\times 3^{2x}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "22"
+     ]
+    }
+   ],
+   "solution": "$22$"
+  },
+  {
+   "id": 652,
+   "text": "Simplify: $\\frac{(-3)^{-3}\\times (-3)^{2}}{(-3)^{-4}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "-27"
+     ]
+    }
+   ],
+   "solution": "$-27$"
+  },
+  {
+   "id": 653,
+   "text": "Simplify: $(3^{-1}+2^{-1})^{-1}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "6/5"
+     ]
+    }
+   ],
+   "solution": "$6/5$"
+  },
+  {
+   "id": 654,
+   "text": "Simplify (take the letters as positive): $\\frac{9^{n-1}\\times 27^{3-2n}}{81^{2-n}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "1/3"
+     ]
+    }
+   ],
+   "solution": "$1/3$"
+  },
+  {
+   "id": 655,
+   "text": "Simplify (take the letters as positive): $\\frac{2^{3n+2}\\times 8^{n-3}}{4^{3n-2}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "1/8"
+     ]
+    }
+   ],
+   "solution": "$1/8$"
+  },
+  {
+   "id": 656,
+   "text": "Simplify (take the letters as positive): $\\frac{3^{t+3}+3^t}{2\\times 3^t}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "14"
+     ]
+    }
+   ],
+   "solution": "$14$"
+  },
+  {
+   "id": 657,
+   "text": "Simplify (take the letters as positive): $\\frac{2^{3p}+1}{2^p+1}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "2^(2p)-2^p+1"
+     ]
+    }
+   ],
+   "solution": "$2^{2p}-2^p+1$"
+  },
+  {
+   "id": 658,
+   "text": "Simplify (take the letters as positive): $(a^{10}\\times b^{6})^{1/2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "a^5b^3"
+     ]
+    }
+   ],
+   "solution": "$a^{5}b^{3}$"
+  },
+  {
+   "id": 659,
+   "text": "Simplify (take the letters as positive): $(9x^{8}\\times y^{4})^{1/2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "3x^4y^2"
+     ]
+    }
+   ],
+   "solution": "$3x^{4}y^{2}$"
+  },
+  {
+   "id": 660,
+   "text": "Simplify (take the letters as positive): $\\frac{13^a+13^{a+2}}{6\\times 13^a-13^a}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "34"
+     ]
+    }
+   ],
+   "solution": "$34$"
+  },
+  {
+   "id": 661,
+   "text": "Simplify (take the letters as positive): $\\frac{3^{8z}\\times 27^{8z}\\times 3^{2}}{9^{6z}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "3^(20z+2)"
+     ]
+    }
+   ],
+   "solution": "$3^{20z+2}$"
+  },
+  {
+   "id": 662,
+   "text": "Simplify (take the letters as positive): $\\frac{121^b-16^p}{11^b+4^p}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "11^b-4^p"
+     ]
+    }
+   ],
+   "solution": "$11^b-4^p$"
+  },
+  {
+   "id": 663,
+   "text": "Simplify (take the letters as positive): $\\frac{11^{-4c-4}\\times 4^{4c-3}}{22^{-6c-2}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "11^(2c-2)*2^(14c-4)"
+     ]
+    }
+   ],
+   "solution": "$11^{2c-2}\\times 2^{14c-4}$"
+  },
+  {
+   "id": 664,
+   "text": "Simplify: $\\frac{12^{4}\\times 2^{4}}{16^{6}\\times 10}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "3^4/(2^13*5)"
+     ]
+    }
+   ],
+   "solution": "$3^{4}/(2^{13}\\times 5)$"
+  },
+  {
+   "id": 665,
+   "text": "Simplify: $\\frac{5^{6}\\times 3^{16}\\times 2^{7}}{10^{8}\\times 9^{6}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "81/50"
+     ]
+    }
+   ],
+   "solution": "$81/50$"
+  },
+  {
+   "id": 666,
+   "text": "Simplify: $(0.81)^{1/2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "9/10"
+     ]
+    }
+   ],
+   "solution": "$9/10$"
+  },
+  {
+   "id": 667,
+   "text": "Simplify (take the letters as positive): $12(a^{10}\\times b^{20})^{1/5}\\times (729a^{12}\\times b^{15})^{1/3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "108a^6b^9"
+     ]
+    }
+   ],
+   "solution": "$108a^{6}b^{9}$"
+  },
+  {
+   "id": 668,
+   "text": "Simplify (take the letters as positive): $2(p^{30}\\times q^{20})^{1/5}\\times (1331p^{12}\\times q^{6})^{1/3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "22p^10q^6"
+     ]
+    }
+   ],
+   "solution": "$22p^{10}q^{6}$"
+  },
+  {
+   "id": 669,
+   "text": "Simplify (take the letters as positive): $\\frac{a^{-1}-b^{-1}}{a-b}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "-1/(ab)"
+     ]
+    }
+   ],
+   "solution": "$-1/(ab)$"
+  },
+  {
+   "id": 670,
+   "text": "Simplify (take the letters as positive): $((x^{36})^{1/2})^{1/3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "x^6"
+     ]
+    }
+   ],
+   "solution": "$x^{6}$"
+  },
+  {
+   "id": 671,
+   "text": "Simplify (take the letters as positive): $(\\frac{2}{3})^{x+y}\\times (\\frac{3}{2})^{x-y}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(2/3)^(2y)"
+     ]
+    }
+   ],
+   "solution": "$(2/3)^{2y}$"
+  },
+  {
+   "id": 672,
+   "text": "Simplify (take the letters as positive): $(a^{1/2}+a^{-1/2})^{2}-(a^{1/2}-a^{-1/2})^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "$4$"
+  },
+  {
+   "id": 673,
+   "text": "Solve for $x$: $3^x=\\frac{1}{27}$",
+   "fields": [
+    {
+     "label": "x",
+     "type": "fraction",
+     "accepted": [
+      "-3"
+     ]
+    }
+   ],
+   "solution": "$x=-3$"
+  },
+  {
+   "id": 674,
+   "text": "Solve for $m$: $121=11^{m-1}$",
+   "fields": [
+    {
+     "label": "m",
+     "type": "fraction",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "$m=3$"
+  },
+  {
+   "id": 675,
+   "text": "Solve for $t$: $5^{t-1}=1$",
+   "fields": [
+    {
+     "label": "t",
+     "type": "fraction",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "$t=1$"
+  },
+  {
+   "id": 676,
+   "text": "Solve for $x$: $2\\times 7^{3x}=98$",
+   "fields": [
+    {
+     "label": "x",
+     "type": "fraction",
+     "accepted": [
+      "2/3"
+     ]
+    }
+   ],
+   "solution": "$x=2/3$"
+  },
+  {
+   "id": 677,
+   "text": "Solve for $c$: $-\\frac{64}{3}=-\\frac{4}{3}\\times 2^{-\\frac{c}{3}+1}$",
+   "fields": [
+    {
+     "label": "c",
+     "type": "fraction",
+     "accepted": [
+      "-9"
+     ]
+    }
+   ],
+   "solution": "$c=-9$"
+  },
+  {
+   "id": 678,
+   "text": "Solve for $n$: $-\\frac{1}{2}\\times 6^{-n-3}=-18$",
+   "fields": [
+    {
+     "label": "n",
+     "type": "fraction",
+     "accepted": [
+      "-5"
+     ]
+    }
+   ],
+   "solution": "$n=-5$"
+  },
+  {
+   "id": 679,
+   "text": "Solve for $m$: $2^{m+1}=(0.5)^{m-2}$",
+   "fields": [
+    {
+     "label": "m",
+     "type": "fraction",
+     "accepted": [
+      "1/2"
+     ]
+    }
+   ],
+   "solution": "$m=1/2$"
+  },
+  {
+   "id": 680,
+   "text": "Solve for $y$: $3^{y+1}=5^{y+1}$",
+   "fields": [
+    {
+     "label": "y",
+     "type": "fraction",
+     "accepted": [
+      "-1"
+     ]
+    }
+   ],
+   "solution": "$y=-1$"
+  },
+  {
+   "id": 681,
+   "text": "Solve for $z$: $z^{3/2}=64$",
+   "fields": [
+    {
+     "label": "z",
+     "type": "fraction",
+     "accepted": [
+      "16"
+     ]
+    }
+   ],
+   "solution": "$z=16$"
+  },
+  {
+   "id": 682,
+   "text": "Solve for $x$: $16x^{1/2}-4=0$",
+   "fields": [
+    {
+     "label": "x",
+     "type": "fraction",
+     "accepted": [
+      "1/16"
+     ]
+    }
+   ],
+   "solution": "$x=1/16$"
+  },
+  {
+   "id": 683,
+   "text": "Solve for $m$: $m^{0}+m^{-1}=0$",
+   "fields": [
+    {
+     "label": "m",
+     "type": "fraction",
+     "accepted": [
+      "-1"
+     ]
+    }
+   ],
+   "solution": "$m=-1$"
+  },
+  {
+   "id": 684,
+   "text": "Solve for $t$: $t^{1/2}-3t^{1/4}+2=0$",
+   "fields": [
+    {
+     "label": "t (smaller)",
+     "type": "fraction",
+     "accepted": [
+      "1"
+     ]
+    },
+    {
+     "label": "t (larger)",
+     "type": "fraction",
+     "accepted": [
+      "16"
+     ]
+    }
+   ],
+   "solution": "$t=1, 16$"
+  },
+  {
+   "id": 685,
+   "text": "Solve for $p$: $3^p+3^p+3^p=27$",
+   "fields": [
+    {
+     "label": "p",
+     "type": "fraction",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "$p=2$"
+  },
+  {
+   "id": 686,
+   "text": "Solve for $k$: $k^{-1}-7k^{-1/2}-18=0$",
+   "fields": [
+    {
+     "label": "k",
+     "type": "fraction",
+     "accepted": [
+      "1/81"
+     ]
+    }
+   ],
+   "solution": "$k=1/81$"
+  },
+  {
+   "id": 687,
+   "text": "Solve for $x$: $x^{1/2}+3x^{1/4}-18=0$",
+   "fields": [
+    {
+     "label": "x",
+     "type": "fraction",
+     "accepted": [
+      "81"
+     ]
+    }
+   ],
+   "solution": "$x=81$"
+  },
+  {
+   "id": 688,
+   "text": "Solve for $x$: $\\frac{16^{x}-1}{4^{x}+1}=3$",
+   "fields": [
+    {
+     "label": "x",
+     "type": "fraction",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "$4^x-1=3$, so $x=1$",
+   "review": "The book's question and working do not match; rewritten so they are consistent."
+  },
+  {
+   "id": 689,
+   "text": "Solve for $x$: $(2^x-8)(3^x-9)=0$",
+   "fields": [
+    {
+     "label": "x (smaller)",
+     "type": "fraction",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "label": "x (larger)",
+     "type": "fraction",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "$x=2, 3$"
+  },
+  {
+   "id": 690,
+   "text": "Solve for $x$: $(6^x-36)(16-4^x)=0$",
+   "fields": [
+    {
+     "label": "x",
+     "type": "fraction",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "$x=2$"
+  },
+  {
+   "id": 691,
+   "text": "Solve for $x$: $5\\times 2^{x^{2}+1}=20$",
+   "fields": [
+    {
+     "label": "x (smaller)",
+     "type": "fraction",
+     "accepted": [
+      "-1"
+     ]
+    },
+    {
+     "label": "x (larger)",
+     "type": "fraction",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "$x=-1, 1$"
+  },
+  {
+   "id": 692,
+   "text": "Solve for $x$: $27^{x-2}=9^{2x+1}$",
+   "fields": [
+    {
+     "label": "x",
+     "type": "fraction",
+     "accepted": [
+      "-8"
+     ]
+    }
+   ],
+   "solution": "$x=-8$"
+  },
+  {
+   "id": 693,
+   "text": "Solve for $x$: $\\frac{8^x-1}{2^x-1}=7$",
+   "fields": [
+    {
+     "label": "x",
+     "type": "fraction",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "$x=1$"
+  },
+  {
+   "id": 694,
+   "text": "Solve for $x$: $\\frac{35^x}{5^x}=\\frac{1}{7}$",
+   "fields": [
+    {
+     "label": "x",
+     "type": "fraction",
+     "accepted": [
+      "-1"
+     ]
+    }
+   ],
+   "solution": "$x=-1$"
+  },
+  {
+   "id": 695,
+   "text": "Solve for $x$: $\\frac{a^{3x}\\times a^{[1}{x}}~a^{-4}]=1$ (where $a>0$, $a\\neq1$)",
+   "fields": [
+    {
+     "label": "x (smaller)",
+     "type": "fraction",
+     "accepted": [
+      "-1"
+     ]
+    },
+    {
+     "label": "x (larger)",
+     "type": "fraction",
+     "accepted": [
+      "-1/3"
+     ]
+    }
+   ],
+   "solution": "$x=-1, -1/3$"
+  },
+  {
+   "id": 696,
+   "text": "How many real solutions does $2x^{\\frac12}+1=-x$ have?",
+   "fields": [
+    {
+     "label": "Number of solutions",
+     "type": "text",
+     "accepted": [
+      "0",
+      "none",
+      "zero",
+      "no solution"
+     ]
+    }
+   ],
+   "solution": "The left side is positive for $x\\ge0$ and the right side is not, so there is no solution.",
+   "review": "The question was reworded; the book's working ends at x = 1, which it then rejects."
+  },
+  {
+   "id": 697,
+   "text": "Use trial and error to solve $4^x=44$, correct to 2 decimal places.",
+   "fields": [
+    {
+     "label": "x",
+     "type": "text",
+     "accepted": [
+      "2.73",
+      "2,73",
+      "2.73",
+      "2,73"
+     ]
+    }
+   ],
+   "solution": "$x\\approx 2{,}73$"
+  },
+  {
+   "id": 698,
+   "text": "Use trial and error to solve $3^x=30$, correct to 2 decimal places.",
+   "fields": [
+    {
+     "label": "x",
+     "type": "text",
+     "accepted": [
+      "3.10",
+      "3,10",
+      "3.1",
+      "3,1"
+     ]
+    }
+   ],
+   "solution": "$x\\approx 3{,}10$"
+  },
+  {
+   "id": 699,
+   "text": "The statement $\\frac{1}{a^{-1}+b^{-1}}=a+b$ is false. Simplify $\\frac{1}{a^{-1}+b^{-1}}$ correctly.",
+   "fields": [
+    {
+     "label": "Correct answer",
+     "type": "simplified",
+     "accepted": [
+      "(ab)/(a+b)"
+     ]
+    }
+   ],
+   "solution": "$(ab)/(a+b)$"
+  },
+  {
+   "id": 700,
+   "text": "The statement $(a+b)^2=a^2+b^2$ is false. Expand $(a+b)^2$ correctly.",
+   "fields": [
+    {
+     "label": "Correct answer",
+     "type": "expanded",
+     "accepted": [
+      "a^2+2ab+b^2"
+     ]
+    }
+   ],
+   "solution": "$a^{2}+2ab+b^{2}$"
+  },
+  {
+   "id": 701,
+   "text": "The statement $\\left(\\frac{1}{a^2}\\right)^{\\frac13}=a^{\\frac23}$ is false. Write the left side correctly as a power of $a$.",
+   "fields": [
+    {
+     "label": "Correct answer",
+     "type": "simplified",
+     "accepted": [
+      "a^(-2/3)"
+     ]
+    }
+   ],
+   "solution": "$a^{-2/3}$"
+  },
+  {
+   "id": 702,
+   "text": "The statement $2\\cdot3^x=6^x$ is false. Work out each side when $x=2$.",
+   "fields": [
+    {
+     "label": "Left side",
+     "type": "fraction",
+     "accepted": [
+      "18"
+     ]
+    },
+    {
+     "label": "Right side",
+     "type": "fraction",
+     "accepted": [
+      "36"
+     ]
+    }
+   ],
+   "solution": "$2\\cdot9=18$ but $6^2=36$"
+  },
+  {
+   "id": 703,
+   "text": "The statement $x^{-\\frac12}=\\frac{1}{-x^{\\frac12}}$ is false. Write $x^{-\\frac12}$ correctly with a positive exponent.",
+   "fields": [
+    {
+     "label": "Correct answer",
+     "type": "simplified",
+     "accepted": [
+      "1/x^(1/2)"
+     ]
+    }
+   ],
+   "solution": "$1/x^{1/2}$"
+  },
+  {
+   "id": 704,
+   "text": "The statement $(3x^4y^2)^3=3x^{12}y^6$ is false. Simplify the left side correctly.",
+   "fields": [
+    {
+     "label": "Correct answer",
+     "type": "simplified",
+     "accepted": [
+      "27x^12y^6"
+     ]
+    }
+   ],
+   "solution": "$27x^{12}y^{6}$"
+  },
+  {
+   "id": 705,
+   "text": "If $2^{2013}\\cdot5^{2015}$ is written out in full, how many digits will it have?",
+   "fields": [
+    {
+     "label": "Digits",
+     "type": "fraction",
+     "accepted": [
+      "2015"
+     ]
+    }
+   ],
+   "solution": "$25\\times10^{2013}$ has 2015 digits."
+  },
+  {
+   "id": 706,
+   "text": "Work out each side of $\\frac{2^{n+1}+2^n}{2^n-2^{n-1}}=\\frac{3^{n+1}+3^n}{3^n-3^{n-1}}$.",
+   "fields": [
+    {
+     "label": "Left side",
+     "type": "fraction",
+     "accepted": [
+      "6"
+     ]
+    },
+    {
+     "label": "Right side",
+     "type": "fraction",
+     "accepted": [
+      "6"
+     ]
+    }
+   ],
+   "solution": "Both sides equal 6, so the statement is true.",
+   "review": "The book lists this under false statements, but it is true."
   }
  ]
 }
