@@ -4318,6 +4318,5365 @@
     }
    ],
    "solution": "$(x-6)(x+1)(3p+w)(9p^{2}-3pw+w^{2})$"
+  },
+  {
+   "id": 280,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{3a}{15}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(a)/(5)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{a}{5}$"
+  },
+  {
+   "id": 281,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{2a+10}{4}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(a+5)/(2)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{a+5}{2}$"
+  },
+  {
+   "id": 282,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{5a+20}{a+4}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "$5$"
+  },
+  {
+   "id": 283,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{a^{2}-4a}{a-4}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "a"
+     ]
+    }
+   ],
+   "solution": "$a$"
+  },
+  {
+   "id": 284,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{3a^{2}-9a}{2a-6}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(3a)/(2)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{3a}{2}$"
+  },
+  {
+   "id": 285,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{9a+27}{9a+18}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(a+3)/(a+2)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{a+3}{a+2}$"
+  },
+  {
+   "id": 286,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{6ab+2a}{2b}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(a(3b+1))/(b)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{a(3b+1)}{b}$"
+  },
+  {
+   "id": 287,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{16x^{2}y-8xy}{12x-6}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(4xy)/(3)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{4xy}{3}$"
+  },
+  {
+   "id": 288,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{4xyp-8xp}{12xy}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(p(y-2))/(3y)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{p(y-2)}{3y}$"
+  },
+  {
+   "id": 289,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{9x^{2}-16}{6x-8}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(3x+4)/(2)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{3x+4}{2}$"
+  },
+  {
+   "id": 290,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{b^{2}-81a^{2}}{18a-2b}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(-(b+9a))/(2)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{-(b+9a)}{2}$",
+   "review": "A missing 'a' in the book's answer corrected."
+  },
+  {
+   "id": 291,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{t^{2}-s^{2}}{s^{2}-2st+t^{2}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(t+s)/(t-s)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{t+s}{t-s}$"
+  },
+  {
+   "id": 292,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{x^{2}-2x-15}{5x-25}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(x+3)/(5)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{x+3}{5}$"
+  },
+  {
+   "id": 293,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{x^{2}+2x-15}{x^{2}+8x+15}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(x-3)/(x+3)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{x-3}{x+3}$"
+  },
+  {
+   "id": 294,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{x^{2}-x-6}{x^{3}-27}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(x+2)/(x^2+3x+9)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{x+2}{x^{2}+3x+9}$"
+  },
+  {
+   "id": 295,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{a^{2}+6a-16}{a^{3}-8}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(a+8)/(a^2+2a+4)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{a+8}{a^{2}+2a+4}$"
+  },
+  {
+   "id": 296,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{a^{2}-4ab-12b^{2}}{a^{2}+4ab+4b^{2}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(a-6b)/(a+2b)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{a-6b}{a+2b}$"
+  },
+  {
+   "id": 297,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{6a^{2}-7a-3}{3ab+b}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(2a-3)/(b)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{2a-3}{b}$"
+  },
+  {
+   "id": 298,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{2x^{2}-x-1}{x^{3}-x}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(2x+1)/(x(x+1))"
+     ]
+    }
+   ],
+   "solution": "$\\frac{2x+1}{x(x+1)}$"
+  },
+  {
+   "id": 299,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{qz+qr+16z+16r}{z+r}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "q+16"
+     ]
+    }
+   ],
+   "solution": "$q+16$"
+  },
+  {
+   "id": 300,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{pz-pq+5z-5q}{z-q}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "p+5"
+     ]
+    }
+   ],
+   "solution": "$p+5$"
+  },
+  {
+   "id": 301,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{hx-hg+13x-13g}{x-g}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "h+13"
+     ]
+    }
+   ],
+   "solution": "$h+13$"
+  },
+  {
+   "id": 302,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{f^{2}a-fa^{2}}{f-a}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "af"
+     ]
+    }
+   ],
+   "solution": "$af$"
+  },
+  {
+   "id": 303,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{b^{2}+10b+21}{3(b^{2}-9)}\\div \\frac{2b^{2}+14b}{30b^{2}-90b}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "$5$"
+  },
+  {
+   "id": 304,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{x^{2}+17x+70}{5(x^{2}-100)}\\div \\frac{3x^{2}+21x}{45x^{2}-450x}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "$3$"
+  },
+  {
+   "id": 305,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{z^{2}+17z+66}{3(z^{2}-121)}\\div \\frac{2z^{2}+12z}{24z^{2}-264z}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "$4$"
+  },
+  {
+   "id": 306,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{3a+9}{14}\\div \\frac{7a+21}{a+3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(3(a+3))/(98)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{3(a+3)}{98}$"
+  },
+  {
+   "id": 307,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{a^{2}-5a}{2a+10}\\times \\frac{4a}{3a+15}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(2a^2(a-5))/(3(a+5)^2)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{2a^{2}(a-5)}{3(a+5)^{2}}$",
+   "review": "Book's answer simplified fully."
+  },
+  {
+   "id": 308,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{3xp+4p}{8p}\\div \\frac{12p^{2}}{3x+4}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "((3x+4)^2)/(96p^2)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{(3x+4)^{2}}{96p^{2}}$"
+  },
+  {
+   "id": 309,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{24a-8}{12}\\div \\frac{9a-3}{6}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(4)/(3)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{4}{3}$",
+   "review": "The book's answer is wrong; corrected."
+  },
+  {
+   "id": 310,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{a^{2}+2a}{5}\\div \\frac{2a+4}{20}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "2a"
+     ]
+    }
+   ],
+   "solution": "$2a$"
+  },
+  {
+   "id": 311,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{p^{2}+pq}{7p}\\times \\frac{21q}{8p+8q}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(3q)/(8)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{3q}{8}$"
+  },
+  {
+   "id": 312,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{5ab-15b}{4a-12}\\div \\frac{6b^{2}}{a+b}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(5(a+b))/(24b)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{5(a+b)}{24b}$",
+   "review": "The book's answer is wrong; corrected."
+  },
+  {
+   "id": 313,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{16-x^{2}}{x^{2}-x-12}\\times \\frac{x+3}{x+4}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "-1"
+     ]
+    }
+   ],
+   "solution": "$-1$"
+  },
+  {
+   "id": 314,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{a^{3}+b^{3}}{a^{3}}\\times \\frac{5a+5b}{a^{2}+2ab+b^{2}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(5(a^2-ab+b^2))/(a^3)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{5(a^{2}-ab+b^{2})}{a^{3}}$"
+  },
+  {
+   "id": 315,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{a-4}{a^{2}+5a+4}\\times \\frac{a^{2}+2a+1}{a^{2}-3a-4}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(1)/(a+4)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{1}{a+4}$",
+   "review": "Typo in the question corrected."
+  },
+  {
+   "id": 316,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{3x+2}{x^{2}-6x+8}\\times \\frac{x-2}{3x^{2}+8x+4}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(1)/((x-4)(x+2))"
+     ]
+    }
+   ],
+   "solution": "$\\frac{1}{(x-4)(x+2)}$"
+  },
+  {
+   "id": 317,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{a^{2}-2a-8}{a^{2}+6a+8}\\times \\frac{a^{2}+a-12}{3}-\\frac{3}{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(2a^2-14a+15)/(6)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{2a^{2}-14a+15}{6}$",
+   "review": "Sign typo in the question corrected."
+  },
+  {
+   "id": 318,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{4x^{2}-1}{3x^{2}+10x+3}\\div \\frac{6x^{2}+5x+1}{4x^{2}+11x-3}\\times \\frac{9x^{2}+6x+1}{8x^{2}-6x+1}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "$1$",
+   "review": "Typo in the book's second fraction corrected."
+  },
+  {
+   "id": 319,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{x+4}{3}-\\frac{x-2}{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(14-x)/(6)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{14-x}{6}$"
+  },
+  {
+   "id": 320,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{p^{3}+q^{3}}{p^{2}}\\times \\frac{3p-3q}{p^{2}-q^{2}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(3(p^2-pq+q^2))/(p^2)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{3(p^{2}-pq+q^{2})}{p^{2}}$"
+  },
+  {
+   "id": 321,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{x-3}{3}-\\frac{x+5}{4}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(x-27)/(12)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{x-27}{12}$"
+  },
+  {
+   "id": 322,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{2x-4}{9}-\\frac{x-3}{4}+1$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(47-x)/(36)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{47-x}{36}$"
+  },
+  {
+   "id": 323,
+   "text": "Simplify fully (assume no denominator is zero): $1+\\frac{3x-4}{4}-\\frac{x+2}{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(5x-8)/(12)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{5x-8}{12}$"
+  },
+  {
+   "id": 324,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{11}{a+11}+\\frac{8}{a-8}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(19a)/((a+11)(a-8))"
+     ]
+    }
+   ],
+   "solution": "$\\frac{19a}{(a+11)(a-8)}$"
+  },
+  {
+   "id": 325,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{12}{x-12}-\\frac{6}{x-6}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(6x)/((x-12)(x-6))"
+     ]
+    }
+   ],
+   "solution": "$\\frac{6x}{(x-12)(x-6)}$"
+  },
+  {
+   "id": 326,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{12}{r+12}+\\frac{8}{r-8}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(20r)/((r+12)(r-8))"
+     ]
+    }
+   ],
+   "solution": "$\\frac{20r}{(r+12)(r-8)}$"
+  },
+  {
+   "id": 327,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{2}{xy}+\\frac{4}{xz}+\\frac{3}{yz}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(2z+4y+3x)/(xyz)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{2z+4y+3x}{xyz}$"
+  },
+  {
+   "id": 328,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{5}{t-2}-\\frac{1}{t-3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(4t-13)/((t-2)(t-3))"
+     ]
+    }
+   ],
+   "solution": "$\\frac{4t-13}{(t-2)(t-3)}$",
+   "review": "The book's answer is wrong; corrected."
+  },
+  {
+   "id": 329,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{k+2}{k^{2}+2}-\\frac{1}{k+2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(2(2k+1))/((k^2+2)(k+2))"
+     ]
+    }
+   ],
+   "solution": "$\\frac{2(2k+1)}{(k^{2}+2)(k+2)}$",
+   "review": "The book's answer is wrong; corrected."
+  },
+  {
+   "id": 330,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{t+2}{3q}+\\frac{t+1}{2q}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(5t+7)/(6q)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{5t+7}{6q}$"
+  },
+  {
+   "id": 331,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{3}{p^{2}-4}+\\frac{2}{(p-2)^{2}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(5p-2)/((p+2)(p-2)^2)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{5p-2}{(p+2)(p-2)^{2}}$"
+  },
+  {
+   "id": 332,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{x}{x+y}+\\frac{x^{2}}{y^{2}-x^{2}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(xy)/((y-x)(y+x))"
+     ]
+    }
+   ],
+   "solution": "$\\frac{xy}{(y-x)(y+x)}$",
+   "review": "The book has a sign error; corrected."
+  },
+  {
+   "id": 333,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{1}{m+n}+\\frac{3mn}{m^{3}+n^{3}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(m+n)/(m^2-mn+n^2)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{m+n}{m^{2}-mn+n^{2}}$"
+  },
+  {
+   "id": 334,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{h}{h^{3}-f^{3}}-\\frac{1}{h^{2}+hf+f^{2}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(f)/((h-f)(h^2+hf+f^2))"
+     ]
+    }
+   ],
+   "solution": "$\\frac{f}{(h-f)(h^{2}+hf+f^{2})}$",
+   "review": "The book's answer is wrong; corrected."
+  },
+  {
+   "id": 335,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{x^{2}-1}{3}\\times \\frac{1}{x-1}-\\frac{1}{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(2x-1)/(6)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{2x-1}{6}$"
+  },
+  {
+   "id": 336,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{x^{2}-2x+1}{(x-1)^{3}}-\\frac{x^{2}+x+1}{x^{3}-1}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "0"
+     ]
+    }
+   ],
+   "solution": "$0$"
+  },
+  {
+   "id": 337,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{1}{(x-1)^{2}}-\\frac{2x}{x^{3}-1}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(-x^2+3x+1)/((x-1)^2(x^2+x+1))"
+     ]
+    }
+   ],
+   "solution": "$\\frac{-x^{2}+3x+1}{(x-1)^{2}(x^{2}+x+1)}$"
+  },
+  {
+   "id": 338,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{t^{2}+2t-8}{t^{2}+t-6}+\\frac{1}{t^{2}-9}+\\frac{t+1}{t-3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(2t^2+5t-8)/(t^2-9)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{2t^{2}+5t-8}{t^{2}-9}$"
+  },
+  {
+   "id": 339,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{x^{2}-3x+9}{x^{3}+27}+\\frac{x-2}{x^{2}+4x+3}-\\frac{1}{x-2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(x^2-9x-1)/((x+3)(x+1)(x-2))"
+     ]
+    }
+   ],
+   "solution": "$\\frac{x^{2}-9x-1}{(x+3)(x+1)(x-2)}$"
+  },
+  {
+   "id": 340,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{1}{a^{2}-4ab+4b^{2}}+\\frac{a^{2}+2ab+4b^{2}}{a^{3}-8b^{3}}-\\frac{1}{a^{2}-4b^{2}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(a^2-4b^2+4b)/((a-2b)^2(a+2b))"
+     ]
+    }
+   ],
+   "solution": "$\\frac{a^{2}-4b^{2}+4b}{(a-2b)^{2}(a+2b)}$",
+   "review": "Typo in the question corrected."
+  },
+  {
+   "id": 341,
+   "text": "Which values can $x$ NOT be in $\\frac{1}{x-2}$? Tick all that apply.",
+   "fields": [
+    {
+     "label": "x cannot be",
+     "type": "multi",
+     "options": [
+      "-2",
+      "-1",
+      "0",
+      "1",
+      "2",
+      "3"
+     ],
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "$x\\neq 2$"
+  },
+  {
+   "id": 342,
+   "text": "Which values can $x$ NOT be in $\\frac{3x-9}{4x+4}$? Tick all that apply.",
+   "fields": [
+    {
+     "label": "x cannot be",
+     "type": "multi",
+     "options": [
+      "-2",
+      "-1",
+      "0",
+      "1",
+      "2",
+      "3"
+     ],
+     "accepted": [
+      "-1"
+     ]
+    }
+   ],
+   "solution": "$x\\neq -1$"
+  },
+  {
+   "id": 343,
+   "text": "Which values can $x$ NOT be in $\\frac3x-\\frac{1}{x^2-1}$? Tick all that apply.",
+   "fields": [
+    {
+     "label": "x cannot be",
+     "type": "multi",
+     "options": [
+      "-2",
+      "-1",
+      "0",
+      "1",
+      "2",
+      "3"
+     ],
+     "accepted": [
+      "0",
+      "1",
+      "-1"
+     ]
+    }
+   ],
+   "solution": "$x\\neq 0,\\ 1,\\ -1$"
+  },
+  {
+   "id": 344,
+   "text": "The Venn diagram shows the sets $\\mathbb{N}$, $\\mathbb{N}_0$ and $\\mathbb{Z}$. Where does $2{,}13$ belong?",
+   "fields": [
+    {
+     "label": "Smallest set it belongs to (N, N0, Z or outside)",
+     "type": "text",
+     "accepted": [
+      "outside"
+     ]
+    }
+   ],
+   "solution": "$2{,}13$ is not an integer.",
+   "image": "tikzpicture/71a8cd6821e69a5a2bf295f8d8f2b709.png"
+  },
+  {
+   "id": 345,
+   "text": "The Venn diagram shows the sets $\\mathbb{N}$, $\\mathbb{N}_0$ and $\\mathbb{Z}$. Which statement is true? (i) Every natural number is an integer. (ii) Every whole number is a natural number. (iii) There are fractions in the integers. Type i, ii or iii.",
+   "fields": [
+    {
+     "label": "True statement",
+     "type": "text",
+     "accepted": [
+      "i",
+      "1"
+     ]
+    }
+   ],
+   "solution": "Only (i) is true: 0 is not a natural number, and integers have no fractions.",
+   "image": "tikzpicture/71a8cd6821e69a5a2bf295f8d8f2b709.png"
+  },
+  {
+   "id": 346,
+   "text": "Is $-\\sqrt{-5}$ real, non-real or undefined?",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "non-real",
+      "nonreal",
+      "non real"
+     ]
+    }
+   ],
+   "solution": "$-\\sqrt{-5}$ is non-real."
+  },
+  {
+   "id": 347,
+   "text": "Is $\\frac{\\sqrt8}{0}$ real, non-real or undefined?",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "undefined"
+     ]
+    }
+   ],
+   "solution": "$\\frac{\\sqrt8}{0}$ is undefined."
+  },
+  {
+   "id": 348,
+   "text": "Is $-\\sqrt{15}$ real, non-real or undefined?",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "real"
+     ]
+    }
+   ],
+   "solution": "$-\\sqrt{15}$ is real."
+  },
+  {
+   "id": 349,
+   "text": "Is $-\\sqrt7$ real, non-real or undefined?",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "real"
+     ]
+    }
+   ],
+   "solution": "$-\\sqrt7$ is real."
+  },
+  {
+   "id": 350,
+   "text": "Is $\\sqrt{-1}$ real, non-real or undefined?",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "non-real",
+      "nonreal",
+      "non real"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt{-1}$ is non-real."
+  },
+  {
+   "id": 351,
+   "text": "Is $\\sqrt2$ real, non-real or undefined?",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "real"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt2$ is real."
+  },
+  {
+   "id": 352,
+   "text": "Is $\\sqrt[3]4$ rational or irrational?",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "irrational"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt[3]4$ is irrational."
+  },
+  {
+   "id": 353,
+   "text": "Is $45\\pi$ rational or irrational?",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "irrational"
+     ]
+    }
+   ],
+   "solution": "$45\\pi$ is irrational."
+  },
+  {
+   "id": 354,
+   "text": "Is $\\sqrt9$ rational or irrational?",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "rational"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt9$ is rational."
+  },
+  {
+   "id": 355,
+   "text": "Is $\\sqrt[3]8$ rational or irrational?",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "rational"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt[3]8$ is rational."
+  },
+  {
+   "id": 356,
+   "text": "$a$ and $b$ are integers, $c$ is irrational and $a\\neq0$. Is $\\frac{-b}{a}$ rational or irrational?",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "rational"
+     ]
+    }
+   ],
+   "solution": "$\\frac{-b}{a}$ is rational."
+  },
+  {
+   "id": 357,
+   "text": "$a$ and $b$ are integers, $c$ is irrational and $c\\neq0$. Is $c\\div c$ rational or irrational?",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "rational"
+     ]
+    }
+   ],
+   "solution": "$c\\div c$ is rational."
+  },
+  {
+   "id": 358,
+   "text": "$a$ and $b$ are integers, $c$ is irrational and $a\\neq0$. Is $\\frac ac$ rational or irrational?",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "irrational"
+     ]
+    }
+   ],
+   "solution": "$\\frac ac$ is irrational."
+  },
+  {
+   "id": 359,
+   "text": "$a$ and $b$ are integers, $c$ is irrational and $c\\neq0$. Is $\\frac1c$ rational or irrational?",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "irrational"
+     ]
+    }
+   ],
+   "solution": "$\\frac1c$ is irrational."
+  },
+  {
+   "id": 360,
+   "text": "Tick all that are non-real.",
+   "fields": [
+    {
+     "label": "Your choice",
+     "type": "multi",
+     "options": [
+      "$\\sqrt[3]{26}$",
+      "$\\frac32$",
+      "$\\sqrt{-24}$",
+      "$\\sqrt{39}$",
+      "$7{,}\\dot1\\dot1$",
+      "$\\pi^2$",
+      "$\\frac\\pi2$",
+      "$7{,}12$",
+      "$-\\sqrt{24}$",
+      "$\\frac{\\sqrt2}{0}$",
+      "$3\\pi$",
+      "$\\sqrt{78}$",
+      "$9$",
+      "$\\pi$"
+     ],
+     "accepted": [
+      "$\\sqrt{-24}$"
+     ]
+    }
+   ],
+   "solution": "Correct choices: $\\sqrt{-24}$"
+  },
+  {
+   "id": 361,
+   "text": "Without a calculator, put these in ascending order: A: $\\sqrt[3]{26}$, B: $\\frac32$, C: $\\sqrt{39}$, D: $7{,}\\dot1\\dot1$, E: $\\pi^2$, F: $\\frac\\pi2$, G: $7{,}12$, H: $-\\sqrt{24}$, I: $3\\pi$, J: $\\sqrt{78}$, K: $9$, L: $\\pi$. Type the letters in order.",
+   "fields": [
+    {
+     "label": "Order",
+     "type": "text",
+     "accepted": [
+      "HBFALCDGJKIE",
+      "H,B,F,A,L,C,D,G,J,K,I,E",
+      "H;B;F;A;L;C;D;G;J;K;I;E"
+     ]
+    }
+   ],
+   "solution": "Ascending order: H, B, F, A, L, C, D, G, J, K, I, E"
+  },
+  {
+   "id": 362,
+   "text": "Tick all that are irrational.",
+   "fields": [
+    {
+     "label": "Your choice",
+     "type": "multi",
+     "options": [
+      "$\\sqrt[3]{26}$",
+      "$\\frac32$",
+      "$\\sqrt{-24}$",
+      "$\\sqrt{39}$",
+      "$7{,}\\dot1\\dot1$",
+      "$\\pi^2$",
+      "$\\frac\\pi2$",
+      "$7{,}12$",
+      "$-\\sqrt{24}$",
+      "$\\frac{\\sqrt2}{0}$",
+      "$3\\pi$",
+      "$\\sqrt{78}$",
+      "$9$",
+      "$\\pi$"
+     ],
+     "accepted": [
+      "$\\sqrt[3]{26}$",
+      "$\\sqrt{39}$",
+      "$\\pi^2$",
+      "$\\frac\\pi2$",
+      "$-\\sqrt{24}$",
+      "$3\\pi$",
+      "$\\sqrt{78}$",
+      "$\\pi$"
+     ]
+    }
+   ],
+   "solution": "Correct choices: $\\sqrt[3]{26}$, $\\sqrt{39}$, $\\pi^2$, $\\frac\\pi2$, $-\\sqrt{24}$, $3\\pi$, $\\sqrt{78}$, $\\pi$"
+  },
+  {
+   "id": 363,
+   "text": "Tick all that are rational.",
+   "fields": [
+    {
+     "label": "Your choice",
+     "type": "multi",
+     "options": [
+      "$\\sqrt[3]{26}$",
+      "$\\frac32$",
+      "$\\sqrt{-24}$",
+      "$\\sqrt{39}$",
+      "$7{,}\\dot1\\dot1$",
+      "$\\pi^2$",
+      "$\\frac\\pi2$",
+      "$7{,}12$",
+      "$-\\sqrt{24}$",
+      "$\\frac{\\sqrt2}{0}$",
+      "$3\\pi$",
+      "$\\sqrt{78}$",
+      "$9$",
+      "$\\pi$"
+     ],
+     "accepted": [
+      "$\\frac32$",
+      "$7{,}\\dot1\\dot1$",
+      "$7{,}12$",
+      "$9$"
+     ]
+    }
+   ],
+   "solution": "Correct choices: $\\frac32$, $7{,}\\dot1\\dot1$, $7{,}12$, $9$"
+  },
+  {
+   "id": 364,
+   "text": "Tick all that are integers.",
+   "fields": [
+    {
+     "label": "Your choice",
+     "type": "multi",
+     "options": [
+      "$\\sqrt[3]{26}$",
+      "$\\frac32$",
+      "$\\sqrt{-24}$",
+      "$\\sqrt{39}$",
+      "$7{,}\\dot1\\dot1$",
+      "$\\pi^2$",
+      "$\\frac\\pi2$",
+      "$7{,}12$",
+      "$-\\sqrt{24}$",
+      "$\\frac{\\sqrt2}{0}$",
+      "$3\\pi$",
+      "$\\sqrt{78}$",
+      "$9$",
+      "$\\pi$"
+     ],
+     "accepted": [
+      "$9$"
+     ]
+    }
+   ],
+   "solution": "Correct choices: $9$"
+  },
+  {
+   "id": 365,
+   "text": "Tick all that are undefined.",
+   "fields": [
+    {
+     "label": "Your choice",
+     "type": "multi",
+     "options": [
+      "$\\sqrt[3]{26}$",
+      "$\\frac32$",
+      "$\\sqrt{-24}$",
+      "$\\sqrt{39}$",
+      "$7{,}\\dot1\\dot1$",
+      "$\\pi^2$",
+      "$\\frac\\pi2$",
+      "$7{,}12$",
+      "$-\\sqrt{24}$",
+      "$\\frac{\\sqrt2}{0}$",
+      "$3\\pi$",
+      "$\\sqrt{78}$",
+      "$9$",
+      "$\\pi$"
+     ],
+     "accepted": [
+      "$\\frac{\\sqrt2}{0}$"
+     ]
+    }
+   ],
+   "solution": "Correct choices: $\\frac{\\sqrt2}{0}$"
+  },
+  {
+   "id": 366,
+   "text": "Write as a simple fraction: $0{,}12$",
+   "fields": [
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "3/25"
+     ]
+    }
+   ],
+   "solution": "$0{,}12=\\frac{3}{25}$"
+  },
+  {
+   "id": 367,
+   "text": "Write as a simple fraction: $0{,}006$",
+   "fields": [
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "3/500"
+     ]
+    }
+   ],
+   "solution": "$0{,}006=\\frac{3}{500}$"
+  },
+  {
+   "id": 368,
+   "text": "Write as a simple fraction: $4{,}\\overline{14}$",
+   "fields": [
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "410/99"
+     ]
+    }
+   ],
+   "solution": "$4{,}\\overline{14}=\\frac{410}{99}$"
+  },
+  {
+   "id": 369,
+   "text": "Write as a simple fraction: $1{,}59$",
+   "fields": [
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "159/100"
+     ]
+    }
+   ],
+   "solution": "$1{,}59=\\frac{159}{100}$"
+  },
+  {
+   "id": 370,
+   "text": "Write as a simple fraction: $12{,}27\\dot7$",
+   "fields": [
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "221/18"
+     ]
+    }
+   ],
+   "solution": "$12{,}27\\dot7=\\frac{221}{18}$"
+  },
+  {
+   "id": 371,
+   "text": "Write as a simple fraction: $0{,}8\\dot2$",
+   "fields": [
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "37/45"
+     ]
+    }
+   ],
+   "solution": "$0{,}8\\dot2=\\frac{37}{45}$"
+  },
+  {
+   "id": 372,
+   "text": "Write as a simple fraction: $7{,}\\overline{36}$",
+   "fields": [
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "81/11"
+     ]
+    }
+   ],
+   "solution": "$7{,}\\overline{36}=\\frac{81}{11}$"
+  },
+  {
+   "id": 373,
+   "text": "Show it is rational by writing it as a fraction: $3{,}21\\dot1\\dot8$",
+   "fields": [
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "3533/1100"
+     ]
+    }
+   ],
+   "solution": "$3{,}21\\dot1\\dot8=\\frac{3533}{1100}$",
+   "review": "The book repeats the wrong digits; corrected."
+  },
+  {
+   "id": 374,
+   "text": "Write as a decimal: $\\frac1{18}$. Put any repeating digits in brackets, e.g. 0,(3).",
+   "fields": [
+    {
+     "label": "Decimal",
+     "type": "text",
+     "accepted": [
+      "0,0(5)",
+      "0.0(5)"
+     ]
+    }
+   ],
+   "solution": "$\\frac1{18}=0{,}0(5)$"
+  },
+  {
+   "id": 375,
+   "text": "Write as a decimal: $1\\frac12$. Put any repeating digits in brackets, e.g. 0,(3).",
+   "fields": [
+    {
+     "label": "Decimal",
+     "type": "text",
+     "accepted": [
+      "1,5",
+      "1.5",
+      "1,50",
+      "1.50"
+     ]
+    }
+   ],
+   "solution": "$1\\frac12=1{,}5$"
+  },
+  {
+   "id": 376,
+   "text": "Write as a simple fraction: $0{,}\\overline{78}$",
+   "fields": [
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "26/33"
+     ]
+    }
+   ],
+   "solution": "$0{,}\\overline{78}=\\frac{26}{33}$"
+  },
+  {
+   "id": 377,
+   "text": "Is $1{,}11235\\ldots$ rational or irrational? Assume no block of digits ever repeats.",
+   "fields": [
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "irrational"
+     ]
+    }
+   ],
+   "solution": "It neither terminates nor repeats."
+  },
+  {
+   "id": 378,
+   "text": "Write the next three digits of $1{,}\\dot1$ after those shown, and classify it.",
+   "fields": [
+    {
+     "label": "Next three digits",
+     "type": "text",
+     "accepted": [
+      "111"
+     ]
+    },
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "rational"
+     ]
+    }
+   ],
+   "solution": "The 1 repeats, so it is rational."
+  },
+  {
+   "id": 379,
+   "text": "Round $\\frac12$ to 2 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "0,50",
+      "0.50"
+     ]
+    }
+   ],
+   "solution": "$\\frac12\\approx 0{,}50$"
+  },
+  {
+   "id": 380,
+   "text": "Round $1$ to 2 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "1,00",
+      "1.00"
+     ]
+    }
+   ],
+   "solution": "$1\\approx 1{,}00$"
+  },
+  {
+   "id": 381,
+   "text": "Round $0{,}11111\\overline{1}$ to 2 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "0,11",
+      "0.11"
+     ]
+    }
+   ],
+   "solution": "$0{,}11111\\overline{1}\\approx 0{,}11$"
+  },
+  {
+   "id": 382,
+   "text": "Round $0{,}99999\\overline{1}$ to 2 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "1,00",
+      "1.00"
+     ]
+    }
+   ],
+   "solution": "$0{,}99999\\overline{1}\\approx 1{,}00$"
+  },
+  {
+   "id": 383,
+   "text": "Round $3{,}141592654\\ldots$ to 3 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "3,142",
+      "3.142"
+     ]
+    }
+   ],
+   "solution": "$3{,}141592654\\ldots\\approx 3{,}142$"
+  },
+  {
+   "id": 384,
+   "text": "Round $1{,}618033989\\ldots$ to 3 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "1,618",
+      "1.618"
+     ]
+    }
+   ],
+   "solution": "$1{,}618033989\\ldots\\approx 1{,}618$"
+  },
+  {
+   "id": 385,
+   "text": "Round $1{,}41421356\\ldots$ to 3 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "1,414",
+      "1.414"
+     ]
+    }
+   ],
+   "solution": "$1{,}41421356\\ldots\\approx 1{,}414$"
+  },
+  {
+   "id": 386,
+   "text": "Round $2{,}718281828\\ldots$ to 3 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "2,718",
+      "2.718"
+     ]
+    }
+   ],
+   "solution": "$2{,}718281828\\ldots\\approx 2{,}718$"
+  },
+  {
+   "id": 387,
+   "text": "Round $1523{,}00195593$ to 4 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "1523,0020",
+      "1523.0020"
+     ]
+    }
+   ],
+   "solution": "$1523{,}00195593\\approx 1523{,}0020$"
+  },
+  {
+   "id": 388,
+   "text": "Round $1982{,}94028996$ to 6 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "1982,940290",
+      "1982.940290"
+     ]
+    }
+   ],
+   "solution": "$1982{,}94028996\\approx 1982{,}940290$"
+  },
+  {
+   "id": 389,
+   "text": "Round $101{,}52378984$ to 4 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "101,5238",
+      "101.5238"
+     ]
+    }
+   ],
+   "solution": "$101{,}52378984\\approx 101{,}5238$"
+  },
+  {
+   "id": 390,
+   "text": "Round $\\sqrt{2}$ to 3 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "1,414",
+      "1.414"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt{2}\\approx 1{,}414$"
+  },
+  {
+   "id": 391,
+   "text": "Round $\\sqrt{3}$ to 3 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "1,732",
+      "1.732"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt{3}\\approx 1{,}732$"
+  },
+  {
+   "id": 392,
+   "text": "Round $\\sqrt{5}$ to 3 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "2,236",
+      "2.236"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt{5}\\approx 2{,}236$"
+  },
+  {
+   "id": 393,
+   "text": "Round $\\sqrt{6}$ to 3 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "2,449",
+      "2.449"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt{6}\\approx 2{,}449$"
+  },
+  {
+   "id": 394,
+   "text": "Write $\\sqrt8$ to 5 decimal places and classify it.",
+   "fields": [
+    {
+     "label": "Value",
+     "type": "text",
+     "accepted": [
+      "2,82843",
+      "2.82843"
+     ]
+    },
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "irrational"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt8\\approx 2{,}82843$; it is irrational."
+  },
+  {
+   "id": 395,
+   "text": "Write $\\sqrt{768}$ to 5 decimal places and classify it.",
+   "fields": [
+    {
+     "label": "Value",
+     "type": "text",
+     "accepted": [
+      "27,71281",
+      "27.71281"
+     ]
+    },
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "irrational"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt{768}\\approx 27{,}71281$; it is irrational."
+  },
+  {
+   "id": 396,
+   "text": "Write $\\sqrt{0{,}49}$ to 5 decimal places and classify it.",
+   "fields": [
+    {
+     "label": "Value",
+     "type": "text",
+     "accepted": [
+      "0,70000",
+      "0.70000",
+      "0,7",
+      "0.7"
+     ]
+    },
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "rational"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt{0{,}49}\\approx 0{,}70000$; it is rational."
+  },
+  {
+   "id": 397,
+   "text": "Write $\\sqrt{0{,}0016}$ to 5 decimal places and classify it.",
+   "fields": [
+    {
+     "label": "Value",
+     "type": "text",
+     "accepted": [
+      "0,04000",
+      "0.04000",
+      "0,04",
+      "0.04"
+     ]
+    },
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "rational"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt{0{,}0016}\\approx 0{,}04000$; it is rational."
+  },
+  {
+   "id": 398,
+   "text": "Write $\\sqrt{0{,}25}$ to 5 decimal places and classify it.",
+   "fields": [
+    {
+     "label": "Value",
+     "type": "text",
+     "accepted": [
+      "0,50000",
+      "0.50000",
+      "0,5",
+      "0.5"
+     ]
+    },
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "rational"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt{0{,}25}\\approx 0{,}50000$; it is rational."
+  },
+  {
+   "id": 399,
+   "text": "Write $\\sqrt{36}$ to 5 decimal places and classify it.",
+   "fields": [
+    {
+     "label": "Value",
+     "type": "text",
+     "accepted": [
+      "6,00000",
+      "6.00000",
+      "6"
+     ]
+    },
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "rational"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt{36}\\approx 6{,}00000$; it is rational."
+  },
+  {
+   "id": 400,
+   "text": "Write $\\sqrt{1960}$ to 5 decimal places and classify it.",
+   "fields": [
+    {
+     "label": "Value",
+     "type": "text",
+     "accepted": [
+      "44,27189",
+      "44.27189"
+     ]
+    },
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "irrational"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt{1960}\\approx 44{,}27189$; it is irrational."
+  },
+  {
+   "id": 401,
+   "text": "Write $\\sqrt{0{,}0036}$ to 5 decimal places and classify it.",
+   "fields": [
+    {
+     "label": "Value",
+     "type": "text",
+     "accepted": [
+      "0,06000",
+      "0.06000",
+      "0,06",
+      "0.06"
+     ]
+    },
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "rational"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt{0{,}0036}\\approx 0{,}06000$; it is rational."
+  },
+  {
+   "id": 402,
+   "text": "Write $-8\\sqrt{0{,}04}$ to 5 decimal places and classify it.",
+   "fields": [
+    {
+     "label": "Value",
+     "type": "text",
+     "accepted": [
+      "-1,60000",
+      "-1.60000",
+      "-1,6",
+      "-1.6"
+     ]
+    },
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "rational"
+     ]
+    }
+   ],
+   "solution": "$-8\\sqrt{0{,}04}\\approx -1{,}60000$; it is rational."
+  },
+  {
+   "id": 403,
+   "text": "Write $5\\sqrt{80}$ to 5 decimal places and classify it.",
+   "fields": [
+    {
+     "label": "Value",
+     "type": "text",
+     "accepted": [
+      "44,72136",
+      "44.72136"
+     ]
+    },
+    {
+     "label": "Rational or irrational?",
+     "type": "text",
+     "accepted": [
+      "irrational"
+     ]
+    }
+   ],
+   "solution": "$5\\sqrt{80}\\approx 44{,}72136$; it is irrational."
+  },
+  {
+   "id": 404,
+   "text": "Round $\\frac{\\sqrt2}{2}$ to 2 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "0,71",
+      "0.71"
+     ]
+    }
+   ],
+   "solution": "$\\frac{\\sqrt2}{2}\\approx 0{,}71$"
+  },
+  {
+   "id": 405,
+   "text": "Round $\\sqrt{14}$ to 3 decimal places.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "3,742",
+      "3.742"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt{14}\\approx 3{,}742$"
+  },
+  {
+   "id": 406,
+   "text": "Write $3{,}141592654\\ldots$ to 3 decimal places, then write that rounded value as a fraction.",
+   "fields": [
+    {
+     "label": "3 decimal places",
+     "type": "text",
+     "accepted": [
+      "3,142",
+      "3.142"
+     ]
+    },
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "1571/500"
+     ]
+    }
+   ],
+   "solution": "$\\approx 3{,}142=\\frac{1571}{500}$"
+  },
+  {
+   "id": 407,
+   "text": "Write $1{,}618033989\\ldots$ to 3 decimal places, then write that rounded value as a fraction.",
+   "fields": [
+    {
+     "label": "3 decimal places",
+     "type": "text",
+     "accepted": [
+      "1,618",
+      "1.618"
+     ]
+    },
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "809/500"
+     ]
+    }
+   ],
+   "solution": "$\\approx 1{,}618=\\frac{809}{500}$"
+  },
+  {
+   "id": 408,
+   "text": "Write $1{,}41421356\\ldots$ to 3 decimal places, then write that rounded value as a fraction.",
+   "fields": [
+    {
+     "label": "3 decimal places",
+     "type": "text",
+     "accepted": [
+      "1,414",
+      "1.414"
+     ]
+    },
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "707/500"
+     ]
+    }
+   ],
+   "solution": "$\\approx 1{,}414=\\frac{707}{500}$"
+  },
+  {
+   "id": 409,
+   "text": "Write $2{,}718281828\\ldots$ to 3 decimal places, then write that rounded value as a fraction.",
+   "fields": [
+    {
+     "label": "3 decimal places",
+     "type": "text",
+     "accepted": [
+      "2,718",
+      "2.718"
+     ]
+    },
+    {
+     "label": "Fraction",
+     "type": "fraction",
+     "accepted": [
+      "1359/500"
+     ]
+    }
+   ],
+   "solution": "$\\approx 2{,}718=\\frac{1359}{500}$"
+  },
+  {
+   "id": 410,
+   "text": "Without a calculator: between which two consecutive integers does $\\sqrt{5}$ lie?",
+   "fields": [
+    {
+     "label": "Smaller",
+     "type": "text",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "label": "Larger",
+     "type": "text",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "$2^2=4$ and $3^2=9$."
+  },
+  {
+   "id": 411,
+   "text": "Without a calculator: between which two consecutive integers does $\\sqrt{10}$ lie?",
+   "fields": [
+    {
+     "label": "Smaller",
+     "type": "text",
+     "accepted": [
+      "3"
+     ]
+    },
+    {
+     "label": "Larger",
+     "type": "text",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "$3^2=9$ and $4^2=16$."
+  },
+  {
+   "id": 412,
+   "text": "Without a calculator: between which two consecutive integers does $\\sqrt{20}$ lie?",
+   "fields": [
+    {
+     "label": "Smaller",
+     "type": "text",
+     "accepted": [
+      "4"
+     ]
+    },
+    {
+     "label": "Larger",
+     "type": "text",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "$4^2=16$ and $5^2=25$."
+  },
+  {
+   "id": 413,
+   "text": "Without a calculator: between which two consecutive integers does $\\sqrt{30}$ lie?",
+   "fields": [
+    {
+     "label": "Smaller",
+     "type": "text",
+     "accepted": [
+      "5"
+     ]
+    },
+    {
+     "label": "Larger",
+     "type": "text",
+     "accepted": [
+      "6"
+     ]
+    }
+   ],
+   "solution": "$5^2=25$ and $6^2=36$."
+  },
+  {
+   "id": 414,
+   "text": "Without a calculator: between which two consecutive integers does $\\sqrt[3]{5}$ lie?",
+   "fields": [
+    {
+     "label": "Smaller",
+     "type": "text",
+     "accepted": [
+      "1"
+     ]
+    },
+    {
+     "label": "Larger",
+     "type": "text",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "$1^3=1$ and $2^3=8$."
+  },
+  {
+   "id": 415,
+   "text": "Without a calculator: between which two consecutive integers does $\\sqrt[3]{10}$ lie?",
+   "fields": [
+    {
+     "label": "Smaller",
+     "type": "text",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "label": "Larger",
+     "type": "text",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "$2^3=8$ and $3^3=27$."
+  },
+  {
+   "id": 416,
+   "text": "Without a calculator: between which two consecutive integers does $\\sqrt[3]{20}$ lie?",
+   "fields": [
+    {
+     "label": "Smaller",
+     "type": "text",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "label": "Larger",
+     "type": "text",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "$2^3=8$ and $3^3=27$."
+  },
+  {
+   "id": 417,
+   "text": "Without a calculator: between which two consecutive integers does $\\sqrt[3]{30}$ lie?",
+   "fields": [
+    {
+     "label": "Smaller",
+     "type": "text",
+     "accepted": [
+      "3"
+     ]
+    },
+    {
+     "label": "Larger",
+     "type": "text",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "$3^3=27$ and $4^3=64$."
+  },
+  {
+   "id": 418,
+   "text": "Without a calculator: between which two consecutive integers does $\\sqrt{90}$ lie?",
+   "fields": [
+    {
+     "label": "Smaller",
+     "type": "text",
+     "accepted": [
+      "9"
+     ]
+    },
+    {
+     "label": "Larger",
+     "type": "text",
+     "accepted": [
+      "10"
+     ]
+    }
+   ],
+   "solution": "$9^2=81$ and $10^2=100$."
+  },
+  {
+   "id": 419,
+   "text": "Without a calculator: between which two consecutive integers does $\\sqrt{72}$ lie?",
+   "fields": [
+    {
+     "label": "Smaller",
+     "type": "text",
+     "accepted": [
+      "8"
+     ]
+    },
+    {
+     "label": "Larger",
+     "type": "text",
+     "accepted": [
+      "9"
+     ]
+    }
+   ],
+   "solution": "$8^2=64$ and $9^2=81$."
+  },
+  {
+   "id": 420,
+   "text": "Without a calculator: between which two consecutive integers does $\\sqrt[3]{58}$ lie?",
+   "fields": [
+    {
+     "label": "Smaller",
+     "type": "text",
+     "accepted": [
+      "3"
+     ]
+    },
+    {
+     "label": "Larger",
+     "type": "text",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "$3^3=27$ and $4^3=64$."
+  },
+  {
+   "id": 421,
+   "text": "Without a calculator: between which two consecutive integers does $\\sqrt[3]{118}$ lie?",
+   "fields": [
+    {
+     "label": "Smaller",
+     "type": "text",
+     "accepted": [
+      "4"
+     ]
+    },
+    {
+     "label": "Larger",
+     "type": "text",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "$4^3=64$ and $5^3=125$."
+  },
+  {
+   "id": 422,
+   "text": "Without a calculator, estimate $\\sqrt{14}$ to 1 decimal place.",
+   "fields": [
+    {
+     "label": "Estimate",
+     "type": "text",
+     "accepted": [
+      "3,7",
+      "3.7",
+      "3,8",
+      "3.8"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt{14}\\approx 3{,}7$"
+  },
+  {
+   "id": 423,
+   "text": "Without a calculator, estimate $\\sqrt{110}$ to 1 decimal place.",
+   "fields": [
+    {
+     "label": "Estimate",
+     "type": "text",
+     "accepted": [
+      "10,5",
+      "10.5"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt{110}\\approx 10{,}5$"
+  },
+  {
+   "id": 424,
+   "text": "Without a calculator, estimate $\\sqrt{48}$ to 1 decimal place.",
+   "fields": [
+    {
+     "label": "Estimate",
+     "type": "text",
+     "accepted": [
+      "6,9",
+      "6.9"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt{48}\\approx 6{,}9$"
+  },
+  {
+   "id": 425,
+   "text": "Without a calculator, estimate $\\sqrt{57}$ to 1 decimal place.",
+   "fields": [
+    {
+     "label": "Estimate",
+     "type": "text",
+     "accepted": [
+      "7,5",
+      "7.5",
+      "7,6",
+      "7.6"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt{57}\\approx 7{,}5$",
+   "review": "The book gives 4,5; corrected."
+  },
+  {
+   "id": 426,
+   "text": "Expand and simplify: $(a+5)^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "a^2 + 10*a + 25"
+     ]
+    }
+   ],
+   "solution": "$a^{2} + 10 a + 25$"
+  },
+  {
+   "id": 427,
+   "text": "Expand and simplify: $(n+12)^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "n^2 + 24*n + 144"
+     ]
+    }
+   ],
+   "solution": "$n^{2} + 24 n + 144$"
+  },
+  {
+   "id": 428,
+   "text": "Expand and simplify: $(d-4)^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "d^2 - 8*d + 16"
+     ]
+    }
+   ],
+   "solution": "$d^{2} - 8 d + 16$"
+  },
+  {
+   "id": 429,
+   "text": "Expand and simplify: $(7w+2)(7w-2)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "49*w^2 - 4"
+     ]
+    }
+   ],
+   "solution": "$49 w^{2} - 4$"
+  },
+  {
+   "id": 430,
+   "text": "Expand and simplify: $(12q+1)(12q-1)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "144*q^2 - 1"
+     ]
+    }
+   ],
+   "solution": "$144 q^{2} - 1$"
+  },
+  {
+   "id": 431,
+   "text": "Expand and simplify: $-(-x-2)(x+2)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "x^2 + 4*x + 4"
+     ]
+    }
+   ],
+   "solution": "$x^{2} + 4 x + 4$"
+  },
+  {
+   "id": 432,
+   "text": "Expand and simplify: $(5k-4)(5k+4)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "25*k^2 - 16"
+     ]
+    }
+   ],
+   "solution": "$25 k^{2} - 16$"
+  },
+  {
+   "id": 433,
+   "text": "Expand and simplify: $(5f+4)(2f+2)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "10*f^2 + 18*f + 8"
+     ]
+    }
+   ],
+   "solution": "$10 f^{2} + 18 f + 8$"
+  },
+  {
+   "id": 434,
+   "text": "Expand and simplify: $(3n+6)(6n+5)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "18*n^2 + 51*n + 30"
+     ]
+    }
+   ],
+   "solution": "$18 n^{2} + 51 n + 30$"
+  },
+  {
+   "id": 435,
+   "text": "Expand and simplify: $(2g+6)(g+6)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "2*g^2 + 18*g + 36"
+     ]
+    }
+   ],
+   "solution": "$2 g^{2} + 18 g + 36$"
+  },
+  {
+   "id": 436,
+   "text": "Expand and simplify: $(4y+1)(4y+8)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "16*y^2 + 36*y + 8"
+     ]
+    }
+   ],
+   "solution": "$16 y^{2} + 36 y + 8$"
+  },
+  {
+   "id": 437,
+   "text": "Expand and simplify: $(d-3)(7d+2)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "7*d^2 - 19*d - 6"
+     ]
+    }
+   ],
+   "solution": "$7 d^{2} - 19 d - 6$"
+  },
+  {
+   "id": 438,
+   "text": "Expand and simplify: $(6z-4)(z-2)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "6*z^2 - 16*z + 8"
+     ]
+    }
+   ],
+   "solution": "$6 z^{2} - 16 z + 8$"
+  },
+  {
+   "id": 439,
+   "text": "Expand and simplify: $(5w-11)^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "25*w^2 - 110*w + 121"
+     ]
+    }
+   ],
+   "solution": "$25 w^{2} - 110 w + 121$"
+  },
+  {
+   "id": 440,
+   "text": "Expand and simplify: $(5s-1)^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "25*s^2 - 10*s + 1"
+     ]
+    }
+   ],
+   "solution": "$25 s^{2} - 10 s + 1$"
+  },
+  {
+   "id": 441,
+   "text": "Expand and simplify: $(3d-8)^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "9*d^2 - 48*d + 64"
+     ]
+    }
+   ],
+   "solution": "$9 d^{2} - 48 d + 64$"
+  },
+  {
+   "id": 442,
+   "text": "Expand and simplify: $5f^{2}(3f+5)+7f(3f^{2}+7)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "36*f^3 + 25*f^2 + 49*f"
+     ]
+    }
+   ],
+   "solution": "$36 f^{3} + 25 f^{2} + 49 f$"
+  },
+  {
+   "id": 443,
+   "text": "Expand and simplify: $8d(4d^{3}+2)+6d^{2}(7d^{2}+4)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "74*d^4 + 24*d^2 + 16*d"
+     ]
+    }
+   ],
+   "solution": "$74 d^{4} + 24 d^{2} + 16 d$"
+  },
+  {
+   "id": 444,
+   "text": "Expand and simplify: $5x^{2}(2x+2)+7x(7x^{2}+7)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "59*x^3 + 10*x^2 + 49*x"
+     ]
+    }
+   ],
+   "solution": "$59 x^{3} + 10 x^{2} + 49 x$"
+  },
+  {
+   "id": 445,
+   "text": "Expand and simplify: $(y^{4}+3y^{2}+y)(y+1)(y-2)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "y^6 - y^5 + y^4 - 2*y^3 - 7*y^2 - 2*y"
+     ]
+    }
+   ],
+   "solution": "$y^{6} - y^{5} + y^{4} - 2 y^{3} - 7 y^{2} - 2 y$"
+  },
+  {
+   "id": 446,
+   "text": "Expand and simplify: $(x+1)^{2}-(x-1)^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "4*x"
+     ]
+    }
+   ],
+   "solution": "$4 x$"
+  },
+  {
+   "id": 447,
+   "text": "Expand and simplify: $(x^{2}+2x+1)(x^{2}-2x+1)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "x^4 - 2*x^2 + 1"
+     ]
+    }
+   ],
+   "solution": "$x^{4} - 2 x^{2} + 1$"
+  },
+  {
+   "id": 448,
+   "text": "Expand and simplify: $(4a-3b)(16a^{2}+12ab+9b^{2})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "64*a^3 - 27*b^3"
+     ]
+    }
+   ],
+   "solution": "$64 a^{3} - 27 b^{3}$"
+  },
+  {
+   "id": 449,
+   "text": "Expand and simplify: $2(x+3y)(x^{2}-xy-y^{2})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "2*x^3 + 4*x^2*y - 8*x*y^2 - 6*y^3"
+     ]
+    }
+   ],
+   "solution": "$2 x^{3} + 4 x^{2} y - 8 x y^{2} - 6 y^{3}$"
+  },
+  {
+   "id": 450,
+   "text": "Expand and simplify: $(3a-5b)(3a+5b)(a^{2}+ab-b^{2})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "9*a^4 + 9*a^3*b - 34*a^2*b^2 - 25*a*b^3 + 25*b^4"
+     ]
+    }
+   ],
+   "solution": "$9 a^{4} + 9 a^{3} b - 34 a^{2} b^{2} - 25 a b^{3} + 25 b^{4}$"
+  },
+  {
+   "id": 451,
+   "text": "Expand and simplify: $(y-\\frac{1}{y})(y+\\frac{1}{y})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "y^2 - 1/y^2"
+     ]
+    }
+   ],
+   "solution": "$y^{2} - \\frac{1}{y^{2}}$"
+  },
+  {
+   "id": 452,
+   "text": "Expand and simplify: $(\\frac{a}{3}-\\frac{3}{a})(\\frac{a}{3}+\\frac{3}{a})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "a^2/9 - 9/a^2"
+     ]
+    }
+   ],
+   "solution": "$\\frac{a^{2}}{9} - \\frac{9}{a^{2}}$",
+   "review": "The book's answer is wrong; corrected."
+  },
+  {
+   "id": 453,
+   "text": "Expand and simplify: $\\frac{1}{3}(12x-9y)+\\frac{1}{6}(12x+18y)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "6*x"
+     ]
+    }
+   ],
+   "solution": "$6 x$"
+  },
+  {
+   "id": 454,
+   "text": "Expand and simplify: $(x+2)(x-2)-(x+2)^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "-4*x - 8"
+     ]
+    }
+   ],
+   "solution": "$- 4 x - 8$"
+  },
+  {
+   "id": 455,
+   "text": "Find $e$ if $(x-4)(x+e)=x^2-16$.",
+   "fields": [
+    {
+     "label": "e",
+     "type": "text",
+     "accepted": [
+      "4",
+      "4"
+     ]
+    }
+   ],
+   "solution": "$-4e=-16$"
+  },
+  {
+   "id": 456,
+   "text": "In $(x+2)(x+k)=x^2+bx+c$, tick the values of $k$ that make $b$ positive.",
+   "fields": [
+    {
+     "label": "Values of k",
+     "type": "multi",
+     "options": [
+      "$-6$",
+      "$-1$",
+      "$0$",
+      "$1$",
+      "$6$"
+     ],
+     "accepted": [
+      "$-1$",
+      "$0$",
+      "$1$",
+      "$6$"
+     ]
+    }
+   ],
+   "solution": "$b=k+2>0$, so $k>-2$."
+  },
+  {
+   "id": 457,
+   "text": "In $(x+2)(x+k)=x^2+bx+c$, tick the values of $k$ that make $c$ positive.",
+   "fields": [
+    {
+     "label": "Values of k",
+     "type": "multi",
+     "options": [
+      "$-6$",
+      "$-1$",
+      "$0$",
+      "$1$",
+      "$6$"
+     ],
+     "accepted": [
+      "$1$",
+      "$6$"
+     ]
+    }
+   ],
+   "solution": "$c=2k>0$, so $k>0$.",
+   "review": "The book includes 0, which gives c = 0; corrected."
+  },
+  {
+   "id": 458,
+   "text": "In $(x+2)(x+k)=x^2+bx+c$, for which values of $k$ is $c$ positive? Answer like k>1 or k<1.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "k>0"
+     ]
+    }
+   ],
+   "solution": "$k>0$"
+  },
+  {
+   "id": 459,
+   "text": "In $(x+2)(x+k)=x^2+bx+c$, for which values of $k$ is $b$ positive? Answer like k>1 or k<1.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "k>-2"
+     ]
+    }
+   ],
+   "solution": "$k>-2$"
+  },
+  {
+   "id": 460,
+   "text": "Expand: $(3a-\\frac{1}{2a})^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "9*a^2 - 3 + 1/(4*a^2)"
+     ]
+    }
+   ],
+   "solution": "$9 a^{2} - 3 + \\frac{1}{4 a^{2}}$"
+  },
+  {
+   "id": 461,
+   "text": "Expand: $(3a-\\frac{1}{2a})(9a^{2}+\\frac{3}{2}+\\frac{1}{4a^{2}})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "27*a^3 - 1/(8*a^3)"
+     ]
+    }
+   ],
+   "solution": "$27 a^{3} - \\frac{1}{8 a^{3}}$"
+  },
+  {
+   "id": 462,
+   "text": "Given $3a-\\frac{1}{2a}=7$, find $27a^3-\\frac{1}{8a^3}$ without solving for $a$.",
+   "fields": [
+    {
+     "label": "Value",
+     "type": "text",
+     "accepted": [
+      "374,5",
+      "374.5",
+      "749/2"
+     ]
+    }
+   ],
+   "solution": "$7\\left(7^2+\\frac92\\right)=374{,}5$"
+  },
+  {
+   "id": 463,
+   "text": "Use factorising to calculate $17^2-15^2$.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "64",
+      "64"
+     ]
+    }
+   ],
+   "solution": "$(17-15)(17+15)=64$"
+  },
+  {
+   "id": 464,
+   "text": "Use factorising to calculate $13^2-12^2$.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "25",
+      "25"
+     ]
+    }
+   ],
+   "solution": "$(13-12)(13+12)=25$"
+  },
+  {
+   "id": 465,
+   "text": "Use factorising to calculate $120045^2-120035^2$.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "2400800",
+      "2400800"
+     ]
+    }
+   ],
+   "solution": "$(120045-120035)(120045+120035)=2400800$"
+  },
+  {
+   "id": 466,
+   "text": "Use factorising to calculate $26^2-24^2$.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "100",
+      "100"
+     ]
+    }
+   ],
+   "solution": "$(26-24)(26+24)=100$"
+  },
+  {
+   "id": 467,
+   "text": "Write 143 as a product of prime factors. Type x between factors, smallest first.",
+   "fields": [
+    {
+     "label": "Prime factors",
+     "type": "text",
+     "accepted": [
+      "11x13",
+      "11×13",
+      "11*13"
+     ]
+    }
+   ],
+   "solution": "$11\\times 13$"
+  },
+  {
+   "id": 468,
+   "text": "Write 168 as a product of prime factors. Type x between factors, smallest first.",
+   "fields": [
+    {
+     "label": "Prime factors",
+     "type": "text",
+     "accepted": [
+      "2^3x3x7",
+      "2^3×3×7",
+      "2^3*3*7",
+      "2x2x2x3x7",
+      "2×2×2×3×7",
+      "2*2*2*3*7"
+     ]
+    }
+   ],
+   "solution": "$2^3\\times 3\\times 7$"
+  },
+  {
+   "id": 469,
+   "text": "Write 899 as a product of prime factors. Type x between factors, smallest first.",
+   "fields": [
+    {
+     "label": "Prime factors",
+     "type": "text",
+     "accepted": [
+      "29x31",
+      "29×31",
+      "29*31"
+     ]
+    }
+   ],
+   "solution": "$29\\times 31$"
+  },
+  {
+   "id": 470,
+   "text": "Write 99 as a product of prime factors. Type x between factors, smallest first.",
+   "fields": [
+    {
+     "label": "Prime factors",
+     "type": "text",
+     "accepted": [
+      "3^2x11",
+      "3^2×11",
+      "3^2*11",
+      "3x3x11",
+      "3×3×11",
+      "3*3*11"
+     ]
+    }
+   ],
+   "solution": "$3^2\\times 11$"
+  },
+  {
+   "id": 471,
+   "text": "Write 1599 as a product of prime factors. Type x between factors, smallest first.",
+   "fields": [
+    {
+     "label": "Prime factors",
+     "type": "text",
+     "accepted": [
+      "3x13x41",
+      "3×13×41",
+      "3*13*41"
+     ]
+    }
+   ],
+   "solution": "$3\\times 13\\times 41$"
+  },
+  {
+   "id": 472,
+   "text": "Factorise fully: $a^{2}-9$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(a-3)(a+3)"
+     ]
+    }
+   ],
+   "solution": "$(a-3)(a+3)$"
+  },
+  {
+   "id": 473,
+   "text": "Factorise fully: $9b^{2}-81$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "9(b-3)(b+3)"
+     ]
+    }
+   ],
+   "solution": "$9(b-3)(b+3)$"
+  },
+  {
+   "id": 474,
+   "text": "Factorise fully: $m^{2}-\\frac{1}{9}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(m-(1)/(3))(m+(1)/(3))"
+     ]
+    }
+   ],
+   "solution": "$(m-\\frac{1}{3})(m+\\frac{1}{3})$"
+  },
+  {
+   "id": 475,
+   "text": "Factorise fully: $5-5a^{2}b^{6}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "5(1-ab^3)(1+ab^3)"
+     ]
+    }
+   ],
+   "solution": "$5(1-ab^{3})(1+ab^{3})$"
+  },
+  {
+   "id": 476,
+   "text": "Factorise fully: $16ba^{4}-81b$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "b(2a-3)(2a+3)(4a^2+9)"
+     ]
+    }
+   ],
+   "solution": "$b(2a-3)(2a+3)(4a^{2}+9)$"
+  },
+  {
+   "id": 477,
+   "text": "Factorise fully: $a^{2}-10a+25$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(a-5)^2"
+     ]
+    }
+   ],
+   "solution": "$(a-5)^{2}$"
+  },
+  {
+   "id": 478,
+   "text": "Factorise fully: $16b^{2}+56b+49$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(4b+7)^2"
+     ]
+    }
+   ],
+   "solution": "$(4b+7)^{2}$"
+  },
+  {
+   "id": 479,
+   "text": "Factorise fully: $-4b^{2}-144b^{8}+48b^{5}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "-4b^2(6b^3-1)^2"
+     ]
+    }
+   ],
+   "solution": "$-4b^{2}(6b^{3}-1)^{2}$"
+  },
+  {
+   "id": 480,
+   "text": "Factorise fully: $16-x^{4}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(4+x^2)(2+x)(2-x)"
+     ]
+    }
+   ],
+   "solution": "$(4+x^{2})(2+x)(2-x)$"
+  },
+  {
+   "id": 481,
+   "text": "Factorise fully: $7x^{2}-14x+7xy-14y$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "7(x-2)(x+y)"
+     ]
+    }
+   ],
+   "solution": "$7(x-2)(x+y)$"
+  },
+  {
+   "id": 482,
+   "text": "Factorise fully: $y^{2}-7y-30$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(y-10)(y+3)"
+     ]
+    }
+   ],
+   "solution": "$(y-10)(y+3)$"
+  },
+  {
+   "id": 483,
+   "text": "Factorise fully: $1-x-x^{2}+x^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(1-x)^2(1+x)"
+     ]
+    }
+   ],
+   "solution": "$(1-x)^{2}(1+x)$"
+  },
+  {
+   "id": 484,
+   "text": "Factorise fully: $-3(1-p^{2})+p+1$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(1+p)(3p-2)"
+     ]
+    }
+   ],
+   "solution": "$(1+p)(3p-2)$"
+  },
+  {
+   "id": 485,
+   "text": "Factorise fully: $x^{2}-2x+1-y^{4}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(x-1-y^2)(x-1+y^2)"
+     ]
+    }
+   ],
+   "solution": "$(x-1-y^{2})(x-1+y^{2})$",
+   "review": "The book's answer is wrong; corrected."
+  },
+  {
+   "id": 486,
+   "text": "Factorise fully: $4b(x^{3}-1)+x(1-x^{3})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(x-1)(x^2+x+1)(4b-x)"
+     ]
+    }
+   ],
+   "solution": "$(x-1)(x^{2}+x+1)(4b-x)$"
+  },
+  {
+   "id": 487,
+   "text": "Factorise fully: $3m(v-7)+19(-7+v)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(v-7)(3m+19)"
+     ]
+    }
+   ],
+   "solution": "$(v-7)(3m+19)$"
+  },
+  {
+   "id": 488,
+   "text": "Factorise fully: $3f(z+3)+19(3+z)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(z+3)(3f+19)"
+     ]
+    }
+   ],
+   "solution": "$(z+3)(3f+19)$"
+  },
+  {
+   "id": 489,
+   "text": "Factorise fully: $3p^{3}-\\frac{1}{9}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "3(p-(1)/(3))(p^2+(p)/(3)+(1)/(9))"
+     ]
+    }
+   ],
+   "solution": "$3(p-\\frac{1}{3})(p^{2}+\\frac{p}{3}+\\frac{1}{9})$"
+  },
+  {
+   "id": 490,
+   "text": "Factorise fully: $8x^{6}-125y^{9}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(2x^2-5y^3)(4x^4+10x^2y^3+25y^6)"
+     ]
+    }
+   ],
+   "solution": "$(2x^{2}-5y^{3})(4x^{4}+10x^{2}y^{3}+25y^{6})$"
+  },
+  {
+   "id": 491,
+   "text": "Factorise fully: $(2+p)^{3}-8(p+1)^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "-p(7p^2+18p+12)"
+     ]
+    }
+   ],
+   "solution": "$-p(7p^{2}+18p+12)$"
+  },
+  {
+   "id": 492,
+   "text": "Factorise fully: $\\frac{1}{3}a^{3}-a^{2}b+2a^{2}b-6ab^{2}+3ab^{2}-9b^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(1)/(3)(a-3b)(a+3b)^2"
+     ]
+    }
+   ],
+   "solution": "$\\frac{1}{3}(a-3b)(a+3b)^{2}$"
+  },
+  {
+   "id": 493,
+   "text": "Factorise fully: $6a^{2}-17a+5$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(2a-5)(3a-1)"
+     ]
+    }
+   ],
+   "solution": "$(2a-5)(3a-1)$"
+  },
+  {
+   "id": 494,
+   "text": "Factorise fully: $s^{2}+2s-15$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(s-3)(s+5)"
+     ]
+    }
+   ],
+   "solution": "$(s-3)(s+5)$"
+  },
+  {
+   "id": 495,
+   "text": "Factorise fully: $16v+24h+2j^{5}v+3j^{5}h$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(2v+3h)(8+j^5)"
+     ]
+    }
+   ],
+   "solution": "$(2v+3h)(8+j^{5})$"
+  },
+  {
+   "id": 496,
+   "text": "Factorise fully: $18h-45g+2m^{3}h-5m^{3}g$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(2h-5g)(9+m^3)"
+     ]
+    }
+   ],
+   "solution": "$(2h-5g)(9+m^{3})$"
+  },
+  {
+   "id": 497,
+   "text": "Factorise fully: $63d-18s+7u^{2}d-2u^{2}s$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(7d-2s)(9+u^2)"
+     ]
+    }
+   ],
+   "solution": "$(7d-2s)(9+u^{2})$"
+  },
+  {
+   "id": 498,
+   "text": "Factorise fully: $6a^{2}+14a+8$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "2(a+1)(3a+4)"
+     ]
+    }
+   ],
+   "solution": "$2(a+1)(3a+4)$"
+  },
+  {
+   "id": 499,
+   "text": "Factorise fully: $6g^{2}-15g-9$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "3(g-3)(2g+1)"
+     ]
+    }
+   ],
+   "solution": "$3(g-3)(2g+1)$"
+  },
+  {
+   "id": 500,
+   "text": "Factorise fully: $125g^{3}-r^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(5g-r)(25g^2+5gr+r^2)"
+     ]
+    }
+   ],
+   "solution": "$(5g-r)(25g^{2}+5gr+r^{2})$"
+  },
+  {
+   "id": 501,
+   "text": "Factorise fully: $8r^{3}+z^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(2r+z)(4r^2-2rz+z^2)"
+     ]
+    }
+   ],
+   "solution": "$(2r+z)(4r^{2}-2rz+z^{2})$"
+  },
+  {
+   "id": 502,
+   "text": "Factorise fully: $14m-4n+7jm-2jn$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(7m-2n)(2+j)"
+     ]
+    }
+   ],
+   "solution": "$(7m-2n)(2+j)$"
+  },
+  {
+   "id": 503,
+   "text": "Factorise fully: $25d-15m+5yd-3ym$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(5d-3m)(5+y)"
+     ]
+    }
+   ],
+   "solution": "$(5d-3m)(5+y)$"
+  },
+  {
+   "id": 504,
+   "text": "Factorise fully: $g^{3}-27$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(g-3)(g^2+3g+9)"
+     ]
+    }
+   ],
+   "solution": "$(g-3)(g^{2}+3g+9)$"
+  },
+  {
+   "id": 505,
+   "text": "Factorise fully: $z^{3}+125$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(z+5)(z^2-5z+25)"
+     ]
+    }
+   ],
+   "solution": "$(z+5)(z^{2}-5z+25)$"
+  },
+  {
+   "id": 506,
+   "text": "Factorise fully: $b^{2}-(3a-2b)^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "3(b-a)(3a-b)"
+     ]
+    }
+   ],
+   "solution": "$3(b-a)(3a-b)$"
+  },
+  {
+   "id": 507,
+   "text": "Factorise fully: $9y^{2}-(4x+2y)^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(4x+5y)(y-4x)"
+     ]
+    }
+   ],
+   "solution": "$(4x+5y)(y-4x)$"
+  },
+  {
+   "id": 508,
+   "text": "Factorise fully: $16x^{6}-36y^{8}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "4(2x^3-3y^4)(2x^3+3y^4)"
+     ]
+    }
+   ],
+   "solution": "$4(2x^{3}-3y^{4})(2x^{3}+3y^{4})$",
+   "review": "The question should read 36y^8, not 3y^8."
+  },
+  {
+   "id": 509,
+   "text": "Factorise fully: $\\frac{1}{6}a^{2}-24b^{4}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(1)/(6)(a-12b^2)(a+12b^2)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{1}{6}(a-12b^{2})(a+12b^{2})$"
+  },
+  {
+   "id": 510,
+   "text": "Factorise fully: $4(a-3)-81x^{2}(a-3)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(a-3)(2-9x)(2+9x)"
+     ]
+    }
+   ],
+   "solution": "$(a-3)(2-9x)(2+9x)$"
+  },
+  {
+   "id": 511,
+   "text": "Factorise fully: $(2+b)^{2}-11(2+b)-12$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(b+3)(b-10)"
+     ]
+    }
+   ],
+   "solution": "$(b+3)(b-10)$"
+  },
+  {
+   "id": 512,
+   "text": "Factorise fully: $2x^{2}+7xy+5y^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(2x+5y)(x+y)"
+     ]
+    }
+   ],
+   "solution": "$(2x+5y)(x+y)$"
+  },
+  {
+   "id": 513,
+   "text": "Factorise fully: $x^{2}-2xy-15y^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(x-5y)(x+3y)"
+     ]
+    }
+   ],
+   "solution": "$(x-5y)(x+3y)$"
+  },
+  {
+   "id": 514,
+   "text": "Factorise fully: $4x^{4}+11x^{2}+6$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(4x^2+3)(x^2+2)"
+     ]
+    }
+   ],
+   "solution": "$(4x^{2}+3)(x^{2}+2)$"
+  },
+  {
+   "id": 515,
+   "text": "Factorise fully: $6x^{4}-38x^{2}+40$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "2(3x^2-4)(x^2-5)"
+     ]
+    }
+   ],
+   "solution": "$2(3x^{2}-4)(x^{2}-5)$"
+  },
+  {
+   "id": 516,
+   "text": "Factorise fully: $9a^{2}x+9a^{2}y+27a^{2}-b^{2}x-b^{2}y-3b^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(3a+b)(3a-b)(x+y+3)"
+     ]
+    }
+   ],
+   "solution": "$(3a+b)(3a-b)(x+y+3)$"
+  },
+  {
+   "id": 517,
+   "text": "Factorise fully: $2(2y^{2}-5y)-24$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "2(2y+3)(y-4)"
+     ]
+    }
+   ],
+   "solution": "$2(2y+3)(y-4)$"
+  },
+  {
+   "id": 518,
+   "text": "Factorise fully: $\\frac{1}{2}x^{3}-\\frac{9}{2}x-2x^{2}+18$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(1)/(2)(x-4)(x-3)(x+3)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{1}{2}(x-4)(x-3)(x+3)$"
+  },
+  {
+   "id": 519,
+   "text": "Factorise fully: $27r^{3}s^{3}-1$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(3rs-1)(9r^2s^2+3rs+1)"
+     ]
+    }
+   ],
+   "solution": "$(3rs-1)(9r^{2}s^{2}+3rs+1)$"
+  },
+  {
+   "id": 520,
+   "text": "Factorise fully: $\\frac{1}{125h^{3}}+r^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "((1)/(5h)+r)((1)/(25h^2)-(r)/(5h)+r^2)"
+     ]
+    }
+   ],
+   "solution": "$(\\frac{1}{5h}+r)(\\frac{1}{25h^{2}}-\\frac{r}{5h}+r^{2})$"
+  },
+  {
+   "id": 521,
+   "text": "Factorise fully: $j(64n^{3}-b^{3})+k(64n^{3}-b^{3})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(j+k)(4n-b)(16n^2+4nb+b^2)"
+     ]
+    }
+   ],
+   "solution": "$(j+k)(4n-b)(16n^{2}+4nb+b^{2})$"
+  },
+  {
+   "id": 522,
+   "text": "Expand and simplify: $(a-2)^{2}-a(a+4)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "4 - 8*a"
+     ]
+    }
+   ],
+   "solution": "$4 - 8 a$"
+  },
+  {
+   "id": 523,
+   "text": "Expand and simplify: $(5a-4b)(25a^{2}+20ab+16b^{2})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "125*a^3 - 64*b^3"
+     ]
+    }
+   ],
+   "solution": "$125 a^{3} - 64 b^{3}$"
+  },
+  {
+   "id": 524,
+   "text": "Expand and simplify: $(2m-3)(4m^{2}+9)(2m+3)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "16*m^4 - 81"
+     ]
+    }
+   ],
+   "solution": "$16 m^{4} - 81$"
+  },
+  {
+   "id": 525,
+   "text": "Expand and simplify: $(a+2b-c)(a+2b+c)$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "expanded",
+     "accepted": [
+      "a^2 + 4*a*b + 4*b^2 - c^2"
+     ]
+    }
+   ],
+   "solution": "$a^{2} + 4 a b + 4 b^{2} - c^{2}$"
+  },
+  {
+   "id": 526,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{m^{2}+11m+18}{4(m^{2}-4)}\\div \\frac{3m^{2}+27m}{24m^{2}-48m}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "$2$"
+  },
+  {
+   "id": 527,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{t^{2}+9t+18}{5(t^{2}-9)}\\div \\frac{4t^{2}+24t}{100t^{2}-300t}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "$5$"
+  },
+  {
+   "id": 528,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{4-b^{2}}{3b-6}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(-(b+2))/(3)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{-(b+2)}{3}$"
+  },
+  {
+   "id": 529,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{x^{2}+2x+4}{x^{3}-8}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(1)/(x-2)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{1}{x-2}$"
+  },
+  {
+   "id": 530,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{x^{2}-5x-14}{3x+6}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(x-7)/(3)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{x-7}{3}$"
+  },
+  {
+   "id": 531,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{d^{2}+23d+132}{5(d^{2}-121)}\\div \\frac{4d^{2}+48d}{100d^{2}-1100d}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "$5$"
+  },
+  {
+   "id": 532,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{a-2}{a^{2}+4a+3}\\div \\frac{(a-1)(a+1)}{a-1}\\times \\frac{a^{2}-2a-15}{a-2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(a-5)/((a+1)^2)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{a-5}{(a+1)^{2}}$",
+   "review": "The book's denominator is wrong; corrected."
+  },
+  {
+   "id": 533,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{a+6}{a^{2}+12a+11}\\times \\frac{a^{2}+14a+33}{a+3}\\div \\frac{a^{3}+216}{a+1}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(1)/(a^2-6a+36)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{1}{a^{2}-6a+36}$",
+   "review": "The book has a sign error; corrected."
+  },
+  {
+   "id": 534,
+   "text": "Simplify fully (assume no denominator is zero): $2\\div \\frac{a+b}{a+2b}\\times \\frac{b^{2}-ab-6a^{2}}{a^{2}-4b^{2}}\\times \\frac{a^{2}-ab-2b^{2}}{3a-b}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "-2(2a+b)"
+     ]
+    }
+   ],
+   "solution": "$-2(2a+b)$",
+   "review": "Typo in the question corrected."
+  },
+  {
+   "id": 535,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{st+sb+31t+31b}{t+b}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "s+31"
+     ]
+    }
+   ],
+   "solution": "$s+31$"
+  },
+  {
+   "id": 536,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{ny+nq+8y+8q}{y+q}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "n+8"
+     ]
+    }
+   ],
+   "solution": "$n+8$"
+  },
+  {
+   "id": 537,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{p^{2}-q^{2}}{p}\\div \\frac{p+q}{p^{2}-pq}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(p-q)^2"
+     ]
+    }
+   ],
+   "solution": "$(p-q)^{2}$"
+  },
+  {
+   "id": 538,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{2}{x}+\\frac{x}{2}-\\frac{2x}{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(12-x^2)/(6x)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{12-x^{2}}{6x}$"
+  },
+  {
+   "id": 539,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{1}{a+7}-\\frac{a+7}{a^{2}-49}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(-14)/((a+7)(a-7))"
+     ]
+    }
+   ],
+   "solution": "$\\frac{-14}{(a+7)(a-7)}$"
+  },
+  {
+   "id": 540,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{x+2}{2x^{3}}+16$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(32x^3+x+2)/(2x^3)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{32x^{3}+x+2}{2x^{3}}$"
+  },
+  {
+   "id": 541,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{1-2a}{4a^{2}-1}-\\frac{a-1}{2a^{2}-3a+1}-\\frac{1}{1-a}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(4a-1)/((2a+1)(2a-1)(a-1))"
+     ]
+    }
+   ],
+   "solution": "$\\frac{4a-1}{(2a+1)(2a-1)(a-1)}$"
+  },
+  {
+   "id": 542,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{1}{2}x+\\frac{x-2}{3}+4$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(5x+20)/(6)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{5x+20}{6}$"
+  },
+  {
+   "id": 543,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{1}{x^{2}+2x}+\\frac{4x^{2}-x-3}{x^{2}+2x-3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(4x^3+11x^2+7x+3)/(x(x+2)(x+3))"
+     ]
+    }
+   ],
+   "solution": "$\\frac{4x^{3}+11x^{2}+7x+3}{x(x+2)(x+3)}$"
+  },
+  {
+   "id": 544,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{b^{2}+6b+9}{b^{2}-9}+\\frac{b^{2}-6b+8}{(b-2)(b+3)}+\\frac{1}{b+3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(2(b^2+9))/((b-3)(b+3))"
+     ]
+    }
+   ],
+   "solution": "$\\frac{2(b^{2}+9)}{(b-3)(b+3)}$"
+  },
+  {
+   "id": 545,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{x^{2}+2x}{x^{2}+x+6}\\times \\frac{x^{2}+2x+1}{x^{2}+3x+2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(x(x+1))/(x^2+x+6)"
+     ]
+    }
+   ],
+   "solution": "$\\frac{x(x+1)}{x^{2}+x+6}$"
+  },
+  {
+   "id": 546,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{12}{z+12}+\\frac{5}{z-5}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(17z)/((z+12)(z-5))"
+     ]
+    }
+   ],
+   "solution": "$\\frac{17z}{(z+12)(z-5)}$"
+  },
+  {
+   "id": 547,
+   "text": "Simplify fully (assume no denominator is zero): $\\frac{11}{w-11}-\\frac{4}{w-4}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(7w)/((w-11)(w-4))"
+     ]
+    }
+   ],
+   "solution": "$\\frac{7w}{(w-11)(w-4)}$"
+  },
+  {
+   "id": 548,
+   "text": "Expand, simplify and factorise: $(2x-1)^2-(x-3)^2$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(x+2)(3x-4)"
+     ]
+    }
+   ],
+   "solution": "$(x+2)(3x-4)$"
+  },
+  {
+   "id": 549,
+   "text": "What must be added to $x^2-x+4$ to make it equal to $(x+2)^2$?",
+   "fields": [
+    {
+     "label": "Expression",
+     "type": "expanded",
+     "accepted": [
+      "5x"
+     ]
+    }
+   ],
+   "solution": "$(x+2)^2-(x^2-x+4)=5x$"
+  },
+  {
+   "id": 550,
+   "text": "Without a calculator, evaluate $\\frac{x^3+1}{x^2-x+1}$ if $x=7{,}85$.",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "8,85",
+      "8.85"
+     ]
+    }
+   ],
+   "solution": "It simplifies to $x+1=8{,}85$."
+  },
+  {
+   "id": 551,
+   "text": "By what must $(a-2b)$ be multiplied to get $a^3-8b^3$?",
+   "fields": [
+    {
+     "label": "Expression",
+     "type": "expanded",
+     "accepted": [
+      "a^2+2ab+4b^2"
+     ]
+    }
+   ],
+   "solution": "$a^2+2ab+4b^2$"
+  },
+  {
+   "id": 552,
+   "text": "By what must $27x^3+1$ be divided to get a quotient of $3x+1$?",
+   "fields": [
+    {
+     "label": "Expression",
+     "type": "expanded",
+     "accepted": [
+      "9x^2-3x+1"
+     ]
+    }
+   ],
+   "solution": "$9x^2-3x+1$"
+  },
+  {
+   "id": 553,
+   "text": "Which two values can $x$ NOT be in $\\frac{4}{3x^2+2x-1}$?",
+   "fields": [
+    {
+     "label": "x cannot be",
+     "type": "multi",
+     "options": [
+      "-1",
+      "0",
+      "1/3",
+      "1",
+      "3"
+     ],
+     "accepted": [
+      "1/3",
+      "-1"
+     ]
+    }
+   ],
+   "solution": "$x\\neq\\frac13,\\ x\\neq-1$"
+  },
+  {
+   "id": 554,
+   "text": "Which two values can $a$ NOT be in $\\frac{a}{3(b-a)+ab-a^2}$?",
+   "fields": [
+    {
+     "label": "a cannot be",
+     "type": "multi",
+     "options": [
+      "-3",
+      "0",
+      "3",
+      "a",
+      "b"
+     ],
+     "accepted": [
+      "b",
+      "-3"
+     ]
+    }
+   ],
+   "solution": "$a\\neq b,\\ a\\neq -3$"
+  },
+  {
+   "id": 555,
+   "text": "Simplify without a calculator: $16^{0}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "$1$"
+  },
+  {
+   "id": 556,
+   "text": "Simplify without a calculator: $16a^{0}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "16"
+     ]
+    }
+   ],
+   "solution": "$16$"
+  },
+  {
+   "id": 557,
+   "text": "Simplify without a calculator: $11^{9x}\\times 11^{2x}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "11^(11x)"
+     ]
+    }
+   ],
+   "solution": "$11^{11x}$"
+  },
+  {
+   "id": 558,
+   "text": "Simplify without a calculator: $10^{6x}\\times 10^{2x}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "10^(8x)"
+     ]
+    }
+   ],
+   "solution": "$10^{8x}$"
+  },
+  {
+   "id": 559,
+   "text": "Simplify without a calculator: $(6c)^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "216c^3"
+     ]
+    }
+   ],
+   "solution": "$216c^{3}$"
+  },
+  {
+   "id": 560,
+   "text": "Simplify without a calculator: $(5n)^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "125n^3"
+     ]
+    }
+   ],
+   "solution": "$125n^{3}$"
+  },
+  {
+   "id": 561,
+   "text": "Simplify without a calculator: $\\frac{2^{-2}}{3^{2}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "1/36"
+     ]
+    }
+   ],
+   "solution": "$1/36$"
+  },
+  {
+   "id": 562,
+   "text": "Simplify without a calculator: $\\frac{5}{2^{-3}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "40"
+     ]
+    }
+   ],
+   "solution": "$40$"
+  },
+  {
+   "id": 563,
+   "text": "Simplify without a calculator: $(\\frac{2}{3})^{-3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "27/8"
+     ]
+    }
+   ],
+   "solution": "$27/8$"
+  },
+  {
+   "id": 564,
+   "text": "Simplify without a calculator: $\\frac{a^{2}}{a^{-1}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "a^3"
+     ]
+    }
+   ],
+   "solution": "$a^{3}$"
+  },
+  {
+   "id": 565,
+   "text": "Simplify without a calculator: $\\frac{x\\times y^{-3}}{x^{4}\\times y}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "1/(x^3y^4)"
+     ]
+    }
+   ],
+   "solution": "$1/(x^{3}y^{4})$"
+  },
+  {
+   "id": 566,
+   "text": "Simplify without a calculator: $x^{2}\\times x^{3t+1}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "x^(3t+3)"
+     ]
+    }
+   ],
+   "solution": "$x^{3t+3}$"
+  },
+  {
+   "id": 567,
+   "text": "Simplify without a calculator: $3\\times 3^{2a}\\times 3^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "3^(2a+3)"
+     ]
+    }
+   ],
+   "solution": "$3^{2a+3}$"
+  },
+  {
+   "id": 568,
+   "text": "Simplify without a calculator: $\\frac{2^{m+20}}{2^{m+20}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "$1$"
+  },
+  {
+   "id": 569,
+   "text": "Simplify without a calculator: $\\frac{2^{x+4}}{2^{x+3}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "$2$"
+  },
+  {
+   "id": 570,
+   "text": "Simplify without a calculator: $(2a^{4})\\times (3a\\times b^{2})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "6a^5b^2"
+     ]
+    }
+   ],
+   "solution": "$6a^{5}b^{2}$"
+  },
+  {
+   "id": 571,
+   "text": "Simplify without a calculator: $(7m^{4}\\times n)\\times (8m^{6}\\times n^{8})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "56m^10n^9"
+     ]
+    }
+   ],
+   "solution": "$56m^{10}n^{9}$"
+  },
+  {
+   "id": 572,
+   "text": "Simplify without a calculator: $2(-a^{7}\\times b^{8})(-4a^{3}\\times b^{6})(-9a^{6}\\times b^{2})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "-72a^16b^16"
+     ]
+    }
+   ],
+   "solution": "$-72a^{16}b^{16}$"
+  },
+  {
+   "id": 573,
+   "text": "Simplify without a calculator: $(-9x^{3}\\times y^{6})(\\frac{1}{9}x^{8}\\times y^{7})(\\frac{1}{5}x^{3}\\times y^{6})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "-x^14y^19/5"
+     ]
+    }
+   ],
+   "solution": "$-x^{14}y^{19}/5$"
+  },
+  {
+   "id": 574,
+   "text": "Simplify without a calculator: $\\frac{a^{3x}}{a^x}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "a^(2x)"
+     ]
+    }
+   ],
+   "solution": "$a^{2x}$"
+  },
+  {
+   "id": 575,
+   "text": "Simplify without a calculator: $\\frac{20x^{10}\\times a^{4}}{4x^{9}\\times a^{3}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "5ax"
+     ]
+    }
+   ],
+   "solution": "$5ax$"
+  },
+  {
+   "id": 576,
+   "text": "Simplify without a calculator: $\\frac{18c^{10}\\times p^{8}}{9c^{6}\\times p^{5}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "2c^4p^3"
+     ]
+    }
+   ],
+   "solution": "$2c^{4}p^{3}$"
+  },
+  {
+   "id": 577,
+   "text": "Simplify without a calculator: $\\frac{6m^{8}\\times a^{10}}{2m^{3}\\times a^{5}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "3a^5m^5"
+     ]
+    }
+   ],
+   "solution": "$3a^{5}m^{5}$"
+  },
+  {
+   "id": 578,
+   "text": "Simplify without a calculator: $3^{12}/3^{9}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "27"
+     ]
+    }
+   ],
+   "solution": "$27$"
+  },
+  {
+   "id": 579,
+   "text": "Simplify without a calculator: $\\frac{7(a^{3})^{3}}{a^{7}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "7a^2"
+     ]
+    }
+   ],
+   "solution": "$7a^{2}$"
+  },
+  {
+   "id": 580,
+   "text": "Simplify without a calculator: $\\frac{9(a\\times b^{4})^{8}}{a^{3}\\times b^{5}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "9a^5b^27"
+     ]
+    }
+   ],
+   "solution": "$9a^{5}b^{27}$"
+  },
+  {
+   "id": 581,
+   "text": "Simplify without a calculator: $\\frac{2^{2}}{6^{2}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "1/9"
+     ]
+    }
+   ],
+   "solution": "$1/9$"
+  },
+  {
+   "id": 582,
+   "text": "Simplify without a calculator: $(\\frac{a^{6}}{b^{7}})^{5}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "a^30/b^35"
+     ]
+    }
+   ],
+   "solution": "$a^{30}/b^{35}$"
+  },
+  {
+   "id": 583,
+   "text": "Simplify without a calculator: $(2t^{4})^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "8t^12"
+     ]
+    }
+   ],
+   "solution": "$8t^{12}$"
+  },
+  {
+   "id": 584,
+   "text": "Simplify without a calculator: $(3^{n+3})^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "3^(2n+6)"
+     ]
+    }
+   ],
+   "solution": "$3^{2n+6}$"
+  },
+  {
+   "id": 585,
+   "text": "Simplify without a calculator: $\\frac{3^n\\times 9^{n-3}}{27^{n-1}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "1/27"
+     ]
+    }
+   ],
+   "solution": "$1/27$"
+  },
+  {
+   "id": 586,
+   "text": "Simplify without a calculator: $\\frac{13^c+13^{c+2}}{3\\times 13^c-13^c}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "85"
+     ]
+    }
+   ],
+   "solution": "$85$"
+  },
+  {
+   "id": 587,
+   "text": "Simplify without a calculator: $\\frac{3^{5x}\\times 81^{5x}\\times 3^{3}}{9^{8x}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "3^(9x+3)"
+     ]
+    }
+   ],
+   "solution": "$3^{9x+3}$"
+  },
+  {
+   "id": 588,
+   "text": "Simplify without a calculator: $\\frac{16^x-144^b}{4^x-12^b}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "4^x+12^b"
+     ]
+    }
+   ],
+   "solution": "$4^x+12^b$"
+  },
+  {
+   "id": 589,
+   "text": "Simplify without a calculator: $\\frac{5^{2y-3}\\times 2^{4y+4}}{10^{-5y+5}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "5^(7y-8)*2^(9y-1)"
+     ]
+    }
+   ],
+   "solution": "$5^{7y-8}\\times 2^{9y-1}$"
+  },
+  {
+   "id": 590,
+   "text": "Simplify without a calculator: $\\frac{6^{4}\\times 12^{3}\\times 4^{5}}{30^{3}\\times 3^{6}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "2^17/(3^2*5^3)"
+     ]
+    }
+   ],
+   "solution": "$2^{17}/(3^{2}\\times 5^{3})$"
+  },
+  {
+   "id": 591,
+   "text": "Simplify without a calculator: $\\frac{9^{3}\\times 20^{2}}{4\\times 5^{2}\\times 3^{5}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "12"
+     ]
+    }
+   ],
+   "solution": "$12$"
+  },
+  {
+   "id": 592,
+   "text": "Simplify without a calculator: $\\frac{7^b+7^{b-2}}{4\\times 7^b+3\\times 7^b}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "50/343"
+     ]
+    }
+   ],
+   "solution": "$50/343$",
+   "review": "The book's answer is wrong; corrected."
+  },
+  {
+   "id": 593,
+   "text": "Simplify without a calculator: $\\frac{12^y-96^y}{3^y+6^y}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "(4^y-32^y)/(1+2^y)"
+     ]
+    }
+   ],
+   "solution": "$(4^y-32^y)/(1+2^y)$",
+   "review": "The book's question and answer look muddled; check with a teacher."
+  },
+  {
+   "id": 594,
+   "text": "Simplify without a calculator: $t^{5/4}\\times 3t^{3/4}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "3t^2"
+     ]
+    }
+   ],
+   "solution": "$3t^{2}$"
+  },
+  {
+   "id": 595,
+   "text": "Simplify without a calculator: $\\frac{16x^{2}}{(4x^{2})^{1/2}}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "8x"
+     ]
+    }
+   ],
+   "solution": "$8x$"
+  },
+  {
+   "id": 596,
+   "text": "Simplify without a calculator: $(0.25)^{1/2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "1/2"
+     ]
+    }
+   ],
+   "solution": "$1/2$"
+  },
+  {
+   "id": 597,
+   "text": "Simplify without a calculator: $(27)^{-1/3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "fraction",
+     "accepted": [
+      "1/3"
+     ]
+    }
+   ],
+   "solution": "$1/3$"
+  },
+  {
+   "id": 598,
+   "text": "Simplify without a calculator: $(3p^{2})^{1/2}\\times (3p^{4})^{1/2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "3p^3"
+     ]
+    }
+   ],
+   "solution": "$3p^{3}$"
+  },
+  {
+   "id": 599,
+   "text": "Simplify without a calculator: $12(a^{4}\\times b^{8})^{1/2}\\times (512a^{3}\\times b^{3})^{1/3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "96a^3b^5"
+     ]
+    }
+   ],
+   "solution": "$96a^{3}b^{5}$"
+  },
+  {
+   "id": 600,
+   "text": "Simplify without a calculator (take the letters as positive): $((-2)^{4}\\times a^{6}\\times b^{2})^{1/2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "4a^3b"
+     ]
+    }
+   ],
+   "solution": "$4a^{3}b$"
+  },
+  {
+   "id": 601,
+   "text": "Simplify without a calculator (take the letters as positive): $(a^{-2}\\times b^{6})^{1/2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "b^3/a"
+     ]
+    }
+   ],
+   "solution": "$b^{3}/a$"
+  },
+  {
+   "id": 602,
+   "text": "Simplify without a calculator (take the letters as positive): $(16x^{12}\\times b^{6})^{1/3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "simplified",
+     "accepted": [
+      "2cbrt(2)x^4b^2"
+     ]
+    }
+   ],
+   "solution": "$2\\sqrt[3]{2}x^{4}b^{2}$"
+  },
+  {
+   "id": 603,
+   "text": "Solve for $x$: $2^{x+5}=32$",
+   "fields": [
+    {
+     "label": "x",
+     "type": "fraction",
+     "accepted": [
+      "0"
+     ]
+    }
+   ],
+   "solution": "$x=0$"
+  },
+  {
+   "id": 604,
+   "text": "Solve for $x$: $5^{2x+2}=\\frac{1}{125}$",
+   "fields": [
+    {
+     "label": "x",
+     "type": "fraction",
+     "accepted": [
+      "-5/2"
+     ]
+    }
+   ],
+   "solution": "$x=-5/2$"
+  },
+  {
+   "id": 605,
+   "text": "Solve for $y$: $64^{y+1}=16^{2y+5}$",
+   "fields": [
+    {
+     "label": "y",
+     "type": "fraction",
+     "accepted": [
+      "-7"
+     ]
+    }
+   ],
+   "solution": "$y=-7$"
+  },
+  {
+   "id": 606,
+   "text": "Solve for $x$: $3^{9x-2}=27$",
+   "fields": [
+    {
+     "label": "x",
+     "type": "fraction",
+     "accepted": [
+      "5/9"
+     ]
+    }
+   ],
+   "solution": "$x=5/9$"
+  },
+  {
+   "id": 607,
+   "text": "Solve for $z$: $25=5^{z-4}$",
+   "fields": [
+    {
+     "label": "z",
+     "type": "fraction",
+     "accepted": [
+      "6"
+     ]
+    }
+   ],
+   "solution": "$z=6$"
+  },
+  {
+   "id": 608,
+   "text": "Solve for $m$: $-\\frac{1}{2}\\times 6^{\\frac{m}{2}+3}=-18$",
+   "fields": [
+    {
+     "label": "m",
+     "type": "fraction",
+     "accepted": [
+      "-2"
+     ]
+    }
+   ],
+   "solution": "$m=-2$"
+  },
+  {
+   "id": 609,
+   "text": "Solve for $k$: $81^{k+2}=27^{k+4}$",
+   "fields": [
+    {
+     "label": "k",
+     "type": "fraction",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "$k=4$"
+  },
+  {
+   "id": 610,
+   "text": "Solve for $x$: $25^{1-2x}-5^{4}=0$",
+   "fields": [
+    {
+     "label": "x",
+     "type": "fraction",
+     "accepted": [
+      "-1/2"
+     ]
+    }
+   ],
+   "solution": "$x=-1/2$"
+  },
+  {
+   "id": 611,
+   "text": "Solve for $x$: $27^x\\times 9^{x-2}=1$",
+   "fields": [
+    {
+     "label": "x",
+     "type": "fraction",
+     "accepted": [
+      "4/5"
+     ]
+    }
+   ],
+   "solution": "$x=4/5$"
+  },
+  {
+   "id": 612,
+   "text": "Solve for $t$: $2^t+2^{t+2}=40$",
+   "fields": [
+    {
+     "label": "t",
+     "type": "fraction",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "$t=3$"
+  },
+  {
+   "id": 613,
+   "text": "Solve for $x$: $(7^x-49)(3^x-27)=0$",
+   "fields": [
+    {
+     "label": "x (smaller)",
+     "type": "fraction",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "label": "x (larger)",
+     "type": "fraction",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "$x=2, 3$"
+  },
+  {
+   "id": 614,
+   "text": "Solve for $x$: $(2\\times 2^x-16)(3^{x+1}-9)=0$",
+   "fields": [
+    {
+     "label": "x (smaller)",
+     "type": "fraction",
+     "accepted": [
+      "1"
+     ]
+    },
+    {
+     "label": "x (larger)",
+     "type": "fraction",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "$x=1, 3$"
+  },
+  {
+   "id": 615,
+   "text": "Solve for $x$: $(10^x-1)(3^x-81)=0$",
+   "fields": [
+    {
+     "label": "x (smaller)",
+     "type": "fraction",
+     "accepted": [
+      "0"
+     ]
+    },
+    {
+     "label": "x (larger)",
+     "type": "fraction",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "$x=0, 4$"
+  },
+  {
+   "id": 616,
+   "text": "Solve for $x$: $2\\times 5^{2-x}=5+5^x$",
+   "fields": [
+    {
+     "label": "x",
+     "type": "fraction",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "$x=1$"
+  },
+  {
+   "id": 617,
+   "text": "Solve for $m$: $9^m+3^{3-2m}=28$",
+   "fields": [
+    {
+     "label": "m (smaller)",
+     "type": "fraction",
+     "accepted": [
+      "0"
+     ]
+    },
+    {
+     "label": "m (larger)",
+     "type": "fraction",
+     "accepted": [
+      "3/2"
+     ]
+    }
+   ],
+   "solution": "$m=0, 3/2$"
+  },
+  {
+   "id": 618,
+   "text": "Solve for $y$: $y-2y^{1/2}+1=0$",
+   "fields": [
+    {
+     "label": "y",
+     "type": "fraction",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "$y=1$"
+  },
+  {
+   "id": 619,
+   "text": "Solve for $x$: $4^{x+3}=0.5$",
+   "fields": [
+    {
+     "label": "x",
+     "type": "fraction",
+     "accepted": [
+      "-7/2"
+     ]
+    }
+   ],
+   "solution": "$x=-7/2$"
+  },
+  {
+   "id": 620,
+   "text": "Solve for $a$: $2^a=0.125$",
+   "fields": [
+    {
+     "label": "a",
+     "type": "fraction",
+     "accepted": [
+      "-3"
+     ]
+    }
+   ],
+   "solution": "$a=-3$"
+  },
+  {
+   "id": 621,
+   "text": "Solve for $x$: $10^x=0.001$",
+   "fields": [
+    {
+     "label": "x",
+     "type": "fraction",
+     "accepted": [
+      "-3"
+     ]
+    }
+   ],
+   "solution": "$x=-3$"
+  },
+  {
+   "id": 622,
+   "text": "Solve for $x$: $2^{x^{2}-2x-3}=1$",
+   "fields": [
+    {
+     "label": "x (smaller)",
+     "type": "fraction",
+     "accepted": [
+      "-1"
+     ]
+    },
+    {
+     "label": "x (larger)",
+     "type": "fraction",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "$x=-1, 3$"
+  },
+  {
+   "id": 623,
+   "text": "Solve for $x$: $\\frac{8^x-1}{2^x-1}=8\\times 2^x+9$",
+   "fields": [
+    {
+     "label": "x",
+     "type": "fraction",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "$x=3$"
+  },
+  {
+   "id": 624,
+   "text": "Solve for $x$: $\\frac{27^x-1}{9^x+3^x+1}=-\\frac{8}{9}$",
+   "fields": [
+    {
+     "label": "x",
+     "type": "fraction",
+     "accepted": [
+      "-2"
+     ]
+    }
+   ],
+   "solution": "$x=-2$"
+  },
+  {
+   "id": 625,
+   "text": "The growth of algae is modelled by $f(t)=2^t$. Find $t$ if $f(t)=128$.",
+   "fields": [
+    {
+     "label": "t",
+     "type": "text",
+     "accepted": [
+      "7",
+      "7"
+     ]
+    }
+   ],
+   "solution": "$2^7=128$"
+  },
+  {
+   "id": 626,
+   "text": "Use trial and error to solve $2^x=7$, correct to 2 decimal places.",
+   "fields": [
+    {
+     "label": "x",
+     "type": "text",
+     "accepted": [
+      "2.81",
+      "2,81"
+     ]
+    }
+   ],
+   "solution": "$x\\approx 2{,}81$"
+  },
+  {
+   "id": 627,
+   "text": "Use trial and error to solve $5^x=11$, correct to 2 decimal places.",
+   "fields": [
+    {
+     "label": "x",
+     "type": "text",
+     "accepted": [
+      "1.49",
+      "1,49"
+     ]
+    }
+   ],
+   "solution": "$x\\approx 1{,}49$"
   }
  ]
 }
