@@ -7422,6 +7422,2403 @@
       ],
       "solution": "Let $u=2t^2-3t\\ne0$. Then $u=3/u+2$ gives $(u-3)(u+1)=0$. Solve $2t^2-3t-3=0$ or $2t^2-3t+1=0$. All four roots satisfy the denominator restriction. The valid solutions are $t=\\frac{1}{2}$, $t=1$, $t=\\frac{3}{4} - \\frac{\\sqrt{33}}{4}$, $t=\\frac{3}{4} + \\frac{\\sqrt{33}}{4}$.",
       "anyOrder": true
+    },
+    {
+      "id": 308,
+      "text": "Write down the next 3 terms of the sequence $45;\\;29;\\;13;\\;-3;\\;\\ldots$.",
+      "fields": [
+        {
+          "id": "term_5",
+          "label": "$T_{5}$",
+          "type": "expression",
+          "accepted": [
+            "-19"
+          ]
+        },
+        {
+          "id": "term_6",
+          "label": "$T_{6}$",
+          "type": "expression",
+          "accepted": [
+            "-35"
+          ]
+        },
+        {
+          "id": "term_7",
+          "label": "$T_{7}$",
+          "type": "expression",
+          "accepted": [
+            "-51"
+          ]
+        }
+      ],
+      "solution": "The first differences are $-16;\\;-16;\\;-16$. The first difference stays constant. The next first differences are $-16;\\;-16;\\;-16$. Add them successively to the last given term to obtain $-19;\\;-35;\\;-51$."
+    },
+    {
+      "id": 309,
+      "text": "Find the missing terms: $-4;\\;-9;\\;-14;\\;\\ldots;\\;-24$. The general rule is $T_n=1 - 5 n$.",
+      "fields": [
+        {
+          "id": "term_4",
+          "label": "$T_{4}$",
+          "type": "expression",
+          "accepted": [
+            "-19"
+          ]
+        }
+      ],
+      "solution": "Substitute the missing positions: $T_{4}=-19$."
+    },
+    {
+      "id": 310,
+      "text": "Find the missing terms: $6;\\;\\ldots;\\;24;\\;\\ldots;\\;42$. The general rule is $T_n=9 n - 3$.",
+      "fields": [
+        {
+          "id": "term_2",
+          "label": "$T_{2}$",
+          "type": "expression",
+          "accepted": [
+            "15"
+          ]
+        },
+        {
+          "id": "term_4",
+          "label": "$T_{4}$",
+          "type": "expression",
+          "accepted": [
+            "33"
+          ]
+        }
+      ],
+      "solution": "Substitute the missing positions: $T_{2}=15$, $T_{4}=33$."
+    },
+    {
+      "id": 311,
+      "text": "Given $13;\\;16;\\;19;\\;22;\\;\\ldots$, find the general term and $T_{10}$, $T_{15}$, $T_{30}$.",
+      "fields": [
+        {
+          "id": "formula",
+          "label": "General term $T_n$",
+          "type": "expression",
+          "accepted": [
+            "3*n + 10"
+          ]
+        },
+        {
+          "id": "term_10",
+          "label": "$T_{10}$",
+          "type": "expression",
+          "accepted": [
+            "40"
+          ]
+        },
+        {
+          "id": "term_15",
+          "label": "$T_{15}$",
+          "type": "expression",
+          "accepted": [
+            "55"
+          ]
+        },
+        {
+          "id": "term_30",
+          "label": "$T_{30}$",
+          "type": "expression",
+          "accepted": [
+            "100"
+          ]
+        }
+      ],
+      "solution": "The first differences are $3;\\;3;\\;3$. Use $T_n=T_1+(n-1)d$ with $d=3$. Thus $T_n=3 n + 10$. Substitute: $T_{10}=40$, $T_{15}=55$, $T_{30}=100$."
+    },
+    {
+      "id": 312,
+      "text": "Given $18;\\;24;\\;30;\\;36;\\;\\ldots$, find the general term and $T_{10}$, $T_{15}$, $T_{30}$.",
+      "fields": [
+        {
+          "id": "formula",
+          "label": "General term $T_n$",
+          "type": "expression",
+          "accepted": [
+            "6*n + 12"
+          ]
+        },
+        {
+          "id": "term_10",
+          "label": "$T_{10}$",
+          "type": "expression",
+          "accepted": [
+            "72"
+          ]
+        },
+        {
+          "id": "term_15",
+          "label": "$T_{15}$",
+          "type": "expression",
+          "accepted": [
+            "102"
+          ]
+        },
+        {
+          "id": "term_30",
+          "label": "$T_{30}$",
+          "type": "expression",
+          "accepted": [
+            "192"
+          ]
+        }
+      ],
+      "solution": "The first differences are $6;\\;6;\\;6$. Use $T_n=T_1+(n-1)d$ with $d=6$. Thus $T_n=6 n + 12$. Substitute: $T_{10}=72$, $T_{15}=102$, $T_{30}=192$."
+    },
+    {
+      "id": 313,
+      "text": "Given $-10;\\;-15;\\;-20;\\;-25;\\;\\ldots$, find the general term and $T_{10}$, $T_{15}$, $T_{30}$.",
+      "fields": [
+        {
+          "id": "formula",
+          "label": "General term $T_n$",
+          "type": "expression",
+          "accepted": [
+            "-5*n - 5"
+          ]
+        },
+        {
+          "id": "term_10",
+          "label": "$T_{10}$",
+          "type": "expression",
+          "accepted": [
+            "-55"
+          ]
+        },
+        {
+          "id": "term_15",
+          "label": "$T_{15}$",
+          "type": "expression",
+          "accepted": [
+            "-80"
+          ]
+        },
+        {
+          "id": "term_30",
+          "label": "$T_{30}$",
+          "type": "expression",
+          "accepted": [
+            "-155"
+          ]
+        }
+      ],
+      "solution": "The first differences are $-5;\\;-5;\\;-5$. Use $T_n=T_1+(n-1)d$ with $d=-5$. Thus $T_n=- 5 n - 5$. Substitute: $T_{10}=-55$, $T_{15}=-80$, $T_{30}=-155$."
+    },
+    {
+      "id": 314,
+      "text": "The first row of a classroom has 20 desks, the second 22, and the third 24. How many desks are in the ninth row?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Desks in row 9",
+          "type": "expression",
+          "accepted": [
+            "36"
+          ]
+        }
+      ],
+      "solution": "There are two more desks per row. $T_n=20+2(n-1)$, so $T_9=20+2(8)=36$."
+    },
+    {
+      "id": 315,
+      "text": "Complete the sums: $13+31$, $24+42$ and $38+83$.",
+      "fields": [
+        {
+          "id": "sum1",
+          "label": "13 + 31",
+          "type": "expression",
+          "accepted": [
+            "44"
+          ]
+        },
+        {
+          "id": "sum2",
+          "label": "24 + 42",
+          "type": "expression",
+          "accepted": [
+            "66"
+          ]
+        },
+        {
+          "id": "sum3",
+          "label": "38 + 83",
+          "type": "expression",
+          "accepted": [
+            "121"
+          ]
+        }
+      ],
+      "solution": "The sums are $44$, $66$ and $121$; each is a multiple of 11."
+    },
+    {
+      "id": 316,
+      "text": "Look at $13+31$, $24+42$ and $38+83$. What do you notice about the units and tens digits of the two numbers?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Relationship",
+          "type": "choice",
+          "accepted": [
+            "The tens and units digits are interchanged"
+          ],
+          "options": [
+            "The tens and units digits are interchanged",
+            "Both numbers have identical digits",
+            "The tens digit increases by one"
+          ]
+        }
+      ],
+      "solution": "Each second number is the first with its digit order reversed."
+    },
+    {
+      "id": 317,
+      "text": "Investigate the pattern using two more examples of two-digit numbers and their reversals: $25+52$ and $47+74$. Calculate each sum and divide by 11.",
+      "fields": [
+        {
+          "id": "s1",
+          "label": "25 + 52",
+          "type": "expression",
+          "accepted": [
+            "77"
+          ]
+        },
+        {
+          "id": "q1",
+          "label": "First sum ÷ 11",
+          "type": "expression",
+          "accepted": [
+            "7"
+          ]
+        },
+        {
+          "id": "s2",
+          "label": "47 + 74",
+          "type": "expression",
+          "accepted": [
+            "121"
+          ]
+        },
+        {
+          "id": "q2",
+          "label": "Second sum ÷ 11",
+          "type": "expression",
+          "accepted": [
+            "11"
+          ]
+        }
+      ],
+      "solution": "$25+52=77=11(7)$ and $47+74=121=11(11)$. Both sums are multiples of 11.",
+      "review": "Open-ended investigation represented with two concrete examples for automatic checking."
+    },
+    {
+      "id": 318,
+      "text": "Make a conjecture about the sum of a two-digit number and its digit reversal.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Conjecture",
+          "type": "choice",
+          "accepted": [
+            "Always a multiple of 11"
+          ],
+          "options": [
+            "Always a multiple of 11",
+            "Always a multiple of 10",
+            "Always an even number",
+            "Always a prime number"
+          ]
+        }
+      ],
+      "solution": "Adding a two-digit number to its reversal produces a multiple of 11."
+    },
+    {
+      "id": 319,
+      "text": "Prove the conjecture. Let $a$ be the tens digit and $b$ the units digit. Enter expressions for the original number, reversed number, and their sum.",
+      "fields": [
+        {
+          "id": "original",
+          "label": "Original number",
+          "type": "expression",
+          "accepted": [
+            "10*a + b"
+          ]
+        },
+        {
+          "id": "reverse",
+          "label": "Reversed number",
+          "type": "expression",
+          "accepted": [
+            "a + 10*b"
+          ]
+        },
+        {
+          "id": "sum",
+          "label": "Sum",
+          "type": "expression",
+          "accepted": [
+            "11*a + 11*b"
+          ]
+        },
+        {
+          "id": "factor",
+          "label": "Factor (divisor)",
+          "type": "expression",
+          "accepted": [
+            "11"
+          ]
+        }
+      ],
+      "solution": "The sum is $(10a+b)+(10b+a)=11a+11b=11(a+b)$. Since the digits are integers, the sum is divisible by 11."
+    },
+    {
+      "id": 320,
+      "text": "Determine the common second difference for the sequence $5;\\;20;\\;45;\\;80;\\;\\ldots$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Second difference",
+          "type": "expression",
+          "accepted": [
+            "10"
+          ]
+        }
+      ],
+      "solution": "Subtract consecutive terms to obtain first differences $15;\\;25;\\;35$. Subtract consecutive first differences to get $10;\\;10$. The common second difference is $10$."
+    },
+    {
+      "id": 321,
+      "text": "Determine the common second difference for the sequence $6;\\;11;\\;18;\\;27;\\;\\ldots$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Second difference",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "Subtract consecutive terms to obtain first differences $5;\\;7;\\;9$. Subtract consecutive first differences to get $2;\\;2$. The common second difference is $2$."
+    },
+    {
+      "id": 322,
+      "text": "Determine the common second difference for the sequence $1;\\;4;\\;9;\\;16;\\;\\ldots$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Second difference",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "Subtract consecutive terms to obtain first differences $3;\\;5;\\;7$. Subtract consecutive first differences to get $2;\\;2$. The common second difference is $2$."
+    },
+    {
+      "id": 323,
+      "text": "Determine the common second difference for the sequence $3;\\;0;\\;-5;\\;-12;\\;\\ldots$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Second difference",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        }
+      ],
+      "solution": "Subtract consecutive terms to obtain first differences $-3;\\;-5;\\;-7$. Subtract consecutive first differences to get $-2;\\;-2$. The common second difference is $-2$."
+    },
+    {
+      "id": 324,
+      "text": "Determine the common second difference for the sequence $1;\\;3;\\;7;\\;13;\\;\\ldots$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Second difference",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "Subtract consecutive terms to obtain first differences $2;\\;4;\\;6$. Subtract consecutive first differences to get $2;\\;2$. The common second difference is $2$."
+    },
+    {
+      "id": 325,
+      "text": "Determine the common second difference for the sequence $0;\\;-6;\\;-16;\\;-30;\\;\\ldots$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Second difference",
+          "type": "expression",
+          "accepted": [
+            "-4"
+          ]
+        }
+      ],
+      "solution": "Subtract consecutive terms to obtain first differences $-6;\\;-10;\\;-14$. Subtract consecutive first differences to get $-4;\\;-4$. The common second difference is $-4$."
+    },
+    {
+      "id": 326,
+      "text": "Determine the common second difference for the sequence $-1;\\;2;\\;9;\\;20;\\;\\ldots$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Second difference",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "Subtract consecutive terms to obtain first differences $3;\\;7;\\;11$. Subtract consecutive first differences to get $4;\\;4$. The common second difference is $4$."
+    },
+    {
+      "id": 327,
+      "text": "Determine the common second difference for the sequence $1;\\;-3;\\;-9;\\;-17;\\;\\ldots$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Second difference",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        }
+      ],
+      "solution": "Subtract consecutive terms to obtain first differences $-4;\\;-6;\\;-8$. Subtract consecutive first differences to get $-2;\\;-2$. The common second difference is $-2$."
+    },
+    {
+      "id": 328,
+      "text": "Determine the common second difference for the sequence $3 a + 1;\\;12 a + 1;\\;27 a + 1;\\;48 a + 1;\\;\\ldots$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Second difference",
+          "type": "expression",
+          "accepted": [
+            "6*a"
+          ]
+        }
+      ],
+      "solution": "Subtract consecutive terms to obtain first differences $9 a;\\;15 a;\\;21 a$. Subtract consecutive first differences to get $6 a;\\;6 a$. The common second difference is $6 a$."
+    },
+    {
+      "id": 329,
+      "text": "Determine the common second difference for the sequence $2;\\;10;\\;24;\\;44;\\;\\ldots$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Second difference",
+          "type": "expression",
+          "accepted": [
+            "6"
+          ]
+        }
+      ],
+      "solution": "Subtract consecutive terms to obtain first differences $8;\\;14;\\;20$. Subtract consecutive first differences to get $6;\\;6$. The common second difference is $6$."
+    },
+    {
+      "id": 330,
+      "text": "Determine the common second difference for the sequence $t - 2;\\;4 t - 1;\\;9 t;\\;16 t + 1;\\;\\ldots$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Second difference",
+          "type": "expression",
+          "accepted": [
+            "2*t"
+          ]
+        }
+      ],
+      "solution": "Subtract consecutive terms to obtain first differences $3 t + 1;\\;5 t + 1;\\;7 t + 1$. Subtract consecutive first differences to get $2 t;\\;2 t$. The common second difference is $2 t$."
+    },
+    {
+      "id": 331,
+      "text": "Complete the quadratic sequence $11;\\;21;\\;35;\\;\\ldots;\\;75$.",
+      "fields": [
+        {
+          "id": "term_4",
+          "label": "$T_{4}$",
+          "type": "expression",
+          "accepted": [
+            "53"
+          ]
+        }
+      ],
+      "solution": "From consecutive given terms, the known first differences at positions 1 and 2 are $10$ and $14$. The common second difference is $4$. Extend the first differences to $10;\\;14;\\;18;\\;22$. Add or subtract the missing difference from the adjacent known term. The completed sequence is $11;\\;21;\\;35;\\;53;\\;75$."
+    },
+    {
+      "id": 332,
+      "text": "Complete the quadratic sequence $20;\\;\\ldots;\\;42;\\;56;\\;72$.",
+      "fields": [
+        {
+          "id": "term_2",
+          "label": "$T_{2}$",
+          "type": "expression",
+          "accepted": [
+            "30"
+          ]
+        }
+      ],
+      "solution": "From consecutive given terms, the known first differences at positions 3 and 4 are $14$ and $16$. The common second difference is $2$. Extend the first differences to $10;\\;12;\\;14;\\;16$. Add or subtract the missing difference from the adjacent known term. The completed sequence is $20;\\;30;\\;42;\\;56;\\;72$."
+    },
+    {
+      "id": 333,
+      "text": "Complete the quadratic sequence $\\ldots;\\;37;\\;65;\\;101$.",
+      "fields": [
+        {
+          "id": "term_1",
+          "label": "$T_{1}$",
+          "type": "expression",
+          "accepted": [
+            "17"
+          ]
+        }
+      ],
+      "solution": "From consecutive given terms, the known first differences at positions 2 and 3 are $28$ and $36$. The common second difference is $8$. Extend the first differences to $20;\\;28;\\;36$. Add or subtract the missing difference from the adjacent known term. The completed sequence is $17;\\;37;\\;65;\\;101$."
+    },
+    {
+      "id": 334,
+      "text": "Complete the quadratic sequence $3;\\;\\ldots;\\;-13;\\;-27;\\;-45$.",
+      "fields": [
+        {
+          "id": "term_2",
+          "label": "$T_{2}$",
+          "type": "expression",
+          "accepted": [
+            "-3"
+          ]
+        }
+      ],
+      "solution": "From consecutive given terms, the known first differences at positions 3 and 4 are $-14$ and $-18$. The common second difference is $-4$. Extend the first differences to $-6;\\;-10;\\;-14;\\;-18$. Add or subtract the missing difference from the adjacent known term. The completed sequence is $3;\\;-3;\\;-13;\\;-27;\\;-45$."
+    },
+    {
+      "id": 335,
+      "text": "Complete the quadratic sequence $24;\\;35;\\;48;\\;\\ldots;\\;80$.",
+      "fields": [
+        {
+          "id": "term_4",
+          "label": "$T_{4}$",
+          "type": "expression",
+          "accepted": [
+            "63"
+          ]
+        }
+      ],
+      "solution": "From consecutive given terms, the known first differences at positions 1 and 2 are $11$ and $13$. The common second difference is $2$. Extend the first differences to $11;\\;13;\\;15;\\;17$. Add or subtract the missing difference from the adjacent known term. The completed sequence is $24;\\;35;\\;48;\\;63;\\;80$."
+    },
+    {
+      "id": 336,
+      "text": "Complete the quadratic sequence $\\ldots;\\;11;\\;26;\\;47$.",
+      "fields": [
+        {
+          "id": "term_1",
+          "label": "$T_{1}$",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "From consecutive given terms, the known first differences at positions 2 and 3 are $15$ and $21$. The common second difference is $6$. Extend the first differences to $9;\\;15;\\;21$. Add or subtract the missing difference from the adjacent known term. The completed sequence is $2;\\;11;\\;26;\\;47$."
+    },
+    {
+      "id": 337,
+      "text": "Given $T_n=n^{2} + 3 n - 1$, find $T_{1}$, $T_{2}$, $T_{3}$, $T_{4}$.",
+      "fields": [
+        {
+          "id": "term_1",
+          "label": "$T_{1}$",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "term_2",
+          "label": "$T_{2}$",
+          "type": "expression",
+          "accepted": [
+            "9"
+          ]
+        },
+        {
+          "id": "term_3",
+          "label": "$T_{3}$",
+          "type": "expression",
+          "accepted": [
+            "17"
+          ]
+        },
+        {
+          "id": "term_4",
+          "label": "$T_{4}$",
+          "type": "expression",
+          "accepted": [
+            "27"
+          ]
+        }
+      ],
+      "solution": "Substitute each term number into the general formula: $T_{1}=3$, $T_{2}=9$, $T_{3}=17$, $T_{4}=27$."
+    },
+    {
+      "id": 338,
+      "text": "Given $T_n=- n^{2} - 5$, find $T_{1}$, $T_{2}$, $T_{3}$, $T_{4}$.",
+      "fields": [
+        {
+          "id": "term_1",
+          "label": "$T_{1}$",
+          "type": "expression",
+          "accepted": [
+            "-6"
+          ]
+        },
+        {
+          "id": "term_2",
+          "label": "$T_{2}$",
+          "type": "expression",
+          "accepted": [
+            "-9"
+          ]
+        },
+        {
+          "id": "term_3",
+          "label": "$T_{3}$",
+          "type": "expression",
+          "accepted": [
+            "-14"
+          ]
+        },
+        {
+          "id": "term_4",
+          "label": "$T_{4}$",
+          "type": "expression",
+          "accepted": [
+            "-21"
+          ]
+        }
+      ],
+      "solution": "Substitute each term number into the general formula: $T_{1}=-6$, $T_{2}=-9$, $T_{3}=-14$, $T_{4}=-21$."
+    },
+    {
+      "id": 339,
+      "text": "Given $T_n=3 n^{2} - 2 n$, find $T_{1}$, $T_{2}$, $T_{3}$, $T_{4}$.",
+      "fields": [
+        {
+          "id": "term_1",
+          "label": "$T_{1}$",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "term_2",
+          "label": "$T_{2}$",
+          "type": "expression",
+          "accepted": [
+            "8"
+          ]
+        },
+        {
+          "id": "term_3",
+          "label": "$T_{3}$",
+          "type": "expression",
+          "accepted": [
+            "21"
+          ]
+        },
+        {
+          "id": "term_4",
+          "label": "$T_{4}$",
+          "type": "expression",
+          "accepted": [
+            "40"
+          ]
+        }
+      ],
+      "solution": "Substitute each term number into the general formula: $T_{1}=1$, $T_{2}=8$, $T_{3}=21$, $T_{4}=40$."
+    },
+    {
+      "id": 340,
+      "text": "Given $T_n=- 2 n^{2} + n + 1$, find $T_{1}$, $T_{2}$, $T_{3}$, $T_{4}$.",
+      "fields": [
+        {
+          "id": "term_1",
+          "label": "$T_{1}$",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "term_2",
+          "label": "$T_{2}$",
+          "type": "expression",
+          "accepted": [
+            "-5"
+          ]
+        },
+        {
+          "id": "term_3",
+          "label": "$T_{3}$",
+          "type": "expression",
+          "accepted": [
+            "-14"
+          ]
+        },
+        {
+          "id": "term_4",
+          "label": "$T_{4}$",
+          "type": "expression",
+          "accepted": [
+            "-27"
+          ]
+        }
+      ],
+      "solution": "Substitute each term number into the general formula: $T_{1}=0$, $T_{2}=-5$, $T_{3}=-14$, $T_{4}=-27$."
+    },
+    {
+      "id": 341,
+      "text": "Determine the common second difference for the sequence $3;\\;6;\\;10;\\;15;\\;21;\\;\\ldots$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Second difference",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        }
+      ],
+      "solution": "Subtract consecutive terms to obtain first differences $3;\\;4;\\;5;\\;6$. Subtract consecutive first differences to get $1;\\;1;\\;1$. The common second difference is $1$."
+    },
+    {
+      "id": 342,
+      "text": "Determine the common second difference for the sequence $4;\\;9;\\;16;\\;25;\\;36;\\;\\ldots$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Second difference",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "Subtract consecutive terms to obtain first differences $5;\\;7;\\;9;\\;11$. Subtract consecutive first differences to get $2;\\;2;\\;2$. The common second difference is $2$."
+    },
+    {
+      "id": 343,
+      "text": "Determine the common second difference for the sequence $7;\\;17;\\;31;\\;49;\\;71;\\;\\ldots$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Second difference",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "Subtract consecutive terms to obtain first differences $10;\\;14;\\;18;\\;22$. Subtract consecutive first differences to get $4;\\;4;\\;4$. The common second difference is $4$."
+    },
+    {
+      "id": 344,
+      "text": "Determine the common second difference for the sequence $2;\\;10;\\;26;\\;50;\\;82;\\;\\ldots$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Second difference",
+          "type": "expression",
+          "accepted": [
+            "8"
+          ]
+        }
+      ],
+      "solution": "Subtract consecutive terms to obtain first differences $8;\\;16;\\;24;\\;32$. Subtract consecutive first differences to get $8;\\;8;\\;8$. The common second difference is $8$."
+    },
+    {
+      "id": 345,
+      "text": "Determine the common second difference for the sequence $31;\\;30;\\;27;\\;22;\\;15;\\;\\ldots$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Second difference",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        }
+      ],
+      "solution": "Subtract consecutive terms to obtain first differences $-1;\\;-3;\\;-5;\\;-7$. Subtract consecutive first differences to get $-2;\\;-2;\\;-2$. The common second difference is $-2$."
+    },
+    {
+      "id": 346,
+      "text": "Given $T_n=5 n^{2} + 3 n + 4$, find $T_{1}$, $T_{2}$, $T_{3}$, $T_{4}$, $T_{5}$.",
+      "fields": [
+        {
+          "id": "term_1",
+          "label": "$T_{1}$",
+          "type": "expression",
+          "accepted": [
+            "12"
+          ]
+        },
+        {
+          "id": "term_2",
+          "label": "$T_{2}$",
+          "type": "expression",
+          "accepted": [
+            "30"
+          ]
+        },
+        {
+          "id": "term_3",
+          "label": "$T_{3}$",
+          "type": "expression",
+          "accepted": [
+            "58"
+          ]
+        },
+        {
+          "id": "term_4",
+          "label": "$T_{4}$",
+          "type": "expression",
+          "accepted": [
+            "96"
+          ]
+        },
+        {
+          "id": "term_5",
+          "label": "$T_{5}$",
+          "type": "expression",
+          "accepted": [
+            "144"
+          ]
+        }
+      ],
+      "solution": "Substitute each term number into the general formula: $T_{1}=12$, $T_{2}=30$, $T_{3}=58$, $T_{4}=96$, $T_{5}=144$."
+    },
+    {
+      "id": 347,
+      "text": "Given $T_n=4 n^{2} + 5 n + 10$, find $T_{9}$.",
+      "fields": [
+        {
+          "id": "term_9",
+          "label": "$T_{9}$",
+          "type": "expression",
+          "accepted": [
+            "379"
+          ]
+        }
+      ],
+      "solution": "Substitute each term number into the general formula: $T_{9}=379$."
+    },
+    {
+      "id": 348,
+      "text": "Given $T_n=2 n^{2}$, find the positive integer $n$ for which $T_n=32$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Term number $n$",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "Set $2 n^{2}=32$. Solve $2 \\left(n - 4\\right) \\left(n + 4\\right)=0$. The algebraic roots are $-4$, $4$. Only the positive integer $4$ is a valid term number."
+    },
+    {
+      "id": 349,
+      "text": "Write down the next 2 terms of the sequence $16;\\;27;\\;42;\\;61;\\;\\ldots$.",
+      "fields": [
+        {
+          "id": "term_5",
+          "label": "$T_{5}$",
+          "type": "expression",
+          "accepted": [
+            "84"
+          ]
+        },
+        {
+          "id": "term_6",
+          "label": "$T_{6}$",
+          "type": "expression",
+          "accepted": [
+            "111"
+          ]
+        }
+      ],
+      "solution": "The first differences are $11;\\;15;\\;19$. The common second difference is $4$. The next first differences are $23;\\;27$. Add them successively to the last given term to obtain $84;\\;111$."
+    },
+    {
+      "id": 350,
+      "text": "Given $16;\\;27;\\;42;\\;61;\\;\\ldots$, find the general term.",
+      "fields": [
+        {
+          "id": "formula",
+          "label": "General term $T_n$",
+          "type": "expression",
+          "accepted": [
+            "2*n^2 + 5*n + 9"
+          ]
+        }
+      ],
+      "solution": "The first differences are $11;\\;15;\\;19$. The second difference is $4$, so $2a=4$. For $T_n=an^2+bn+c$, use $a=2$, $3a+b=11$ and $a+b+c=16$. Thus $T_n=2 n^{2} + 5 n + 9$. "
+    },
+    {
+      "id": 351,
+      "text": "Given $T_n=n^{2} + 2 n + 1$, find $T_{1}$, $T_{2}$, $T_{3}$, $T_{4}$, $T_{5}$.",
+      "fields": [
+        {
+          "id": "term_1",
+          "label": "$T_{1}$",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        },
+        {
+          "id": "term_2",
+          "label": "$T_{2}$",
+          "type": "expression",
+          "accepted": [
+            "9"
+          ]
+        },
+        {
+          "id": "term_3",
+          "label": "$T_{3}$",
+          "type": "expression",
+          "accepted": [
+            "16"
+          ]
+        },
+        {
+          "id": "term_4",
+          "label": "$T_{4}$",
+          "type": "expression",
+          "accepted": [
+            "25"
+          ]
+        },
+        {
+          "id": "term_5",
+          "label": "$T_{5}$",
+          "type": "expression",
+          "accepted": [
+            "36"
+          ]
+        }
+      ],
+      "solution": "Substitute each term number into the general formula: $T_{1}=4$, $T_{2}=9$, $T_{3}=16$, $T_{4}=25$, $T_{5}=36$."
+    },
+    {
+      "id": 352,
+      "text": "Classify the sequence $6;\\;9;\\;14;\\;21;\\;30;\\;\\ldots$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Quadratic"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "First differences: $3;\\;5;\\;7;\\;9$. Second differences: $2;\\;2;\\;2$. A constant nonzero second difference indicates a quadratic sequence."
+    },
+    {
+      "id": 353,
+      "text": "Classify the sequence $1;\\;7;\\;17;\\;31;\\;49;\\;\\ldots$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Quadratic"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "First differences: $6;\\;10;\\;14;\\;18$. Second differences: $4;\\;4;\\;4$. A constant nonzero second difference indicates a quadratic sequence."
+    },
+    {
+      "id": 354,
+      "text": "Classify the sequence $8;\\;17;\\;32;\\;53;\\;80;\\;\\ldots$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Quadratic"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "First differences: $9;\\;15;\\;21;\\;27$. Second differences: $6;\\;6;\\;6$. A constant nonzero second difference indicates a quadratic sequence."
+    },
+    {
+      "id": 355,
+      "text": "Classify the sequence $9;\\;26;\\;51;\\;84;\\;125;\\;\\ldots$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Quadratic"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "First differences: $17;\\;25;\\;33;\\;41$. Second differences: $8;\\;8;\\;8$. A constant nonzero second difference indicates a quadratic sequence."
+    },
+    {
+      "id": 356,
+      "text": "Classify the sequence $2;\\;20;\\;50;\\;92;\\;146;\\;\\ldots$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Quadratic"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "First differences: $18;\\;30;\\;42;\\;54$. Second differences: $12;\\;12;\\;12$. A constant nonzero second difference indicates a quadratic sequence."
+    },
+    {
+      "id": 357,
+      "text": "Classify the sequence $5;\\;19;\\;41;\\;71;\\;109;\\;\\ldots$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Quadratic"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "First differences: $14;\\;22;\\;30;\\;38$. Second differences: $8;\\;8;\\;8$. A constant nonzero second difference indicates a quadratic sequence."
+    },
+    {
+      "id": 358,
+      "text": "Classify the sequence $2;\\;6;\\;10;\\;14;\\;18;\\;\\ldots$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Linear"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "First differences: $4;\\;4;\\;4;\\;4$. Second differences: $0;\\;0;\\;0$. Constant first differences indicate a linear sequence."
+    },
+    {
+      "id": 359,
+      "text": "Classify the sequence $3;\\;9;\\;15;\\;21;\\;27;\\;\\ldots$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Linear"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "First differences: $6;\\;6;\\;6;\\;6$. Second differences: $0;\\;0;\\;0$. Constant first differences indicate a linear sequence."
+    },
+    {
+      "id": 360,
+      "text": "Classify the sequence $1;\\;\\frac{5}{2};\\;5;\\;\\frac{17}{2};\\;13;\\;\\ldots$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Quadratic"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "First differences: $\\frac{3}{2};\\;\\frac{5}{2};\\;\\frac{7}{2};\\;\\frac{9}{2}$. Second differences: $1;\\;1;\\;1$. A constant nonzero second difference indicates a quadratic sequence."
+    },
+    {
+      "id": 361,
+      "text": "Classify the sequence $10;\\;24;\\;44;\\;70;\\;102;\\;\\ldots$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Quadratic"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "First differences: $14;\\;20;\\;26;\\;32$. Second differences: $6;\\;6;\\;6$. A constant nonzero second difference indicates a quadratic sequence."
+    },
+    {
+      "id": 362,
+      "text": "Classify the sequence $\\frac{5}{2};\\;6;\\;\\frac{21}{2};\\;16;\\;\\frac{45}{2};\\;\\ldots$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Quadratic"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "First differences: $\\frac{7}{2};\\;\\frac{9}{2};\\;\\frac{11}{2};\\;\\frac{13}{2}$. Second differences: $1;\\;1;\\;1$. A constant nonzero second difference indicates a quadratic sequence."
+    },
+    {
+      "id": 363,
+      "text": "Classify the sequence $3 p^{2};\\;6 p^{2};\\;9 p^{2};\\;12 p^{2};\\;15 p^{2};\\;\\ldots$ Assume the parameter is nonzero.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Linear"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "First differences: $3 p^{2};\\;3 p^{2};\\;3 p^{2};\\;3 p^{2}$. Second differences: $0;\\;0;\\;0$. Constant first differences indicate a linear sequence."
+    },
+    {
+      "id": 364,
+      "text": "Classify the sequence $2 k;\\;8 k;\\;18 k;\\;32 k;\\;50 k;\\;\\ldots$ Assume the parameter is nonzero.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Quadratic"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "First differences: $6 k;\\;10 k;\\;14 k;\\;18 k$. Second differences: $4 k;\\;4 k;\\;4 k$. A constant nonzero second difference indicates a quadratic sequence."
+    },
+    {
+      "id": 365,
+      "text": "Given the pattern $16;x;46;\\ldots$, determine $x$ if the pattern is linear.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "$x$",
+          "type": "expression",
+          "accepted": [
+            "31"
+          ]
+        }
+      ],
+      "solution": "$x-16=46-x$, so $2x=62$ and $x=31$."
+    },
+    {
+      "id": 366,
+      "text": "Given $T_n=2 n^{2}$, find the positive integer $n$ for which $T_n=242$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Term number $n$",
+          "type": "expression",
+          "accepted": [
+            "11"
+          ]
+        }
+      ],
+      "solution": "Set $2 n^{2}=242$. Solve $2 \\left(n - 11\\right) \\left(n + 11\\right)=0$. The algebraic roots are $-11$, $11$. Only the positive integer $11$ is a valid term number."
+    },
+    {
+      "id": 367,
+      "text": "Given $T_n=3 n^{2}$, find $T_{11}$.",
+      "fields": [
+        {
+          "id": "term_11",
+          "label": "$T_{11}$",
+          "type": "expression",
+          "accepted": [
+            "363"
+          ]
+        }
+      ],
+      "solution": "Substitute each term number into the general formula: $T_{11}=363$."
+    },
+    {
+      "id": 368,
+      "text": "Given $T_n=n^{2} + 4$, find the positive integer $n$ for which $T_n=85$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Term number $n$",
+          "type": "expression",
+          "accepted": [
+            "9"
+          ]
+        }
+      ],
+      "solution": "Set $n^{2} + 4=85$. Solve $\\left(n - 9\\right) \\left(n + 9\\right)=0$. The algebraic roots are $-9$, $9$. Only the positive integer $9$ is a valid term number."
+    },
+    {
+      "id": 369,
+      "text": "Given $T_n=4 n^{2} + 3 n - 1$, find $T_{5}$.",
+      "fields": [
+        {
+          "id": "term_5",
+          "label": "$T_{5}$",
+          "type": "expression",
+          "accepted": [
+            "114"
+          ]
+        }
+      ],
+      "solution": "Substitute each term number into the general formula: $T_{5}=114$."
+    },
+    {
+      "id": 370,
+      "text": "Given $T_n=\\frac{3 n^{2}}{2}$, find the positive integer $n$ for which $T_n=96$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Term number $n$",
+          "type": "expression",
+          "accepted": [
+            "8"
+          ]
+        }
+      ],
+      "solution": "Set $\\frac{3 n^{2}}{2}=96$. Solve $\\frac{3 \\left(n - 8\\right) \\left(n + 8\\right)}{2}=0$. The algebraic roots are $-8$, $8$. Only the positive integer $8$ is a valid term number."
+    },
+    {
+      "id": 371,
+      "text": "Given $3;\\;7;\\;11;\\;15;\\;\\ldots$, find the next term, the general term and $T_{10}$.",
+      "fields": [
+        {
+          "id": "formula",
+          "label": "General term $T_n$",
+          "type": "expression",
+          "accepted": [
+            "4*n - 1"
+          ]
+        },
+        {
+          "id": "term_5",
+          "label": "$T_{5}$",
+          "type": "expression",
+          "accepted": [
+            "19"
+          ]
+        },
+        {
+          "id": "term_10",
+          "label": "$T_{10}$",
+          "type": "expression",
+          "accepted": [
+            "39"
+          ]
+        }
+      ],
+      "solution": "The first differences are $4;\\;4;\\;4$. Use $T_n=T_1+(n-1)d$ with $d=4$. Thus $T_n=4 n - 1$. Substitute: $T_{5}=19$, $T_{10}=39$."
+    },
+    {
+      "id": 372,
+      "text": "Given $17;\\;12;\\;7;\\;2;\\;\\ldots$, find the next term, the general term and $T_{10}$.",
+      "fields": [
+        {
+          "id": "formula",
+          "label": "General term $T_n$",
+          "type": "expression",
+          "accepted": [
+            "22 - 5*n"
+          ]
+        },
+        {
+          "id": "term_5",
+          "label": "$T_{5}$",
+          "type": "expression",
+          "accepted": [
+            "-3"
+          ]
+        },
+        {
+          "id": "term_10",
+          "label": "$T_{10}$",
+          "type": "expression",
+          "accepted": [
+            "-28"
+          ]
+        }
+      ],
+      "solution": "The first differences are $-5;\\;-5;\\;-5$. Use $T_n=T_1+(n-1)d$ with $d=-5$. Thus $T_n=22 - 5 n$. Substitute: $T_{5}=-3$, $T_{10}=-28$."
+    },
+    {
+      "id": 373,
+      "text": "Given $\\frac{1}{2};\\;1;\\;\\frac{3}{2};\\;2;\\;\\ldots$, find the next term, the general term and $T_{10}$.",
+      "fields": [
+        {
+          "id": "formula",
+          "label": "General term $T_n$",
+          "type": "expression",
+          "accepted": [
+            "n/2"
+          ]
+        },
+        {
+          "id": "term_5",
+          "label": "$T_{5}$",
+          "type": "expression",
+          "accepted": [
+            "5/2"
+          ]
+        },
+        {
+          "id": "term_10",
+          "label": "$T_{10}$",
+          "type": "expression",
+          "accepted": [
+            "5"
+          ]
+        }
+      ],
+      "solution": "The first differences are $\\frac{1}{2};\\;\\frac{1}{2};\\;\\frac{1}{2}$. Use $T_n=T_1+(n-1)d$ with $d=\\frac{1}{2}$. Thus $T_n=\\frac{n}{2}$. Substitute: $T_{5}=\\frac{5}{2}$, $T_{10}=5$."
+    },
+    {
+      "id": 374,
+      "text": "Given $a;\\;a + b;\\;a + 2 b;\\;a + 3 b;\\;\\ldots$, find the next term, the general term and $T_{10}$.",
+      "fields": [
+        {
+          "id": "formula",
+          "label": "General term $T_n$",
+          "type": "expression",
+          "accepted": [
+            "a + b*n - b"
+          ]
+        },
+        {
+          "id": "term_5",
+          "label": "$T_{5}$",
+          "type": "expression",
+          "accepted": [
+            "a + 4*b"
+          ]
+        },
+        {
+          "id": "term_10",
+          "label": "$T_{10}$",
+          "type": "expression",
+          "accepted": [
+            "a + 9*b"
+          ]
+        }
+      ],
+      "solution": "The first differences are $b;\\;b;\\;b$. Use $T_n=T_1+(n-1)d$ with $d=b$. Thus $T_n=a + b n - b$. Substitute: $T_{5}=a + 4 b$, $T_{10}=a + 9 b$."
+    },
+    {
+      "id": 375,
+      "text": "Given $1;\\;-1;\\;-3;\\;-5;\\;\\ldots$, find the next term, the general term and $T_{10}$.",
+      "fields": [
+        {
+          "id": "formula",
+          "label": "General term $T_n$",
+          "type": "expression",
+          "accepted": [
+            "3 - 2*n"
+          ]
+        },
+        {
+          "id": "term_5",
+          "label": "$T_{5}$",
+          "type": "expression",
+          "accepted": [
+            "-7"
+          ]
+        },
+        {
+          "id": "term_10",
+          "label": "$T_{10}$",
+          "type": "expression",
+          "accepted": [
+            "-17"
+          ]
+        }
+      ],
+      "solution": "The first differences are $-2;\\;-2;\\;-2$. Use $T_n=T_1+(n-1)d$ with $d=-2$. Thus $T_n=3 - 2 n$. Substitute: $T_{5}=-7$, $T_{10}=-17$."
+    },
+    {
+      "id": 376,
+      "text": "Given $4;\\;7;\\;12;\\;19;\\;28;\\;\\ldots$, find the general term and $T_{100}$.",
+      "fields": [
+        {
+          "id": "formula",
+          "label": "General term $T_n$",
+          "type": "expression",
+          "accepted": [
+            "n^2 + 3"
+          ]
+        },
+        {
+          "id": "term_100",
+          "label": "$T_{100}$",
+          "type": "expression",
+          "accepted": [
+            "10003"
+          ]
+        }
+      ],
+      "solution": "The first differences are $3;\\;5;\\;7;\\;9$. The second difference is $2$, so $2a=2$. For $T_n=an^2+bn+c$, use $a=1$, $3a+b=3$ and $a+b+c=4$. Thus $T_n=n^{2} + 3$. Substitute: $T_{100}=10003$."
+    },
+    {
+      "id": 377,
+      "text": "Given $2;\\;8;\\;14;\\;20;\\;26;\\;\\ldots$, find the general term and $T_{100}$.",
+      "fields": [
+        {
+          "id": "formula",
+          "label": "General term $T_n$",
+          "type": "expression",
+          "accepted": [
+            "6*n - 4"
+          ]
+        },
+        {
+          "id": "term_100",
+          "label": "$T_{100}$",
+          "type": "expression",
+          "accepted": [
+            "596"
+          ]
+        }
+      ],
+      "solution": "The first differences are $6;\\;6;\\;6;\\;6$. Use $T_n=T_1+(n-1)d$ with $d=6$. Thus $T_n=6 n - 4$. Substitute: $T_{100}=596$."
+    },
+    {
+      "id": 378,
+      "text": "Given $7;\\;13;\\;23;\\;37;\\;55;\\;\\ldots$, find the general term and $T_{100}$.",
+      "fields": [
+        {
+          "id": "formula",
+          "label": "General term $T_n$",
+          "type": "expression",
+          "accepted": [
+            "2*n^2 + 5"
+          ]
+        },
+        {
+          "id": "term_100",
+          "label": "$T_{100}$",
+          "type": "expression",
+          "accepted": [
+            "20005"
+          ]
+        }
+      ],
+      "solution": "The first differences are $6;\\;10;\\;14;\\;18$. The second difference is $4$, so $2a=4$. For $T_n=an^2+bn+c$, use $a=2$, $3a+b=6$ and $a+b+c=7$. Thus $T_n=2 n^{2} + 5$. Substitute: $T_{100}=20005$."
+    },
+    {
+      "id": 379,
+      "text": "Given $5;\\;14;\\;29;\\;50;\\;77;\\;\\ldots$, find the general term and $T_{100}$.",
+      "fields": [
+        {
+          "id": "formula",
+          "label": "General term $T_n$",
+          "type": "expression",
+          "accepted": [
+            "3*n^2 + 2"
+          ]
+        },
+        {
+          "id": "term_100",
+          "label": "$T_{100}$",
+          "type": "expression",
+          "accepted": [
+            "30002"
+          ]
+        }
+      ],
+      "solution": "The first differences are $9;\\;15;\\;21;\\;27$. The second difference is $6$, so $2a=6$. For $T_n=an^2+bn+c$, use $a=3$, $3a+b=9$ and $a+b+c=5$. Thus $T_n=3 n^{2} + 2$. Substitute: $T_{100}=30002$."
+    },
+    {
+      "id": 380,
+      "text": "Given $T_n=3 n - 1$, find $T_{1}$, $T_{2}$, $T_{3}$, $T_{4}$, $T_{5}$.",
+      "fields": [
+        {
+          "id": "term_1",
+          "label": "$T_{1}$",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "term_2",
+          "label": "$T_{2}$",
+          "type": "expression",
+          "accepted": [
+            "5"
+          ]
+        },
+        {
+          "id": "term_3",
+          "label": "$T_{3}$",
+          "type": "expression",
+          "accepted": [
+            "8"
+          ]
+        },
+        {
+          "id": "term_4",
+          "label": "$T_{4}$",
+          "type": "expression",
+          "accepted": [
+            "11"
+          ]
+        },
+        {
+          "id": "term_5",
+          "label": "$T_{5}$",
+          "type": "expression",
+          "accepted": [
+            "14"
+          ]
+        }
+      ],
+      "solution": "Substitute each term number into the general formula: $T_{1}=2$, $T_{2}=5$, $T_{3}=8$, $T_{4}=11$, $T_{5}=14$."
+    },
+    {
+      "id": 381,
+      "text": "Given $T_n=3n-1$, what do you notice about the difference between any two consecutive terms?",
+      "fields": [
+        {
+          "id": "difference",
+          "label": "Common difference",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "observation",
+          "label": "Observation",
+          "type": "choice",
+          "accepted": [
+            "Constant"
+          ],
+          "options": [
+            "Constant",
+            "Increasing",
+            "Decreasing"
+          ]
+        }
+      ],
+      "solution": "The first five terms are $2;5;8;11;14$. Each consecutive difference is 3."
+    },
+    {
+      "id": 382,
+      "text": "Given $T_n=3n-1$, the difference between any two consecutive terms is constant. Will this always be the case for a linear sequence?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "choice",
+          "accepted": [
+            "Yes"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        }
+      ],
+      "solution": "Yes. For $T_n=an+b$, $T_{n+1}-T_n=a$, a constant."
+    },
+    {
+      "id": 383,
+      "text": "Find the general term of the sequence $-15;-11;-7;\\ldots;173$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "General term $T_n$",
+          "type": "expression",
+          "accepted": [
+            "4*n - 19"
+          ]
+        }
+      ],
+      "solution": "The first difference is 4, so $T_n=-15+4(n-1)=4n-19$."
+    },
+    {
+      "id": 384,
+      "text": "How many terms are in $-15;-11;-7;\\ldots;173$?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Number of terms",
+          "type": "expression",
+          "accepted": [
+            "48"
+          ]
+        }
+      ],
+      "solution": "$T_n=4n-19$. Set $4n-19=173$, giving $4n=192$ and $n=48$."
+    },
+    {
+      "id": 385,
+      "text": "Given $3;7;13;21;31;\\ldots$, Thabang proposes $T_n=4 n - 1$. Is this correct? Check the first three predicted terms.",
+      "fields": [
+        {
+          "id": "choice",
+          "label": "Correct rule?",
+          "type": "choice",
+          "accepted": [
+            "No"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "id": "term_1",
+          "label": "$T_{1}$",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "term_2",
+          "label": "$T_{2}$",
+          "type": "expression",
+          "accepted": [
+            "7"
+          ]
+        },
+        {
+          "id": "term_3",
+          "label": "$T_{3}$",
+          "type": "expression",
+          "accepted": [
+            "11"
+          ]
+        }
+      ],
+      "solution": "The proposed formula produces $3;\\;7;\\;11$. The given first three terms are $3;7;13$. The third term does not match."
+    },
+    {
+      "id": 386,
+      "text": "Given $3;7;13;21;31;\\ldots$, Cristina proposes $T_n=n^{2} + n + 1$. Is this correct? Check the first three predicted terms.",
+      "fields": [
+        {
+          "id": "choice",
+          "label": "Correct rule?",
+          "type": "choice",
+          "accepted": [
+            "Yes"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "id": "term_1",
+          "label": "$T_{1}$",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "term_2",
+          "label": "$T_{2}$",
+          "type": "expression",
+          "accepted": [
+            "7"
+          ]
+        },
+        {
+          "id": "term_3",
+          "label": "$T_{3}$",
+          "type": "expression",
+          "accepted": [
+            "13"
+          ]
+        }
+      ],
+      "solution": "The proposed formula produces $3;\\;7;\\;13$. The given first three terms are $3;7;13$. They match and the second difference is 2, so the quadratic rule is correct."
+    },
+    {
+      "id": 387,
+      "text": "Use the given square-block pattern. Draw pattern 5 on paper, then enter the side length (in unit blocks), number of white border blocks and number of shaded centre blocks.",
+      "fields": [
+        {
+          "id": "side",
+          "label": "Side length",
+          "type": "expression",
+          "accepted": [
+            "5"
+          ]
+        },
+        {
+          "id": "white",
+          "label": "White blocks",
+          "type": "expression",
+          "accepted": [
+            "16"
+          ]
+        },
+        {
+          "id": "shaded",
+          "label": "Shaded blocks",
+          "type": "expression",
+          "accepted": [
+            "9"
+          ]
+        }
+      ],
+      "solution": "Draw a 5 by 5 square. Shade the central 3 by 3 square and leave a one-block white border. There are $25-9=16$ white blocks and 9 shaded blocks.",
+      "review": "Drawing verified through dimensions and block counts; sketch can be completed on paper.",
+      "diagramType": "image",
+      "image": "pspicture/80b29662534c658fdb3c6af28c0680db.png"
+    },
+    {
+      "id": 388,
+      "text": "Use the given square-block pattern. Complete the table of white blocks $w$ for pattern numbers $n$. Given: $n=2$ gives 4 and $n=3$ gives 8. Find the remaining entries, including a general expression.",
+      "fields": [
+        {
+          "id": "term_4",
+          "label": "White blocks for pattern 4",
+          "type": "expression",
+          "accepted": [
+            "12"
+          ]
+        },
+        {
+          "id": "term_5",
+          "label": "White blocks for pattern 5",
+          "type": "expression",
+          "accepted": [
+            "16"
+          ]
+        },
+        {
+          "id": "term_10",
+          "label": "White blocks for pattern 10",
+          "type": "expression",
+          "accepted": [
+            "36"
+          ]
+        },
+        {
+          "id": "term_250",
+          "label": "White blocks for pattern 250",
+          "type": "expression",
+          "accepted": [
+            "996"
+          ]
+        },
+        {
+          "id": "formula",
+          "label": "White blocks for pattern $n$",
+          "type": "expression",
+          "accepted": [
+            "4*n - 4"
+          ]
+        }
+      ],
+      "solution": "Count the outer border: $w=n^2-(n-2)^2=4n-4$. For $n=4,5,10,250$ this gives $12,16,36,996$.",
+      "diagramType": "image",
+      "image": "pspicture/80b29662534c658fdb3c6af28c0680db.png"
+    },
+    {
+      "id": 389,
+      "text": "Use the given square-block pattern. Is the sequence of numbers of white blocks linear or quadratic?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Type",
+          "type": "choice",
+          "accepted": [
+            "Linear"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "The numbers are $4;8;12;16;\\ldots$. The first difference is 4, so the sequence is linear.",
+      "diagramType": "image",
+      "image": "pspicture/80b29662534c658fdb3c6af28c0680db.png"
+    },
+    {
+      "id": 390,
+      "text": "Cubes of volume $1\\text{ cm}^3$ are stacked as shown. Complete the height table (cm). Tower 1 has height 2 cm. Find the height for towers 2, 3, 4, 10 and $n$.",
+      "fields": [
+        {
+          "id": "term_2",
+          "label": "Tower 2 height (cm)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "term_3",
+          "label": "Tower 3 height (cm)",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        },
+        {
+          "id": "term_4",
+          "label": "Tower 4 height (cm)",
+          "type": "expression",
+          "accepted": [
+            "5"
+          ]
+        },
+        {
+          "id": "term_10",
+          "label": "Tower 10 height (cm)",
+          "type": "expression",
+          "accepted": [
+            "11"
+          ]
+        },
+        {
+          "id": "formula",
+          "label": "Tower $n$ height (cm)",
+          "type": "expression",
+          "accepted": [
+            "n + 1"
+          ]
+        }
+      ],
+      "solution": "The cube edge is 1 cm. Each new tower is one cube higher; $h=n+1$. Heights are 3, 4, 5 and 11 cm.",
+      "diagramType": "image",
+      "image": "pspicture/75098e556f43cc4bc7216d6f7a259c7e.png"
+    },
+    {
+      "id": 391,
+      "text": "Cubes of volume $1\\text{ cm}^3$ are stacked as shown. What type of sequence is formed by the heights of the towers?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Type",
+          "type": "choice",
+          "accepted": [
+            "Linear"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "Heights are $2;3;4;5;\\ldots$ with constant first difference 1.",
+      "diagramType": "image",
+      "image": "pspicture/75098e556f43cc4bc7216d6f7a259c7e.png"
+    },
+    {
+      "id": 392,
+      "text": "Cubes of volume $1\\text{ cm}^3$ are stacked as shown. Complete the number-of-cubes table. Tower 1 has 3 cubes. Find the cubes in towers 2, 3 and 4.",
+      "fields": [
+        {
+          "id": "term_2",
+          "label": "Tower 2 cubes",
+          "type": "expression",
+          "accepted": [
+            "6"
+          ]
+        },
+        {
+          "id": "term_3",
+          "label": "Tower 3 cubes",
+          "type": "expression",
+          "accepted": [
+            "10"
+          ]
+        },
+        {
+          "id": "term_4",
+          "label": "Tower 4 cubes",
+          "type": "expression",
+          "accepted": [
+            "15"
+          ]
+        }
+      ],
+      "solution": "Sum the rows: tower 2 has $1+2+3=6$, tower 3 has $1+2+3+4=10$, and tower 4 has $1+2+3+4+5=15$.",
+      "diagramType": "image",
+      "image": "pspicture/75098e556f43cc4bc7216d6f7a259c7e.png"
+    },
+    {
+      "id": 393,
+      "text": "Cubes of volume $1\\text{ cm}^3$ are stacked as shown. What type of sequence is formed by the numbers of cubes?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Type",
+          "type": "choice",
+          "accepted": [
+            "Quadratic"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "Cube counts are $3;6;10;15;\\ldots$. First differences are $3;4;5$, with common second difference 1.",
+      "diagramType": "image",
+      "image": "pspicture/75098e556f43cc4bc7216d6f7a259c7e.png"
+    },
+    {
+      "id": 394,
+      "text": "Cubes of volume $1\\text{ cm}^3$ are stacked as shown. Determine the general term for the number of cubes in tower $n$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "General term $T_n$",
+          "type": "expression",
+          "accepted": [
+            "(n + 1)*(n + 2)/2"
+          ]
+        }
+      ],
+      "solution": "Tower $n$ has $n+1$ rows containing $1,2,\\ldots,n+1$ cubes. Their sum is $T_n=\\frac{(n+1)(n+2)}{2}$.",
+      "diagramType": "image",
+      "image": "pspicture/75098e556f43cc4bc7216d6f7a259c7e.png"
+    },
+    {
+      "id": 395,
+      "text": "Cubes of volume $1\\text{ cm}^3$ are stacked as shown. How many cubes are needed for tower 21?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Number of cubes",
+          "type": "expression",
+          "accepted": [
+            "253"
+          ]
+        }
+      ],
+      "solution": "$T_{21}=\\frac{22(23)}{2}=253$.",
+      "diagramType": "image",
+      "image": "pspicture/75098e556f43cc4bc7216d6f7a259c7e.png"
+    },
+    {
+      "id": 396,
+      "text": "Cubes of volume $1\\text{ cm}^3$ are stacked as shown. How high will a tower of 496 cubes be?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Height (cm)",
+          "type": "expression",
+          "accepted": [
+            "31"
+          ]
+        }
+      ],
+      "solution": "If the height is $h$ cm, the cube count is $h(h+1)/2$. Solve $h(h+1)=992$, or $(h-31)(h+32)=0$. A positive height gives $h=31$ cm.",
+      "diagramType": "image",
+      "image": "pspicture/75098e556f43cc4bc7216d6f7a259c7e.png"
+    },
+    {
+      "id": 397,
+      "text": "A quadratic sequence has $T_2=1$, $T_3=-6$ and $T_4=-14$. Determine the common second difference.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Second difference",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        }
+      ],
+      "solution": "First differences: $-6-1=-7$ and $-14-(-6)=-8$. The second difference is $-8-(-7)=-1$."
+    },
+    {
+      "id": 398,
+      "text": "A quadratic sequence has $T_2=1$, $T_3=-6$ and $T_4=-14$. Calculate the first term.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "First term",
+          "type": "expression",
+          "accepted": [
+            "7"
+          ]
+        }
+      ],
+      "solution": "The first differences must be $-6,-7,-8$ so $T_2-T_1=-6$. Thus $T_1=1+6=7$."
+    },
+    {
+      "id": 399,
+      "text": "There are 15 schools competing in the U16 girls hockey championship. Each pair of teams plays two matches, one home and one away. Complete the table of matches for 2, 3, 4 and 5 schools (1 school gives 0 matches).",
+      "fields": [
+        {
+          "id": "term_2",
+          "label": "Matches for 2 schools",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "term_3",
+          "label": "Matches for 3 schools",
+          "type": "expression",
+          "accepted": [
+            "6"
+          ]
+        },
+        {
+          "id": "term_4",
+          "label": "Matches for 4 schools",
+          "type": "expression",
+          "accepted": [
+            "12"
+          ]
+        },
+        {
+          "id": "term_5",
+          "label": "Matches for 5 schools",
+          "type": "expression",
+          "accepted": [
+            "20"
+          ]
+        }
+      ],
+      "solution": "Each of $n$ teams hosts $n-1$ matches, counting each match once. The numbers are $0;2;6;12;20$."
+    },
+    {
+      "id": 400,
+      "text": "There are 15 schools competing in the U16 girls hockey championship. Each pair of teams plays two matches, one home and one away. Calculate the second difference for the number of matches as the number of schools increases.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Second difference",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "The counts $0;2;6;12;20$ have first differences $2;4;6;8$ and common second difference 2."
+    },
+    {
+      "id": 401,
+      "text": "There are 15 schools competing in the U16 girls hockey championship. Each pair of teams plays two matches, one home and one away. Determine the general term for the number of matches for $n$ schools.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "General term $T_n$",
+          "type": "expression",
+          "accepted": [
+            "n*(n - 1)"
+          ]
+        }
+      ],
+      "solution": "Every pair has two matches, so $T_n=2\\times\\frac{n(n-1)}{2}=n(n-1)$."
+    },
+    {
+      "id": 402,
+      "text": "There are 15 schools competing in the U16 girls hockey championship. Each pair of teams plays two matches, one home and one away. How many matches will be played if there are 15 schools?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Matches",
+          "type": "expression",
+          "accepted": [
+            "210"
+          ]
+        }
+      ],
+      "solution": "$T_{15}=15(14)=210$."
+    },
+    {
+      "id": 403,
+      "text": "There are 15 schools competing in the U16 girls hockey championship. Each pair of teams plays two matches, one home and one away. If 600 matches must be played, how many schools are competing?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Schools",
+          "type": "expression",
+          "accepted": [
+            "25"
+          ]
+        }
+      ],
+      "solution": "$n(n-1)=600$, so $(n-25)(n+24)=0$. Only $n=25$ is positive."
+    },
+    {
+      "id": 404,
+      "text": "The first term of a quadratic sequence is 4, the third term is 34, and the common second difference is 10. Determine its first six terms.",
+      "fields": [
+        {
+          "id": "term_1",
+          "label": "$T_{1}$",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        },
+        {
+          "id": "term_2",
+          "label": "$T_{2}$",
+          "type": "expression",
+          "accepted": [
+            "14"
+          ]
+        },
+        {
+          "id": "term_3",
+          "label": "$T_{3}$",
+          "type": "expression",
+          "accepted": [
+            "34"
+          ]
+        },
+        {
+          "id": "term_4",
+          "label": "$T_{4}$",
+          "type": "expression",
+          "accepted": [
+            "64"
+          ]
+        },
+        {
+          "id": "term_5",
+          "label": "$T_{5}$",
+          "type": "expression",
+          "accepted": [
+            "104"
+          ]
+        },
+        {
+          "id": "term_6",
+          "label": "$T_{6}$",
+          "type": "expression",
+          "accepted": [
+            "154"
+          ]
+        }
+      ],
+      "solution": "Let the first difference be $d$. Then $T_3=T_1+d+(d+10)$. Thus $34=4+2d+10$, so $d=10$. First differences are $10;20;30;40;50$, giving $4;14;34;64;104;154$."
+    },
+    {
+      "id": 405,
+      "text": "For a quadratic sequence $T_n=an^2+bn+c$, let $d=T_2-T_1$ and $D$ be the common second difference. Show that $a=D/2$ by entering the first two differences and $D$ in terms of $a,b$.",
+      "fields": [
+        {
+          "id": "d1",
+          "label": "$T_2-T_1$",
+          "type": "expression",
+          "accepted": [
+            "3*a + b"
+          ]
+        },
+        {
+          "id": "d2",
+          "label": "$T_3-T_2$",
+          "type": "expression",
+          "accepted": [
+            "5*a + b"
+          ]
+        },
+        {
+          "id": "D",
+          "label": "$D$ in terms of $a$",
+          "type": "expression",
+          "accepted": [
+            "2*a"
+          ]
+        },
+        {
+          "id": "a",
+          "label": "$a$ in terms of $D$",
+          "type": "expression",
+          "accepted": [
+            "D/2"
+          ]
+        }
+      ],
+      "solution": "$T_1=a+b+c$, $T_2=4a+2b+c$, $T_3=9a+3b+c$. Hence $d=3a+b$ and the next difference is $5a+b$. Subtract: $D=2a$, so $a=D/2$."
+    },
+    {
+      "id": 406,
+      "text": "For a quadratic sequence $T_n=an^2+bn+c$, let $d=T_2-T_1$ and $D$ be the common second difference. Show that $b=d-\\frac{3}{2}D$. Enter the intermediate expression for $d$ and then express $b$ using $d,D$.",
+      "fields": [
+        {
+          "id": "d",
+          "label": "$d$ in terms of $a,b$",
+          "type": "expression",
+          "accepted": [
+            "3*a + b"
+          ]
+        },
+        {
+          "id": "b",
+          "label": "$b$ in terms of $d,D$",
+          "type": "expression",
+          "accepted": [
+            "-3*D/2 + d"
+          ]
+        }
+      ],
+      "solution": "$d=3a+b$ gives $b=d-3a$. Substitute $a=D/2$: $b=d-3D/2$."
+    },
+    {
+      "id": 407,
+      "text": "For a quadratic sequence $T_n=an^2+bn+c$, let $d=T_2-T_1$ and $D$ be the common second difference. Show that $c=T_1-d+D$. Use the symbol $t$ for $T_1$ in the answer field.",
+      "fields": [
+        {
+          "id": "t1",
+          "label": "$T_1$ in terms of $a,b,c$",
+          "type": "expression",
+          "accepted": [
+            "a + b + c"
+          ]
+        },
+        {
+          "id": "c",
+          "label": "$c$ in terms of $t,d,D$",
+          "type": "expression",
+          "accepted": [
+            "D - d + t"
+          ]
+        }
+      ],
+      "solution": "$T_1=a+b+c$, so $c=T_1-a-b=T_1-\\frac D2-(d-\\frac{3D}{2})=T_1-d+D$."
+    },
+    {
+      "id": 408,
+      "text": "For a quadratic sequence $T_n=an^2+bn+c$, let $d=T_2-T_1$ and $D$ be the common second difference. Hence derive the expression for $T_n$ in terms of $n,d,D,T_1$. Use $t$ for $T_1$.",
+      "fields": [
+        {
+          "id": "a",
+          "label": "Coefficient of $n^2$",
+          "type": "expression",
+          "accepted": [
+            "D/2"
+          ]
+        },
+        {
+          "id": "b",
+          "label": "Coefficient of $n$",
+          "type": "expression",
+          "accepted": [
+            "-3*D/2 + d"
+          ]
+        },
+        {
+          "id": "c",
+          "label": "Constant term (use $t$)",
+          "type": "expression",
+          "accepted": [
+            "D - d + t"
+          ]
+        },
+        {
+          "id": "formula",
+          "label": "General term (use $t$)",
+          "type": "expression",
+          "accepted": [
+            "D*n^2/2 - 3*D*n/2 + D + d*n - d + t"
+          ]
+        }
+      ],
+      "solution": "Substitute $a=D/2$, $b=d-3D/2$ and $c=T_1-d+D$ into $T_n=an^2+bn+c$. Thus $T_n=\\frac{D}{2}n^2+(d-\\frac{3}{2}D)n+(T_1-d+D)$."
     }
   ]
 }

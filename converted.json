@@ -11387,6 +11387,1182 @@
       ],
       "solution": "$x\\ln(1/4)\\geq\\ln(2.7\\times10^{-7})$. Divide by the negative logarithm, reversing the inequality: $x\\leq\\ln(2.7\\times10^{-7})/\\ln(1/4)\\approx10.91$, with boundary 11 to the nearest integer.",
       "review": "Kept the exact inequality in the worked solution; 11 is only a rounded boundary, not an exact included integer."
+    },
+    {
+      "id": 430,
+      "text": "Nzuzo invests R80 000 at 7.5% p.a. compounded yearly. How long will it take to grow to R100 000? Use the logarithmic model and give the time in years to two decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Time (years)",
+          "type": "number",
+          "accepted": [
+            "3.09"
+          ]
+        }
+      ],
+      "solution": "Use $A=P(1+j/m)^{mt}$. Taking logarithms, $t=\\frac{\\log(100000/80000)}{1\\log(1+0.075/1)}\\approx 3.0855$ years. This is the modelled time; if interest is credited only at the end of each period, the target may be reached at the next credit date."
+    },
+    {
+      "id": 431,
+      "text": "Sally invests R120 000 at 12% p.a. compounded quarterly. How long will it take to double? Use the logarithmic model and give the time in years to two decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Time (years)",
+          "type": "number",
+          "accepted": [
+            "5.86"
+          ]
+        }
+      ],
+      "solution": "Use $A=P(1+j/m)^{mt}$. Taking logarithms, $t=\\frac{\\log(240000/120000)}{4\\log(1+0.12/4)}\\approx 5.8624$ years. This is the modelled time; if interest is credited only at the end of each period, the target may be reached at the next credit date."
+    },
+    {
+      "id": 432,
+      "text": "Banele deposited R2 250 into a savings account earning 6.99% p.a. compounded yearly. The balance is R2 882.53. Using the compound-growth model, express the elapsed time as whole years and remaining months (nearest month).",
+      "fields": [
+        {
+          "id": "years",
+          "label": "Years",
+          "type": "number",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "months",
+          "label": "Months",
+          "type": "number",
+          "accepted": [
+            "8"
+          ]
+        }
+      ],
+      "solution": "Use $A=P(1+j/m)^{mt}$. Taking logarithms, $t=\\frac{\\log(2882.53/2250)}{1\\log(1+0.0699/1)}\\approx 3.6667$ years. Multiply by 12: 44 months = 3 years and 8 months."
+    },
+    {
+      "id": 433,
+      "text": "A new vehicle costs R122 000 and depreciates by 15% per year on the reducing balance. After how many full years will its value first be less than R40 000?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Full years",
+          "type": "number",
+          "accepted": [
+            "7"
+          ]
+        }
+      ],
+      "solution": "Using $A=122000(0.85)^t$, equality with 40000 occurs at $t=\\log(40000/122000)/\\log(0.85)\\approx 6.8616$. The strict inequality first holds at 7 full years."
+    },
+    {
+      "id": 434,
+      "text": "A man deposits R2 100 at KMT South Bank. It is now worth R3 160.59 at 8.52% compound interest p.a. How many years ago was the deposit made? Use the logarithmic model and give the time in years to two decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Time (years)",
+          "type": "number",
+          "accepted": [
+            "5.00"
+          ]
+        }
+      ],
+      "solution": "Use $A=P(1+j/m)^{mt}$. Taking logarithms, $t=\\frac{\\log(3160.59/2100)}{1\\log(1+0.0852/1)}\\approx 5.0000$ years. This is the modelled time; if interest is credited only at the end of each period, the target may be reached at the next credit date."
+    },
+    {
+      "id": 435,
+      "text": "Mr and Mrs Dlamini deposit R7 000 for university fees at 6.5% p.a. compounded annually. How long will it take to double? Use the logarithmic model and give the time in years to two decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Time (years)",
+          "type": "number",
+          "accepted": [
+            "11.01"
+          ]
+        }
+      ],
+      "solution": "Use $A=P(1+j/m)^{mt}$. Taking logarithms, $t=\\frac{\\log(14000/7000)}{1\\log(1+0.065/1)}\\approx 11.0067$ years. This is the modelled time; if interest is credited only at the end of each period, the target may be reached at the next credit date."
+    },
+    {
+      "id": 436,
+      "text": "A university lecturer retires at age 60 with R300 000. Savings depreciate by 15% per year on the reducing balance. At what whole-year age will the value first be less than R50 000?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Age in full years",
+          "type": "number",
+          "accepted": [
+            "72"
+          ]
+        }
+      ],
+      "solution": "$A=300000(0.85)^t$. Equality occurs at $t=\\log(1/6)/\\log(0.85)\\approx 11.0249$ years. At age 71 the balance is R50 202.97; at 72 it is R42 672.53. Thus the first whole-year age below the target is 72.",
+      "review": "Original memo rounds to age 71; first whole-year balance below R50,000 is at 72."
+    },
+    {
+      "id": 437,
+      "text": "The lecturer retires with R300 000. If she invests it all at 5.95% p.a. compounded annually, how long will it take to grow to R390 000? Use the logarithmic model and give the time in years to two decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Time (years)",
+          "type": "number",
+          "accepted": [
+            "4.54"
+          ]
+        }
+      ],
+      "solution": "Use $A=P(1+j/m)^{mt}$. Taking logarithms, $t=\\frac{\\log(390000/300000)}{1\\log(1+0.0595/1)}\\approx 4.5394$ years. This is the modelled time; if interest is credited only at the end of each period, the target may be reached at the next credit date."
+    },
+    {
+      "id": 438,
+      "text": "Simosethu deposits R450 at Bank of Upington earning 7.11% p.a. compounded monthly. How long to reach R619.09? Use the logarithmic model and give the time in years to two decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Time (years)",
+          "type": "number",
+          "accepted": [
+            "4.50"
+          ]
+        }
+      ],
+      "solution": "Use $A=P(1+j/m)^{mt}$. Taking logarithms, $t=\\frac{\\log(619.09/450)}{12\\log(1+0.0711/12)}\\approx 4.5000$ years. This is the modelled time; if interest is credited only at the end of each period, the target may be reached at the next credit date."
+    },
+    {
+      "id": 439,
+      "text": "Shelly deposits R500 at the end of every month for 35 years at Durban Trust Bank, at 5.96% p.a. compounded quarterly. Assume equivalent monthly growth within each quarter. Determine the final balance. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Final balance (R)",
+          "type": "number",
+          "accepted": [
+            "701071.67"
+          ]
+        }
+      ],
+      "solution": "The monthly equivalent rate is $i=(1+0.0596/4)^{1/3}-1$. There are $35(12)=420$ monthly deposits. Use $F=x\\frac{(1+i)^n-1}{i}$. With $x=500$, $i=0.00494220107685$ and $n=420$, the future value is R701 071.67.",
+      "review": "Corrects source memo treating monthly deposits as quarterly deposits; equivalent monthly growth assumption stated."
+    },
+    {
+      "id": 440,
+      "text": "Shelly deposits R500 at the end of every month for 35 years at Durban Trust Bank, at 5.96% p.a. compounded quarterly. Assume equivalent monthly growth within each quarter. How much did she deposit in total? Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Total deposits (R)",
+          "type": "number",
+          "accepted": [
+            "210000.00"
+          ]
+        }
+      ],
+      "solution": "Total deposits = $500(35)(12)=210000$."
+    },
+    {
+      "id": 441,
+      "text": "Shelly deposits R500 at the end of every month for 35 years at Durban Trust Bank, at 5.96% p.a. compounded quarterly. Assume equivalent monthly growth within each quarter. How much interest did she earn? Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Interest (R)",
+          "type": "number",
+          "accepted": [
+            "491071.67"
+          ]
+        }
+      ],
+      "solution": "With equivalent monthly growth, the final balance is R701 071.67 and deposits total R210 000. Interest is R491 071.67.",
+      "review": "Uses consistent monthly contributions, correcting source memo."
+    },
+    {
+      "id": 442,
+      "text": "Gerald wants a guitar costing R7 400 in a year. His account earns 9.5% p.a. compounded monthly. How much must he deposit at the end of each month? Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Monthly deposit (R)",
+          "type": "number",
+          "accepted": [
+            "590.27"
+          ]
+        }
+      ],
+      "solution": "Use $x=\\frac{Fi}{(1+i)^n-1}$. With $F=7400.00000000$, $i=0.00791666666667$ and $n=12$, the regular deposit is R590.27."
+    },
+    {
+      "id": 443,
+      "text": "Grace deposits R1 100 at the end of every month into a savings account earning 8.9% p.a. compounded monthly for 29 years. How much will she have after 29 years? Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Final balance (R)",
+          "type": "number",
+          "accepted": [
+            "1792400.11"
+          ]
+        }
+      ],
+      "solution": "Use $F=x\\frac{(1+i)^n-1}{i}$. With $x=1100$, $i=0.00741666666667$ and $n=348$, the future value is R1 792 400.11."
+    },
+    {
+      "id": 444,
+      "text": "Grace deposits R1 100 at the end of every month into a savings account earning 8.9% p.a. compounded monthly for 29 years. How much has she deposited in total? Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Total deposits (R)",
+          "type": "number",
+          "accepted": [
+            "382800.00"
+          ]
+        }
+      ],
+      "solution": "$1100(29)(12)=382800$."
+    },
+    {
+      "id": 445,
+      "text": "Ruth immediately deposits R450 in a savings account earning 12% p.a. compounded monthly. She deposits another R450 at the end of every month for 35 years. Find the value of her retirement savings. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "initial",
+          "label": "Accumulated initial deposit (R)",
+          "type": "number",
+          "accepted": [
+            "29389.32"
+          ]
+        },
+        {
+          "id": "annuity",
+          "label": "Accumulated monthly deposits (R)",
+          "type": "number",
+          "accepted": [
+            "2893931.76"
+          ]
+        },
+        {
+          "id": "total",
+          "label": "Total savings (R)",
+          "type": "number",
+          "accepted": [
+            "2923321.08"
+          ]
+        }
+      ],
+      "solution": "Initial deposit grows to $450(1.01)^{420}$ = R29 389.32. Use $F=x\\frac{(1+i)^n-1}{i}$. With $x=450$, $i=0.01$ and $n=420$, the future value is R2 893 931.76. Adding gives R2 923 321.08."
+    },
+    {
+      "id": 446,
+      "text": "Monique wants R750 000 after 35 years at Musina MoneyLenders earning 6.13% p.a. compounded monthly; deposits are made at the end of each month. How much must she save each month? Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Monthly deposit (R)",
+          "type": "number",
+          "accepted": [
+            "510.85"
+          ]
+        }
+      ],
+      "solution": "Use $x=\\frac{Fi}{(1+i)^n-1}$. With $F=750000.00000000$, $i=0.00510833333333$ and $n=420$, the regular deposit is R510.85."
+    },
+    {
+      "id": 447,
+      "text": "Monique wants R750 000 after 35 years at Musina MoneyLenders earning 6.13% p.a. compounded monthly; deposits are made at the end of each month. Using the monthly deposit rounded to cents, how much does she deposit in total? Give amounts in rand to the nearest rand (numbers only).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Total deposits (R)",
+          "type": "number",
+          "accepted": [
+            "214557"
+          ]
+        }
+      ],
+      "solution": "420 deposits of R510.85 total R214 557.00, which rounds to R214557."
+    },
+    {
+      "id": 448,
+      "text": "Lerato plans to buy a car in 5.5 years for R160 000. She has R30 000 invested separately at 13% p.a. compounded annually (use fractional-year growth). Her additional savings earn 11% p.a. compounded monthly. Calculate the separate investment’s future value, remaining target and required monthly deposit. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "investment",
+          "label": "Separate investment (R)",
+          "type": "number",
+          "accepted": [
+            "58756.06"
+          ]
+        },
+        {
+          "id": "target",
+          "label": "Remaining target (R)",
+          "type": "number",
+          "accepted": [
+            "101243.94"
+          ]
+        },
+        {
+          "id": "deposit",
+          "label": "Monthly deposit (R)",
+          "type": "number",
+          "accepted": [
+            "1123.28"
+          ]
+        }
+      ],
+      "solution": "First calculate $30000(1.13)^{5.5}$ = R58 756.06. Remaining target = R101 243.94. Use $x=\\frac{Fi}{(1+i)^n-1}$. With $F=101243.93618059$, $i=0.00916666666667$ and $n=66$, the regular deposit is R1 123.28."
+    },
+    {
+      "id": 449,
+      "text": "Every Monday Harold deposits R30 into a King Bank savings account earning 6.92% p.a. compounded weekly. Assume end-of-week deposits, 52 weeks and 365 days per year. His target balance is R4 397.53. Use the annuity model to find whole years and remaining days to the nearest day.",
+      "fields": [
+        {
+          "id": "years",
+          "label": "Years",
+          "type": "number",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "days",
+          "label": "Days",
+          "type": "number",
+          "accepted": [
+            "211"
+          ]
+        }
+      ],
+      "solution": "From $F=x[(1+i)^N-1]/i$, solve $N=\\log(1+Fi/x)/\\log(1+i)$. With $i=0.0692/52$, $N\\approx 134.00012$ payments, or 2.57693 years. Multiply the fraction of a year by 365: 2 years and 211 days."
+    },
+    {
+      "id": 450,
+      "text": "Every Monday Harold deposits R30 into a King Bank savings account earning 6.92% p.a. compounded weekly. Assume end-of-week deposits, 52 weeks and 365 days per year. His target balance is R4 397.53. Using the corresponding whole number of weekly deposits, find interest earned. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Interest (R)",
+          "type": "number",
+          "accepted": [
+            "377.53"
+          ]
+        }
+      ],
+      "solution": "Approximately 134 payments total R4 020.00. Interest = R4 397.53 − R4 020.00 = R377.53."
+    },
+    {
+      "id": 451,
+      "text": "Mfethu needs to replace his truck in 6 years. He deposits R3 100 at the end of each month into a sinking fund earning 5.3% p.a. compounded monthly. How much is in the fund after 6 years? Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Fund balance (R)",
+          "type": "number",
+          "accepted": [
+            "262094.55"
+          ]
+        }
+      ],
+      "solution": "Use $F=x\\frac{(1+i)^n-1}{i}$. With $x=3100$, $i=0.00441666666667$ and $n=72$, the future value is R262 094.55."
+    },
+    {
+      "id": 452,
+      "text": "Mfethu needs to replace his truck in 6 years. He deposits R3 100 at the end of each month into a sinking fund earning 5.3% p.a. compounded monthly. If a new truck costs R285 000, will the fund be enough? Calculate the shortfall. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "enough",
+          "label": "Enough money?",
+          "type": "choice",
+          "accepted": [
+            "No"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "id": "shortfall",
+          "label": "Shortfall (R)",
+          "type": "number",
+          "accepted": [
+            "22905.45"
+          ]
+        }
+      ],
+      "solution": "Fund holds R262 094.55. Shortfall = R285 000 − R262 094.55 = R22 905.45, so no."
+    },
+    {
+      "id": 453,
+      "text": "Atlantic Transport Company buys a van for R265 000. It depreciates at 17% p.a. on a reducing balance. The new van price increases 12% annually. The company replaces it after 5 years and trades it in at book value. Calculate the book value after 5 years. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Book value (R)",
+          "type": "number",
+          "accepted": [
+            "104384.58"
+          ]
+        }
+      ],
+      "solution": "$A=265000(1-0.17)^5$ = R104 384.58."
+    },
+    {
+      "id": 454,
+      "text": "Atlantic Transport Company buys a van for R265 000. It depreciates at 17% p.a. on a reducing balance. The new van price increases 12% annually. The company replaces it after 5 years and trades it in at book value. Calculate the new van price and the required sinking fund. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "price",
+          "label": "New price (R)",
+          "type": "number",
+          "accepted": [
+            "467020.55"
+          ]
+        },
+        {
+          "id": "target",
+          "label": "Sinking fund target (R)",
+          "type": "number",
+          "accepted": [
+            "362635.97"
+          ]
+        }
+      ],
+      "solution": "New price = $265000(1.12)^5$ = R467 020.55. Trade-in = R104 384.58. Required balance = R362 635.97."
+    },
+    {
+      "id": 455,
+      "text": "Atlantic Transport Company buys a van for R265 000. It depreciates at 17% p.a. on a reducing balance. The new van price increases 12% annually. The company replaces it after 5 years and trades it in at book value. Calculate the required monthly deposits if the sinking fund earns 11% p.a. compounded monthly. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Monthly deposit (R)",
+          "type": "number",
+          "accepted": [
+            "4560.42"
+          ]
+        }
+      ],
+      "solution": "The required fund is R362 635.97. Use $x=\\frac{Fi}{(1+i)^n-1}$. With $F=362635.96900850$, $i=0.00916666666667$ and $n=60$, the regular deposit is R4 560.42."
+    },
+    {
+      "id": 456,
+      "text": "Tonya needs a computer costing R8 450 in 7 years. Her sinking fund earns 7.67% p.a. compounded quarterly; she deposits at the end of each quarter. How much must she deposit each quarter? Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Quarterly deposit (R)",
+          "type": "number",
+          "accepted": [
+            "230.80"
+          ]
+        }
+      ],
+      "solution": "Use $x=\\frac{Fi}{(1+i)^n-1}$. With $F=8450.00000000$, $i=0.019175$ and $n=28$, the regular deposit is R230.80."
+    },
+    {
+      "id": 457,
+      "text": "Tonya needs a computer costing R8 450 in 7 years. Her sinking fund earns 7.67% p.a. compounded quarterly; she deposits at the end of each quarter. Using the deposit rounded to cents, determine interest earned. Give amounts in rand to the nearest rand (numbers only).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Interest (R)",
+          "type": "number",
+          "accepted": [
+            "1988"
+          ]
+        }
+      ],
+      "solution": "Total deposits = 28 × R230.80 = R6 462.40. Interest = R8 450 − R6 462.40 = R1 987.60, or R1988."
+    },
+    {
+      "id": 458,
+      "text": "A property costs R1 800 000. Calculate the monthly repayments on a full-price loan at 14% p.a. compounded monthly over 20 years. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Monthly repayment (R)",
+          "type": "number",
+          "accepted": [
+            "22383.37"
+          ]
+        }
+      ],
+      "solution": "Use $x=\\frac{Pi}{1-(1+i)^{-n}}$. Substituting $P=1800000.00000000$, $i=0.0116666666667$ and $n=240$ gives a payment of R22 383.37."
+    },
+    {
+      "id": 459,
+      "text": "A loan of R4 200 is repaid in two equal end-of-year instalments at 10% p.a. compounded annually. Calculate each instalment. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Annual instalment (R)",
+          "type": "number",
+          "accepted": [
+            "2420.00"
+          ]
+        }
+      ],
+      "solution": "Use $x=\\frac{Pi}{1-(1+i)^{-n}}$. Substituting $P=4200.00000000$, $i=0.1$ and $n=2$ gives a payment of R2 420.00."
+    },
+    {
+      "id": 460,
+      "text": "Stefan and Marna buy a flat costing R1.2 million. Their parents pay 20% of the price. The balance is financed over 30 years at 7.5% p.a. compounded monthly. Find the loan balance and monthly repayment. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "principal",
+          "label": "Amount borrowed (R)",
+          "type": "number",
+          "accepted": [
+            "960000.00"
+          ]
+        },
+        {
+          "id": "payment",
+          "label": "Monthly repayment (R)",
+          "type": "number",
+          "accepted": [
+            "6712.46"
+          ]
+        }
+      ],
+      "solution": "The loan is $1200000(1-0.2)=960000$. Use $x=\\frac{Pi}{1-(1+i)^{-n}}$. Substituting $P=960000.00000000$, $i=0.00625$ and $n=360$ gives a payment of R6 712.46."
+    },
+    {
+      "id": 461,
+      "text": "Ziyanda borrows R17 000 from Langa Bank at 16% p.a. compounded monthly over 9 years. Find the monthly repayment. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Monthly repayment (R)",
+          "type": "number",
+          "accepted": [
+            "297.93"
+          ]
+        }
+      ],
+      "solution": "Use $x=\\frac{Pi}{1-(1+i)^{-n}}$. Substituting $P=17000.00000000$, $i=0.0133333333333$ and $n=108$ gives a payment of R297.93."
+    },
+    {
+      "id": 462,
+      "text": "Ziyanda borrows R17 000 from Langa Bank at 16% p.a. compounded monthly over 9 years. What is the total amount repaid using the monthly instalment rounded to cents? Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Total repayment (R)",
+          "type": "number",
+          "accepted": [
+            "32176.44"
+          ]
+        }
+      ],
+      "solution": "108 payments of R297.93 give R32 176.44."
+    },
+    {
+      "id": 463,
+      "text": "Dullstroom Bank lends Lubabale R3 000 at 15.63% p.a. compounded half-yearly. Lubabale pays R334.93 every six months. Find the number of half-year payments and years (nearest whole payment).",
+      "fields": [
+        {
+          "id": "payments",
+          "label": "Half-year payments",
+          "type": "number",
+          "accepted": [
+            "16"
+          ]
+        },
+        {
+          "id": "years",
+          "label": "Years",
+          "type": "number",
+          "accepted": [
+            "8.0"
+          ]
+        }
+      ],
+      "solution": "From $P=x[1-(1+i)^{-N}]/i$, isolate $N=-\\log(1-Pi/x)/\\log(1+i)$. At $i=0.1563/2$, $N\\approx 16.00023$, or 16 payments and 8 years."
+    },
+    {
+      "id": 464,
+      "text": "Dullstroom Bank lends Lubabale R3 000 at 15.63% p.a. compounded half-yearly. Lubabale pays R334.93 every six months. Using 16 equal payments, determine total interest. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Interest (R)",
+          "type": "number",
+          "accepted": [
+            "2358.88"
+          ]
+        }
+      ],
+      "solution": "Total payments = $16(334.93)$ = R5 358.88. Subtract R3 000 to obtain R2 358.88."
+    },
+    {
+      "id": 465,
+      "text": "Likengkeng buys a car for R232 000, pays R50 000 as deposit, and finances the balance over 6 years at 15.7% p.a. compounded monthly. Determine the monthly repayment. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "principal",
+          "label": "Principal (R)",
+          "type": "number",
+          "accepted": [
+            "182000.00"
+          ]
+        },
+        {
+          "id": "payment",
+          "label": "Monthly repayment (R)",
+          "type": "number",
+          "accepted": [
+            "3917.91"
+          ]
+        }
+      ],
+      "solution": "$P=232000-50000=182000$. Use $x=\\frac{Pi}{1-(1+i)^{-n}}$. Substituting $P=182000.00000000$, $i=0.0130833333333$ and $n=72$ gives a payment of R3 917.91."
+    },
+    {
+      "id": 466,
+      "text": "Likengkeng buys a car for R232 000, pays R50 000 as deposit, and finances the balance over 6 years at 15.7% p.a. compounded monthly. How much will the car cost including the deposit and repayments? Use the unrounded monthly payment. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Total cost (R)",
+          "type": "number",
+          "accepted": [
+            "332089.87",
+            "332089.52"
+          ]
+        }
+      ],
+      "solution": "Total cost = R50 000 + 72 times the calculated instalment = R332 089.87. If using the instalment rounded to cents, R332 089.52."
+    },
+    {
+      "id": 467,
+      "text": "Anathi buys a grain tank for R219 450. Her old tank cost R196 000 fourteen years ago and depreciates 12.1% p.a. on a reducing balance. She trades it in at book value. Orsmond Bank charges 9.71% p.a. on loans up to R170 000 and 9.31% above that, compounded monthly. The 30-year loan term includes a six-month grace period (no payments). Calculate the trade-in value, original loan, balance after grace and monthly repayment. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "trade",
+          "label": "Trade-in (R)",
+          "type": "number",
+          "accepted": [
+            "32218.13"
+          ]
+        },
+        {
+          "id": "principal",
+          "label": "Original loan (R)",
+          "type": "number",
+          "accepted": [
+            "187231.87"
+          ]
+        },
+        {
+          "id": "balance",
+          "label": "Balance after grace (R)",
+          "type": "number",
+          "accepted": [
+            "196118.32"
+          ]
+        },
+        {
+          "id": "payment",
+          "label": "Monthly payment (R)",
+          "type": "number",
+          "accepted": [
+            "1627.05"
+          ]
+        }
+      ],
+      "solution": "Trade-in: 196000 × (1 − 0.121)^14 = R32 218.13. Original principal = R187 231.87. Apply 9.31% p.a. After six months without repayment, balance = R196 118.32. Use $x=\\frac{Pi}{1-(1+i)^{-n}}$. Substituting $P=196118.32018111$, $i=0.00775833333333$ and $n=354$ gives a payment of R1 627.05."
+    },
+    {
+      "id": 468,
+      "text": "Anathi buys a grain tank for R219 450. Her old tank cost R196 000 fourteen years ago and depreciates 12.1% p.a. on a reducing balance. She trades it in at book value. Orsmond Bank charges 9.71% p.a. on loans up to R170 000 and 9.31% above that, compounded monthly. The 30-year loan term includes a six-month grace period (no payments). Using the monthly payment rounded to cents, find total interest paid. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Interest paid (R)",
+          "type": "number",
+          "accepted": [
+            "388743.83"
+          ]
+        }
+      ],
+      "solution": "354 repayments of R1 627.05 total R575 975.70. Subtract the original principal R187 231.87 to obtain R388 743.83."
+    },
+    {
+      "id": 469,
+      "text": "Anathi buys a grain tank for R219 450. Her old tank cost R196 000 fourteen years ago and depreciates 12.1% p.a. on a reducing balance. She trades it in at book value. Orsmond Bank charges 9.71% p.a. on loans up to R170 000 and 9.31% above that, compounded monthly. The 30-year loan term includes a six-month grace period (no payments). How much interest would she save without the grace period? Use instalments rounded to cents. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Interest saving (R)",
+          "type": "number",
+          "accepted": [
+            "18530.10"
+          ]
+        }
+      ],
+      "solution": "Use $x=\\frac{Pi}{1-(1+i)^{-n}}$. Substituting $P=187231.87053179$, $i=0.00775833333333$ and $n=360$ gives a payment of R1 548.46. Without grace total repayments = R557 445.60; with grace = R575 975.70. Saving = R18 530.10."
+    },
+    {
+      "id": 470,
+      "text": "Cokisa is 31 and plans to retire at 65. Trader’s Bank of Tembisa offers A: 7.76% p.a. compounded every four months; B: 7.78% p.a. compounded half-yearly. For identical deposit cash flows, calculate each effective annual rate as a percentage to four decimal places and choose the better option.",
+      "fields": [
+        {
+          "id": "rateA",
+          "label": "Option A effective rate (%)",
+          "type": "number",
+          "accepted": [
+            "7.9625"
+          ]
+        },
+        {
+          "id": "rateB",
+          "label": "Option B effective rate (%)",
+          "type": "number",
+          "accepted": [
+            "7.9313"
+          ]
+        },
+        {
+          "id": "choice",
+          "label": "Better option",
+          "type": "choice",
+          "accepted": [
+            "A"
+          ],
+          "options": [
+            "A",
+            "B"
+          ]
+        }
+      ],
+      "solution": "Option A: $100[(1+0.0776/3)^3-1]\\approx 7.9625$%. Option B: $100[(1+0.0778/2)^2-1]\\approx 7.9313$%. A has the higher effective annual rate."
+    },
+    {
+      "id": 471,
+      "text": "Cokisa is 31 and plans to retire at 65. Trader’s Bank of Tembisa offers A: 7.76% p.a. compounded every four months; B: 7.78% p.a. compounded half-yearly. She chooses option A and deposits R4 000 at the end of each four-month period. How much will she have by retirement? Give amounts in rand to the nearest rand (numbers only).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Retirement savings (R)",
+          "type": "number",
+          "accepted": [
+            "1937513"
+          ]
+        }
+      ],
+      "solution": "34 years × 3 = 102 payments. Use $F=x\\frac{(1+i)^n-1}{i}$. With $x=4000$, $i=0.0258666666667$ and $n=102$, the future value is R1 937 512.76. Rounded: R1937513."
+    },
+    {
+      "id": 472,
+      "text": "Phoebe needs a R1.6 million home loan. A: 30 years at 12% p.a.; B: 20 years at 14% p.a.; C: 30 years at 14% p.a. All compound monthly, with repayments beginning at the end of month 1 (no grace period). Calculate monthly and total repayment for each (use monthly payments rounded to cents). Which has the lowest total cost? Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "payA",
+          "label": "Bank A monthly repayment (R)",
+          "type": "number",
+          "accepted": [
+            "16457.80"
+          ]
+        },
+        {
+          "id": "totA",
+          "label": "Bank A total repayments (R)",
+          "type": "number",
+          "accepted": [
+            "5924808.00"
+          ]
+        },
+        {
+          "id": "payB",
+          "label": "Bank B monthly repayment (R)",
+          "type": "number",
+          "accepted": [
+            "19896.33"
+          ]
+        },
+        {
+          "id": "totB",
+          "label": "Bank B total repayments (R)",
+          "type": "number",
+          "accepted": [
+            "4775119.20"
+          ]
+        },
+        {
+          "id": "payC",
+          "label": "Bank C monthly repayment (R)",
+          "type": "number",
+          "accepted": [
+            "18957.95"
+          ]
+        },
+        {
+          "id": "totC",
+          "label": "Bank C total repayments (R)",
+          "type": "number",
+          "accepted": [
+            "6824862.00"
+          ]
+        },
+        {
+          "id": "choice",
+          "label": "Lowest total cost",
+          "type": "choice",
+          "accepted": [
+            "Bank B"
+          ],
+          "options": [
+            "Bank A",
+            "Bank B",
+            "Bank C"
+          ]
+        }
+      ],
+      "solution": "Bank A: Use $x=\\frac{Pi}{1-(1+i)^{-n}}$. Substituting $P=1600000.00000000$, $i=0.01$ and $n=360$ gives a payment of R16 457.80. Total using the rounded monthly payment: R5 924 808.00.\n\nBank B: Use $x=\\frac{Pi}{1-(1+i)^{-n}}$. Substituting $P=1600000.00000000$, $i=0.0116666666667$ and $n=240$ gives a payment of R19 896.33. Total using the rounded monthly payment: R4 775 119.20.\n\nBank C: Use $x=\\frac{Pi}{1-(1+i)^{-n}}$. Substituting $P=1600000.00000000$, $i=0.0116666666667$ and $n=360$ gives a payment of R18 957.95. Total using the rounded monthly payment: R6 824 862.00.\n\nBank B has the lowest total repayment, but Bank A has the lowest monthly payment.",
+      "review": "Clarifies comparison criterion and end-of-month payment convention as in memo."
+    },
+    {
+      "id": 473,
+      "text": "Mpumelelo deposits R500 earning 6.81% p.a. compounded quarterly. How long to reach R749.77? Use the logarithmic model and give the time in years to two decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Time (years)",
+          "type": "number",
+          "accepted": [
+            "6.00"
+          ]
+        }
+      ],
+      "solution": "Use $A=P(1+j/m)^{mt}$. Taking logarithms, $t=\\frac{\\log(749.77/500)}{4\\log(1+0.0681/4)}\\approx 6.0000$ years. This is the modelled time; if interest is credited only at the end of each period, the target may be reached at the next credit date."
+    },
+    {
+      "id": 474,
+      "text": "Gavin borrows R360 000 for 5 years at 10.3% p.a. compounded monthly, with equal end-of-month instalments. Calculate the payment and interest paid using the payment rounded to cents. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "payment",
+          "label": "Monthly payment (R)",
+          "type": "number",
+          "accepted": [
+            "7702.18"
+          ]
+        },
+        {
+          "id": "interest",
+          "label": "Interest (R)",
+          "type": "number",
+          "accepted": [
+            "102130.80"
+          ]
+        }
+      ],
+      "solution": "Use $x=\\frac{Pi}{1-(1+i)^{-n}}$. Substituting $P=360000.00000000$, $i=0.00858333333333$ and $n=60$ gives a payment of R7 702.18. Total payments = R462 130.80; subtract R360 000 to get R102 130.80."
+    },
+    {
+      "id": 475,
+      "text": "Wingfield School needs replacement desks costing R44 500 in 6 years. The school immediately deposits R6 300 into a sinking fund earning 6.85% p.a. compounded monthly and makes regular end-of-month deposits. Find the accumulated initial deposit, remaining target and required monthly deposit. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "initial",
+          "label": "Initial deposit future value (R)",
+          "type": "number",
+          "accepted": [
+            "9491.35"
+          ]
+        },
+        {
+          "id": "target",
+          "label": "Remaining target (R)",
+          "type": "number",
+          "accepted": [
+            "35008.65"
+          ]
+        },
+        {
+          "id": "payment",
+          "label": "Monthly deposit (R)",
+          "type": "number",
+          "accepted": [
+            "394.50"
+          ]
+        }
+      ],
+      "solution": "Initial deposit grows to R9 491.35; remaining target = R35 008.65. Use $x=\\frac{Fi}{(1+i)^n-1}$. With $F=35008.64849546$, $i=0.00570833333333$ and $n=72$, the regular deposit is R394.50."
+    },
+    {
+      "id": 476,
+      "text": "Wingfield School needs replacement desks costing R44 500 in 6 years. The school immediately deposits R6 300 into a sinking fund earning 6.85% p.a. compounded monthly and makes regular end-of-month deposits. Using monthly contributions rounded to cents, find the interest at the R44 500 target. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Interest (R)",
+          "type": "number",
+          "accepted": [
+            "9796.00"
+          ]
+        }
+      ],
+      "solution": "Total deposits = R6 300 + 72 × R394.50 = R34 704.00. Interest = R9 796.00."
+    },
+    {
+      "id": 477,
+      "text": "A vehicle depreciates at 21% p.a. on a reducing balance. Determine how many years (nearest integer) until it decreases to 25% of original value.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Years",
+          "type": "number",
+          "accepted": [
+            "6"
+          ]
+        }
+      ],
+      "solution": "$0.25P=P(0.79)^t$ gives $t=\\log(0.25)/\\log(0.79)\\approx 5.8810$ years, or 6 years."
+    },
+    {
+      "id": 478,
+      "text": "Angela deposits R1 300 at the end of every month at 6.01% p.a. compounded monthly for 30 years. How much does she have after 30 years? Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Final balance (R)",
+          "type": "number",
+          "accepted": [
+            "1308370.14"
+          ]
+        }
+      ],
+      "solution": "Use $F=x\\frac{(1+i)^n-1}{i}$. With $x=1300$, $i=0.00500833333333$ and $n=360$, the future value is R1 308 370.14."
+    },
+    {
+      "id": 479,
+      "text": "Angela deposits R1 300 at the end of every month at 6.01% p.a. compounded monthly for 30 years. How much did she deposit? Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Total deposits (R)",
+          "type": "number",
+          "accepted": [
+            "468000.00"
+          ]
+        }
+      ],
+      "solution": "$1300(12)(30)=468000$."
+    },
+    {
+      "id": 480,
+      "text": "Nicky has worked at Meyer and Associates for 5 years and gets a salary increase. She opens a savings account, deposits R350 at the end of each month at 5.53% p.a. compounded monthly for 8 years, then stops deposits and leaves the account to grow for a total of 29 years. Find the balance after eight years of deposits and after the full 29 years. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "first",
+          "label": "Balance at year 8 (R)",
+          "type": "number",
+          "accepted": [
+            "42141.06"
+          ]
+        },
+        {
+          "id": "final",
+          "label": "Balance at year 29 (R)",
+          "type": "number",
+          "accepted": [
+            "134243.44"
+          ]
+        }
+      ],
+      "solution": "Use $F=x\\frac{(1+i)^n-1}{i}$. With $x=350$, $i=0.00460833333333$ and $n=96$, the future value is R42 141.06. It grows for another 252 months, $A=F(1+0.0553/12)^{252}$ = R134 243.44."
+    },
+    {
+      "id": 481,
+      "text": "Nicky has worked at Meyer and Associates for 5 years and gets a salary increase. She opens a savings account, deposits R350 at the end of each month at 5.53% p.a. compounded monthly for 8 years, then stops deposits and leaves the account to grow for a total of 29 years. Calculate the difference between total deposits and interest earned. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "deposits",
+          "label": "Total deposits (R)",
+          "type": "number",
+          "accepted": [
+            "33600.00"
+          ]
+        },
+        {
+          "id": "interest",
+          "label": "Interest (R)",
+          "type": "number",
+          "accepted": [
+            "100643.44"
+          ]
+        },
+        {
+          "id": "difference",
+          "label": "Difference (R)",
+          "type": "number",
+          "accepted": [
+            "67043.44"
+          ]
+        }
+      ],
+      "solution": "Deposits = R33 600.00, interest = R100 643.44. Difference = R67 043.44."
+    },
+    {
+      "id": 482,
+      "text": "Louis deposits R500 at the end of each quarter into an annuity earning 7.51% p.a. compounded quarterly. His target balance is R13 465.87. Calculate how long this takes in years to two decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Time (years)",
+          "type": "number",
+          "accepted": [
+            "5.50"
+          ]
+        }
+      ],
+      "solution": "$N=\\log(1+Fi/x)/\\log(1+i)$ with $F=13465.87$, $x=500$, $i=0.0751/4$. Thus $N\\approx 22.0000$ quarters, or 5.50 years."
+    },
+    {
+      "id": 483,
+      "text": "Louis deposits R500 at the end of each quarter into an annuity earning 7.51% p.a. compounded quarterly. His target balance is R13 465.87. Find interest using the corresponding whole number of quarterly payments. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Interest (R)",
+          "type": "number",
+          "accepted": [
+            "2465.87"
+          ]
+        }
+      ],
+      "solution": "22 deposits total R11 000.00. Interest = R2 465.87."
+    },
+    {
+      "id": 484,
+      "text": "Kayla needs equipment costing R200 450. The old equipment cost R167 000 twelve years ago and depreciates at 12.2% p.a. on a reducing balance. She trades it in at book value. The agency charges 10.01% p.a. for loans up to R175 000 and 9.61% above, compounded monthly. The bond term of 20 years includes six months of grace (no repayments). Calculate the trade-in value, original loan, balance after grace and monthly repayment. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "trade",
+          "label": "Trade-in (R)",
+          "type": "number",
+          "accepted": [
+            "35046.98"
+          ]
+        },
+        {
+          "id": "principal",
+          "label": "Original loan (R)",
+          "type": "number",
+          "accepted": [
+            "165403.02"
+          ]
+        },
+        {
+          "id": "balance",
+          "label": "Balance after grace (R)",
+          "type": "number",
+          "accepted": [
+            "173856.01"
+          ]
+        },
+        {
+          "id": "payment",
+          "label": "Monthly payment (R)",
+          "type": "number",
+          "accepted": [
+            "1692.54"
+          ]
+        }
+      ],
+      "solution": "Trade-in: 167000 × (1 − 0.122)^12 = R35 046.98. Original principal = R165 403.02. Apply 10.01% p.a. After six months without repayment, balance = R173 856.01. Use $x=\\frac{Pi}{1-(1+i)^{-n}}$. Substituting $P=173856.00771594$, $i=0.00834166666667$ and $n=234$ gives a payment of R1 692.54."
+    },
+    {
+      "id": 485,
+      "text": "Kayla needs equipment costing R200 450. The old equipment cost R167 000 twelve years ago and depreciates at 12.2% p.a. on a reducing balance. She trades it in at book value. The agency charges 10.01% p.a. for loans up to R175 000 and 9.61% above, compounded monthly. The bond term of 20 years includes six months of grace (no repayments). Using the monthly payment rounded to cents, find total interest paid. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Interest paid (R)",
+          "type": "number",
+          "accepted": [
+            "230651.34"
+          ]
+        }
+      ],
+      "solution": "234 repayments of R1 692.54 total R396 054.36. Subtract the original principal R165 403.02 to obtain R230 651.34."
+    },
+    {
+      "id": 486,
+      "text": "Kayla needs equipment costing R200 450. The old equipment cost R167 000 twelve years ago and depreciates at 12.2% p.a. on a reducing balance. She trades it in at book value. The agency charges 10.01% p.a. for loans up to R175 000 and 9.61% above, compounded monthly. The bond term of 20 years includes six months of grace (no repayments). By what factor is total interest greater than the original principal? Enter the ratio of interest to principal to one decimal place.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Interest ÷ original loan",
+          "type": "number",
+          "accepted": [
+            "1.4"
+          ]
+        }
+      ],
+      "solution": "Interest is R230 651.34 and original principal is R165 403.02. Ratio = 1.3945, or 1.4."
+    },
+    {
+      "id": 487,
+      "text": "Thabo invests R8 500. Annual rates are 1% for month 1, 2% for the next two months, 3% for the next three months, 4% for the next four months, and 0% for the remaining two months. Assume monthly compounding and a R75 opening fee deducted at the start. Find the final balance. Give amounts in rand to the nearest cent (numbers only, no currency symbol).",
+      "fields": [
+        {
+          "id": "start",
+          "label": "Opening balance after fee (R)",
+          "type": "number",
+          "accepted": [
+            "8425.00"
+          ]
+        },
+        {
+          "id": "balance",
+          "label": "Final balance (R)",
+          "type": "number",
+          "accepted": [
+            "8637.98"
+          ]
+        }
+      ],
+      "solution": "Initial balance $=8500-75=8425$. Multiply growth factors: $8425(1+0.01/12)(1+0.02/12)^2(1+0.03/12)^3(1+0.04/12)^4$. Last two months have no growth. Final = R8 637.98."
+    },
+    {
+      "id": 488,
+      "text": "Lungelo deposits amount $x$ rand at annual compound rate $i$ (decimal) for six years. Three years later Thabani deposits $3x$ rand at 8% p.a. compounded annually. Balances are equal six years after Lungelo’s deposit. Calculate $i$ to three decimal places. If the total initial deposits are R20 000, find Thabani’s initial deposit and interest earned by the end of the six-year period (amounts in rand to cents).",
+      "fields": [
+        {
+          "id": "rate",
+          "label": "Rate $i$ (decimal)",
+          "type": "number",
+          "accepted": [
+            "0.248"
+          ]
+        },
+        {
+          "id": "deposit",
+          "label": "Thabani deposit (R)",
+          "type": "number",
+          "accepted": [
+            "15000.00"
+          ]
+        },
+        {
+          "id": "interest",
+          "label": "Thabani interest (R)",
+          "type": "number",
+          "accepted": [
+            "3895.68"
+          ]
+        }
+      ],
+      "solution": "$x(1+i)^6=3x(1.08)^3$. For $x>0$, $(1+i)^6=3(1.08)^3$, hence $i=\\sqrt[6]{3(1.08)^3}-1\\approx 0.248050$. Since $x+3x=20000$, $x=5000$ and Thabani deposited R15 000. He earns interest for 3 years: $15000[(1.08)^3-1]$ = R3 895.68.",
+      "review": "Clarifies total investment means total principal, and Thabani invests for three years, as per source memo."
     }
   ]
 }
