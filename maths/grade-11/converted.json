@@ -2094,6 +2094,5334 @@
         }
       ],
       "solution": "The left side simplifies to $\\sqrt{9}=3$. Hence $3^1=3^{2-x}$, so $1=2-x$ and $x=1$."
+    },
+    {
+      "id": 123,
+      "text": "Solve for $t$ over the real numbers by factorisation.\n\n$7 t^{2} + 14 t=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$t$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$t$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $7 t^{2} + 14 t=0$. The discriminant is $\\Delta=196$. $t=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.  The valid solutions are $t=-2$, $t=0$.",
+      "anyOrder": true
+    },
+    {
+      "id": 124,
+      "text": "Solve for $y$ over the real numbers by factorisation.\n\n$12 y^{2} + 24 y + 12=0$",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $12 y^{2} + 24 y + 12=0$. Factor: $12 \\left(y + 1\\right)^{2}=0$. Set each factor to zero.  The valid solution is $y=-1$."
+    },
+    {
+      "id": 125,
+      "text": "Solve for $s$ over the real numbers by factorisation.\n\n$16 s^{2}=400$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$s$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-5"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$s$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "5"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $16 s^{2} - 400=0$. Factor: $16 \\left(s - 5\\right) \\left(s + 5\\right)=0$. Set each factor to zero.  The valid solutions are $s=-5$, $s=5$.",
+      "anyOrder": true
+    },
+    {
+      "id": 126,
+      "text": "Solve for $y$ over the real numbers by factorisation.\n\n$y^{2} - 5 y + 6=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $y^{2} - 5 y + 6=0$. Factor: $\\left(y - 3\\right) \\left(y - 2\\right)=0$. Set each factor to zero.  The valid solutions are $y=2$, $y=3$.",
+      "anyOrder": true
+    },
+    {
+      "id": 127,
+      "text": "Solve for $y$ over the real numbers by factorisation.\n\n$y^{2} + 5 y - 36=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-9"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $y^{2} + 5 y - 36=0$. Factor: $\\left(y - 4\\right) \\left(y + 9\\right)=0$. Set each factor to zero.  The valid solutions are $y=-9$, $y=4$.",
+      "anyOrder": true
+    },
+    {
+      "id": 128,
+      "text": "Solve for $p$ over the real numbers by factorisation.\n\n$p + 4=\\sqrt{p + 6}$",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$p$",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        }
+      ],
+      "solution": "Isolate the square root and square: $(p+4)^2=p+6$. Then $p^2+7p+10=(p+5)(p+2)=0$. Check $p=-5$ and $p=-2$: only $p=-2$ satisfies the original equation. The valid solution is $p=-2$."
+    },
+    {
+      "id": 129,
+      "text": "Solve for $y$ over the real numbers by factorisation.\n\n$- y^{2} - 11 y - 24=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-8"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-3"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $- y^{2} - 11 y - 24=0$. Factor: $- \\left(y + 3\\right) \\left(y + 8\\right)=0$. Set each factor to zero.  The valid solutions are $y=-8$, $y=-3$.",
+      "anyOrder": true
+    },
+    {
+      "id": 130,
+      "text": "Solve for $y$ over the real numbers by factorisation.\n\n$13 y - 42=y^{2}$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "6"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "7"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $- y^{2} + 13 y - 42=0$. Factor: $- \\left(y - 7\\right) \\left(y - 6\\right)=0$. Set each factor to zero.  The valid solutions are $y=6$, $y=7$.",
+      "anyOrder": true
+    },
+    {
+      "id": 131,
+      "text": "Solve for $x$ over the real numbers by factorisation.\n\n$\\left(x + 10\\right) \\left(x - 1\\right)=-24$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-7"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $x^{2} + 9 x + 14=0$. Factor: $\\left(x + 2\\right) \\left(x + 7\\right)=0$. Set each factor to zero.  The valid solutions are $x=-7$, $x=-2$.",
+      "anyOrder": true
+    },
+    {
+      "id": 132,
+      "text": "Solve for $y$ over the real numbers by factorisation.\n\n$4 k^{2} - 5 k y + y^{2}=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "k"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "4*k"
+          ]
+        }
+      ],
+      "solution": "Factor: $(y-k)(y-4k)=0$. If $k=0$, the two roots coincide; enter both as zero in that case. The valid solutions are $y=k$, $y=4 k$.",
+      "anyOrder": true
+    },
+    {
+      "id": 133,
+      "text": "Solve for $y$ over the real numbers by factorisation.\n\n$2 y^{2} - 61=101$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-9"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "9"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $2 y^{2} - 162=0$. Factor: $2 \\left(y - 9\\right) \\left(y + 9\\right)=0$. Set each factor to zero.  The valid solutions are $y=-9$, $y=9$.",
+      "anyOrder": true
+    },
+    {
+      "id": 134,
+      "text": "Solve for $y$ over the real numbers by factorisation.\n\n$2 y^{2} - 10=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "sqrt(5)"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-sqrt(5)"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $2 y^{2} - 10=0$. Factor: $2 \\left(y^{2} - 5\\right)=0$. Set each factor to zero.  The valid solutions are $y=\\sqrt{5}$, $y=- \\sqrt{5}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 135,
+      "text": "Solve for $h$ over the real numbers by factorisation.\n\n$h^{2} - 8=28$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$h$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-6"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$h$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "6"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $h^{2} - 36=0$. Factor: $\\left(h - 6\\right) \\left(h + 6\\right)=0$. Set each factor to zero.  The valid solutions are $h=-6$, $h=6$.",
+      "anyOrder": true
+    },
+    {
+      "id": 136,
+      "text": "Solve for $y$ over the real numbers by factorisation.\n\n$y^{2} - 4=10$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "sqrt(14)"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-sqrt(14)"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $y^{2} - 14=0$. The discriminant is $\\Delta=56$. $y=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.  The valid solutions are $y=\\sqrt{14}$, $y=- \\sqrt{14}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 137,
+      "text": "Solve for $p$ over the real numbers by factorisation.\n\n$\\sqrt{5 - 2 p} - 4=\\frac{p}{2}$",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$p$",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        }
+      ],
+      "solution": "Isolate the radical: $\\sqrt{5-2p}=4+p/2$. Square: $5-2p=16+4p+p^2/4$. Then $p^2+24p+44=0$, or $(p+2)(p+22)=0$. Check both roots; $p=-22$ makes the right side of the isolated equation negative. The valid solution is $p=-2$."
+    },
+    {
+      "id": 138,
+      "text": "Solve for $y$ over the real numbers by factorisation.\n\n$y^{2} + 28=100$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-6*sqrt(2)"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "6*sqrt(2)"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $y^{2} - 72=0$. The discriminant is $\\Delta=288$. $y=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.  The valid solutions are $y=- 6 \\sqrt{2}$, $y=6 \\sqrt{2}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 139,
+      "text": "Solve for $f$ over the real numbers by factorisation.\n\n$f \\left(2 f + 1\\right)=15$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$f$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-3"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$f$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "5/2"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $2 f^{2} + f - 15=0$. Factor: $\\left(f + 3\\right) \\left(2 f - 5\\right)=0$. Set each factor to zero.  The valid solutions are $f=-3$, $f=\\frac{5}{2}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 140,
+      "text": "Solve for $x$ over the real numbers by factorisation.\n\n$2 x=\\sqrt{21 x - 5}$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "1/4"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "5"
+          ]
+        }
+      ],
+      "solution": "Square: $4x^2=21x-5$. Factor: $(4x-1)(x-5)=0$. Both candidates are nonnegative and satisfy the original equation. The valid solutions are $x=\\frac{1}{4}$, $x=5$.",
+      "anyOrder": true
+    },
+    {
+      "id": 141,
+      "text": "Solve for $y$ over the real numbers by factorisation.\n\n$\\frac{5 y}{y - 2} + 2 + \\frac{3}{y}=- \\frac{6}{y^{2} - 2 y}$",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$",
+          "type": "expression",
+          "accepted": [
+            "1/7"
+          ]
+        }
+      ],
+      "solution": "Clear the denominators (which must be nonzero). $7 y^{2} - y=0$. Factor: $y \\left(7 y - 1\\right)=0$. Set each factor to zero.  The valid solution is $y=\\frac{1}{7}$. The excluded values are $y=0,2$; reject $y=0$."
+    },
+    {
+      "id": 142,
+      "text": "Solve over the reals: $\\frac{x+9}{x^2-9}+\\frac{1}{x+3}=\\frac{2}{x-3}$. State the type of solution and the excluded values.",
+      "fields": [
+        {
+          "id": "set",
+          "label": "Solution set",
+          "type": "choice",
+          "accepted": [
+            "All real numbers except excluded values"
+          ],
+          "options": [
+            "All real numbers except excluded values",
+            "No real solutions",
+            "Exactly two real solutions",
+            "Exactly one real solution"
+          ]
+        },
+        {
+          "id": "a",
+          "label": "Smaller excluded value",
+          "type": "expression",
+          "accepted": [
+            "-3"
+          ]
+        },
+        {
+          "id": "b",
+          "label": "Larger excluded value",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "The denominators require $x\\ne -3,3$. Multiply by $(x-3)(x+3)$: $x+9+x-3=2(x+3)$, which reduces to $2x+6=2x+6$. This holds for every real $x$ except $-3$ and $3$.",
+      "review": "Identity on its domain, not an ordinary quadratic."
+    },
+    {
+      "id": 143,
+      "text": "Solve for $y$ over the real numbers by factorisation.\n\n$\\frac{y - 2}{y + 1}=\\frac{2 y + 1}{y - 7}$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-13"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        }
+      ],
+      "solution": "Clear the denominators (which must be nonzero). $- y^{2} - 12 y + 13=0$. Factor: $- \\left(y - 1\\right) \\left(y + 13\\right)=0$. Set each factor to zero.  The valid solutions are $y=-13$, $y=1$. The excluded values are $y=-1,7$.",
+      "anyOrder": true
+    },
+    {
+      "id": 144,
+      "text": "Solve for $t$ over the real numbers by factorisation.\n\n$1 + \\frac{t - 2}{t - 1}=\\frac{5}{t^{2} - 4 t + 3} + \\frac{10}{3 - t}$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$t$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$t$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "3/2"
+          ]
+        }
+      ],
+      "solution": "Rearrange (clearing nonzero denominators if necessary): $- 2 t^{4} + 7 t^{3} + 4 t^{2} - 27 t + 18=0$. Factor: $- \\left(t - 3\\right) \\left(t - 1\\right) \\left(t + 2\\right) \\left(2 t - 3\\right)=0$.  The valid solutions are $t=-2$, $t=\\frac{3}{2}$. Reject $t=1,3$ because the denominators vanish.",
+      "anyOrder": true
+    },
+    {
+      "id": 145,
+      "text": "Solve for $m$ over the real numbers by factorisation.\n\n$\\frac{4}{m + 3} + \\frac{4}{4 - m^{2}}=\\frac{5 m - 5}{m^{2} + m - 6}$",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$m$",
+          "type": "expression",
+          "accepted": [
+            "-6"
+          ]
+        }
+      ],
+      "solution": "Rearrange (clearing nonzero denominators if necessary): $m^{4} + 10 m^{3} + 21 m^{2} - 36 m - 108=0$. Factor: $\\left(m - 2\\right) \\left(m + 3\\right)^{2} \\left(m + 6\\right)=0$.  The valid solution is $m=-6$. Reject $m=-3,-2,2$ because the denominators vanish."
+    },
+    {
+      "id": 146,
+      "text": "Solve for $t$ over the real numbers by factorisation.\n\n$5 \\sqrt{5 t + 1} - 4=5 t + 1$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$t$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$t$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "Let $u=\\sqrt{5t+1}\\geq 0$. Then $5u-4=u^2$, so $(u-1)(u-4)=0$. Set $5t+1=1$ or $16$ and solve. The valid solutions are $t=0$, $t=3$.",
+      "anyOrder": true
+    },
+    {
+      "id": 147,
+      "text": "Solve for $x$ over the real numbers by completing the square.\n\n$x^{2} + 10 x - 2=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-5 + 3*sqrt(3)"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-3*sqrt(3) - 5"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $x^{2} + 10 x - 2=0$. Complete the square: $\\left(x + 5\\right)^{2}=27$.  The valid solutions are $x=-5 + 3 \\sqrt{3}$, $x=- 3 \\sqrt{3} - 5$.",
+      "anyOrder": true
+    },
+    {
+      "id": 148,
+      "text": "Solve for $x$ over the real numbers by completing the square.\n\n$x^{2} + 4 x + 3=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-3"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $x^{2} + 4 x + 3=0$. Complete the square: $\\left(x + 2\\right)^{2}=1$.  The valid solutions are $x=-3$, $x=-1$.",
+      "anyOrder": true
+    },
+    {
+      "id": 149,
+      "text": "Solve for $p$ over the real numbers by completing the square.\n\n$p^{2} - 5=- 8 p$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$p$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-4 + sqrt(21)"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$p$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-sqrt(21) - 4"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $p^{2} + 8 p - 5=0$. Complete the square: $\\left(p + 4\\right)^{2}=21$.  The valid solutions are $p=-4 + \\sqrt{21}$, $p=- \\sqrt{21} - 4$.",
+      "anyOrder": true
+    },
+    {
+      "id": 150,
+      "text": "Solve for $x$ over the real numbers by completing the square.\n\n$2 \\left(x^{2} + 6 x\\right)=-4$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-3 + sqrt(7)"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-3 - sqrt(7)"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $2 x^{2} + 12 x + 4=0$. Complete the square: $\\left(x + 3\\right)^{2}=7$.  The valid solutions are $x=-3 + \\sqrt{7}$, $x=-3 - \\sqrt{7}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 151,
+      "text": "Solve for $x$ over the real numbers by completing the square.\n\n$x^{2} + 5 x + 9=0$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Solution",
+          "type": "text",
+          "accepted": [
+            "no solution",
+            "no real solution",
+            "none",
+            "empty set"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $x^{2} + 5 x + 9=0$. Complete the square: $\\left(x + \\frac{5}{2}\\right)^{2}=- \\frac{11}{4}$.  There are no real solutions."
+    },
+    {
+      "id": 152,
+      "text": "Solve for $t$ over the real numbers by completing the square.\n\n$t^{2} + 30=2 \\left(10 - 8 t\\right)$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$t$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-8 - 3*sqrt(6)"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$t$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-8 + 3*sqrt(6)"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $t^{2} + 16 t + 10=0$. Complete the square: $\\left(t + 8\\right)^{2}=54$.  The valid solutions are $t=-8 - 3 \\sqrt{6}$, $t=-8 + 3 \\sqrt{6}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 153,
+      "text": "Solve for $x$ over the real numbers by completing the square.\n\n$3 x^{2} + 6 x - 2=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-1 + sqrt(15)/3"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-sqrt(15)/3 - 1"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $3 x^{2} + 6 x - 2=0$. Complete the square: $\\left(x + 1\\right)^{2}=\\frac{5}{3}$.  The valid solutions are $x=-1 + \\frac{\\sqrt{15}}{3}$, $x=- \\frac{\\sqrt{15}}{3} - 1$.",
+      "anyOrder": true
+    },
+    {
+      "id": 154,
+      "text": "Solve for $z$ over the real numbers by completing the square.\n\n$z^{2} + 8 z - 6=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$z$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-4 + sqrt(22)"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$z$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-sqrt(22) - 4"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $z^{2} + 8 z - 6=0$. Complete the square: $\\left(z + 4\\right)^{2}=22$.  The valid solutions are $z=-4 + \\sqrt{22}$, $z=- \\sqrt{22} - 4$.",
+      "anyOrder": true
+    },
+    {
+      "id": 155,
+      "text": "Solve for $z$ over the real numbers by completing the square.\n\n$2 z^{2}=11 z$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$z$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$z$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "11/2"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $2 z^{2} - 11 z=0$. Complete the square: $\\left(z - \\frac{11}{4}\\right)^{2}=\\frac{121}{16}$.  The valid solutions are $z=0$, $z=\\frac{11}{2}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 156,
+      "text": "Solve for $z$ over the real numbers by completing the square.\n\n$- z^{2} + 4 z + 5=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$z$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$z$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "5"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $- z^{2} + 4 z + 5=0$. Complete the square: $\\left(z - 2\\right)^{2}=9$.  The valid solutions are $z=-1$, $z=5$.",
+      "anyOrder": true
+    },
+    {
+      "id": 157,
+      "text": "Solve for $k$ in terms of $a$ by completing the square. Assume $a\\ne0$ and $|a|<3$ (two distinct real roots).\n\n$a k^{2} + a + 6 k=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$k$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "(-sqrt(9 - a^2) - 3)/a"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$k$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "(sqrt(9 - a^2) - 3)/a"
+          ]
+        }
+      ],
+      "solution": "Divide by $a$ and complete the square: $(k+3/a)^2=(9-a^2)/a^2$. If $a=0$, $k=0$; if $|a|=3$, one repeated root; if $|a|>3$, no real roots. The valid solutions are $k=\\frac{- \\sqrt{9 - a^{2}} - 3}{a}$, $k=\\frac{\\sqrt{9 - a^{2}} - 3}{a}$.",
+      "anyOrder": true,
+      "review": "Clarified parameter assumptions for the two entered roots; solution covers remaining cases."
+    },
+    {
+      "id": 158,
+      "text": "Solve for $y$ in terms of $p,q,r$ by completing the square. Assume $p\\ne0$ and $q^2-4pr>0$.\n\n$p y^{2} + q y + r=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "(-q - sqrt(-4*p*r + q^2))/(2*p)"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "(-q + sqrt(-4*p*r + q^2))/(2*p)"
+          ]
+        }
+      ],
+      "solution": "Divide by $p$: $y^2+(q/p)y=-r/p$. Complete the square: $(y+q/(2p))^2=(q^2-4pr)/(4p^2)$. A zero discriminant gives one repeated root; a negative discriminant gives no real roots. If $p=0$, the equation is linear or degenerate. The valid solutions are $y=\\frac{- q - \\sqrt{- 4 p r + q^{2}}}{2 p}$, $y=\\frac{- q + \\sqrt{- 4 p r + q^{2}}}{2 p}$.",
+      "anyOrder": true,
+      "review": "Clarified assumptions for two distinct real roots."
+    },
+    {
+      "id": 159,
+      "text": "Solve for $t$ over the real numbers using the quadratic formula.\n\n$3 t^{2} + t - 4=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$t$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-4/3"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$t$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $3 t^{2} + t - 4=0$. The discriminant is $\\Delta=49$. $t=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.  The valid solutions are $t=- \\frac{4}{3}$, $t=1$.",
+      "anyOrder": true
+    },
+    {
+      "id": 160,
+      "text": "Solve for $x$ over the real numbers using the quadratic formula.\n\n$x^{2} - 5 x - 3=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "5/2 - sqrt(37)/2"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "5/2 + sqrt(37)/2"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $x^{2} - 5 x - 3=0$. The discriminant is $\\Delta=37$. $x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.  The valid solutions are $x=\\frac{5}{2} - \\frac{\\sqrt{37}}{2}$, $x=\\frac{5}{2} + \\frac{\\sqrt{37}}{2}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 161,
+      "text": "Solve for $t$ over the real numbers using the quadratic formula.\n\n$2 t^{2} + 6 t + 5=0$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Solution",
+          "type": "text",
+          "accepted": [
+            "no solution",
+            "no real solution",
+            "none",
+            "empty set"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $2 t^{2} + 6 t + 5=0$. The discriminant is $\\Delta=-4$. $t=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.  There are no real solutions."
+    },
+    {
+      "id": 162,
+      "text": "Solve for $p$ over the real numbers using the quadratic formula.\n\n$2 p \\left(2 p + 1\\right)=2$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$p$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$p$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "1/2"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $4 p^{2} + 2 p - 2=0$. The discriminant is $\\Delta=36$. $p=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.  The valid solutions are $p=-1$, $p=\\frac{1}{2}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 163,
+      "text": "Solve for $t$ over the real numbers using the quadratic formula.\n\n$- 3 t^{2} + 5 t - 8=0$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Solution",
+          "type": "text",
+          "accepted": [
+            "no solution",
+            "no real solution",
+            "none",
+            "empty set"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $- 3 t^{2} + 5 t - 8=0$. The discriminant is $\\Delta=-71$. $t=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.  There are no real solutions."
+    },
+    {
+      "id": 164,
+      "text": "Solve for $t$ over the real numbers using the quadratic formula.\n\n$5 t^{2} + 3 t - 3=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$t$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-3/10 + sqrt(69)/10"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$t$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-sqrt(69)/10 - 3/10"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $5 t^{2} + 3 t - 3=0$. The discriminant is $\\Delta=69$. $t=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.  The valid solutions are $t=- \\frac{3}{10} + \\frac{\\sqrt{69}}{10}$, $t=- \\frac{\\sqrt{69}}{10} - \\frac{3}{10}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 165,
+      "text": "Solve for $t$ over the real numbers using the quadratic formula.\n\n$t^{2} - 4 t + 2=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$t$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "sqrt(2) + 2"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$t$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "2 - sqrt(2)"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $t^{2} - 4 t + 2=0$. The discriminant is $\\Delta=8$. $t=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.  The valid solutions are $t=\\sqrt{2} + 2$, $t=2 - \\sqrt{2}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 166,
+      "text": "Solve for $k$ over the real numbers using the quadratic formula.\n\n$9 \\left(k^{2} - 1\\right)=7 k$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$k$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "7/18 - sqrt(373)/18"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$k$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "7/18 + sqrt(373)/18"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $9 k^{2} - 7 k - 9=0$. The discriminant is $\\Delta=373$. $k=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.  The valid solutions are $k=\\frac{7}{18} - \\frac{\\sqrt{373}}{18}$, $k=\\frac{7}{18} + \\frac{\\sqrt{373}}{18}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 167,
+      "text": "Solve for $f$ over the real numbers using the quadratic formula.\n\n$3 f - 2=- 2 f^{2}$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$f$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$f$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "1/2"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $2 f^{2} + 3 f - 2=0$. The discriminant is $\\Delta=25$. $f=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.  The valid solutions are $f=-2$, $f=\\frac{1}{2}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 168,
+      "text": "Solve for $t$ over the real numbers using the quadratic formula.\n\n$t^{2} + t + 1=0$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Solution",
+          "type": "text",
+          "accepted": [
+            "no solution",
+            "no real solution",
+            "none",
+            "empty set"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $t^{2} + t + 1=0$. The discriminant is $\\Delta=-3$. $t=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.  There are no real solutions."
+    },
+    {
+      "id": 169,
+      "text": "Solve for $x$ over the real numbers using substitution.\n\n$-24=\\left(x^{2} + 5 x\\right)^{2} + 10 \\left(x^{2} + 5 x\\right)$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-4"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-3"
+          ]
+        },
+        {
+          "id": "root_3",
+          "label": "$x$ (solution 3)",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        },
+        {
+          "id": "root_4",
+          "label": "$x$ (solution 4)",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        }
+      ],
+      "solution": "Let $u=x^2+5x$. Then $u^2+10u+24=(u+4)(u+6)=0$. Substitute each value: $x^2+5x+4=0$ or $x^2+5x+6=0$ and factor. The valid solutions are $x=-4$, $x=-3$, $x=-2$, $x=-1$.",
+      "anyOrder": true
+    },
+    {
+      "id": 170,
+      "text": "Solve for $x$ over the real numbers using substitution.\n\n$\\left(x^{2} - 2 x\\right)^{2} - 8=7 \\left(x^{2} - 2 x\\right)$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "root_3",
+          "label": "$x$ (solution 3)",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "Let $u=x^2-2x$. Then $u^2-7u-8=(u-8)(u+1)=0$. Thus $x^2-2x-8=0$ or $(x-1)^2=0$. The valid solutions are $x=-2$, $x=1$, $x=4$.",
+      "anyOrder": true
+    },
+    {
+      "id": 171,
+      "text": "Solve for $x$ over the real numbers using substitution.\n\n$x^{2} + 3 x - \\frac{56}{x \\left(x + 3\\right)}=26$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-7"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        },
+        {
+          "id": "root_3",
+          "label": "$x$ (solution 3)",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "root_4",
+          "label": "$x$ (solution 4)",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "Let $u=x^2+3x\\ne0$. Multiply by $u$: $u^2-26u-56=(u-28)(u+2)=0$. Solve $x^2+3x-28=0$ or $x^2+3x+2=0$. The valid solutions are $x=-7$, $x=-2$, $x=-1$, $x=4$.",
+      "anyOrder": true
+    },
+    {
+      "id": 172,
+      "text": "Solve for $x$ over the real numbers using substitution.\n\n$x^{2} + x - 18 + \\frac{72}{x^{2} + x}=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-4"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-3"
+          ]
+        },
+        {
+          "id": "root_3",
+          "label": "$x$ (solution 3)",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "root_4",
+          "label": "$x$ (solution 4)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "Let $u=x^2+x\\ne0$. Multiply by $u$: $u^2-18u+72=(u-6)(u-12)=0$. Solve $x^2+x-6=0$ or $x^2+x-12=0$. The valid solutions are $x=-4$, $x=-3$, $x=2$, $x=3$.",
+      "anyOrder": true
+    },
+    {
+      "id": 173,
+      "text": "Solve for $x$ over the real numbers using substitution.\n\n$x^{2} - 4 x - 7 \\left(- x^{2} + 4 x\\right) + 10=-2$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "2 - sqrt(10)/2"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "sqrt(10)/2 + 2"
+          ]
+        }
+      ],
+      "solution": "Let $u=x^2-4x$. Then $u+10+7u=-2$, so $u=-3/2$. Solve $x^2-4x+3/2=0$ using the quadratic formula. The valid solutions are $x=2 - \\frac{\\sqrt{10}}{2}$, $x=\\frac{\\sqrt{10}}{2} + 2$.",
+      "anyOrder": true
+    },
+    {
+      "id": 174,
+      "text": "Solve for $x$ over the real numbers using substitution.\n\n$\\frac{9}{x^{2} + 2 x - 12}=x^{2} + 2 x - 12$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-5"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "root_3",
+          "label": "$x$ (solution 3)",
+          "type": "expression",
+          "accepted": [
+            "-1 + sqrt(10)"
+          ]
+        },
+        {
+          "id": "root_4",
+          "label": "$x$ (solution 4)",
+          "type": "expression",
+          "accepted": [
+            "-sqrt(10) - 1"
+          ]
+        }
+      ],
+      "solution": "Let $u=x^2+2x-12\\ne0$. Then $9=u^2$, so $u=3$ or $-3$. Solve $x^2+2x-15=0$ or $x^2+2x-9=0$. The valid solutions are $x=-5$, $x=3$, $x=-1 + \\sqrt{10}$, $x=- \\sqrt{10} - 1$.",
+      "anyOrder": true
+    },
+    {
+      "id": 175,
+      "text": "Determine a monic quadratic equation with roots 3 and −2. Enter the expression on the left of = 0.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Left-hand side",
+          "type": "expression",
+          "accepted": [
+            "x^2 - x - 6"
+          ]
+        }
+      ],
+      "solution": "$\\left(x - 3\\right) \\left(x + 2\\right)=0$; expanding gives $x^{2} - x - 6=0$.",
+      "review": "Specified a unique representative of the family of equivalent quadratic equations."
+    },
+    {
+      "id": 176,
+      "text": "Determine a monic quadratic equation for a graph with x-intercepts (−4; 0) and (4; 0). Enter the expression on the left of = 0.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Left-hand side",
+          "type": "expression",
+          "accepted": [
+            "x^2 - 16"
+          ]
+        }
+      ],
+      "solution": "$\\left(x - 4\\right) \\left(x + 4\\right)=0$; expanding gives $x^{2} - 16=0$.",
+      "review": "Specified a unique representative of the family of equivalent quadratic equations."
+    },
+    {
+      "id": 177,
+      "text": "Determine a quadratic equation $ax^2+bx+c=0$ with integer coefficients, roots $-1/2$ and $3$, and the smallest positive integer leading coefficient. Enter the expression on the left of = 0.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Left-hand side",
+          "type": "expression",
+          "accepted": [
+            "2*x^2 - 5*x - 3"
+          ]
+        }
+      ],
+      "solution": "$\\left(x - 3\\right) \\left(x + \\frac{1}{2}\\right)=0$; expanding and multiplying by 2 gives $2 x^{2} - 5 x - 3=0$.",
+      "review": "Specified a unique representative of the family of equivalent quadratic equations."
+    },
+    {
+      "id": 178,
+      "text": "Given that $x=1$ is a root of $kx^2-7x+4=0$, determine $k$ and the other root.",
+      "fields": [
+        {
+          "id": "k",
+          "label": "$k$",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "root",
+          "label": "Other root",
+          "type": "expression",
+          "accepted": [
+            "4/3"
+          ]
+        }
+      ],
+      "solution": "Substitute $x=1$: $k-7+4=0$, so $k=3$. Factor $3x^2-7x+4=(3x-4)(x-1)$; the other root is $4/3$."
+    },
+    {
+      "id": 179,
+      "text": "One root of $2x^2-3x=p$ is $2\\frac12$. Find $p$ and the other root.",
+      "fields": [
+        {
+          "id": "p",
+          "label": "$p$",
+          "type": "expression",
+          "accepted": [
+            "5"
+          ]
+        },
+        {
+          "id": "root",
+          "label": "Other root",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        }
+      ],
+      "solution": "Substitute $x=5/2$: $p=2(5/2)^2-3(5/2)=5$. Then $2x^2-3x-5=(2x-5)(x+1)=0$, so the other root is $-1$."
+    },
+    {
+      "id": 180,
+      "text": "Solve for $y$ over the real numbers using a suitable method.\n\n$24 y^{2} + 61 y - 8=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-8/3"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "1/8"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $24 y^{2} + 61 y - 8=0$. Factor: $\\left(3 y + 8\\right) \\left(8 y - 1\\right)=0$. Set each factor to zero.  The valid solutions are $y=- \\frac{8}{3}$, $y=\\frac{1}{8}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 181,
+      "text": "Solve for $x$ over the real numbers using a suitable method.\n\n$8 x^{2} + 16 x=42$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-7/2"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "3/2"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $8 x^{2} + 16 x - 42=0$. Factor: $2 \\left(2 x - 3\\right) \\left(2 x + 7\\right)=0$. Set each factor to zero.  The valid solutions are $x=- \\frac{7}{2}$, $x=\\frac{3}{2}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 182,
+      "text": "Solve for $t$ over the real numbers using a suitable method.\n\n$9 t^{2}=24 t - 12$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$t$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "2/3"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$t$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $9 t^{2} - 24 t + 12=0$. Factor: $3 \\left(t - 2\\right) \\left(3 t - 2\\right)=0$. Set each factor to zero.  The valid solutions are $t=\\frac{2}{3}$, $t=2$.",
+      "anyOrder": true
+    },
+    {
+      "id": 183,
+      "text": "Solve for $y$ over the real numbers using a suitable method.\n\n$- 5 y^{2} + 0 y + 5=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $5 - 5 y^{2}=0$. Factor: $- 5 \\left(y - 1\\right) \\left(y + 1\\right)=0$. Set each factor to zero.  The valid solutions are $y=-1$, $y=1$.",
+      "anyOrder": true
+    },
+    {
+      "id": 184,
+      "text": "Solve for $m$ over the real numbers using a suitable method.\n\n$3 m^{2} + 12=15 m$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$m$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$m$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $3 m^{2} - 15 m + 12=0$. Factor: $3 \\left(m - 4\\right) \\left(m - 1\\right)=0$. Set each factor to zero.  The valid solutions are $m=1$, $m=4$.",
+      "anyOrder": true
+    },
+    {
+      "id": 185,
+      "text": "Solve for $y$ over the real numbers using a suitable method.\n\n$49 y^{2} + 0 y - 25=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-5/7"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "5/7"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $49 y^{2} - 25=0$. Factor: $\\left(7 y - 5\\right) \\left(7 y + 5\\right)=0$. Set each factor to zero.  The valid solutions are $y=- \\frac{5}{7}$, $y=\\frac{5}{7}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 186,
+      "text": "Solve for $w$ over the real numbers using a suitable method.\n\n$72=- 12 w^{2} + 66 w$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$w$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "3/2"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$w$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $12 w^{2} - 66 w + 72=0$. Factor: $6 \\left(w - 4\\right) \\left(2 w - 3\\right)=0$. Set each factor to zero.  The valid solutions are $w=\\frac{3}{2}$, $w=4$.",
+      "anyOrder": true
+    },
+    {
+      "id": 187,
+      "text": "Solve for $y$ over the real numbers using a suitable method.\n\n$- 40 y^{2} + 58 y - 12=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "1/4"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "6/5"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $- 40 y^{2} + 58 y - 12=0$. Factor: $- 2 \\left(4 y - 1\\right) \\left(5 y - 6\\right)=0$. Set each factor to zero.  The valid solutions are $y=\\frac{1}{4}$, $y=\\frac{6}{5}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 188,
+      "text": "Solve for $n$ over the real numbers using a suitable method.\n\n$- 24 n^{2} + 37 n + 72=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$n$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-9/8"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$n$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "8/3"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $- 24 n^{2} + 37 n + 72=0$. Factor: $- \\left(3 n - 8\\right) \\left(8 n + 9\\right)=0$. Set each factor to zero.  The valid solutions are $n=- \\frac{9}{8}$, $n=\\frac{8}{3}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 189,
+      "text": "Solve for $y$ over the real numbers using a suitable method.\n\n$6 y^{2} + 7 y - 24=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-8/3"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "3/2"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $6 y^{2} + 7 y - 24=0$. Factor: $\\left(2 y - 3\\right) \\left(3 y + 8\\right)=0$. Set each factor to zero.  The valid solutions are $y=- \\frac{8}{3}$, $y=\\frac{3}{2}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 190,
+      "text": "Solve for $x$ over the real numbers using a suitable method.\n\n$3=x \\left(2 x - 5\\right)$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-1/2"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $- 2 x^{2} + 5 x + 3=0$. Factor: $- \\left(x - 3\\right) \\left(2 x + 1\\right)=0$. Set each factor to zero.  The valid solutions are $x=- \\frac{1}{2}$, $x=3$.",
+      "anyOrder": true
+    },
+    {
+      "id": 191,
+      "text": "Solve for $y$ over the real numbers using a suitable method.\n\n$- 18 y^{2} - 55 y - 25=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-5/2"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-5/9"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $- 18 y^{2} - 55 y - 25=0$. Factor: $- \\left(2 y + 5\\right) \\left(9 y + 5\\right)=0$. Set each factor to zero.  The valid solutions are $y=- \\frac{5}{2}$, $y=- \\frac{5}{9}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 192,
+      "text": "Solve for $y$ over the real numbers using a suitable method.\n\n$- 25 y^{2} + 25 y - 4=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "1/5"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "4/5"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $- 25 y^{2} + 25 y - 4=0$. Factor: $- \\left(5 y - 4\\right) \\left(5 y - 1\\right)=0$. Set each factor to zero.  The valid solutions are $y=\\frac{1}{5}$, $y=\\frac{4}{5}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 193,
+      "text": "Solve for $g$ over the real numbers using a suitable method.\n\n$24 g + 8 \\left(1 - 4 g^{2}\\right)=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$g$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-1/4"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$g$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $- 32 g^{2} + 24 g + 8=0$. Factor: $- 8 \\left(g - 1\\right) \\left(4 g + 1\\right)=0$. Set each factor to zero.  The valid solutions are $g=- \\frac{1}{4}$, $g=1$.",
+      "anyOrder": true
+    },
+    {
+      "id": 194,
+      "text": "Solve for $y$ over the real numbers using a suitable method.\n\n$9 y^{2} - 13 y - 10=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-5/9"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $9 y^{2} - 13 y - 10=0$. Factor: $\\left(y - 2\\right) \\left(9 y + 5\\right)=0$. Set each factor to zero.  The valid solutions are $y=- \\frac{5}{9}$, $y=2$.",
+      "anyOrder": true
+    },
+    {
+      "id": 195,
+      "text": "Solve for $p$ over the real numbers using a suitable method.\n\n$\\left(5 p + 1\\right) \\left(7 p - 3\\right)=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$p$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-1/5"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$p$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "3/7"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $35 p^{2} - 8 p - 3=0$. The discriminant is $\\Delta=484$. $p=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.  The valid solutions are $p=- \\frac{1}{5}$, $p=\\frac{3}{7}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 196,
+      "text": "Solve for $y$ over the real numbers using a suitable method.\n\n$- 81 y^{2} - 99 y - 18=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-2/9"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $- 81 y^{2} - 99 y - 18=0$. Factor: $- 9 \\left(y + 1\\right) \\left(9 y + 2\\right)=0$. Set each factor to zero.  The valid solutions are $y=-1$, $y=- \\frac{2}{9}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 197,
+      "text": "Solve for $y$ over the real numbers using a suitable method.\n\n$14 y^{2} - 81 y + 81=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "9/7"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "9/2"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $14 y^{2} - 81 y + 81=0$. Factor: $\\left(2 y - 9\\right) \\left(7 y - 9\\right)=0$. Set each factor to zero.  The valid solutions are $y=\\frac{9}{7}$, $y=\\frac{9}{2}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 198,
+      "text": "Determine the discriminant and nature of the roots of $x^{2} + 3 x=-2$.",
+      "fields": [
+        {
+          "id": "disc",
+          "label": "Discriminant",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "nature",
+          "label": "Nature of roots",
+          "type": "choice",
+          "accepted": [
+            "Two distinct rational real roots"
+          ],
+          "options": [
+            "Two distinct rational real roots",
+            "Two distinct irrational real roots",
+            "Equal rational real roots",
+            "No real roots"
+          ]
+        }
+      ],
+      "solution": "$x^{2} + 3 x + 2=0$. $\\Delta=b^2-4ac=1$. Two distinct rational real roots."
+    },
+    {
+      "id": 199,
+      "text": "Determine the discriminant and nature of the roots of $x^{2} + 9=6 x$.",
+      "fields": [
+        {
+          "id": "disc",
+          "label": "Discriminant",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "nature",
+          "label": "Nature of roots",
+          "type": "choice",
+          "accepted": [
+            "Equal rational real roots"
+          ],
+          "options": [
+            "Two distinct rational real roots",
+            "Two distinct irrational real roots",
+            "Equal rational real roots",
+            "No real roots"
+          ]
+        }
+      ],
+      "solution": "$x^{2} - 6 x + 9=0$. $\\Delta=b^2-4ac=0$. Equal rational real roots."
+    },
+    {
+      "id": 200,
+      "text": "Determine the discriminant and nature of the roots of $6 y^{2} - 6 y - 1=0$.",
+      "fields": [
+        {
+          "id": "disc",
+          "label": "Discriminant",
+          "type": "expression",
+          "accepted": [
+            "60"
+          ]
+        },
+        {
+          "id": "nature",
+          "label": "Nature of roots",
+          "type": "choice",
+          "accepted": [
+            "Two distinct irrational real roots"
+          ],
+          "options": [
+            "Two distinct rational real roots",
+            "Two distinct irrational real roots",
+            "Equal rational real roots",
+            "No real roots"
+          ]
+        }
+      ],
+      "solution": "$6 y^{2} - 6 y - 1=0$. $\\Delta=b^2-4ac=60$. Two distinct irrational real roots."
+    },
+    {
+      "id": 201,
+      "text": "Determine the discriminant and nature of the roots of $4 t^{2} - 19 t - 5=0$.",
+      "fields": [
+        {
+          "id": "disc",
+          "label": "Discriminant",
+          "type": "expression",
+          "accepted": [
+            "441"
+          ]
+        },
+        {
+          "id": "nature",
+          "label": "Nature of roots",
+          "type": "choice",
+          "accepted": [
+            "Two distinct rational real roots"
+          ],
+          "options": [
+            "Two distinct rational real roots",
+            "Two distinct irrational real roots",
+            "Equal rational real roots",
+            "No real roots"
+          ]
+        }
+      ],
+      "solution": "$4 t^{2} - 19 t - 5=0$. $\\Delta=b^2-4ac=441$. Two distinct rational real roots."
+    },
+    {
+      "id": 202,
+      "text": "Determine the discriminant and nature of the roots of $z^{2}=3$.",
+      "fields": [
+        {
+          "id": "disc",
+          "label": "Discriminant",
+          "type": "expression",
+          "accepted": [
+            "12"
+          ]
+        },
+        {
+          "id": "nature",
+          "label": "Nature of roots",
+          "type": "choice",
+          "accepted": [
+            "Two distinct irrational real roots"
+          ],
+          "options": [
+            "Two distinct rational real roots",
+            "Two distinct irrational real roots",
+            "Equal rational real roots",
+            "No real roots"
+          ]
+        }
+      ],
+      "solution": "$z^{2} - 3=0$. $\\Delta=b^2-4ac=12$. Two distinct irrational real roots."
+    },
+    {
+      "id": 203,
+      "text": "Determine the discriminant and nature of the roots of $0=p^{2} + 5 p + 8$.",
+      "fields": [
+        {
+          "id": "disc",
+          "label": "Discriminant",
+          "type": "expression",
+          "accepted": [
+            "-7"
+          ]
+        },
+        {
+          "id": "nature",
+          "label": "Nature of roots",
+          "type": "choice",
+          "accepted": [
+            "No real roots"
+          ],
+          "options": [
+            "Two distinct rational real roots",
+            "Two distinct irrational real roots",
+            "Equal rational real roots",
+            "No real roots"
+          ]
+        }
+      ],
+      "solution": "$- p^{2} - 5 p - 8=0$. $\\Delta=b^2-4ac=-7$. No real roots."
+    },
+    {
+      "id": 204,
+      "text": "Determine the discriminant and nature of the roots of $x^{2}=36$.",
+      "fields": [
+        {
+          "id": "disc",
+          "label": "Discriminant",
+          "type": "expression",
+          "accepted": [
+            "144"
+          ]
+        },
+        {
+          "id": "nature",
+          "label": "Nature of roots",
+          "type": "choice",
+          "accepted": [
+            "Two distinct rational real roots"
+          ],
+          "options": [
+            "Two distinct rational real roots",
+            "Two distinct irrational real roots",
+            "Equal rational real roots",
+            "No real roots"
+          ]
+        }
+      ],
+      "solution": "$x^{2} - 36=0$. $\\Delta=b^2-4ac=144$. Two distinct rational real roots."
+    },
+    {
+      "id": 205,
+      "text": "Determine the discriminant and nature of the roots of $m^{2} + 4 m=1$.",
+      "fields": [
+        {
+          "id": "disc",
+          "label": "Discriminant",
+          "type": "expression",
+          "accepted": [
+            "20"
+          ]
+        },
+        {
+          "id": "nature",
+          "label": "Nature of roots",
+          "type": "choice",
+          "accepted": [
+            "Two distinct irrational real roots"
+          ],
+          "options": [
+            "Two distinct rational real roots",
+            "Two distinct irrational real roots",
+            "Equal rational real roots",
+            "No real roots"
+          ]
+        }
+      ],
+      "solution": "$m^{2} + 4 m - 1=0$. $\\Delta=b^2-4ac=20$. Two distinct irrational real roots."
+    },
+    {
+      "id": 206,
+      "text": "Determine the discriminant and nature of the roots of $x^{2} - 3 x + 11=0$.",
+      "fields": [
+        {
+          "id": "disc",
+          "label": "Discriminant",
+          "type": "expression",
+          "accepted": [
+            "-35"
+          ]
+        },
+        {
+          "id": "nature",
+          "label": "Nature of roots",
+          "type": "choice",
+          "accepted": [
+            "No real roots"
+          ],
+          "options": [
+            "Two distinct rational real roots",
+            "Two distinct irrational real roots",
+            "Equal rational real roots",
+            "No real roots"
+          ]
+        }
+      ],
+      "solution": "$x^{2} - 3 x + 11=0$. $\\Delta=b^2-4ac=-35$. No real roots."
+    },
+    {
+      "id": 207,
+      "text": "Determine the discriminant and nature of the roots of $y^{2} + 1 \\cdot \\frac{1}{4}=y$.",
+      "fields": [
+        {
+          "id": "disc",
+          "label": "Discriminant",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "nature",
+          "label": "Nature of roots",
+          "type": "choice",
+          "accepted": [
+            "Equal rational real roots"
+          ],
+          "options": [
+            "Two distinct rational real roots",
+            "Two distinct irrational real roots",
+            "Equal rational real roots",
+            "No real roots"
+          ]
+        }
+      ],
+      "solution": "$y^{2} - y + \\frac{1}{4}=0$. $\\Delta=b^2-4ac=0$. Equal rational real roots."
+    },
+    {
+      "id": 208,
+      "text": "Given $x^2+bx-2+k(x^2+3x+2)=0$, with $k\\ne -1$. Show that $\\Delta=k^2+6bk+b^2+8$ by entering the coefficients in standard form, then the expanded discriminant.",
+      "fields": [
+        {
+          "id": "a",
+          "label": "Coefficient of $x^2$",
+          "type": "expression",
+          "accepted": [
+            "k+1"
+          ]
+        },
+        {
+          "id": "b",
+          "label": "Coefficient of $x$",
+          "type": "expression",
+          "accepted": [
+            "b+3*k"
+          ]
+        },
+        {
+          "id": "c",
+          "label": "Constant term",
+          "type": "expression",
+          "accepted": [
+            "2*k-2"
+          ]
+        },
+        {
+          "id": "disc",
+          "label": "Discriminant",
+          "type": "expression",
+          "accepted": [
+            "k^2+6*b*k+b^2+8"
+          ]
+        }
+      ],
+      "solution": "Standard form: $(1+k)x^2+(b+3k)x+(2k-2)=0$. Thus $\\Delta=(b+3k)^2-4(1+k)(2k-2)=k^2+6bk+b^2+8$."
+    },
+    {
+      "id": 209,
+      "text": "Given $x^2+bx-2+k(x^2+3x+2)=0$, with $k\\ne -1$. If $b=0$, determine the discriminant and whether the roots are real and distinct.",
+      "fields": [
+        {
+          "id": "disc",
+          "label": "Discriminant",
+          "type": "expression",
+          "accepted": [
+            "k^2+8"
+          ]
+        },
+        {
+          "id": "nature",
+          "label": "Nature",
+          "type": "choice",
+          "accepted": [
+            "Always real and distinct"
+          ],
+          "options": [
+            "Always real and distinct",
+            "Always equal",
+            "Always non-real",
+            "Depends on k"
+          ]
+        }
+      ],
+      "solution": "$\\Delta=k^2+8>0$ for every real $k$. Thus the roots are real and distinct; rationality depends on the value of $k$."
+    },
+    {
+      "id": 210,
+      "text": "Given $x^2+bx-2+k(x^2+3x+2)=0$, with $k\\ne -1$. If $b=2k$, find the values of $k$ for which the roots are equal.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Solution",
+          "type": "text",
+          "accepted": [
+            "no real solution",
+            "no solution",
+            "none",
+            "empty set"
+          ]
+        }
+      ],
+      "solution": "$\\Delta=k^2+12k^2+4k^2+8=17k^2+8>0$ for every real $k$. There is no real $k$ for repeated roots."
+    },
+    {
+      "id": 211,
+      "text": "Show that $k^2x^2+2=kx-x^2$ has non-real roots for all real $k$. Enter the discriminant and its sign.",
+      "fields": [
+        {
+          "id": "disc",
+          "label": "Discriminant",
+          "type": "expression",
+          "accepted": [
+            "-7*k^2-8"
+          ]
+        },
+        {
+          "id": "sign",
+          "label": "Sign",
+          "type": "choice",
+          "accepted": [
+            "Always negative"
+          ],
+          "options": [
+            "Always negative",
+            "Always positive",
+            "Sometimes zero"
+          ]
+        }
+      ],
+      "solution": "$(k^2+1)x^2-kx+2=0$. Then $\\Delta=k^2-8(k^2+1)=-7k^2-8<0$ for all real $k$."
+    },
+    {
+      "id": 212,
+      "text": "The equation $x^2+12x=3kx^2+2k$ has real roots. Find the greatest integer $k$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Greatest integer",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "$(1-3k)x^2+12x-2k=0$. Require $\\Delta=144+8k-24k^2\\geq0$, so $(1-\\sqrt{217})/6\\leq k\\leq(1+\\sqrt{217})/6$. The greatest integer is 2."
+    },
+    {
+      "id": 213,
+      "text": "The equation $x^2+12x=3kx^2+2k$ has real roots. Choose a rational value of $k$ from these options for which the roots are rational.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "$k$",
+          "type": "choice",
+          "accepted": [
+            "0"
+          ],
+          "options": [
+            "0",
+            "1",
+            "1/2",
+            "-1"
+          ]
+        }
+      ],
+      "solution": "For $k=0$, $x^2+12x=x(x+12)=0$, so both roots are rational. The other options yield nonsquare discriminants.",
+      "review": "Restricted to a choice of values; several rational values exist."
+    },
+    {
+      "id": 214,
+      "text": "Consider $k=\\frac{x^2-4}{2x-5}$, where $x\\ne 5/2$. Find a value of $k$ for which the roots are equal.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "$k$",
+          "type": "expression",
+          "accepted": [
+            "1",
+            "4"
+          ]
+        }
+      ],
+      "solution": "$x^2-2kx+5k-4=0$. Equal roots require $\\Delta=4k^2-20k+16=4(k-1)(k-4)=0$, so $k=1$ or $4$."
+    },
+    {
+      "id": 215,
+      "text": "Consider $k=\\frac{x^2-4}{2x-5}$, where $x\\ne 5/2$. Choose an integer $k$ for which the roots are rational and unequal.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "$k$",
+          "type": "choice",
+          "accepted": [
+            "0"
+          ],
+          "options": [
+            "0",
+            "2",
+            "3",
+            "6"
+          ]
+        }
+      ],
+      "solution": "$x^2-2kx+5k-4=0$. For $k=0$, $x^2-4=0$, giving distinct rational roots $x=\\pm2$. The other options yield negative or nonsquare discriminants.",
+      "review": "Converted open-ended choice of valid integer to a finite choice."
+    },
+    {
+      "id": 216,
+      "text": "Prove that $x^2-(a+b)x+ab-p^2=0$ has real roots for all real $a,b,p$. Enter a sum-of-squares expression for its discriminant and the sign.",
+      "fields": [
+        {
+          "id": "disc",
+          "label": "Discriminant",
+          "type": "expression",
+          "accepted": [
+            "(a-b)^2+4*p^2"
+          ]
+        },
+        {
+          "id": "sign",
+          "label": "Sign",
+          "type": "choice",
+          "accepted": [
+            "Nonnegative"
+          ],
+          "options": [
+            "Nonnegative",
+            "Always negative",
+            "Always zero"
+          ]
+        }
+      ],
+      "solution": "$\\Delta=(a+b)^2-4(ab-p^2)=(a-b)^2+4p^2\\geq0$. Therefore the roots are real."
+    },
+    {
+      "id": 217,
+      "text": "Consider $k=\\frac{x^2-4}{2x-5}$, where $x\\ne 5/2$. Find both values of $k$ for which the roots are equal.",
+      "fields": [
+        {
+          "id": "k1",
+          "label": "Smaller value",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "k2",
+          "label": "Larger value",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "$\\Delta=4(k-1)(k-4)=0$, giving $k=1$ or $k=4$. The corresponding repeated roots are $x=k$, neither excluded."
+    },
+    {
+      "id": 218,
+      "text": "If $b$ and $c$ can take only the values 1, 2 or 3, determine all ordered pairs $(b;c)$ such that $x^2+bx+c=0$ has real roots. Enter the three pairs in any order.",
+      "fields": [
+        {
+          "id": "pair1",
+          "label": "Pair 1",
+          "type": "coordinate",
+          "accepted": [
+            "(2;1)"
+          ]
+        },
+        {
+          "id": "pair2",
+          "label": "Pair 2",
+          "type": "coordinate",
+          "accepted": [
+            "(3;1)"
+          ]
+        },
+        {
+          "id": "pair3",
+          "label": "Pair 3",
+          "type": "coordinate",
+          "accepted": [
+            "(3;2)"
+          ]
+        }
+      ],
+      "solution": "Require $\\Delta=b^2-4c\\geq0$. For $b=1$ none qualify; for $b=2$ only $c=1$; for $b=3$, $c=1,2$.",
+      "anyOrder": true
+    },
+    {
+      "id": 219,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$x^{2} - x<12$",
+      "fields": [
+        {
+          "id": "bound1",
+          "label": "Boundary 1 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "-3"
+          ]
+        },
+        {
+          "id": "bound2",
+          "label": "Boundary 2 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        },
+        {
+          "id": "region",
+          "label": "Number line shading",
+          "type": "choice",
+          "accepted": [
+            "Between, neither endpoint included"
+          ],
+          "options": [
+            "Between, neither endpoint included",
+            "Between, both endpoints included",
+            "Between, only smaller endpoint included",
+            "Between, only larger endpoint included",
+            "Outside, neither endpoint included",
+            "Outside, both endpoints included"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $\\left(x - 4\\right) \\left(x + 3\\right)<0$. Critical boundary values: $-3$, $4$. Test the intervals separated by the critical values and include equality only where the expression is defined. The solution set is $\\left(-3, 4\\right)$."
+    },
+    {
+      "id": 220,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$3 x^{2}>4 - x$",
+      "fields": [
+        {
+          "id": "bound1",
+          "label": "Boundary 1 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "-4/3"
+          ]
+        },
+        {
+          "id": "bound2",
+          "label": "Boundary 2 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "region",
+          "label": "Number line shading",
+          "type": "choice",
+          "accepted": [
+            "Outside, neither endpoint included"
+          ],
+          "options": [
+            "Outside, neither endpoint included",
+            "Outside, both endpoints included",
+            "Outside, only smaller endpoint included",
+            "Outside, only larger endpoint included",
+            "Between, neither endpoint included",
+            "Between, both endpoints included",
+            "Between, only smaller endpoint included",
+            "Between, only larger endpoint included"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $\\left(x - 1\\right) \\left(3 x + 4\\right)>0$. Critical boundary values: $- \\frac{4}{3}$, $1$. Test the intervals separated by the critical values and include equality only where the expression is defined. The solution set is $\\left(-\\infty, - \\frac{4}{3}\\right) \\cup \\left(1, \\infty\\right)$."
+    },
+    {
+      "id": 221,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$y^{2}<- y - 2$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Solution set",
+          "type": "choice",
+          "accepted": [
+            "No real solutions"
+          ],
+          "options": [
+            "No real solutions",
+            "All real numbers",
+            "A restricted set"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $y^{2} + y + 2<0$. The solution set is $\\emptyset$."
+    },
+    {
+      "id": 222,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$\\left(3 - t\\right) \\left(t + 1\\right)>0$",
+      "fields": [
+        {
+          "id": "bound1",
+          "label": "Boundary 1 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "bound2",
+          "label": "Boundary 2 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "region",
+          "label": "Number line shading",
+          "type": "choice",
+          "accepted": [
+            "Between, neither endpoint included"
+          ],
+          "options": [
+            "Between, neither endpoint included",
+            "Between, both endpoints included",
+            "Between, only smaller endpoint included",
+            "Between, only larger endpoint included",
+            "Outside, neither endpoint included",
+            "Outside, both endpoints included"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $- \\left(t - 3\\right) \\left(t + 1\\right)>0$. Critical boundary values: $-1$, $3$. Test the intervals separated by the critical values and include equality only where the expression is defined. The solution set is $\\left(-1, 3\\right)$."
+    },
+    {
+      "id": 223,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$s^{2} - 4 s>-6$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Solution set",
+          "type": "choice",
+          "accepted": [
+            "All real numbers"
+          ],
+          "options": [
+            "No real solutions",
+            "All real numbers",
+            "A restricted set"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $s^{2} - 4 s + 6>0$. The solution set is $\\left(-\\infty, \\infty\\right)$."
+    },
+    {
+      "id": 224,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$0\\ge7 x^{2} - x + 8$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Solution set",
+          "type": "choice",
+          "accepted": [
+            "No real solutions"
+          ],
+          "options": [
+            "No real solutions",
+            "All real numbers",
+            "A restricted set"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $- 7 x^{2} + x - 8\\ge0$. The solution set is $\\emptyset$."
+    },
+    {
+      "id": 225,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$x\\ge- 4 x^{2}$",
+      "fields": [
+        {
+          "id": "bound1",
+          "label": "Boundary 1 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "-1/4"
+          ]
+        },
+        {
+          "id": "bound2",
+          "label": "Boundary 2 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "region",
+          "label": "Number line shading",
+          "type": "choice",
+          "accepted": [
+            "Outside, both endpoints included"
+          ],
+          "options": [
+            "Outside, neither endpoint included",
+            "Outside, both endpoints included",
+            "Outside, only smaller endpoint included",
+            "Outside, only larger endpoint included",
+            "Between, neither endpoint included",
+            "Between, both endpoints included",
+            "Between, only smaller endpoint included",
+            "Between, only larger endpoint included"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $x \\left(4 x + 1\\right)\\ge0$. Critical boundary values: $- \\frac{1}{4}$, $0$. Test the intervals separated by the critical values and include equality only where the expression is defined. The solution set is $\\left(-\\infty, - \\frac{1}{4}\\right] \\cup \\left[0, \\infty\\right)$."
+    },
+    {
+      "id": 226,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$2 x^{2} + x + 6\\le0$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Solution set",
+          "type": "choice",
+          "accepted": [
+            "No real solutions"
+          ],
+          "options": [
+            "No real solutions",
+            "All real numbers",
+            "A restricted set"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $2 x^{2} + x + 6\\le0$. The solution set is $\\emptyset$."
+    },
+    {
+      "id": 227,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$\\frac{x}{x - 3}<2$",
+      "fields": [
+        {
+          "id": "bound1",
+          "label": "Boundary 1 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "bound2",
+          "label": "Boundary 2 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "6"
+          ]
+        },
+        {
+          "id": "region",
+          "label": "Number line shading",
+          "type": "choice",
+          "accepted": [
+            "Outside, neither endpoint included"
+          ],
+          "options": [
+            "Outside, neither endpoint included",
+            "Outside, both endpoints included",
+            "Outside, only smaller endpoint included",
+            "Outside, only larger endpoint included",
+            "Between, neither endpoint included",
+            "Between, both endpoints included",
+            "Between, only smaller endpoint included",
+            "Between, only larger endpoint included"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $- \\frac{x - 6}{x - 3}<0$. Exclude zeros of the denominator; do not multiply by a factor of unknown sign. Critical boundary values: $3$, $6$. Test the intervals separated by the critical values and include equality only where the expression is defined. The solution set is $\\left(-\\infty, 3\\right) \\cup \\left(6, \\infty\\right)$."
+    },
+    {
+      "id": 228,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$\\frac{x^{2} + 4}{x - 7}\\ge0$",
+      "fields": [
+        {
+          "id": "bound1",
+          "label": "Boundary 1 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "7"
+          ]
+        },
+        {
+          "id": "region",
+          "label": "Number line shading",
+          "type": "choice",
+          "accepted": [
+            "Greater than boundary"
+          ],
+          "options": [
+            "Less than boundary",
+            "Less than or equal to boundary",
+            "Greater than boundary",
+            "Greater than or equal to boundary"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $\\frac{x^{2} + 4}{x - 7}\\ge0$. Exclude zeros of the denominator; do not multiply by a factor of unknown sign. Critical boundary values: $7$. Test the intervals separated by the critical values and include equality only where the expression is defined. The solution set is $\\left(7, \\infty\\right)$."
+    },
+    {
+      "id": 229,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$\\left(-1\\right) 1 + \\frac{x + 2}{x}\\ge0$",
+      "fields": [
+        {
+          "id": "bound1",
+          "label": "Boundary 1 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "region",
+          "label": "Number line shading",
+          "type": "choice",
+          "accepted": [
+            "Greater than boundary"
+          ],
+          "options": [
+            "Less than boundary",
+            "Less than or equal to boundary",
+            "Greater than boundary",
+            "Greater than or equal to boundary"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $\\frac{2}{x}\\ge0$. Exclude zeros of the denominator; do not multiply by a factor of unknown sign. Critical boundary values: $0$. Test the intervals separated by the critical values and include equality only where the expression is defined. The solution set is $\\left(0, \\infty\\right)$."
+    },
+    {
+      "id": 230,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$2 x^{2} - 18>0$",
+      "fields": [
+        {
+          "id": "bound1",
+          "label": "Boundary 1 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "-3"
+          ]
+        },
+        {
+          "id": "bound2",
+          "label": "Boundary 2 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "region",
+          "label": "Number line shading",
+          "type": "choice",
+          "accepted": [
+            "Outside, neither endpoint included"
+          ],
+          "options": [
+            "Outside, neither endpoint included",
+            "Outside, both endpoints included",
+            "Outside, only smaller endpoint included",
+            "Outside, only larger endpoint included",
+            "Between, neither endpoint included",
+            "Between, both endpoints included",
+            "Between, only smaller endpoint included",
+            "Between, only larger endpoint included"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $2 \\left(x - 3\\right) \\left(x + 3\\right)>0$. Critical boundary values: $-3$, $3$. Test the intervals separated by the critical values and include equality only where the expression is defined. The solution set is $\\left(-\\infty, -3\\right) \\cup \\left(3, \\infty\\right)$."
+    },
+    {
+      "id": 231,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$5 - x^{2}\\le0$",
+      "fields": [
+        {
+          "id": "bound1",
+          "label": "Boundary 1 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "-sqrt(5)"
+          ]
+        },
+        {
+          "id": "bound2",
+          "label": "Boundary 2 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "sqrt(5)"
+          ]
+        },
+        {
+          "id": "region",
+          "label": "Number line shading",
+          "type": "choice",
+          "accepted": [
+            "Outside, both endpoints included"
+          ],
+          "options": [
+            "Outside, neither endpoint included",
+            "Outside, both endpoints included",
+            "Outside, only smaller endpoint included",
+            "Outside, only larger endpoint included",
+            "Between, neither endpoint included",
+            "Between, both endpoints included",
+            "Between, only smaller endpoint included",
+            "Between, only larger endpoint included"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $5 - x^{2}\\le0$. Critical boundary values: $- \\sqrt{5}$, $\\sqrt{5}$. Test the intervals separated by the critical values and include equality only where the expression is defined. The solution set is $\\left(-\\infty, - \\sqrt{5}\\right] \\cup \\left[\\sqrt{5}, \\infty\\right)$."
+    },
+    {
+      "id": 232,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$x^{2}<0$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Solution set",
+          "type": "choice",
+          "accepted": [
+            "No real solutions"
+          ],
+          "options": [
+            "No real solutions",
+            "All real numbers",
+            "A restricted set"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $x^{2}<0$. The solution set is $\\emptyset$."
+    },
+    {
+      "id": 233,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$0\\ge6 x^{2}$",
+      "fields": [
+        {
+          "id": "region",
+          "label": "Solution set type",
+          "type": "choice",
+          "accepted": [
+            "Single point"
+          ],
+          "options": [
+            "Single point",
+            "An interval",
+            "No real solutions"
+          ]
+        },
+        {
+          "id": "point",
+          "label": "Only solution",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $- 6 x^{2}\\ge0$. The solution set is $\\left\\{0\\right\\}$."
+    },
+    {
+      "id": 234,
+      "text": "Solve the system algebraically. Enter pairs in increasing order of the first variable.\n\n$x + y=5$\n\n$- x^{2} + 3 x + y - 5=0$",
+      "fields": [
+        {
+          "id": "x1",
+          "label": "$x$ (solution 1, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "y1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "5"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "$x$ (solution 2, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "Isolate $y$ in one equation: $y=5 - x$. Substitute into the other equation: $- x \\left(x - 2\\right)=0$. Solve, then substitute each root to find its corresponding $y$. The pairs are $\\left(0;5\\right)$, $\\left(2;3\\right)$."
+    },
+    {
+      "id": 235,
+      "text": "Solve the system algebraically. Enter pairs in increasing order of the first variable.\n\n$y=x^{2} - 5 x + 6$\n\n$- x + y + 1=0$",
+      "fields": [
+        {
+          "id": "x1",
+          "label": "$x$ (solution 1, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "3 - sqrt(2)"
+          ]
+        },
+        {
+          "id": "y1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "2 - sqrt(2)"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "$x$ (solution 2, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "sqrt(2) + 3"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "sqrt(2) + 2"
+          ]
+        }
+      ],
+      "solution": "Isolate $y$ in one equation: $y=x^{2} - 5 x + 6$. Substitute into the other equation: $x^{2} - 6 x + 7=0$. Solve, then substitute each root to find its corresponding $y$. The pairs are $\\left(3 - \\sqrt{2};2 - \\sqrt{2}\\right)$, $\\left(\\sqrt{2} + 3;\\sqrt{2} + 2\\right)$."
+    },
+    {
+      "id": 236,
+      "text": "Solve the system algebraically. Enter pairs in increasing order of the first variable.\n\n$y=\\frac{2 x + 2}{4}$\n\n$- 2 x^{2} + 3 x + y + 5=0$",
+      "fields": [
+        {
+          "id": "x1",
+          "label": "$x$ (solution 1, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "y1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "$x$ (solution 2, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "11/4"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "15/8"
+          ]
+        }
+      ],
+      "solution": "Isolate $y$ in one equation: $y=\\frac{x}{2} + \\frac{1}{2}$. Substitute into the other equation: $- \\frac{\\left(x + 1\\right) \\left(4 x - 11\\right)}{2}=0$. Solve, then substitute each root to find its corresponding $y$. The pairs are $\\left(-1;0\\right)$, $\\left(\\frac{11}{4};\\frac{15}{8}\\right)$."
+    },
+    {
+      "id": 237,
+      "text": "Solve the system algebraically. Enter pairs in increasing order of the first variable.\n\n$a - 2 b - 3=0$\n\n$a - 3 b^{2} + 4=0$",
+      "fields": [
+        {
+          "id": "x1",
+          "label": "$a$ (solution 1, increasing $a$)",
+          "type": "expression",
+          "accepted": [
+            "11/3 - 2*sqrt(22)/3"
+          ]
+        },
+        {
+          "id": "y1",
+          "label": "$b$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "1/3 - sqrt(22)/3"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "$a$ (solution 2, increasing $a$)",
+          "type": "expression",
+          "accepted": [
+            "2*sqrt(22)/3 + 11/3"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "$b$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "1/3 + sqrt(22)/3"
+          ]
+        }
+      ],
+      "solution": "Isolate $b$ in one equation: $b=\\frac{a}{2} - \\frac{3}{2}$. Substitute into the other equation: $- \\frac{3 a^{2} - 22 a + 11}{4}=0$. Solve, then substitute each root to find its corresponding $b$. The pairs are $\\left(\\frac{11}{3} - \\frac{2 \\sqrt{22}}{3};\\frac{1}{3} - \\frac{\\sqrt{22}}{3}\\right)$, $\\left(\\frac{2 \\sqrt{22}}{3} + \\frac{11}{3};\\frac{1}{3} + \\frac{\\sqrt{22}}{3}\\right)$."
+    },
+    {
+      "id": 238,
+      "text": "Solve the system algebraically. Enter pairs in increasing order of the first variable.\n\n$x^{2} - y + 2=3 x$\n\n$4 x=y + 8$",
+      "fields": [
+        {
+          "id": "x1",
+          "label": "$x$ (solution 1, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "y1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "$x$ (solution 2, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "5"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "12"
+          ]
+        }
+      ],
+      "solution": "Isolate $y$ in one equation: $y=x^{2} - 3 x + 2$. Substitute into the other equation: $- \\left(x - 5\\right) \\left(x - 2\\right)=0$. Solve, then substitute each root to find its corresponding $y$. The pairs are $\\left(2;0\\right)$, $\\left(5;12\\right)$."
+    },
+    {
+      "id": 239,
+      "text": "Solve the system algebraically. Enter pairs in increasing order of the first variable.\n\n$x^{2} + 2 y + 25=7 x$\n\n$3 x=6 y + 96$",
+      "fields": [
+        {
+          "id": "x1",
+          "label": "$x$ (solution 1, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "y1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-33/2"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "$x$ (solution 2, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "7"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-25/2"
+          ]
+        }
+      ],
+      "solution": "Isolate $y$ in one equation: $y=- \\frac{x^{2}}{2} + \\frac{7 x}{2} - \\frac{25}{2}$. Substitute into the other equation: $3 \\left(x - 7\\right) \\left(x + 1\\right)=0$. Solve, then substitute each root to find its corresponding $y$. The pairs are $\\left(-1;- \\frac{33}{2}\\right)$, $\\left(7;- \\frac{25}{2}\\right)$."
+    },
+    {
+      "id": 240,
+      "text": "Solve the system algebraically. Enter pairs in increasing order of the first variable.\n\n$x^{2} - y - 1=0$\n\n$x + y - 5=0$",
+      "fields": [
+        {
+          "id": "x1",
+          "label": "$x$ (solution 1, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "-3"
+          ]
+        },
+        {
+          "id": "y1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "8"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "$x$ (solution 2, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "Isolate $y$ in one equation: $y=x^{2} - 1$. Substitute into the other equation: $\\left(x - 2\\right) \\left(x + 3\\right)=0$. Solve, then substitute each root to find its corresponding $y$. The pairs are $\\left(-3;8\\right)$, $\\left(2;3\\right)$."
+    },
+    {
+      "id": 241,
+      "text": "Solve the system algebraically. Enter pairs in increasing order of the first variable.\n\n$x + y - 10=0$\n\n$x^{2} - y - 2=0$",
+      "fields": [
+        {
+          "id": "x1",
+          "label": "$x$ (solution 1, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "-4"
+          ]
+        },
+        {
+          "id": "y1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "14"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "$x$ (solution 2, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "7"
+          ]
+        }
+      ],
+      "solution": "Isolate $y$ in one equation: $y=10 - x$. Substitute into the other equation: $\\left(x - 3\\right) \\left(x + 4\\right)=0$. Solve, then substitute each root to find its corresponding $y$. The pairs are $\\left(-4;14\\right)$, $\\left(3;7\\right)$."
+    },
+    {
+      "id": 242,
+      "text": "Solve the system algebraically. Enter pairs in increasing order of the first variable.\n\n$x y=12$\n\n$7=x + y$",
+      "fields": [
+        {
+          "id": "x1",
+          "label": "$x$ (solution 1, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "y1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "$x$ (solution 2, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "Isolate $y$ in one equation: $y=\\frac{12}{x}$. Substitute into the other equation: $- \\frac{\\left(x - 4\\right) \\left(x - 3\\right)}{x}=0$. Solve, then substitute each root to find its corresponding $y$. The pairs are $\\left(3;4\\right)$, $\\left(4;3\\right)$."
+    },
+    {
+      "id": 243,
+      "text": "Solve the system algebraically. Enter pairs in increasing order of the first variable.\n\n$- 4 x - y + 6=0$\n\n$- 2 x^{2} - y + 12=0$",
+      "fields": [
+        {
+          "id": "x1",
+          "label": "$x$ (solution 1, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "y1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "10"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "$x$ (solution 2, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-6"
+          ]
+        }
+      ],
+      "solution": "Isolate $y$ in one equation: $y=6 - 4 x$. Substitute into the other equation: $- 2 \\left(x - 3\\right) \\left(x + 1\\right)=0$. Solve, then substitute each root to find its corresponding $y$. The pairs are $\\left(-1;10\\right)$, $\\left(3;-6\\right)$."
+    },
+    {
+      "id": 244,
+      "text": "A rectangular vegetable garden has area 8 m². Its length is twice its breadth. Determine its dimensions.",
+      "fields": [
+        {
+          "id": "b",
+          "label": "Breadth (m)",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "l",
+          "label": "Length (m)",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "Let breadth be $b$. Length is $2b$, so $2b^2=8$, giving $b=2$ (positive). Length is 4 m."
+    },
+    {
+      "id": 245,
+      "text": "Kevin scored 80 more in his third bowling game than in his second. His first game score was 110 less than his third, and his first two games totalled 208. To average 146 over four games, what must he score in game four?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Fourth game score",
+          "type": "expression",
+          "accepted": [
+            "177"
+          ]
+        }
+      ],
+      "solution": "Let the second score be $x$. Third: $x+80$; first: $x-30$. From $2x-30=208$, $x=119$. First score 89 and third 199. Required total $4(146)=584$. Fourth score $584-(89+119+199)=177$."
+    },
+    {
+      "id": 246,
+      "text": "An object thrown downward travels distance $s=5t^2+v_0t$ (metres, seconds). A tennis ball is thrown downward from a balloon 500 m high at an initial speed of 5 m/s. Find the time to reach the ground.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Time (s)",
+          "type": "expression",
+          "accepted": [
+            "(-1+sqrt(401))/2",
+            "9.512492",
+            "9.51"
+          ]
+        }
+      ],
+      "solution": "$500=5t^2+5t$. Divide by 5: $t^2+t-100=0$. Use the quadratic formula: $t=(-1\\pm\\sqrt{401})/2$. Time is positive, so $t=(-1+\\sqrt{401})/2\\approx9.51$ s."
+    },
+    {
+      "id": 247,
+      "text": "Sheila walks the following distances: in 5, 10, 15, 20, 25 and 30 minutes she walks 1, 2, 3, 4, 5 and 6 km respectively. Sketch the points. Give an equation for distance $d$ (km) in terms of time $t$ (min), the time for 21 km, the distance in 7 min, and the slope of a new graph if she walks half as fast.",
+      "fields": [
+        {
+          "id": "eq",
+          "label": "$d$ in terms of $t$",
+          "type": "expression",
+          "accepted": [
+            "t/5"
+          ]
+        },
+        {
+          "id": "time",
+          "label": "Time for 21 km (min)",
+          "type": "expression",
+          "accepted": [
+            "105"
+          ]
+        },
+        {
+          "id": "distance",
+          "label": "Distance in 7 min (km)",
+          "type": "expression",
+          "accepted": [
+            "7/5"
+          ]
+        },
+        {
+          "id": "slope",
+          "label": "New slope (km/min)",
+          "type": "expression",
+          "accepted": [
+            "1/10"
+          ]
+        }
+      ],
+      "solution": "The points form a straight line through the origin with gradient $1/5$. Thus $d=t/5$. For $d=21$, $t=105$; when $t=7$, $d=7/5=1.4$. Half speed gives $d=t/10$, a shallower straight line."
+    },
+    {
+      "id": 248,
+      "text": "A 12 V battery supplies power $P=12I-0.5I^2$ watts for current $I$ amperes. Both power and current must be positive. Find the limiting current values, describe the graph, calculate power at 10 A, and find the current for maximum power.",
+      "fields": [
+        {
+          "id": "min",
+          "label": "Lower limit (A)",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "max",
+          "label": "Upper limit (A)",
+          "type": "expression",
+          "accepted": [
+            "24"
+          ]
+        },
+        {
+          "id": "bounds",
+          "label": "Are the limits included?",
+          "type": "choice",
+          "accepted": [
+            "Neither"
+          ],
+          "options": [
+            "Both",
+            "Neither",
+            "Only lower",
+            "Only upper"
+          ]
+        },
+        {
+          "id": "shape",
+          "label": "Graph shape",
+          "type": "choice",
+          "accepted": [
+            "Downward-opening parabola"
+          ],
+          "options": [
+            "Downward-opening parabola",
+            "Upward-opening parabola",
+            "Straight line"
+          ]
+        },
+        {
+          "id": "power",
+          "label": "Power at 10 A (W)",
+          "type": "expression",
+          "accepted": [
+            "70"
+          ]
+        },
+        {
+          "id": "turn",
+          "label": "Current at maximum power (A)",
+          "type": "expression",
+          "accepted": [
+            "12"
+          ]
+        }
+      ],
+      "solution": "$P=I(12-0.5I)>0$ when $0<I<24$. Hence 24 A is the upper limit, not an attained maximum. The downward-opening parabola has vertex at $I=-12/(2(-0.5))=12$. At 10 A, $P=120-50=70$ W.",
+      "review": "Clarified that a strict positive-power constraint excludes the upper limit."
+    },
+    {
+      "id": 249,
+      "text": "A wooden triangular prism has right-angled triangular ends with side lengths $3x,4x,5x$ and length $y$. Its total surface area is 3600 cm². Show that $y=\\frac{300-x^2}{x}$ by entering the total surface area expression and the rearranged expression for $y$.",
+      "fields": [
+        {
+          "id": "area",
+          "label": "Surface area in terms of $x,y$",
+          "type": "expression",
+          "accepted": [
+            "12*x^2+12*x*y"
+          ]
+        },
+        {
+          "id": "y",
+          "label": "$y$ in terms of $x$",
+          "type": "expression",
+          "accepted": [
+            "(300-x^2)/x"
+          ]
+        }
+      ],
+      "solution": "Two triangles give $2(\\frac12\\times3x\\times4x)=12x^2$. The three rectangles give $(3x+4x+5x)y=12xy$. Thus $12x^2+12xy=3600$, giving $y=(300-x^2)/x$ for $x>0$.",
+      "diagramType": "image",
+      "image": "pspicture/9dd5ae86b23f2b1affed1352d529338c.png"
+    },
+    {
+      "id": 250,
+      "text": "Solve for $x$ over the real numbers using a suitable method.\n\n$x^{2} - x - 1=0$ Give answers rounded to 2 decimal places. Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-0.62"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "1.62"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $x^{2} - x - 1=0$. The discriminant is $\\Delta=5$. $x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.  The valid solutions are $x=\\frac{1}{2} - \\frac{\\sqrt{5}}{2}$, $x=\\frac{1}{2} + \\frac{\\sqrt{5}}{2}$. Rounded: $x\\approx -0.62$, $x\\approx 1.62$.",
+      "anyOrder": true
+    },
+    {
+      "id": 251,
+      "text": "Solve for $x$ over the real numbers using a suitable method.\n\n$16 \\left(x + 1\\right)=x^{2} \\left(x + 1\\right)$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-4"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "root_3",
+          "label": "$x$ (solution 3)",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "Rearrange (clearing nonzero denominators if necessary): $- x^{3} - x^{2} + 16 x + 16=0$. Factor: $- \\left(x - 4\\right) \\left(x + 1\\right) \\left(x + 4\\right)=0$.  The valid solutions are $x=-4$, $x=-1$, $x=4$.",
+      "anyOrder": true
+    },
+    {
+      "id": 252,
+      "text": "Solve for $y$ over the real numbers using a suitable method.\n\n$y^{2} + 3 + \\frac{12}{y^{2} + 3}=7$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "root_3",
+          "label": "$y$ (solution 3)",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        }
+      ],
+      "solution": "Rearrange (clearing nonzero denominators if necessary): $y^{4} - y^{2}=0$. Factor: $y^{2} \\left(y - 1\\right) \\left(y + 1\\right)=0$.  The valid solutions are $y=-1$, $y=0$, $y=1$.",
+      "anyOrder": true
+    },
+    {
+      "id": 253,
+      "text": "Solve for $x$ over the real numbers using a suitable method.\n\n$2 x^{4} - 5 x^{2} - 12=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "Rearrange (clearing nonzero denominators if necessary): $2 x^{4} - 5 x^{2} - 12=0$. Factor: $\\left(x - 2\\right) \\left(x + 2\\right) \\left(2 x^{2} + 3\\right)=0$.  The valid solutions are $x=-2$, $x=2$.",
+      "anyOrder": true
+    },
+    {
+      "id": 254,
+      "text": "Solve for $x$ over the real numbers using a suitable method.\n\n$x \\left(x - 9\\right) + 14=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "7"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $x^{2} - 9 x + 14=0$. Factor: $\\left(x - 7\\right) \\left(x - 2\\right)=0$. Set each factor to zero.  The valid solutions are $x=2$, $x=7$.",
+      "anyOrder": true
+    },
+    {
+      "id": 255,
+      "text": "Solve for $x$ over the real numbers using a suitable method.\n\n$x^{2} - x=3$ Give answers rounded to 1 decimal places. Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-1.3"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "2.3"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $x^{2} - x - 3=0$. The discriminant is $\\Delta=13$. $x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.  The valid solutions are $x=\\frac{1}{2} - \\frac{\\sqrt{13}}{2}$, $x=\\frac{1}{2} + \\frac{\\sqrt{13}}{2}$. Rounded: $x\\approx -1.3$, $x\\approx 2.3$.",
+      "anyOrder": true
+    },
+    {
+      "id": 256,
+      "text": "Solve for $x$ over the real numbers using a suitable method.\n\n$x + 2=\\frac{6}{x}$ Give answers rounded to 2 decimal places. Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "1.65"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-3.65"
+          ]
+        }
+      ],
+      "solution": "Clear the denominators (which must be nonzero). $x^{2} + 2 x - 6=0$. The discriminant is $\\Delta=28$. $x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.  The valid solutions are $x=-1 + \\sqrt{7}$, $x=- \\sqrt{7} - 1$. Rounded: $x\\approx 1.65$, $x\\approx -3.65$. The denominator requires $x\\ne0$.",
+      "anyOrder": true
+    },
+    {
+      "id": 257,
+      "text": "Solve for $x$ over the real numbers using a suitable method.\n\n$\\frac{2 x}{x - 1} + 1 \\frac{1}{x + 1}=1$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-3"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        }
+      ],
+      "solution": "Clear the denominators (which must be nonzero). $x^{2} + 3 x=0$. Factor: $x \\left(x + 3\\right)=0$. Set each factor to zero.  The valid solutions are $x=-3$, $x=0$. The denominator restrictions are $x\\ne\\pm1$.",
+      "anyOrder": true
+    },
+    {
+      "id": 258,
+      "text": "Solve for $x$ over the real numbers by completing the square.\n\n$- p x + x^{2} - 4=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "p/2 - sqrt(p^2 + 16)/2"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "p/2 + sqrt(p^2 + 16)/2"
+          ]
+        }
+      ],
+      "solution": "Complete the square: $(x-p/2)^2=4+p^2/4$. Take both square roots and add $p/2$. The valid solutions are $x=\\frac{p}{2} - \\frac{\\sqrt{p^{2} + 16}}{2}$, $x=\\frac{p}{2} + \\frac{\\sqrt{p^{2} + 16}}{2}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 259,
+      "text": "The equation $ax^2+bx+c=0$ has roots $2/3$ and $-4$. Find integer coefficients $a,b,c$ with the smallest positive leading coefficient.",
+      "fields": [
+        {
+          "id": "a",
+          "label": "$a$",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "b",
+          "label": "$b$",
+          "type": "expression",
+          "accepted": [
+            "10"
+          ]
+        },
+        {
+          "id": "c",
+          "label": "$c$",
+          "type": "expression",
+          "accepted": [
+            "-8"
+          ]
+        }
+      ],
+      "solution": "$(3x-2)(x+4)=0$ expands to $3x^2+10x-8=0$. Any nonzero scalar multiple has the same roots.",
+      "review": "Specified a unique integer coefficient triple to support marking."
+    },
+    {
+      "id": 260,
+      "text": "The two roots of $4x^2+px-9=0$ differ by 5. Calculate both possible values of $p$.",
+      "fields": [
+        {
+          "id": "a",
+          "label": "Smaller value",
+          "type": "expression",
+          "accepted": [
+            "-16"
+          ]
+        },
+        {
+          "id": "b",
+          "label": "Larger value",
+          "type": "expression",
+          "accepted": [
+            "16"
+          ]
+        }
+      ],
+      "solution": "The difference is $\\sqrt{p^2+144}/4=5$. Then $p^2+144=400$, so $p^2=256$ and $p=\\pm16$."
+    },
+    {
+      "id": 261,
+      "text": "An equation $x^2+bx+c=0$ was copied incorrectly by two students. Saskia made an error in the constant term and got roots $-4,2$. Sven made an error in the coefficient of $x$ and got roots $1,-15$. Determine the original $b,c$.",
+      "fields": [
+        {
+          "id": "b",
+          "label": "$b$",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "c",
+          "label": "$c$",
+          "type": "expression",
+          "accepted": [
+            "-15"
+          ]
+        }
+      ],
+      "solution": "Saskia copied $b$ correctly, so $b=-(-4+2)=2$. Sven copied $c$ correctly, so $c=1(-15)=-15$. The original equation was $x^2+2x-15=0$."
+    },
+    {
+      "id": 262,
+      "text": "For which values of $b$ is $\\frac{b^2-5b+6}{b+2}$ undefined, and for which values is it zero?",
+      "fields": [
+        {
+          "id": "undef",
+          "label": "Undefined at",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        },
+        {
+          "id": "zero1",
+          "label": "Smaller zero",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "zero2",
+          "label": "Larger zero",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "$b+2=0$ at $b=-2$. Factor the numerator: $(b-2)(b-3)=0$, giving 2 and 3, neither excluded."
+    },
+    {
+      "id": 263,
+      "text": "Given $\\frac{(x^2-6)(2x+1)}{x+2}=0$, solve for real $x$ and identify which roots are rational, irrational and integers.",
+      "fields": [
+        {
+          "id": "r1",
+          "label": "Smallest real root",
+          "type": "expression",
+          "accepted": [
+            "-sqrt(6)"
+          ]
+        },
+        {
+          "id": "r2",
+          "label": "Middle real root",
+          "type": "expression",
+          "accepted": [
+            "-1/2"
+          ]
+        },
+        {
+          "id": "r3",
+          "label": "Largest real root",
+          "type": "expression",
+          "accepted": [
+            "sqrt(6)"
+          ]
+        },
+        {
+          "id": "rat",
+          "label": "Rational root",
+          "type": "expression",
+          "accepted": [
+            "-1/2"
+          ]
+        },
+        {
+          "id": "irr1",
+          "label": "Smaller irrational root",
+          "type": "expression",
+          "accepted": [
+            "-sqrt(6)"
+          ]
+        },
+        {
+          "id": "irr2",
+          "label": "Larger irrational root",
+          "type": "expression",
+          "accepted": [
+            "sqrt(6)"
+          ]
+        },
+        {
+          "id": "int",
+          "label": "Integer roots",
+          "type": "choice",
+          "accepted": [
+            "None"
+          ],
+          "options": [
+            "None",
+            "One",
+            "Two",
+            "Three"
+          ]
+        }
+      ],
+      "solution": "$x\\ne-2$. The numerator vanishes at $x=\\pm\\sqrt6$ and $x=-1/2$. All three are real; only $-1/2$ is rational, and neither surd is rational. No root is an integer."
+    },
+    {
+      "id": 264,
+      "text": "For $\\frac{\\sqrt{x-6}}{x^2+3}$, determine where the expression is zero and for which real $x$ it is defined.",
+      "fields": [
+        {
+          "id": "zero",
+          "label": "Zero at",
+          "type": "expression",
+          "accepted": [
+            "6"
+          ]
+        },
+        {
+          "id": "bound",
+          "label": "Domain boundary",
+          "type": "expression",
+          "accepted": [
+            "6"
+          ]
+        },
+        {
+          "id": "domain",
+          "label": "Domain",
+          "type": "choice",
+          "accepted": [
+            "At or above boundary"
+          ],
+          "options": [
+            "At or above boundary",
+            "Above boundary",
+            "At or below boundary",
+            "Below boundary"
+          ]
+        }
+      ],
+      "solution": "The denominator is positive for every real $x$. Require $x-6\\geq0$ so $x\\geq6$; equality is attained and gives zero."
+    },
+    {
+      "id": 265,
+      "text": "Solve $\\frac{\\sqrt{8-2a}}{a-3}\\geq0$.",
+      "fields": [
+        {
+          "id": "lo",
+          "label": "Lower boundary",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "hi",
+          "label": "Upper boundary",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        },
+        {
+          "id": "include",
+          "label": "Endpoint inclusion",
+          "type": "choice",
+          "accepted": [
+            "Only upper"
+          ],
+          "options": [
+            "Both",
+            "Neither",
+            "Only lower",
+            "Only upper"
+          ]
+        }
+      ],
+      "solution": "Require $a\\leq4$ and $a\\ne3$. The numerator is positive for $a<4$, so the fraction is nonnegative only for $3<a\\leq4$."
+    },
+    {
+      "id": 266,
+      "text": "An alternative quadratic formula is $x=\\frac{2c}{-b\\pm\\sqrt{b^2-4ac}}$. Use it on $2x^2+x-3=0$, then verify by factorisation and complete the derivation by rationalising the denominator of the usual formula.",
+      "fields": [
+        {
+          "id": "r1",
+          "label": "Smaller root",
+          "type": "expression",
+          "accepted": [
+            "-3/2"
+          ]
+        },
+        {
+          "id": "r2",
+          "label": "Larger root",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "factor",
+          "label": "Factorised expression",
+          "type": "expression",
+          "accepted": [
+            "(2*x+3)*(x-1)"
+          ]
+        },
+        {
+          "id": "product",
+          "label": "Product of conjugates of numerator of usual formula",
+          "type": "expression",
+          "accepted": [
+            "4*a*c"
+          ]
+        },
+        {
+          "id": "numerator",
+          "label": "Numerator of alternative formula",
+          "type": "expression",
+          "accepted": [
+            "2*c"
+          ]
+        }
+      ],
+      "solution": "$a=2,b=1,c=-3$, so $\\Delta=25$. The alternative gives $-6/(-1+5)=-3/2$ and $-6/(-1-5)=1$. Factorisation gives $(2x+3)(x-1)=0$. From $x=(-b\\pm\\sqrt\\Delta)/(2a)$, multiply by $(-b\\mp\\sqrt\\Delta)/(-b\\mp\\sqrt\\Delta)$: the numerator is $b^2-\\Delta=4ac$, so $x=2c/(-b\\mp\\sqrt\\Delta)$ when that denominator is nonzero. If $c=0$, handle the zero root separately.",
+      "review": "Alternative formula is not valid when its denominator vanishes; solution clarifies this."
+    },
+    {
+      "id": 267,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$\\frac{4}{x - 3}\\le1$",
+      "fields": [
+        {
+          "id": "bound1",
+          "label": "Boundary 1 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "bound2",
+          "label": "Boundary 2 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "7"
+          ]
+        },
+        {
+          "id": "region",
+          "label": "Number line shading",
+          "type": "choice",
+          "accepted": [
+            "Outside, only larger endpoint included"
+          ],
+          "options": [
+            "Outside, neither endpoint included",
+            "Outside, both endpoints included",
+            "Outside, only smaller endpoint included",
+            "Outside, only larger endpoint included",
+            "Between, neither endpoint included",
+            "Between, both endpoints included",
+            "Between, only smaller endpoint included",
+            "Between, only larger endpoint included"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $- \\frac{x - 7}{x - 3}\\le0$. Exclude zeros of the denominator; do not multiply by a factor of unknown sign. Critical boundary values: $3$, $7$. Test the intervals separated by the critical values and include equality only where the expression is defined. The solution set is $\\left(-\\infty, 3\\right) \\cup \\left[7, \\infty\\right)$."
+    },
+    {
+      "id": 268,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$\\frac{4}{\\left(x - 3\\right)^{2}}<1$",
+      "fields": [
+        {
+          "id": "bound1",
+          "label": "Boundary 1 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "bound2",
+          "label": "Boundary 2 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "5"
+          ]
+        },
+        {
+          "id": "region",
+          "label": "Number line shading",
+          "type": "choice",
+          "accepted": [
+            "Outside, neither endpoint included"
+          ],
+          "options": [
+            "Outside, neither endpoint included",
+            "Outside, both endpoints included",
+            "Outside, only smaller endpoint included",
+            "Outside, only larger endpoint included",
+            "Between, neither endpoint included",
+            "Between, both endpoints included",
+            "Between, only smaller endpoint included",
+            "Between, only larger endpoint included"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $- \\frac{\\left(x - 5\\right) \\left(x - 1\\right)}{\\left(x - 3\\right)^{2}}<0$. Exclude zeros of the denominator; do not multiply by a factor of unknown sign. Critical boundary values: $1$, $5$. Test the intervals separated by the critical values and include equality only where the expression is defined. The solution set is $\\left(-\\infty, 1\\right) \\cup \\left(5, \\infty\\right)$."
+    },
+    {
+      "id": 269,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$\\frac{2 x - 2}{x - 3}>3$",
+      "fields": [
+        {
+          "id": "bound1",
+          "label": "Boundary 1 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "bound2",
+          "label": "Boundary 2 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "7"
+          ]
+        },
+        {
+          "id": "region",
+          "label": "Number line shading",
+          "type": "choice",
+          "accepted": [
+            "Between, neither endpoint included"
+          ],
+          "options": [
+            "Between, neither endpoint included",
+            "Between, both endpoints included",
+            "Between, only smaller endpoint included",
+            "Between, only larger endpoint included",
+            "Outside, neither endpoint included",
+            "Outside, both endpoints included"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $- \\frac{x - 7}{x - 3}>0$. Exclude zeros of the denominator; do not multiply by a factor of unknown sign. Critical boundary values: $3$, $7$. Test the intervals separated by the critical values and include equality only where the expression is defined. The solution set is $\\left(3, 7\\right)$."
+    },
+    {
+      "id": 270,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$- \\frac{3}{\\left(x + 1\\right) \\left(x - 3\\right)}<0$",
+      "fields": [
+        {
+          "id": "bound1",
+          "label": "Boundary 1 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "bound2",
+          "label": "Boundary 2 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "region",
+          "label": "Number line shading",
+          "type": "choice",
+          "accepted": [
+            "Outside, neither endpoint included"
+          ],
+          "options": [
+            "Outside, neither endpoint included",
+            "Outside, both endpoints included",
+            "Outside, only smaller endpoint included",
+            "Outside, only larger endpoint included",
+            "Between, neither endpoint included",
+            "Between, both endpoints included",
+            "Between, only smaller endpoint included",
+            "Between, only larger endpoint included"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $- \\frac{3}{\\left(x - 3\\right) \\left(x + 1\\right)}<0$. Exclude zeros of the denominator; do not multiply by a factor of unknown sign. Critical boundary values: $-1$, $3$. Test the intervals separated by the critical values and include equality only where the expression is defined. The solution set is $\\left(-\\infty, -1\\right) \\cup \\left(3, \\infty\\right)$."
+    },
+    {
+      "id": 271,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$\\left(2 x - 3\\right)^{2}<4$",
+      "fields": [
+        {
+          "id": "bound1",
+          "label": "Boundary 1 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "1/2"
+          ]
+        },
+        {
+          "id": "bound2",
+          "label": "Boundary 2 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "5/2"
+          ]
+        },
+        {
+          "id": "region",
+          "label": "Number line shading",
+          "type": "choice",
+          "accepted": [
+            "Between, neither endpoint included"
+          ],
+          "options": [
+            "Between, neither endpoint included",
+            "Between, both endpoints included",
+            "Between, only smaller endpoint included",
+            "Between, only larger endpoint included",
+            "Outside, neither endpoint included",
+            "Outside, both endpoints included"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $\\left(2 x - 5\\right) \\left(2 x - 1\\right)<0$. Critical boundary values: $\\frac{1}{2}$, $\\frac{5}{2}$. Test the intervals separated by the critical values and include equality only where the expression is defined. The solution set is $\\left(\\frac{1}{2}, \\frac{5}{2}\\right)$."
+    },
+    {
+      "id": 272,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$2 x\\le\\frac{15 - x}{x}$",
+      "fields": [
+        {
+          "id": "bound1",
+          "label": "Boundary 1 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "-3"
+          ]
+        },
+        {
+          "id": "bound2",
+          "label": "Boundary 2 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "bound3",
+          "label": "Boundary 3 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "5/2"
+          ]
+        },
+        {
+          "id": "include1",
+          "label": "Boundary 1 included?",
+          "type": "choice",
+          "accepted": [
+            "Yes"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "id": "include2",
+          "label": "Boundary 2 included?",
+          "type": "choice",
+          "accepted": [
+            "No"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "id": "include3",
+          "label": "Boundary 3 included?",
+          "type": "choice",
+          "accepted": [
+            "Yes"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "id": "region",
+          "label": "Number line shading",
+          "type": "choice",
+          "accepted": [
+            "Below first boundary, and between second and third boundaries"
+          ],
+          "options": [
+            "Interval between first and second boundaries, and above third",
+            "Below first boundary, and between second and third boundaries",
+            "Between first and third boundaries",
+            "Outside first and third boundaries"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $\\frac{\\left(x + 3\\right) \\left(2 x - 5\\right)}{x}\\le0$. Exclude zeros of the denominator; do not multiply by a factor of unknown sign. Critical boundary values: $-3$, $0$, $\\frac{5}{2}$. Test the intervals separated by the critical values and include equality only where the expression is defined. The solution set is $\\left(-\\infty, -3\\right] \\cup \\left(0, \\frac{5}{2}\\right]$."
+    },
+    {
+      "id": 273,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$\\frac{x^{2} + 3}{3 x - 2}\\le0$",
+      "fields": [
+        {
+          "id": "bound1",
+          "label": "Boundary 1 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "2/3"
+          ]
+        },
+        {
+          "id": "region",
+          "label": "Number line shading",
+          "type": "choice",
+          "accepted": [
+            "Less than boundary"
+          ],
+          "options": [
+            "Less than boundary",
+            "Less than or equal to boundary",
+            "Greater than boundary",
+            "Greater than or equal to boundary"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $\\frac{x^{2} + 3}{3 x - 2}\\le0$. Exclude zeros of the denominator; do not multiply by a factor of unknown sign. Critical boundary values: $\\frac{2}{3}$. Test the intervals separated by the critical values and include equality only where the expression is defined. The solution set is $\\left(-\\infty, \\frac{2}{3}\\right)$."
+    },
+    {
+      "id": 274,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$x - 2\\ge\\frac{3}{x}$",
+      "fields": [
+        {
+          "id": "bound1",
+          "label": "Boundary 1 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "bound2",
+          "label": "Boundary 2 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "bound3",
+          "label": "Boundary 3 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "include1",
+          "label": "Boundary 1 included?",
+          "type": "choice",
+          "accepted": [
+            "Yes"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "id": "include2",
+          "label": "Boundary 2 included?",
+          "type": "choice",
+          "accepted": [
+            "No"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "id": "include3",
+          "label": "Boundary 3 included?",
+          "type": "choice",
+          "accepted": [
+            "Yes"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "id": "region",
+          "label": "Number line shading",
+          "type": "choice",
+          "accepted": [
+            "Interval between first and second boundaries, and above third"
+          ],
+          "options": [
+            "Interval between first and second boundaries, and above third",
+            "Below first boundary, and between second and third boundaries",
+            "Between first and third boundaries",
+            "Outside first and third boundaries"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $\\frac{\\left(x - 3\\right) \\left(x + 1\\right)}{x}\\ge0$. Exclude zeros of the denominator; do not multiply by a factor of unknown sign. Critical boundary values: $-1$, $0$, $3$. Test the intervals separated by the critical values and include equality only where the expression is defined. The solution set is $\\left[-1, 0\\right) \\cup \\left[3, \\infty\\right)$."
+    },
+    {
+      "id": 275,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$\\frac{x^{2} + 3 x - 4}{x^{4} + 5}\\le0$",
+      "fields": [
+        {
+          "id": "bound1",
+          "label": "Boundary 1 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "-4"
+          ]
+        },
+        {
+          "id": "bound2",
+          "label": "Boundary 2 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "region",
+          "label": "Number line shading",
+          "type": "choice",
+          "accepted": [
+            "Between, both endpoints included"
+          ],
+          "options": [
+            "Between, neither endpoint included",
+            "Between, both endpoints included",
+            "Between, only smaller endpoint included",
+            "Between, only larger endpoint included",
+            "Outside, neither endpoint included",
+            "Outside, both endpoints included"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $\\frac{\\left(x - 1\\right) \\left(x + 4\\right)}{x^{4} + 5}\\le0$. Exclude zeros of the denominator; do not multiply by a factor of unknown sign. Critical boundary values: $-4$, $1$. Test the intervals separated by the critical values and include equality only where the expression is defined. The solution set is $\\left[-4, 1\\right]$."
+    },
+    {
+      "id": 276,
+      "text": "Solve the inequality. Identify the solution set as on a number line.\n\n$\\frac{x - 2}{3 - x}\\ge1$",
+      "fields": [
+        {
+          "id": "bound1",
+          "label": "Boundary 1 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "5/2"
+          ]
+        },
+        {
+          "id": "bound2",
+          "label": "Boundary 2 (ascending order)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "region",
+          "label": "Number line shading",
+          "type": "choice",
+          "accepted": [
+            "Between, only smaller endpoint included"
+          ],
+          "options": [
+            "Between, neither endpoint included",
+            "Between, both endpoints included",
+            "Between, only smaller endpoint included",
+            "Between, only larger endpoint included",
+            "Outside, neither endpoint included",
+            "Outside, both endpoints included"
+          ]
+        }
+      ],
+      "solution": "Bring all terms to the left: $- \\frac{2 x - 5}{x - 3}\\ge0$. Exclude zeros of the denominator; do not multiply by a factor of unknown sign. Critical boundary values: $\\frac{5}{2}$, $3$. Test the intervals separated by the critical values and include equality only where the expression is defined. The solution set is $\\left[\\frac{5}{2}, 3\\right)$."
+    },
+    {
+      "id": 277,
+      "text": "Solve the system algebraically. Enter pairs in increasing order of the first variable.\n\n$- 2 x + y=0$\n\n$- x^{2} - 2 x + y + 3=0$",
+      "fields": [
+        {
+          "id": "x1",
+          "label": "$x$ (solution 1, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "-sqrt(3)"
+          ]
+        },
+        {
+          "id": "y1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-2*sqrt(3)"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "$x$ (solution 2, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "sqrt(3)"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "2*sqrt(3)"
+          ]
+        }
+      ],
+      "solution": "Isolate $y$ in one equation: $y=2 x$. Substitute into the other equation: $3 - x^{2}=0$. Solve, then substitute each root to find its corresponding $y$. The pairs are $\\left(- \\sqrt{3};- 2 \\sqrt{3}\\right)$, $\\left(\\sqrt{3};2 \\sqrt{3}\\right)$."
+    },
+    {
+      "id": 278,
+      "text": "Solve the system algebraically. Enter pairs in increasing order of the first variable.\n\n$a - 3 b=0$\n\n$a - b^{2} + 4=0$",
+      "fields": [
+        {
+          "id": "x1",
+          "label": "$a$ (solution 1, increasing $a$)",
+          "type": "expression",
+          "accepted": [
+            "-3"
+          ]
+        },
+        {
+          "id": "y1",
+          "label": "$b$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "$a$ (solution 2, increasing $a$)",
+          "type": "expression",
+          "accepted": [
+            "12"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "$b$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "Isolate $b$ in one equation: $b=\\frac{a}{3}$. Substitute into the other equation: $- \\frac{\\left(a - 12\\right) \\left(a + 3\\right)}{9}=0$. Solve, then substitute each root to find its corresponding $b$. The pairs are $\\left(-3;-1\\right)$, $\\left(12;4\\right)$."
+    },
+    {
+      "id": 279,
+      "text": "Solve the system algebraically. Enter pairs in increasing order of the first variable.\n\n$- x^{2} - 5 x + y=0$\n\n$10=- 2 x + y$",
+      "fields": [
+        {
+          "id": "x1",
+          "label": "$x$ (solution 1, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "-5"
+          ]
+        },
+        {
+          "id": "y1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "$x$ (solution 2, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "14"
+          ]
+        }
+      ],
+      "solution": "Isolate $y$ in one equation: $y=x \\left(x + 5\\right)$. Substitute into the other equation: $- \\left(x - 2\\right) \\left(x + 5\\right)=0$. Solve, then substitute each root to find its corresponding $y$. The pairs are $\\left(-5;0\\right)$, $\\left(2;14\\right)$."
+    },
+    {
+      "id": 280,
+      "text": "Solve the system algebraically. Enter pairs in increasing order of the first variable.\n\n$p=2 p^{2} + q - 3$\n\n$p - 3 q=1$",
+      "fields": [
+        {
+          "id": "x1",
+          "label": "$p$ (solution 1, increasing $p$)",
+          "type": "expression",
+          "accepted": [
+            "1/6 - sqrt(61)/6"
+          ]
+        },
+        {
+          "id": "y1",
+          "label": "$q$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-sqrt(61)/18 - 5/18"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "$p$ (solution 2, increasing $p$)",
+          "type": "expression",
+          "accepted": [
+            "1/6 + sqrt(61)/6"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "$q$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-5/18 + sqrt(61)/18"
+          ]
+        }
+      ],
+      "solution": "Isolate $q$ in one equation: $q=- 2 p^{2} + p + 3$. Substitute into the other equation: $2 \\left(3 p^{2} - p - 5\\right)=0$. Solve, then substitute each root to find its corresponding $q$. The pairs are $\\left(\\frac{1}{6} - \\frac{\\sqrt{61}}{6};- \\frac{\\sqrt{61}}{18} - \\frac{5}{18}\\right)$, $\\left(\\frac{1}{6} + \\frac{\\sqrt{61}}{6};- \\frac{5}{18} + \\frac{\\sqrt{61}}{18}\\right)$."
+    },
+    {
+      "id": 281,
+      "text": "Solve the system algebraically. Enter pairs in increasing order of the first variable.\n\n$a - b^{2}=0$\n\n$a - 3 b + 1=0$",
+      "fields": [
+        {
+          "id": "x1",
+          "label": "$a$ (solution 1, increasing $a$)",
+          "type": "expression",
+          "accepted": [
+            "7/2 - 3*sqrt(5)/2"
+          ]
+        },
+        {
+          "id": "y1",
+          "label": "$b$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "3/2 - sqrt(5)/2"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "$a$ (solution 2, increasing $a$)",
+          "type": "expression",
+          "accepted": [
+            "3*sqrt(5)/2 + 7/2"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "$b$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "sqrt(5)/2 + 3/2"
+          ]
+        }
+      ],
+      "solution": "Isolate $b$ in one equation: $b=\\frac{a}{3} + \\frac{1}{3}$. Substitute into the other equation: $- \\frac{a^{2} - 7 a + 1}{9}=0$. Solve, then substitute each root to find its corresponding $b$. The pairs are $\\left(\\frac{7}{2} - \\frac{3 \\sqrt{5}}{2};\\frac{3}{2} - \\frac{\\sqrt{5}}{2}\\right)$, $\\left(\\frac{3 \\sqrt{5}}{2} + \\frac{7}{2};\\frac{\\sqrt{5}}{2} + \\frac{3}{2}\\right)$."
+    },
+    {
+      "id": 282,
+      "text": "Solve the system algebraically. Enter pairs in increasing order of the first variable.\n\n$a - 2 b + 1=0$\n\n$a - 2 b^{2} - 12 b + 4=0$",
+      "fields": [
+        {
+          "id": "x1",
+          "label": "$a$ (solution 1, increasing $a$)",
+          "type": "expression",
+          "accepted": [
+            "-6 - sqrt(31)"
+          ]
+        },
+        {
+          "id": "y1",
+          "label": "$b$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-sqrt(31)/2 - 5/2"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "$a$ (solution 2, increasing $a$)",
+          "type": "expression",
+          "accepted": [
+            "-6 + sqrt(31)"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "$b$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-5/2 + sqrt(31)/2"
+          ]
+        }
+      ],
+      "solution": "Isolate $b$ in one equation: $b=\\frac{a}{2} + \\frac{1}{2}$. Substitute into the other equation: $- \\frac{a^{2} + 12 a + 5}{2}=0$. Solve, then substitute each root to find its corresponding $b$. The pairs are $\\left(-6 - \\sqrt{31};- \\frac{\\sqrt{31}}{2} - \\frac{5}{2}\\right)$, $\\left(-6 + \\sqrt{31};- \\frac{5}{2} + \\frac{\\sqrt{31}}{2}\\right)$."
+    },
+    {
+      "id": 283,
+      "text": "Solve the system algebraically. Enter pairs in increasing order of the first variable.\n\n$4 x + y - 19=0$\n\n$5 x^{2} + 8 y - 101=0$",
+      "fields": [
+        {
+          "id": "x1",
+          "label": "$x$ (solution 1, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "y1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "7"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "$x$ (solution 2, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "17/5"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "27/5"
+          ]
+        }
+      ],
+      "solution": "Isolate $y$ in one equation: $y=19 - 4 x$. Substitute into the other equation: $\\left(x - 3\\right) \\left(5 x - 17\\right)=0$. Solve, then substitute each root to find its corresponding $y$. The pairs are $\\left(3;7\\right)$, $\\left(\\frac{17}{5};\\frac{27}{5}\\right)$."
+    },
+    {
+      "id": 284,
+      "text": "Solve the system algebraically. Enter pairs in increasing order of the first variable.\n\n$a + 4 b - 18=0$\n\n$2 a + 5 b^{2} - 57=0$",
+      "fields": [
+        {
+          "id": "x1",
+          "label": "$a$ (solution 1, increasing $a$)",
+          "type": "expression",
+          "accepted": [
+            "6"
+          ]
+        },
+        {
+          "id": "y1",
+          "label": "$b$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "$a$ (solution 2, increasing $a$)",
+          "type": "expression",
+          "accepted": [
+            "118/5"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "$b$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-7/5"
+          ]
+        }
+      ],
+      "solution": "Isolate $b$ in one equation: $b=\\frac{9}{2} - \\frac{a}{4}$. Substitute into the other equation: $\\frac{\\left(a - 6\\right) \\left(5 a - 118\\right)}{16}=0$. Solve, then substitute each root to find its corresponding $b$. The pairs are $\\left(6;3\\right)$, $\\left(\\frac{118}{5};- \\frac{7}{5}\\right)$."
+    },
+    {
+      "id": 285,
+      "text": "Solve graphically by sketching both curves and entering their intersection points in increasing order of x.\n\n$x + 2 y - 2=0$\n\n$x^{2} + 8 y - 8=0$",
+      "fields": [
+        {
+          "id": "x1",
+          "label": "$x$ (solution 1, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "y1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "$x$ (solution 2, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        }
+      ],
+      "solution": "Isolate $y$ in one equation: $y=1 - \\frac{x}{2}$. Substitute into the other equation: $x \\left(x - 4\\right)=0$. Solve, then substitute each root to find its corresponding $y$. The pairs are $\\left(0;1\\right)$, $\\left(4;-1\\right)$."
+    },
+    {
+      "id": 286,
+      "text": "Solve graphically by sketching both curves and entering their intersection points in increasing order of x.\n\n$3 x + y - 6=0$\n\n$y=x^{2} - 4 x + 4$",
+      "fields": [
+        {
+          "id": "x1",
+          "label": "$x$ (solution 1, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "y1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "9"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "$x$ (solution 2, increasing $x$)",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        }
+      ],
+      "solution": "Isolate $y$ in one equation: $y=6 - 3 x$. Substitute into the other equation: $- \\left(x - 2\\right) \\left(x + 1\\right)=0$. Solve, then substitute each root to find its corresponding $y$. The pairs are $\\left(-1;9\\right)$, $\\left(2;0\\right)$."
+    },
+    {
+      "id": 287,
+      "text": "A stone is thrown vertically upwards. Its height at time $t$ seconds is $h(t)=35-5t^2+30t$ metres. Find the initial height.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Initial height (m)",
+          "type": "expression",
+          "accepted": [
+            "35"
+          ]
+        }
+      ],
+      "solution": "Initial time is $t=0$. Thus $h(0)=35$ m."
+    },
+    {
+      "id": 288,
+      "text": "A carrier travelling at speed $x$ km/h consumes petrol at $P(x)=\\frac{55}{2x}+\\frac{x}{200}$ litres/km. Petrol costs R4 per litre and the driver earns R18 per hour. For a 2000 km journey, derive the total cost $C(x)=\\frac{256000}{x}+40x$. Enter the petrol cost, driver cost and combined cost in terms of $x$.",
+      "fields": [
+        {
+          "id": "petrol",
+          "label": "Petrol cost (R)",
+          "type": "expression",
+          "accepted": [
+            "220000/x+40*x"
+          ]
+        },
+        {
+          "id": "driver",
+          "label": "Driver cost (R)",
+          "type": "expression",
+          "accepted": [
+            "36000/x"
+          ]
+        },
+        {
+          "id": "total",
+          "label": "Total cost (R)",
+          "type": "expression",
+          "accepted": [
+            "256000/x+40*x"
+          ]
+        }
+      ],
+      "solution": "Petrol cost is $4(2000)(55/(2x)+x/200)=220000/x+40x$. Travel time is $2000/x$ h; driver cost is $18(2000/x)=36000/x$. Add for $C(x)=256000/x+40x$ with $x>0$."
+    },
+    {
+      "id": 289,
+      "text": "Solve for $y$ over the real numbers using a suitable method.\n\n$- 4 y^{2} - 41 y - 45=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-9"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-5/4"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $- 4 y^{2} - 41 y - 45=0$. Factor: $- \\left(y + 9\\right) \\left(4 y + 5\\right)=0$. Set each factor to zero.  The valid solutions are $y=-9$, $y=- \\frac{5}{4}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 290,
+      "text": "Solve for $x$ over the real numbers using a suitable method.\n\n$16 x^{2} + 20 x=36$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-9/4"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $16 x^{2} + 20 x - 36=0$. Factor: $4 \\left(x - 1\\right) \\left(4 x + 9\\right)=0$. Set each factor to zero.  The valid solutions are $x=- \\frac{9}{4}$, $x=1$.",
+      "anyOrder": true
+    },
+    {
+      "id": 291,
+      "text": "Solve for $p$ over the real numbers using a suitable method.\n\n$42 p^{2} + 104 p + 64=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$p$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-4/3"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$p$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-8/7"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $42 p^{2} + 104 p + 64=0$. Factor: $2 \\left(3 p + 4\\right) \\left(7 p + 8\\right)=0$. Set each factor to zero.  The valid solutions are $p=- \\frac{4}{3}$, $p=- \\frac{8}{7}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 292,
+      "text": "Solve for $y$ over the real numbers using a suitable method.\n\n$21 y + 3=54 y^{2}$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-1/9"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "1/2"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $- 54 y^{2} + 21 y + 3=0$. Factor: $- 3 \\left(2 y - 1\\right) \\left(9 y + 1\\right)=0$. Set each factor to zero.  The valid solutions are $y=- \\frac{1}{9}$, $y=\\frac{1}{2}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 293,
+      "text": "Solve for $y$ over the real numbers using a suitable method.\n\n$36 y^{2} + 44 y + 8=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-2/9"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $36 y^{2} + 44 y + 8=0$. Factor: $4 \\left(y + 1\\right) \\left(9 y + 2\\right)=0$. Set each factor to zero.  The valid solutions are $y=-1$, $y=- \\frac{2}{9}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 294,
+      "text": "Solve for $y$ over the real numbers using a suitable method.\n\n$12 y^{2} - 14=22 y$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-1/2"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "7/3"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $12 y^{2} - 22 y - 14=0$. Factor: $2 \\left(2 y + 1\\right) \\left(3 y - 7\\right)=0$. Set each factor to zero.  The valid solutions are $y=- \\frac{1}{2}$, $y=\\frac{7}{3}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 295,
+      "text": "Solve for $y$ over the real numbers using a suitable method.\n\n$16 y^{2} + 0 y - 81=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-9/4"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "9/4"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $16 y^{2} - 81=0$. Factor: $\\left(4 y - 9\\right) \\left(4 y + 9\\right)=0$. Set each factor to zero.  The valid solutions are $y=- \\frac{9}{4}$, $y=\\frac{9}{4}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 296,
+      "text": "Solve for $y$ over the real numbers using a suitable method.\n\n$3 y^{2} + 10 y - 48=0$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-6"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "8/3"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $3 y^{2} + 10 y - 48=0$. Factor: $\\left(y + 6\\right) \\left(3 y - 8\\right)=0$. Set each factor to zero.  The valid solutions are $y=-6$, $y=\\frac{8}{3}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 297,
+      "text": "Solve for $y$ over the real numbers using a suitable method.\n\n$63 - 5 y^{2}=26 y$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-7"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "9/5"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $- 5 y^{2} - 26 y + 63=0$. Factor: $- \\left(y + 7\\right) \\left(5 y - 9\\right)=0$. Set each factor to zero.  The valid solutions are $y=-7$, $y=\\frac{9}{5}$.",
+      "anyOrder": true
+    },
+    {
+      "id": 298,
+      "text": "Solve for $x$ over the real numbers using a suitable method.\n\n$2 x^{2} - 30=2$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-4"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$x$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $2 x^{2} - 32=0$. Factor: $2 \\left(x - 4\\right) \\left(x + 4\\right)=0$. Set each factor to zero.  The valid solutions are $x=-4$, $x=4$.",
+      "anyOrder": true
+    },
+    {
+      "id": 299,
+      "text": "Solve for $y$ over the real numbers using a suitable method.\n\n$2 y^{2}=98$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-7"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "7"
+          ]
+        }
+      ],
+      "solution": "Rearrange to standard form. $2 y^{2} - 98=0$. Factor: $2 \\left(y - 7\\right) \\left(y + 7\\right)=0$. Set each factor to zero.  The valid solutions are $y=-7$, $y=7$.",
+      "anyOrder": true
+    },
+    {
+      "id": 300,
+      "text": "One root of $9y^2+32=ky$ is $8$. Determine $k$ and the other root.",
+      "fields": [
+        {
+          "id": "k",
+          "label": "$k$",
+          "type": "expression",
+          "accepted": [
+            "76"
+          ]
+        },
+        {
+          "id": "root",
+          "label": "Other root",
+          "type": "expression",
+          "accepted": [
+            "4/9"
+          ]
+        }
+      ],
+      "solution": "$9(8)^2+32=8k$, giving $k=76$. Then $9y^2-76y+32=(y-8)(9y-4)=0$, so the other root is $4/9$."
+    },
+    {
+      "id": 301,
+      "text": "Solve $x^2-x=6$. Hence solve $(y^2-y)^2-(y^2-y)-6=0$. Enter roots in increasing order for each equation.",
+      "fields": [
+        {
+          "id": "x1",
+          "label": "Smaller $x$",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "Larger $x$",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "y1",
+          "label": "Smaller $y$",
+          "type": "expression",
+          "accepted": [
+            "(1-sqrt(13))/2"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "Larger $y$",
+          "type": "expression",
+          "accepted": [
+            "(1+sqrt(13))/2"
+          ]
+        }
+      ],
+      "solution": "$x^2-x-6=(x-3)(x+2)=0$. Set $u=y^2-y$; then $u=3$ or $-2$. $y^2-y=3$ gives $y=(1\\pm\\sqrt{13})/2$. $y^2-y=-2$ has negative discriminant, so no real roots."
+    },
+    {
+      "id": 302,
+      "text": "Solve for $x$ over the real numbers by factorisation.\n\n$x=\\sqrt{8 - x} + 2$",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "Predomain: $2\\leq x\\leq8$. Square $x-2=\\sqrt{8-x}$: $x^2-4x+4=8-x$, or $(x-4)(x+1)=0$. Only $x=4$ satisfies the original equation. The valid solution is $x=4$."
+    },
+    {
+      "id": 303,
+      "text": "Solve $-4y^2+8y-3=0$. Hence solve $4(p-3)^2-8(p-3)+3=0$. Enter each pair in increasing order.",
+      "fields": [
+        {
+          "id": "y1",
+          "label": "Smaller $y$",
+          "type": "expression",
+          "accepted": [
+            "1/2"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "Larger $y$",
+          "type": "expression",
+          "accepted": [
+            "3/2"
+          ]
+        },
+        {
+          "id": "p1",
+          "label": "Smaller $p$",
+          "type": "expression",
+          "accepted": [
+            "7/2"
+          ]
+        },
+        {
+          "id": "p2",
+          "label": "Larger $p$",
+          "type": "expression",
+          "accepted": [
+            "9/2"
+          ]
+        }
+      ],
+      "solution": "$(2y-1)(2y-3)=0$ after multiplying by $-1$. With $y=p-3$, the second equation is the same equation times $-1$. Thus $p=3+1/2$ or $3+3/2$."
+    },
+    {
+      "id": 304,
+      "text": "Solve for $x$ over the real numbers by factorisation.\n\n$2 \\sqrt{x + 3}=9$",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$x$",
+          "type": "expression",
+          "accepted": [
+            "69/4"
+          ]
+        }
+      ],
+      "solution": "Isolate: $\\sqrt{x+3}=9/2$. Square: $x+3=81/4$, hence $x=69/4$. Check in the original. The valid solution is $x=\\frac{69}{4}$."
+    },
+    {
+      "id": 305,
+      "text": "Given $x+1/x=3$, find $x^2+1/x^2$ without solving. Then solve the original equation to verify your result.",
+      "fields": [
+        {
+          "id": "value",
+          "label": "Value of $x^2+1/x^2$",
+          "type": "expression",
+          "accepted": [
+            "7"
+          ]
+        },
+        {
+          "id": "r1",
+          "label": "Smaller root",
+          "type": "expression",
+          "accepted": [
+            "(3-sqrt(5))/2"
+          ]
+        },
+        {
+          "id": "r2",
+          "label": "Larger root",
+          "type": "expression",
+          "accepted": [
+            "(3+sqrt(5))/2"
+          ]
+        }
+      ],
+      "solution": "Square both sides: $x^2+2+1/x^2=9$, so $x^2+1/x^2=7$. Multiply original by $x\\ne0$: $x^2-3x+1=0$, hence $x=(3\\pm\\sqrt5)/2$. Substitution confirms 7."
+    },
+    {
+      "id": 306,
+      "text": "Solve for $y$ over the real numbers by factorisation.\n\n$5 \\left(y - 1\\right)^{2} - 5=19 - \\left(y - 1\\right)^{2}$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$y$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$y$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "Collect terms: $6(y-1)^2=24$, so $(y-1)^2=4$ and $y-1=\\pm2$. The valid solutions are $y=-1$, $y=3$.",
+      "anyOrder": true
+    },
+    {
+      "id": 307,
+      "text": "Solve for $t$ over the real numbers by factorisation.\n\n$2 t \\left(t - \\frac{3}{2}\\right)=2 + \\frac{3}{2 t^{2} - 3 t}$ Enter the solutions in either order.",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "$t$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "1/2"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "$t$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "root_3",
+          "label": "$t$ (solution 3)",
+          "type": "expression",
+          "accepted": [
+            "3/4 - sqrt(33)/4"
+          ]
+        },
+        {
+          "id": "root_4",
+          "label": "$t$ (solution 4)",
+          "type": "expression",
+          "accepted": [
+            "3/4 + sqrt(33)/4"
+          ]
+        }
+      ],
+      "solution": "Let $u=2t^2-3t\\ne0$. Then $u=3/u+2$ gives $(u-3)(u+1)=0$. Solve $2t^2-3t-3=0$ or $2t^2-3t+1=0$. All four roots satisfy the denominator restriction. The valid solutions are $t=\\frac{1}{2}$, $t=1$, $t=\\frac{3}{4} - \\frac{\\sqrt{33}}{4}$, $t=\\frac{3}{4} + \\frac{\\sqrt{33}}{4}$.",
+      "anyOrder": true
     }
   ]
 }
