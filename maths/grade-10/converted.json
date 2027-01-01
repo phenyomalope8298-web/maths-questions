@@ -2840,6 +2840,737 @@
     }
    ],
    "solution": "$2\\times(2^2-1)=6$"
+  },
+  {
+   "id": 175,
+   "text": "Factorise fully: $12x+32y$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "4(3x+8y)"
+     ]
+    }
+   ],
+   "solution": "$4(3x+8y)$"
+  },
+  {
+   "id": 176,
+   "text": "Factorise fully: $-2ab^{2}-4a^{2}b$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "-2ab(b+2a)"
+     ]
+    }
+   ],
+   "solution": "$-2ab(b+2a)$"
+  },
+  {
+   "id": 177,
+   "text": "Factorise fully: $18ab-3bc$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "3b(6a-c)"
+     ]
+    }
+   ],
+   "solution": "$3b(6a-c)$"
+  },
+  {
+   "id": 178,
+   "text": "Factorise fully: $12kj+18kq$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "6k(2j+3q)"
+     ]
+    }
+   ],
+   "solution": "$6k(2j+3q)$"
+  },
+  {
+   "id": 179,
+   "text": "Factorise fully: $-12a+24a^{3}$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "12a(2a^2-1)"
+     ]
+    }
+   ],
+   "solution": "$12a(2a^{2}-1)$"
+  },
+  {
+   "id": 180,
+   "text": "Factorise fully: $-2ab-8a$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "-2a(b+4)"
+     ]
+    }
+   ],
+   "solution": "$-2a(b+4)$"
+  },
+  {
+   "id": 181,
+   "text": "Factorise fully: $24kj-16k^{2}j$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "8kj(3-2k)"
+     ]
+    }
+   ],
+   "solution": "$8kj(3-2k)$"
+  },
+  {
+   "id": 182,
+   "text": "Factorise fully: $-a^{2}b-b^{2}a$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "-ab(a+b)"
+     ]
+    }
+   ],
+   "solution": "$-ab(a+b)$"
+  },
+  {
+   "id": 183,
+   "text": "Factorise fully: $72b^{2}q-18b^{3}q^{2}$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "18b^2q(4-bq)"
+     ]
+    }
+   ],
+   "solution": "$18b^{2}q(4-bq)$"
+  },
+  {
+   "id": 184,
+   "text": "Factorise fully: $125x^{6}-5y^{2}$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "5(5x^3-y)(5x^3+y)"
+     ]
+    }
+   ],
+   "solution": "$5(5x^{3}-y)(5x^{3}+y)$"
+  },
+  {
+   "id": 185,
+   "text": "Factorise fully: $6x^{2}+2x+10x^{3}$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "2x(5x^2+3x+1)"
+     ]
+    }
+   ],
+   "solution": "$2x(5x^{2}+3x+1)$"
+  },
+  {
+   "id": 186,
+   "text": "Factorise fully: $2xy^{2}+xy^{2}z+3xy$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "xy(2y+yz+3)"
+     ]
+    }
+   ],
+   "solution": "$xy(2y+yz+3)$"
+  },
+  {
+   "id": 187,
+   "text": "Factorise fully: $12k^{2}j+24k^{2}j^{2}$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "12k^2j(1+2j)"
+     ]
+    }
+   ],
+   "solution": "$12k^{2}j(1+2j)$"
+  },
+  {
+   "id": 188,
+   "text": "Factorise fully: $3a^{2}+6a-18$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "3(a^2+2a-6)"
+     ]
+    }
+   ],
+   "solution": "$3(a^{2}+2a-6)$"
+  },
+  {
+   "id": 189,
+   "text": "Factorise fully: $7a+4$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "7a+4"
+     ]
+    }
+   ],
+   "solution": "$7a+4$"
+  },
+  {
+   "id": 190,
+   "text": "Factorise fully: $4(y-3)+k(3-y)$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(y-3)(4-k)"
+     ]
+    }
+   ],
+   "solution": "$(y-3)(4-k)$"
+  },
+  {
+   "id": 191,
+   "text": "Factorise fully: $a^{2}(a-1)-25(a-1)$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(a-1)(a-5)(a+5)"
+     ]
+    }
+   ],
+   "solution": "$(a-1)(a-5)(a+5)$"
+  },
+  {
+   "id": 192,
+   "text": "Factorise fully: $bm(b+4)-6m(b+4)$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "m(b+4)(b-6)"
+     ]
+    }
+   ],
+   "solution": "$m(b+4)(b-6)$"
+  },
+  {
+   "id": 193,
+   "text": "Factorise fully: $a^{2}(a+7)+9(a+7)$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(a+7)(a^2+9)"
+     ]
+    }
+   ],
+   "solution": "$(a+7)(a^{2}+9)$"
+  },
+  {
+   "id": 194,
+   "text": "Factorise fully: $3b(b-4)-7(4-b)$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(b-4)(3b+7)"
+     ]
+    }
+   ],
+   "solution": "$(b-4)(3b+7)$"
+  },
+  {
+   "id": 195,
+   "text": "Factorise fully: $3g(z+6)+2(6+z)$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(z+6)(3g+2)"
+     ]
+    }
+   ],
+   "solution": "$(z+6)(3g+2)$"
+  },
+  {
+   "id": 196,
+   "text": "Factorise fully: $4b(y+2)+5(2+y)$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(y+2)(4b+5)"
+     ]
+    }
+   ],
+   "solution": "$(y+2)(4b+5)$"
+  },
+  {
+   "id": 197,
+   "text": "Factorise fully: $3d(r+5)+14(5+r)$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(r+5)(3d+14)"
+     ]
+    }
+   ],
+   "solution": "$(r+5)(3d+14)$"
+  },
+  {
+   "id": 198,
+   "text": "Factorise fully: $(6x+y)^{2}-9$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(6x+y-3)(6x+y+3)"
+     ]
+    }
+   ],
+   "solution": "$(6x+y-3)(6x+y+3)$"
+  },
+  {
+   "id": 199,
+   "text": "Factorise fully: $4x^{2}-(4x-3y)^{2}$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "3(2x-y)(3y-2x)"
+     ]
+    }
+   ],
+   "solution": "$3(2x-y)(3y-2x)$"
+  },
+  {
+   "id": 200,
+   "text": "Factorise fully: $16a^{2}-(3b+4c)^{2}$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(4a+3b+4c)(4a-3b-4c)"
+     ]
+    }
+   ],
+   "solution": "$(4a+3b+4c)(4a-3b-4c)$"
+  },
+  {
+   "id": 201,
+   "text": "Factorise fully: $(b-4)^{2}-9(b-5)^{2}$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(11-2b)(4b-19)"
+     ]
+    }
+   ],
+   "solution": "$(11-2b)(4b-19)$"
+  },
+  {
+   "id": 202,
+   "text": "Factorise fully: $4(a-3)^{2}-49(4a-5)^{2}$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(29-26a)(30a-41)"
+     ]
+    }
+   ],
+   "solution": "$(29-26a)(30a-41)$",
+   "review": "The book's question omits the square on (4a-5); added."
+  },
+  {
+   "id": 203,
+   "text": "Factorise fully: $16k^{2}-4$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "4(2k-1)(2k+1)"
+     ]
+    }
+   ],
+   "solution": "$4(2k-1)(2k+1)$",
+   "review": "The book stops at (4k-2)(4k+2); fully factorised here."
+  },
+  {
+   "id": 204,
+   "text": "Factorise fully: $a^{2}b^{2}c^{2}-1$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(abc-1)(abc+1)"
+     ]
+    }
+   ],
+   "solution": "$(abc-1)(abc+1)$"
+  },
+  {
+   "id": 205,
+   "text": "Factorise fully: $\\frac{1}{9}a^{2}-4b^{2}$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "((1/3)a-2b)((1/3)a+2b)"
+     ]
+    }
+   ],
+   "solution": "$(\\frac{1}{3}a-2b)(\\frac{1}{3}a+2b)$"
+  },
+  {
+   "id": 206,
+   "text": "Factorise fully: $\\frac{1}{2}x^{2}-2$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "2((1/2)x-1)((1/2)x+1)"
+     ]
+    }
+   ],
+   "solution": "$2(\\frac{1}{2}x-1)(\\frac{1}{2}x+1)$"
+  },
+  {
+   "id": 207,
+   "text": "Factorise fully (you may use surds): $y^{2}-8$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(y-sqrt(8))(y+sqrt(8))"
+     ]
+    }
+   ],
+   "solution": "$(y-\\sqrt{8})(y+\\sqrt{8})$"
+  },
+  {
+   "id": 208,
+   "text": "Factorise fully (you may use surds): $y^{2}-13$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(y-sqrt(13))(y+sqrt(13))"
+     ]
+    }
+   ],
+   "solution": "$(y-\\sqrt{13})(y+\\sqrt{13})$"
+  },
+  {
+   "id": 209,
+   "text": "Factorise fully: $a^{2}(a^{2}-2ab-15b^{2})-9b^{2}(a^{2}-2ab-15b^{2})$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(a-3b)(a-5b)(a+3b)^2"
+     ]
+    }
+   ],
+   "solution": "$(a-3b)(a-5b)(a+3b)^{2}$",
+   "review": "Typo in the book's first bracket corrected."
+  },
+  {
+   "id": 210,
+   "text": "Factorise fully: $6d-9r+2t^{5}d-3t^{5}r$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(2d-3r)(3+t^5)"
+     ]
+    }
+   ],
+   "solution": "$(2d-3r)(3+t^{5})$"
+  },
+  {
+   "id": 211,
+   "text": "Factorise fully: $9z-18m+b^{3}z-2b^{3}m$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(z-2m)(9+b^3)"
+     ]
+    }
+   ],
+   "solution": "$(z-2m)(9+b^{3})$"
+  },
+  {
+   "id": 212,
+   "text": "Factorise fully: $35z-10y+7c^{5}z-2c^{5}y$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(7z-2y)(5+c^5)"
+     ]
+    }
+   ],
+   "solution": "$(7z-2y)(5+c^{5})$"
+  },
+  {
+   "id": 213,
+   "text": "Factorise fully: $6x+a+2ax+3$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(a+3)(2x+1)"
+     ]
+    }
+   ],
+   "solution": "$(a+3)(2x+1)$"
+  },
+  {
+   "id": 214,
+   "text": "Factorise fully: $x^{2}-6x+5x-30$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(x+5)(x-6)"
+     ]
+    }
+   ],
+   "solution": "$(x+5)(x-6)$"
+  },
+  {
+   "id": 215,
+   "text": "Factorise fully: $5x+10y-ax-2ay$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(5-a)(x+2y)"
+     ]
+    }
+   ],
+   "solution": "$(5-a)(x+2y)$"
+  },
+  {
+   "id": 216,
+   "text": "Factorise fully: $a^{2}-2a-ax+2x$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(a-x)(a-2)"
+     ]
+    }
+   ],
+   "solution": "$(a-x)(a-2)$"
+  },
+  {
+   "id": 217,
+   "text": "Factorise fully: $5xy-3y+10x-6$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(y+2)(5x-3)"
+     ]
+    }
+   ],
+   "solution": "$(y+2)(5x-3)$"
+  },
+  {
+   "id": 218,
+   "text": "Factorise fully: $ab-a^{2}-a+b$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(b-a)(a+1)"
+     ]
+    }
+   ],
+   "solution": "$(b-a)(a+1)$"
+  },
+  {
+   "id": 219,
+   "text": "Factorise fully: $14m-4n+7jm-2jn$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(7m-2n)(2+j)"
+     ]
+    }
+   ],
+   "solution": "$(7m-2n)(2+j)$"
+  },
+  {
+   "id": 220,
+   "text": "Factorise fully: $28r-20x+7gr-5gx$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(7r-5x)(4+g)"
+     ]
+    }
+   ],
+   "solution": "$(7r-5x)(4+g)$"
+  },
+  {
+   "id": 221,
+   "text": "Factorise fully: $25d-15m+5yd-3ym$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(5d-3m)(5+y)"
+     ]
+    }
+   ],
+   "solution": "$(5d-3m)(5+y)$"
+  },
+  {
+   "id": 222,
+   "text": "Factorise fully: $45q-18z+5cq-2cz$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(5q-2z)(9+c)"
+     ]
+    }
+   ],
+   "solution": "$(5q-2z)(9+c)$"
+  },
+  {
+   "id": 223,
+   "text": "Factorise fully: $6j-15v+2yj-5yv$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(2j-5v)(3+y)"
+     ]
+    }
+   ],
+   "solution": "$(2j-5v)(3+y)$"
+  },
+  {
+   "id": 224,
+   "text": "Factorise fully: $16a-40k+2za-5zk$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(2a-5k)(8+z)"
+     ]
+    }
+   ],
+   "solution": "$(2a-5k)(8+z)$"
+  },
+  {
+   "id": 225,
+   "text": "Factorise fully: $ax-bx+ay-by+2a-2b$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(a-b)(x+y+2)"
+     ]
+    }
+   ],
+   "solution": "$(a-b)(x+y+2)$"
+  },
+  {
+   "id": 226,
+   "text": "Factorise fully: $3ax+bx-3ay-by-9a-3b$ (If it cannot be factorised, type it unchanged.)",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(3a+b)(x-y-3)"
+     ]
+    }
+   ],
+   "solution": "$(3a+b)(x-y-3)$"
   }
  ]
 }
