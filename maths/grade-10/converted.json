@@ -3571,6 +3571,753 @@
     }
    ],
    "solution": "$(3a+b)(x-y-3)$"
+  },
+  {
+   "id": 227,
+   "text": "Factorise fully: $x^{2}+8x+15$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(x+5)(x+3)"
+     ]
+    }
+   ],
+   "solution": "$(x+5)(x+3)$"
+  },
+  {
+   "id": 228,
+   "text": "Factorise fully: $x^{2}+9x+8$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(x+8)(x+1)"
+     ]
+    }
+   ],
+   "solution": "$(x+8)(x+1)$"
+  },
+  {
+   "id": 229,
+   "text": "Factorise fully: $x^{2}+12x+36$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(x+6)^2"
+     ]
+    }
+   ],
+   "solution": "$(x+6)^{2}$"
+  },
+  {
+   "id": 230,
+   "text": "Factorise fully: $2h^{2}+5h-3$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(h+3)(2h-1)"
+     ]
+    }
+   ],
+   "solution": "$(h+3)(2h-1)$"
+  },
+  {
+   "id": 231,
+   "text": "Factorise fully: $3x^{2}+4x+1$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(x+1)(3x+1)"
+     ]
+    }
+   ],
+   "solution": "$(x+1)(3x+1)$"
+  },
+  {
+   "id": 232,
+   "text": "Factorise fully: $3s^{2}+s-10$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(s+2)(3s-5)"
+     ]
+    }
+   ],
+   "solution": "$(s+2)(3s-5)$"
+  },
+  {
+   "id": 233,
+   "text": "Factorise fully: $x^{2}-2x-15$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(x+3)(x-5)"
+     ]
+    }
+   ],
+   "solution": "$(x+3)(x-5)$"
+  },
+  {
+   "id": 234,
+   "text": "Factorise fully: $x^{2}+2x-3$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(x+3)(x-1)"
+     ]
+    }
+   ],
+   "solution": "$(x+3)(x-1)$"
+  },
+  {
+   "id": 235,
+   "text": "Factorise fully: $x^{2}+x-20$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(x+5)(x-4)"
+     ]
+    }
+   ],
+   "solution": "$(x+5)(x-4)$"
+  },
+  {
+   "id": 236,
+   "text": "Factorise fully: $x^{2}-x-20$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(x-5)(x+4)"
+     ]
+    }
+   ],
+   "solution": "$(x-5)(x+4)$"
+  },
+  {
+   "id": 237,
+   "text": "Factorise fully: $2x^{2}-22x+20$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "2(x-1)(x-10)"
+     ]
+    }
+   ],
+   "solution": "$2(x-1)(x-10)$",
+   "review": "The book solved +22x; corrected to match the question."
+  },
+  {
+   "id": 238,
+   "text": "Factorise fully: $6a^{2}+14a+8$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "2(a+1)(3a+4)"
+     ]
+    }
+   ],
+   "solution": "$2(a+1)(3a+4)$"
+  },
+  {
+   "id": 239,
+   "text": "Factorise fully: $6v^{2}-27v+27$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "3(2v-3)(v-3)"
+     ]
+    }
+   ],
+   "solution": "$3(2v-3)(v-3)$"
+  },
+  {
+   "id": 240,
+   "text": "Factorise fully: $6g^{2}-15g-9$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "3(g-3)(2g+1)"
+     ]
+    }
+   ],
+   "solution": "$3(g-3)(2g+1)$"
+  },
+  {
+   "id": 241,
+   "text": "Factorise fully: $3x^{2}+19x+6$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(3x+1)(x+6)"
+     ]
+    }
+   ],
+   "solution": "$(3x+1)(x+6)$"
+  },
+  {
+   "id": 242,
+   "text": "Factorise fully: $3x^{2}+17x-6$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(3x-1)(x+6)"
+     ]
+    }
+   ],
+   "solution": "$(3x-1)(x+6)$"
+  },
+  {
+   "id": 243,
+   "text": "Factorise fully: $7x^{2}-6x-1$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(7x+1)(x-1)"
+     ]
+    }
+   ],
+   "solution": "$(7x+1)(x-1)$"
+  },
+  {
+   "id": 244,
+   "text": "Factorise fully: $6x^{2}-15x-9$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "3(2x+1)(x-3)"
+     ]
+    }
+   ],
+   "solution": "$3(2x+1)(x-3)$"
+  },
+  {
+   "id": 245,
+   "text": "Factorise fully: $a^{2}-7ab+12b^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(a-4b)(a-3b)"
+     ]
+    }
+   ],
+   "solution": "$(a-4b)(a-3b)$",
+   "review": "Missing square on b added to the question."
+  },
+  {
+   "id": 246,
+   "text": "Factorise fully: $3a^{2}+5ab-12b^{2}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(3a-4b)(a+3b)"
+     ]
+    }
+   ],
+   "solution": "$(3a-4b)(a+3b)$"
+  },
+  {
+   "id": 247,
+   "text": "Factorise fully: $98x^{4}+14x^{2}-4$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "2(7x^2+2)(7x^2-1)"
+     ]
+    }
+   ],
+   "solution": "$2(7x^{2}+2)(7x^{2}-1)$",
+   "review": "The book's factors are wrong; corrected."
+  },
+  {
+   "id": 248,
+   "text": "Factorise fully: $(x-2)^{2}-7(x-2)+12$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(x-6)(x-5)"
+     ]
+    }
+   ],
+   "solution": "$(x-6)(x-5)$"
+  },
+  {
+   "id": 249,
+   "text": "Factorise fully: $(a-2)^{2}-4(a-2)-5$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(a-7)(a-1)"
+     ]
+    }
+   ],
+   "solution": "$(a-7)(a-1)$"
+  },
+  {
+   "id": 250,
+   "text": "Factorise fully: $(y+3)^{2}-3(y+3)-18$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(y-3)(y+6)"
+     ]
+    }
+   ],
+   "solution": "$(y-3)(y+6)$"
+  },
+  {
+   "id": 251,
+   "text": "Factorise fully: $3(b^{2}+5b)+12$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "3(b+4)(b+1)"
+     ]
+    }
+   ],
+   "solution": "$3(b+4)(b+1)$"
+  },
+  {
+   "id": 252,
+   "text": "Factorise fully: $6(a^{2}+3a)-168$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "6(a+7)(a-4)"
+     ]
+    }
+   ],
+   "solution": "$6(a+7)(a-4)$"
+  },
+  {
+   "id": 253,
+   "text": "Factorise fully: $w^{3}-8$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(w-2)(w^2+2w+4)"
+     ]
+    }
+   ],
+   "solution": "$(w-2)(w^{2}+2w+4)$"
+  },
+  {
+   "id": 254,
+   "text": "Factorise fully: $g^{3}+64$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(g+4)(g^2-4g+16)"
+     ]
+    }
+   ],
+   "solution": "$(g+4)(g^{2}-4g+16)$"
+  },
+  {
+   "id": 255,
+   "text": "Factorise fully: $h^{3}+1$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(h+1)(h^2-h+1)"
+     ]
+    }
+   ],
+   "solution": "$(h+1)(h^{2}-h+1)$"
+  },
+  {
+   "id": 256,
+   "text": "Factorise fully: $x^{3}+8$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(x+2)(x^2-2x+4)"
+     ]
+    }
+   ],
+   "solution": "$(x+2)(x^{2}-2x+4)$"
+  },
+  {
+   "id": 257,
+   "text": "Factorise fully: $27-m^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(3-m)(9+3m+m^2)"
+     ]
+    }
+   ],
+   "solution": "$(3-m)(9+3m+m^{2})$"
+  },
+  {
+   "id": 258,
+   "text": "Factorise fully: $2x^{3}-2y^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "2(x-y)(x^2+xy+y^2)"
+     ]
+    }
+   ],
+   "solution": "$2(x-y)(x^{2}+xy+y^{2})$"
+  },
+  {
+   "id": 259,
+   "text": "Factorise fully: $3k^{3}+81q^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "3(k+3q)(k^2-3kq+9q^2)"
+     ]
+    }
+   ],
+   "solution": "$3(k+3q)(k^{2}-3kq+9q^{2})$"
+  },
+  {
+   "id": 260,
+   "text": "Factorise fully: $64t^{3}-1$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(4t-1)(16t^2+4t+1)"
+     ]
+    }
+   ],
+   "solution": "$(4t-1)(16t^{2}+4t+1)$"
+  },
+  {
+   "id": 261,
+   "text": "Factorise fully: $64x^{2}-1$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(8x-1)(8x+1)"
+     ]
+    }
+   ],
+   "solution": "$(8x-1)(8x+1)$"
+  },
+  {
+   "id": 262,
+   "text": "Factorise fully: $125x^{3}+1$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(5x+1)(25x^2-5x+1)"
+     ]
+    }
+   ],
+   "solution": "$(5x+1)(25x^{2}-5x+1)$"
+  },
+  {
+   "id": 263,
+   "text": "Factorise fully (use cube roots, typed as cbrt(25)): $25x^{3}+1$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(cbrt(25)x+1)(cbrt(25)^2x^2-cbrt(25)x+1)"
+     ]
+    }
+   ],
+   "solution": "$(\\sqrt[3]{25}x+1)(\\sqrt[3]{25}^{2}x^{2}-\\sqrt[3]{25}x+1)$"
+  },
+  {
+   "id": 264,
+   "text": "Factorise fully: $z-125z^{4}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "z(1-5z)(1+5z+25z^2)"
+     ]
+    }
+   ],
+   "solution": "$z(1-5z)(1+5z+25z^{2})$"
+  },
+  {
+   "id": 265,
+   "text": "Factorise fully: $8m^{6}+n^{9}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(2m^2+n^3)(4m^4-2m^2n^3+n^6)"
+     ]
+    }
+   ],
+   "solution": "$(2m^{2}+n^{3})(4m^{4}-2m^{2}n^{3}+n^{6})$"
+  },
+  {
+   "id": 266,
+   "text": "Factorise fully: $216n^{3}-k^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(6n-k)(36n^2+6nk+k^2)"
+     ]
+    }
+   ],
+   "solution": "$(6n-k)(36n^{2}+6nk+k^{2})$"
+  },
+  {
+   "id": 267,
+   "text": "Factorise fully: $125s^{3}+d^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(5s+d)(25s^2-5sd+d^2)"
+     ]
+    }
+   ],
+   "solution": "$(5s+d)(25s^{2}-5sd+d^{2})$"
+  },
+  {
+   "id": 268,
+   "text": "Factorise fully: $8k^{3}+r^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(2k+r)(4k^2-2kr+r^2)"
+     ]
+    }
+   ],
+   "solution": "$(2k+r)(4k^{2}-2kr+r^{2})$"
+  },
+  {
+   "id": 269,
+   "text": "Factorise fully: $8j^{3}k^{3}l^{3}-b^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(2jkl-b)(4j^2k^2l^2+2jklb+b^2)"
+     ]
+    }
+   ],
+   "solution": "$(2jkl-b)(4j^{2}k^{2}l^{2}+2jklb+b^{2})$",
+   "review": "Typo in the book's answer corrected."
+  },
+  {
+   "id": 270,
+   "text": "Factorise fully: $27x^{3}y^{3}+w^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(3xy+w)(9x^2y^2-3xyw+w^2)"
+     ]
+    }
+   ],
+   "solution": "$(3xy+w)(9x^{2}y^{2}-3xyw+w^{2})$"
+  },
+  {
+   "id": 271,
+   "text": "Factorise fully: $128m^{3}+2f^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "2(4m+f)(16m^2-4mf+f^2)"
+     ]
+    }
+   ],
+   "solution": "$2(4m+f)(16m^{2}-4mf+f^{2})$"
+  },
+  {
+   "id": 272,
+   "text": "Factorise fully: $p^{15}-\\frac18y^{12}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(p^5-(1/2)y^4)(p^10+(1/2)p^5y^4+(1/4)y^8)"
+     ]
+    }
+   ],
+   "solution": "$(p^{5}-\\frac12y^{4})(p^{10}+\\frac12p^{5}y^{4}+\\frac14y^{8})$"
+  },
+  {
+   "id": 273,
+   "text": "Factorise fully: $\\frac{27}{t^{3}}-s^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(3/t-s)(9/t^2+3s/t+s^2)"
+     ]
+    }
+   ],
+   "solution": "$(\\frac{3}{t}-s)(\\frac{9}{t^{2}}+\\frac{3s}{t}+s^{2})$"
+  },
+  {
+   "id": 274,
+   "text": "Factorise fully: $\\frac{1}{64q^{3}}-h^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(1/(4q)-h)(1/(16q^2)+h/(4q)+h^2)"
+     ]
+    }
+   ],
+   "solution": "$(\\frac{1}{4q}-h)(\\frac{1}{16q^{2}}+\\frac{h}{4q}+h^{2})$"
+  },
+  {
+   "id": 275,
+   "text": "Factorise fully: $72g^{3}+\\frac13v^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(1/3)(6g+v)(36g^2-6gv+v^2)"
+     ]
+    }
+   ],
+   "solution": "$\\frac13(6g+v)(36g^{2}-6gv+v^{2})$"
+  },
+  {
+   "id": 276,
+   "text": "Factorise fully: $1-(x-y)^{3}$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(1-x+y)(1+x-y+x^2-2xy+y^2)"
+     ]
+    }
+   ],
+   "solution": "$(1-x+y)(1+x-y+x^{2}-2xy+y^{2})$",
+   "review": "The book's sign is wrong; corrected."
+  },
+  {
+   "id": 277,
+   "text": "Factorise fully: $h^{4}(8g^{6}+h^{3})-(8g^{6}+h^{3})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(h-1)(h+1)(h^2+1)(2g^2+h)(4g^4-2g^2h+h^2)"
+     ]
+    }
+   ],
+   "solution": "$(h-1)(h+1)(h^{2}+1)(2g^{2}+h)(4g^{4}-2g^{2}h+h^{2})$"
+  },
+  {
+   "id": 278,
+   "text": "Factorise fully: $x(125w^{3}-h^{3})+y(125w^{3}-h^{3})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(x+y)(5w-h)(25w^2+5wh+h^2)"
+     ]
+    }
+   ],
+   "solution": "$(x+y)(5w-h)(25w^{2}+5wh+h^{2})$"
+  },
+  {
+   "id": 279,
+   "text": "Factorise fully: $x^{2}(27p^{3}+w^{3})-5x(27p^{3}+w^{3})-6(27p^{3}+w^{3})$",
+   "fields": [
+    {
+     "label": "Answer",
+     "type": "factorised",
+     "accepted": [
+      "(x-6)(x+1)(3p+w)(9p^2-3pw+w^2)"
+     ]
+    }
+   ],
+   "solution": "$(x-6)(x+1)(3p+w)(9p^{2}-3pw+w^{2})$"
   }
  ]
 }
