@@ -235,6 +235,3440 @@
         }
       ],
       "solution": "Subtract a term from the term immediately after it to find the common difference. Then add this difference to each preceding term to obtain the next term.\n\n$d=-\\frac32-(-2)=\\frac12$.\n\n$T_8=1+\\frac12=\\frac32$\n\n$T_9=\\frac32+\\frac12=2$\n\n$T_{10}=2+\\frac12=\\frac52$"
+    },
+    {
+      "id": 7,
+      "text": "Find the next term of the arithmetic sequence.\n\n$7;5{,}5;4;2{,}5;\\ldots$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        }
+      ],
+      "solution": "$d=5.5-7=-1.5$. Thus $T_5=2.5-1.5=1$."
+    },
+    {
+      "id": 8,
+      "text": "Determine the general term of the sequence. Enter the expression in $n$.\n\n$7;5{,}5;4;2{,}5;\\ldots$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "8.5-1.5*n"
+          ]
+        }
+      ],
+      "solution": "$a=7,d=-1.5$. Thus $T_n=7-1.5(n-1)=8.5-1.5n$."
+    },
+    {
+      "id": 9,
+      "text": "Which term has a value of $-23$? Enter its term number.\n\n$7;5{,}5;4;2{,}5;\\ldots$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "21"
+          ]
+        }
+      ],
+      "solution": "$8.5-1.5n=-23$ gives $1.5n=31.5$, so $n=21$."
+    },
+    {
+      "id": 10,
+      "text": "Is this an arithmetic sequence? Determine the common difference to justify your answer.\n\n$2;6;10;14;\\ldots$",
+      "fields": [
+        {
+          "id": "classification",
+          "label": "Arithmetic sequence?",
+          "type": "choice",
+          "accepted": [
+            "Yes"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "id": "difference",
+          "label": "Common difference",
+          "type": "number",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "$6-2=10-6=14-10=4$, so the first differences are constant and the sequence is arithmetic."
+    },
+    {
+      "id": 11,
+      "text": "Calculate $T_{55}$ for this sequence.\n\n$2;6;10;14;\\ldots$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "218"
+          ]
+        }
+      ],
+      "solution": "$T_n=2+4(n-1)=4n-2$. Therefore $T_{55}=4(55)-2=218$."
+    },
+    {
+      "id": 12,
+      "text": "Which term has a value of 322? Enter its term number.\n\n$2;6;10;14;\\ldots$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "81"
+          ]
+        }
+      ],
+      "solution": "$4n-2=322$, so $4n=324$ and $n=81$."
+    },
+    {
+      "id": 13,
+      "text": "Determine by calculation whether 1204 is a term in this sequence.\n\n$2;6;10;14;\\ldots$",
+      "fields": [
+        {
+          "id": "index",
+          "label": "Calculated value of n",
+          "type": "expression",
+          "accepted": [
+            "301.5"
+          ]
+        },
+        {
+          "id": "membership",
+          "label": "Is 1204 a term?",
+          "type": "choice",
+          "accepted": [
+            "No"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        }
+      ],
+      "solution": "$4n-2=1204$ gives $n=301.5$. Since a term number must be a positive integer, 1204 is not a term."
+    },
+    {
+      "id": 14,
+      "text": "An arithmetic sequence is given by $T_n=-2n+7$. Calculate the second, third and tenth terms.",
+      "fields": [
+        {
+          "id": "term_2",
+          "label": "Term 2",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "term_3",
+          "label": "Term 3",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "term_10",
+          "label": "Term 10",
+          "type": "expression",
+          "accepted": [
+            "-13"
+          ]
+        }
+      ],
+      "solution": "$T_2=-2(2)+7=3$; $T_3=-2(3)+7=1$; $T_{10}=-2(10)+7=-13$."
+    },
+    {
+      "id": 15,
+      "text": "For $T_n=-2n+7$ and $0<n\\leq10$, prepare the diagram by entering the ordinate of each point $(n;T_n)$ and choosing the shape of the plotted points.",
+      "fields": [
+        {
+          "id": "term_1",
+          "label": "Term 1",
+          "type": "expression",
+          "accepted": [
+            "5"
+          ]
+        },
+        {
+          "id": "term_2",
+          "label": "Term 2",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "term_3",
+          "label": "Term 3",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "term_4",
+          "label": "Term 4",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "term_5",
+          "label": "Term 5",
+          "type": "expression",
+          "accepted": [
+            "-3"
+          ]
+        },
+        {
+          "id": "term_6",
+          "label": "Term 6",
+          "type": "expression",
+          "accepted": [
+            "-5"
+          ]
+        },
+        {
+          "id": "term_7",
+          "label": "Term 7",
+          "type": "expression",
+          "accepted": [
+            "-7"
+          ]
+        },
+        {
+          "id": "term_8",
+          "label": "Term 8",
+          "type": "expression",
+          "accepted": [
+            "-9"
+          ]
+        },
+        {
+          "id": "term_9",
+          "label": "Term 9",
+          "type": "expression",
+          "accepted": [
+            "-11"
+          ]
+        },
+        {
+          "id": "term_10",
+          "label": "Term 10",
+          "type": "expression",
+          "accepted": [
+            "-13"
+          ]
+        },
+        {
+          "id": "shape",
+          "label": "Shape of plotted points",
+          "type": "choice",
+          "accepted": [
+            "Decreasing straight line"
+          ],
+          "options": [
+            "Increasing straight line",
+            "Decreasing straight line",
+            "Parabola",
+            "Exponential curve"
+          ]
+        }
+      ],
+      "solution": "Substitute $n=1,2,\\ldots,10$. The values are $5,3,1,-1,-3,-5,-7,-9,-11,-13$. Plot these ten discrete points; they lie on a decreasing straight line with gradient $-2$.",
+      "review": "Converted diagram-drawing task to graded point values and graph shape; no graph drawing canvas in existing UI."
+    },
+    {
+      "id": 16,
+      "text": "The first term of an arithmetic sequence is $-\\frac12$ and $T_{22}=10$. Find the general term $T_n$. Enter the expression in $n$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "n/2-1"
+          ]
+        }
+      ],
+      "solution": "$10=-\\frac12+21d$ so $d=\\frac12$. Then $T_n=-\\frac12+(n-1)\\frac12=\\frac12n-1$."
+    },
+    {
+      "id": 17,
+      "text": "Identify the important characteristics of an arithmetic sequence.",
+      "fields": [
+        {
+          "id": "relationship",
+          "label": "Relationship between consecutive terms",
+          "type": "choice",
+          "accepted": [
+            "Constant difference"
+          ],
+          "options": [
+            "Constant difference",
+            "Constant ratio",
+            "Constant nonzero second difference"
+          ]
+        },
+        {
+          "id": "graph",
+          "label": "Graph of term value against term number",
+          "type": "choice",
+          "accepted": [
+            "Straight line"
+          ],
+          "options": [
+            "Straight line",
+            "Parabola",
+            "Exponential curve"
+          ]
+        }
+      ],
+      "solution": "Consecutive terms have a constant difference. The discrete points on a graph of $T_n$ against $n$ lie on a straight line (horizontal if $d=0$)."
+    },
+    {
+      "id": 18,
+      "text": "You are given the first four terms of an arithmetic sequence. Describe how to find the general term, using first term $a$, common difference $d$, and term number $n$.",
+      "fields": [
+        {
+          "id": "difference_method",
+          "label": "How do you find d?",
+          "type": "choice",
+          "accepted": [
+            "Subtract the preceding term from the next term"
+          ],
+          "options": [
+            "Subtract the preceding term from the next term",
+            "Divide the next term by the preceding term",
+            "Add consecutive terms"
+          ]
+        },
+        {
+          "id": "formula",
+          "label": "General formula in a, d and n",
+          "type": "expression",
+          "accepted": [
+            "a+(n-1)*d"
+          ]
+        }
+      ],
+      "solution": "Calculate the difference between two consecutive terms, and check the difference is the same throughout. Identify the first term $a$. Substitute these into $T_n=a+(n-1)d$ and simplify."
+    },
+    {
+      "id": 19,
+      "text": "A row of adjacent squares uses 4 matchsticks for one square, 7 for two, and 10 for three. Write the first four terms of the matchstick sequence.",
+      "fields": [
+        {
+          "id": "term_1",
+          "label": "Term 1",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        },
+        {
+          "id": "term_2",
+          "label": "Term 2",
+          "type": "expression",
+          "accepted": [
+            "7"
+          ]
+        },
+        {
+          "id": "term_3",
+          "label": "Term 3",
+          "type": "expression",
+          "accepted": [
+            "10"
+          ]
+        },
+        {
+          "id": "term_4",
+          "label": "Term 4",
+          "type": "expression",
+          "accepted": [
+            "13"
+          ]
+        }
+      ],
+      "solution": "Each additional square shares one side and adds three sticks, giving $4;7;10;13$.",
+      "diagramType": "image",
+      "image": "pspicture/13c3fac3301480803d41d630f2f390d8.png"
+    },
+    {
+      "id": 20,
+      "text": "A row of adjacent squares uses 4 matchsticks for one square, 7 for two, and 10 for three. Determine the common difference.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "$7-4=10-7=3$.",
+      "diagramType": "image",
+      "image": "pspicture/13c3fac3301480803d41d630f2f390d8.png"
+    },
+    {
+      "id": 21,
+      "text": "A row of adjacent squares uses 4 matchsticks for one square, 7 for two, and 10 for three. Determine the general term in $n$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "3*n+1"
+          ]
+        }
+      ],
+      "solution": "$T_n=4+3(n-1)=3n+1$.",
+      "diagramType": "image",
+      "image": "pspicture/13c3fac3301480803d41d630f2f390d8.png"
+    },
+    {
+      "id": 22,
+      "text": "A row of adjacent squares uses 4 matchsticks for one square, 7 for two, and 10 for three. How many matchsticks are needed for 25 squares?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "76"
+          ]
+        }
+      ],
+      "solution": "$T_{25}=3(25)+1=76$.",
+      "diagramType": "image",
+      "image": "pspicture/13c3fac3301480803d41d630f2f390d8.png"
+    },
+    {
+      "id": 23,
+      "text": "A row of adjacent squares uses 4 matchsticks for one square, 7 for two, and 10 for three. If there are 109 matchsticks, calculate the number of squares.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "36"
+          ]
+        }
+      ],
+      "solution": "$3n+1=109\\Rightarrow n=36$.",
+      "diagramType": "image",
+      "image": "pspicture/13c3fac3301480803d41d630f2f390d8.png"
+    },
+    {
+      "id": 24,
+      "text": "Equilateral triangles made from 1 cm stitches are joined in the shown alternating pattern. Complete the missing entries. Figure numbers: $1,2,3,q,r,n$; stitch counts: $3,5,p,15,71,s$.",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "p",
+          "type": "expression",
+          "accepted": [
+            "7"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "q",
+          "type": "expression",
+          "accepted": [
+            "7"
+          ]
+        },
+        {
+          "id": "field_3",
+          "label": "r",
+          "type": "expression",
+          "accepted": [
+            "35"
+          ]
+        },
+        {
+          "id": "field_4",
+          "label": "s in terms of n",
+          "type": "expression",
+          "accepted": [
+            "2*n+1"
+          ]
+        }
+      ],
+      "solution": "The first term is 3 and each new triangle adds two stitches. $T_n=2n+1$. Therefore $p=7$, $2q+1=15\\Rightarrow q=7$, $2r+1=71\\Rightarrow r=35$, and $s=2n+1$.",
+      "diagramType": "image",
+      "image": "pspicture/3813ef10ffcaaf4c3051bb3910aa08eb.png"
+    },
+    {
+      "id": 25,
+      "text": "Equilateral triangles made from 1 cm stitches are joined in the shown alternating pattern. A skirt border is 2 m long. Assume there are two triangles per centimetre of border, counted as an open row. How many stitches are required?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "801"
+          ]
+        }
+      ],
+      "solution": "$2\\text{ m}=200\\text{ cm}$, so the intended pattern has $400$ triangles. $T_{400}=2(400)+1=801$ stitches.",
+      "review": "Stated the source memo’s two-triangles-per-centimetre counting convention explicitly.",
+      "diagramType": "image",
+      "image": "pspicture/3813ef10ffcaaf4c3051bb3910aa08eb.png"
+    },
+    {
+      "id": 26,
+      "text": "The terms $p;2p+2;5p+3$ form an arithmetic sequence. Find $p$ and the 15th term.",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "p",
+          "type": "expression",
+          "accepted": [
+            "1/2"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "T15",
+          "type": "expression",
+          "accepted": [
+            "71/2"
+          ]
+        }
+      ],
+      "solution": "Equate differences: $p+2=3p+1$ so $p=\\frac12$. Then $d=\\frac52$ and $T_{15}=\\frac12+14(\\frac52)=\\frac{71}{2}$."
+    },
+    {
+      "id": 27,
+      "text": "The arithmetic mean of $3a-2$ and $x$ is $4a-4$. Express $x$ in terms of $a$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "5*a-6"
+          ]
+        }
+      ],
+      "solution": "$(3a-2+x)/2=4a-4\\Rightarrow x=8a-8-3a+2=5a-6$."
+    },
+    {
+      "id": 28,
+      "text": "Insert seven arithmetic means between $3s-t$ and $-13s+7t$. Enter the seven intermediate terms in order.",
+      "fields": [
+        {
+          "id": "term_2",
+          "label": "Term 2",
+          "type": "expression",
+          "accepted": [
+            "s"
+          ]
+        },
+        {
+          "id": "term_3",
+          "label": "Term 3",
+          "type": "expression",
+          "accepted": [
+            "-s+t"
+          ]
+        },
+        {
+          "id": "term_4",
+          "label": "Term 4",
+          "type": "expression",
+          "accepted": [
+            "-3*s+2*t"
+          ]
+        },
+        {
+          "id": "term_5",
+          "label": "Term 5",
+          "type": "expression",
+          "accepted": [
+            "-5*s+3*t"
+          ]
+        },
+        {
+          "id": "term_6",
+          "label": "Term 6",
+          "type": "expression",
+          "accepted": [
+            "-7*s+4*t"
+          ]
+        },
+        {
+          "id": "term_7",
+          "label": "Term 7",
+          "type": "expression",
+          "accepted": [
+            "-9*s+5*t"
+          ]
+        },
+        {
+          "id": "term_8",
+          "label": "Term 8",
+          "type": "expression",
+          "accepted": [
+            "-11*s+6*t"
+          ]
+        }
+      ],
+      "solution": "There are 8 intervals, so $d=\\frac{-16s+8t}{8}=-2s+t$. Adding this difference successively gives $s;-s+t;-3s+2t;-5s+3t;-7s+4t;-9s+5t;-11s+6t$."
+    },
+    {
+      "id": 29,
+      "text": "Classify this sequence as linear, quadratic or neither.\n\n$8;17;32;53;80;\\ldots$",
+      "fields": [
+        {
+          "id": "type",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Quadratic"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "First differences: $9,15,21,27$. The second difference is $6$."
+    },
+    {
+      "id": 30,
+      "text": "Classify this sequence as linear, quadratic or neither.\n\n$3p^2;6p^2;9p^2;12p^2;15p^2;\\ldots$",
+      "fields": [
+        {
+          "id": "type",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Linear"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "The first difference is the constant $3p^2$."
+    },
+    {
+      "id": 31,
+      "text": "Classify this sequence as linear, quadratic or neither.\n\n$1;2{,}5;5;8{,}5;13;\\ldots$",
+      "fields": [
+        {
+          "id": "type",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Quadratic"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "First differences: $1.5,2.5,3.5,4.5$. Second difference: $1$."
+    },
+    {
+      "id": 32,
+      "text": "Classify this sequence as linear, quadratic or neither.\n\n$2;6;10;14;18;\\ldots$",
+      "fields": [
+        {
+          "id": "type",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Linear"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "The constant first difference is $4$."
+    },
+    {
+      "id": 33,
+      "text": "Classify this sequence as linear, quadratic or neither.\n\n$5;19;41;71;109;\\ldots$",
+      "fields": [
+        {
+          "id": "type",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Quadratic"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "First differences: $14,22,30,38$. Constant second difference: $8$."
+    },
+    {
+      "id": 34,
+      "text": "Classify this sequence as linear, quadratic or neither.\n\n$3;9;16;21;27;\\ldots$",
+      "fields": [
+        {
+          "id": "type",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Neither"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "First differences: $6,7,5,6$. Second differences: $1,-2,1$. Neither set is constant."
+    },
+    {
+      "id": 35,
+      "text": "Classify this sequence as linear, quadratic or neither. Assume $k\ne0$.\n\n$2k;8k;18k;32k;50k;\\ldots$",
+      "fields": [
+        {
+          "id": "type",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Quadratic"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "First differences: $6k,10k,14k,18k$. Second difference: $4k$, nonzero when $k\\ne0$."
+    },
+    {
+      "id": 36,
+      "text": "Classify this sequence as linear, quadratic or neither.\n\n$2\\frac12;6;10\\frac12;16;22\\frac12;\\ldots$",
+      "fields": [
+        {
+          "id": "type",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Quadratic"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        }
+      ],
+      "solution": "First differences: $3.5,4.5,5.5,6.5$. Second difference: $1$."
+    },
+    {
+      "id": 37,
+      "text": "A quadratic sequence has general term $T_n=n^2+bn+c$ and starts $-1;2;7;14;\\ldots$. Find $b$ and $c$.",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "b",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "c",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        }
+      ],
+      "solution": "From $T_1=-1$, $b+c=-2$. From $T_2=2$, $2b+c=-2$. Subtract to get $b=0$, hence $c=-2$."
+    },
+    {
+      "id": 38,
+      "text": "Is the sequence linear or quadratic? Find its common first difference.\n\n$a^2;-a^2;-3a^2;-5a^2;\\ldots$",
+      "fields": [
+        {
+          "id": "type",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Linear"
+          ],
+          "options": [
+            "Linear",
+            "Quadratic",
+            "Neither"
+          ]
+        },
+        {
+          "id": "difference",
+          "label": "Common difference",
+          "type": "expression",
+          "accepted": [
+            "-2*a^2"
+          ]
+        }
+      ],
+      "solution": "$-a^2-a^2=-2a^2$; the same difference occurs throughout, so it is linear."
+    },
+    {
+      "id": 39,
+      "text": "Find the next term of the sequence.\n\n$a^2;-a^2;-3a^2;-5a^2;\\ldots$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "-7*a^2"
+          ]
+        }
+      ],
+      "solution": "$T_5=-5a^2-2a^2=-7a^2$."
+    },
+    {
+      "id": 40,
+      "text": "Calculate $T_{100}$.\n\n$a^2;-a^2;-3a^2;-5a^2;\\ldots$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "-197*a^2"
+          ]
+        }
+      ],
+      "solution": "$T_{100}=a^2+99(-2a^2)=-197a^2$."
+    },
+    {
+      "id": 41,
+      "text": "Given $T_n=n^2+bn+c$, find $b$ and $c$ if the sequence starts $2;7;14;23;\\ldots$.",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "b",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "c",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        }
+      ],
+      "solution": "$b+c=1$ and $2b+c=3$. Subtract to find $b=2$; then $c=-1$."
+    },
+    {
+      "id": 42,
+      "text": "The first term of a quadratic sequence is 4, the third is 34 and the common second difference is 10. Determine the first six terms.",
+      "fields": [
+        {
+          "id": "term_1",
+          "label": "Term 1",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        },
+        {
+          "id": "term_2",
+          "label": "Term 2",
+          "type": "expression",
+          "accepted": [
+            "14"
+          ]
+        },
+        {
+          "id": "term_3",
+          "label": "Term 3",
+          "type": "expression",
+          "accepted": [
+            "34"
+          ]
+        },
+        {
+          "id": "term_4",
+          "label": "Term 4",
+          "type": "expression",
+          "accepted": [
+            "64"
+          ]
+        },
+        {
+          "id": "term_5",
+          "label": "Term 5",
+          "type": "expression",
+          "accepted": [
+            "104"
+          ]
+        },
+        {
+          "id": "term_6",
+          "label": "Term 6",
+          "type": "expression",
+          "accepted": [
+            "154"
+          ]
+        }
+      ],
+      "solution": "Let the first difference be $d$. Then $34=4+d+(d+10)$ gives $d=10$. The differences are $10,20,30,40,50$, so the terms are $4;14;34;64;104;154$."
+    },
+    {
+      "id": 43,
+      "text": "A quadratic sequence has second term 1, third term −6 and fourth term −14. Determine the second difference.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        }
+      ],
+      "solution": "First differences: $-6-1=-7$ and $-14-(-6)=-8$. Second difference $=-8-(-7)=-1$."
+    },
+    {
+      "id": 44,
+      "text": "A quadratic sequence has second term 1, third term −6 and fourth term −14. Find its first term.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "7"
+          ]
+        }
+      ],
+      "solution": "The constant second difference is $-1$, so the first difference from term 1 to term 2 is $-6$. Therefore $T_1=1+6=7$."
+    },
+    {
+      "id": 45,
+      "text": "Find the constant ratio and the next three terms in order.\n\n$5;10;20;\\ldots$",
+      "fields": [
+        {
+          "id": "ratio",
+          "label": "Constant ratio (r)",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "term_4",
+          "label": "Term 4",
+          "type": "expression",
+          "accepted": [
+            "40"
+          ]
+        },
+        {
+          "id": "term_5",
+          "label": "Term 5",
+          "type": "expression",
+          "accepted": [
+            "80"
+          ]
+        },
+        {
+          "id": "term_6",
+          "label": "Term 6",
+          "type": "expression",
+          "accepted": [
+            "160"
+          ]
+        }
+      ],
+      "solution": "$r=10/5=2$. Multiply the last term by the ratio repeatedly to obtain $40;80;160$."
+    },
+    {
+      "id": 46,
+      "text": "Find the constant ratio and the next three terms in order.\n\n$\\frac12;\\frac14;\\frac18;\\ldots$",
+      "fields": [
+        {
+          "id": "ratio",
+          "label": "Constant ratio (r)",
+          "type": "expression",
+          "accepted": [
+            "1/2"
+          ]
+        },
+        {
+          "id": "term_4",
+          "label": "Term 4",
+          "type": "expression",
+          "accepted": [
+            "1/16"
+          ]
+        },
+        {
+          "id": "term_5",
+          "label": "Term 5",
+          "type": "expression",
+          "accepted": [
+            "1/32"
+          ]
+        },
+        {
+          "id": "term_6",
+          "label": "Term 6",
+          "type": "expression",
+          "accepted": [
+            "1/64"
+          ]
+        }
+      ],
+      "solution": "$r=(1/4)/(1/2)=1/2$. Multiply the last term by the ratio repeatedly to obtain $\\frac1{16};\\frac1{32};\\frac1{64}$."
+    },
+    {
+      "id": 47,
+      "text": "Find the constant ratio and the next three terms in order.\n\n$7;0{,}7;0{,}07;\\ldots$",
+      "fields": [
+        {
+          "id": "ratio",
+          "label": "Constant ratio (r)",
+          "type": "expression",
+          "accepted": [
+            "0.1"
+          ]
+        },
+        {
+          "id": "term_4",
+          "label": "Term 4",
+          "type": "expression",
+          "accepted": [
+            "0.007"
+          ]
+        },
+        {
+          "id": "term_5",
+          "label": "Term 5",
+          "type": "expression",
+          "accepted": [
+            "0.0007"
+          ]
+        },
+        {
+          "id": "term_6",
+          "label": "Term 6",
+          "type": "expression",
+          "accepted": [
+            "0.00007"
+          ]
+        }
+      ],
+      "solution": "$r=0.7/7=0.1$. Multiply the last term by the ratio repeatedly to obtain $0{,}007;0{,}0007;0{,}00007$."
+    },
+    {
+      "id": 48,
+      "text": "Find the constant ratio and the next three terms in order. Assume $p\ne0$.\n\n$p;3p^2;9p^3;\\ldots$",
+      "fields": [
+        {
+          "id": "ratio",
+          "label": "Constant ratio (r)",
+          "type": "expression",
+          "accepted": [
+            "3*p"
+          ]
+        },
+        {
+          "id": "term_4",
+          "label": "Term 4",
+          "type": "expression",
+          "accepted": [
+            "27*p^4"
+          ]
+        },
+        {
+          "id": "term_5",
+          "label": "Term 5",
+          "type": "expression",
+          "accepted": [
+            "81*p^5"
+          ]
+        },
+        {
+          "id": "term_6",
+          "label": "Term 6",
+          "type": "expression",
+          "accepted": [
+            "243*p^6"
+          ]
+        }
+      ],
+      "solution": "$r=3p^2/p=3p$ (for $p\\ne0$). Multiply the last term by the ratio repeatedly to obtain $27p^4;81p^5;243p^6$."
+    },
+    {
+      "id": 49,
+      "text": "Find the constant ratio and the next three terms in order.\n\n$-3;30;-300;\\ldots$",
+      "fields": [
+        {
+          "id": "ratio",
+          "label": "Constant ratio (r)",
+          "type": "expression",
+          "accepted": [
+            "-10"
+          ]
+        },
+        {
+          "id": "term_4",
+          "label": "Term 4",
+          "type": "expression",
+          "accepted": [
+            "3000"
+          ]
+        },
+        {
+          "id": "term_5",
+          "label": "Term 5",
+          "type": "expression",
+          "accepted": [
+            "-30000"
+          ]
+        },
+        {
+          "id": "term_6",
+          "label": "Term 6",
+          "type": "expression",
+          "accepted": [
+            "300000"
+          ]
+        }
+      ],
+      "solution": "$r=30/(-3)=-10$. Multiply the last term by the ratio repeatedly to obtain $3000;-30000;300000$."
+    },
+    {
+      "id": 50,
+      "text": "Complete the general formula $T_n=ar^{n-1}$ for this sequence. Enter the first term $a$ and common ratio $r$.\n\n$5;10;20;\\ldots$",
+      "fields": [
+        {
+          "id": "first",
+          "label": "First term a",
+          "type": "expression",
+          "accepted": [
+            "5"
+          ]
+        },
+        {
+          "id": "ratio",
+          "label": "Ratio r",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "$r=10/5=2$. The formula is $T_n=5(2)^{n-1}$."
+    },
+    {
+      "id": 51,
+      "text": "Complete the general formula $T_n=ar^{n-1}$ for this sequence. Enter the first term $a$ and common ratio $r$.\n\n$\\frac12;\\frac14;\\frac18;\\ldots$",
+      "fields": [
+        {
+          "id": "first",
+          "label": "First term a",
+          "type": "expression",
+          "accepted": [
+            "1/2"
+          ]
+        },
+        {
+          "id": "ratio",
+          "label": "Ratio r",
+          "type": "expression",
+          "accepted": [
+            "1/2"
+          ]
+        }
+      ],
+      "solution": "$r=(1/4)/(1/2)=1/2$. The formula is $T_n=(\\frac12)^n$."
+    },
+    {
+      "id": 52,
+      "text": "Complete the general formula $T_n=ar^{n-1}$ for this sequence. Enter the first term $a$ and common ratio $r$.\n\n$7;0{,}7;0{,}07;\\ldots$",
+      "fields": [
+        {
+          "id": "first",
+          "label": "First term a",
+          "type": "expression",
+          "accepted": [
+            "7"
+          ]
+        },
+        {
+          "id": "ratio",
+          "label": "Ratio r",
+          "type": "expression",
+          "accepted": [
+            "0.1"
+          ]
+        }
+      ],
+      "solution": "$r=0.7/7=0.1$. The formula is $T_n=7(0{,}1)^{n-1}$."
+    },
+    {
+      "id": 53,
+      "text": "Complete the general formula $T_n=ar^{n-1}$ for this sequence. Enter the first term $a$ and common ratio $r$. Assume $p\ne0$.\n\n$p;3p^2;9p^3;\\ldots$",
+      "fields": [
+        {
+          "id": "first",
+          "label": "First term a",
+          "type": "expression",
+          "accepted": [
+            "p"
+          ]
+        },
+        {
+          "id": "ratio",
+          "label": "Ratio r",
+          "type": "expression",
+          "accepted": [
+            "3*p"
+          ]
+        }
+      ],
+      "solution": "$r=3p^2/p=3p$ (for $p\\ne0$). The formula is $T_n=p(3p)^{n-1}$."
+    },
+    {
+      "id": 54,
+      "text": "Complete the general formula $T_n=ar^{n-1}$ for this sequence. Enter the first term $a$ and common ratio $r$.\n\n$-3;30;-300;\\ldots$",
+      "fields": [
+        {
+          "id": "first",
+          "label": "First term a",
+          "type": "expression",
+          "accepted": [
+            "-3"
+          ]
+        },
+        {
+          "id": "ratio",
+          "label": "Ratio r",
+          "type": "expression",
+          "accepted": [
+            "-10"
+          ]
+        }
+      ],
+      "solution": "$r=30/(-3)=-10$. The formula is $T_n=-3(-10)^{n-1}$."
+    },
+    {
+      "id": 55,
+      "text": "The general term is $T_n=6(\\frac13)^{n-1}$. Write the first three terms.",
+      "fields": [
+        {
+          "id": "term_1",
+          "label": "Term 1",
+          "type": "expression",
+          "accepted": [
+            "6"
+          ]
+        },
+        {
+          "id": "term_2",
+          "label": "Term 2",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "term_3",
+          "label": "Term 3",
+          "type": "expression",
+          "accepted": [
+            "2/3"
+          ]
+        }
+      ],
+      "solution": "$T_1=6$; $T_2=6/3=2$; $T_3=6/9=2/3$."
+    },
+    {
+      "id": 56,
+      "text": "The general term is $T_n=6(\\frac13)^{n-1}$. Identify the type of sequence and determine its constant ratio.",
+      "fields": [
+        {
+          "id": "type",
+          "label": "Sequence type",
+          "type": "choice",
+          "accepted": [
+            "Geometric"
+          ],
+          "options": [
+            "Arithmetic",
+            "Geometric",
+            "Quadratic"
+          ]
+        },
+        {
+          "id": "ratio",
+          "label": "Ratio",
+          "type": "expression",
+          "accepted": [
+            "1/3"
+          ]
+        }
+      ],
+      "solution": "Every term is the previous term multiplied by $1/3$, so the sequence is geometric."
+    },
+    {
+      "id": 57,
+      "text": "Consider $k-4;k+1;m;5k$. The first three terms form an arithmetic sequence and the last three a geometric sequence. Find the positive integers $k$ and $m$.",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "k",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "m",
+          "type": "expression",
+          "accepted": [
+            "10"
+          ]
+        }
+      ],
+      "solution": "Arithmetic: $m-(k+1)=5$, so $m=k+6$. Geometric: $m^2=5k(k+1)$. Substitution gives $4k^2-7k-36=(k-4)(4k+9)=0$. The positive integer solution is $k=4$, $m=10$."
+    },
+    {
+      "id": 58,
+      "text": "A geometric sequence has $T_2=\\frac12$ and $T_9=64$. Determine the common ratio.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "$ar=1/2$ and $ar^8=64$. Divide to obtain $r^7=128=2^7$, so $r=2$."
+    },
+    {
+      "id": 59,
+      "text": "A geometric sequence has $T_2=\\frac12$ and $T_9=64$. Find the first term.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "1/4"
+          ]
+        }
+      ],
+      "solution": "$r=2$ and $ar=1/2$ give $a=1/4$."
+    },
+    {
+      "id": 60,
+      "text": "A geometric sequence has $T_2=\\frac12$ and $T_9=64$. Determine its general term in $n$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "2^n/8"
+          ]
+        }
+      ],
+      "solution": "$r=2$ and $a=1/4$. Thus $T_n=\\frac14(2^{n-1})=\\frac{2^n}{8}$."
+    },
+    {
+      "id": 61,
+      "text": "The diagram shows consecutive terms of the geometric sequence $T_n=ar^{n-1}$. Determine the first term and ratio.",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "a",
+          "type": "expression",
+          "accepted": [
+            "1/4"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "r",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "$r=T_4/T_3=2/1=2$. Then $T_3=ar^2=1$, so $a=1/4$.",
+      "diagramType": "image",
+      "image": "pspicture/593de52734fdfb6c23d3000e592c89ca.png"
+    },
+    {
+      "id": 62,
+      "text": "The diagram shows consecutive terms of the geometric sequence $T_n=ar^{n-1}$. Find the missing values $x$ and $y$.",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "x",
+          "type": "expression",
+          "accepted": [
+            "1/2"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "y",
+          "type": "expression",
+          "accepted": [
+            "1/4"
+          ]
+        }
+      ],
+      "solution": "$r=2$; hence $x=T_2=T_3/2=1/2$ and $y=T_1=x/2=1/4$.",
+      "diagramType": "image",
+      "image": "pspicture/593de52734fdfb6c23d3000e592c89ca.png"
+    },
+    {
+      "id": 63,
+      "text": "The diagram shows consecutive terms of the geometric sequence $T_n=ar^{n-1}$. Find the fifth term.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "$T_4=2$ and $r=2$, so $T_5=4$.",
+      "diagramType": "image",
+      "image": "pspicture/593de52734fdfb6c23d3000e592c89ca.png"
+    },
+    {
+      "id": 64,
+      "text": "Find the next two terms of the geometric sequence $1;\\sin t;1-\\cos^2 t;\\ldots$, where $t$ is the angle. Enter powers using sin(t).",
+      "fields": [
+        {
+          "id": "term_4",
+          "label": "Term 4",
+          "type": "expression",
+          "accepted": [
+            "sin(t)^3"
+          ]
+        },
+        {
+          "id": "term_5",
+          "label": "Term 5",
+          "type": "expression",
+          "accepted": [
+            "sin(t)^4"
+          ]
+        }
+      ],
+      "solution": "$1-\\cos^2t=\\sin^2t$, so the common ratio is $\\sin t$. The next terms are $\\sin^3t$ and $\\sin^4t$."
+    },
+    {
+      "id": 65,
+      "text": "$5;x;y$ is an arithmetic sequence and $x;y;81$ is a geometric sequence. All terms are integers. Find $x$ and $y$.",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "x",
+          "type": "expression",
+          "accepted": [
+            "25"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "y",
+          "type": "expression",
+          "accepted": [
+            "45"
+          ]
+        }
+      ],
+      "solution": "Arithmetic: $y=2x-5$. Geometric: $y^2=81x$. Substitute: $4x^2-101x+25=(4x-1)(x-25)=0$. The integer solution is $x=25$, giving $y=45$. Check: differences $20,20$ and ratios $45/25=81/45=9/5$.",
+      "review": "Source memo used -45 for y, which does not satisfy the arithmetic sequence. Correct integer pair is 25,45."
+    },
+    {
+      "id": 66,
+      "text": "The numbers $2x^2y^2$ and $8x^4$ are given, with $x,y>0$. Find their positive geometric mean.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "4*x^3*y"
+          ]
+        }
+      ],
+      "solution": "$g=\\sqrt{(2x^2y^2)(8x^4)}=\\sqrt{16x^6y^2}=4x^3y$.",
+      "review": "Explicit positive-variable assumption matches the memo’s positive geometric mean."
+    },
+    {
+      "id": 67,
+      "text": "Insert the positive geometric mean between $2x^2y^2$ and $8x^4$, assuming $x,y>0$. Determine the constant ratio.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "2*x/y"
+          ]
+        }
+      ],
+      "solution": "$g=4x^3y$. Then $r=g/(2x^2y^2)=2x/y$."
+    },
+    {
+      "id": 68,
+      "text": "Insert three geometric means between $-1$ and $-\\frac1{81}$. Give both real possibilities: first the sequence with positive common ratio, then the sequence with negative common ratio.",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "Positive ratio: first mean",
+          "type": "expression",
+          "accepted": [
+            "-1/3"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "Positive ratio: second mean",
+          "type": "expression",
+          "accepted": [
+            "-1/9"
+          ]
+        },
+        {
+          "id": "field_3",
+          "label": "Positive ratio: third mean",
+          "type": "expression",
+          "accepted": [
+            "-1/27"
+          ]
+        },
+        {
+          "id": "field_4",
+          "label": "Negative ratio: first mean",
+          "type": "expression",
+          "accepted": [
+            "1/3"
+          ]
+        },
+        {
+          "id": "field_5",
+          "label": "Negative ratio: second mean",
+          "type": "expression",
+          "accepted": [
+            "-1/9"
+          ]
+        },
+        {
+          "id": "field_6",
+          "label": "Negative ratio: third mean",
+          "type": "expression",
+          "accepted": [
+            "1/27"
+          ]
+        }
+      ],
+      "solution": "$-r^4=-1/81$, so $r=\\pm1/3$. For $r=1/3$: $-1/3;-1/9;-1/27$. For $r=-1/3$: $1/3;-1/9;1/27$."
+    },
+    {
+      "id": 69,
+      "text": "Evaluate the finite sum.\n\n$\\sum_{k=1}^4 2$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "8"
+          ]
+        }
+      ],
+      "solution": "$2+2+2+2=8$."
+    },
+    {
+      "id": 70,
+      "text": "Evaluate the finite sum.\n\n$\\sum_{i=-1}^3 i$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "5"
+          ]
+        }
+      ],
+      "solution": "$-1+0+1+2+3=5$."
+    },
+    {
+      "id": 71,
+      "text": "Evaluate the finite sum.\n\n$\\sum_{n=2}^5(3n-2)$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "34"
+          ]
+        }
+      ],
+      "solution": "$4+7+10+13=34$."
+    },
+    {
+      "id": 72,
+      "text": "Expand and evaluate the series. Enter the number of terms and the sum.\n\n$\\sum_{k=1}^6 0^k$",
+      "fields": [
+        {
+          "id": "count",
+          "label": "Number of terms",
+          "type": "number",
+          "accepted": [
+            "6"
+          ]
+        },
+        {
+          "id": "sum",
+          "label": "Sum",
+          "type": "number",
+          "accepted": [
+            "0"
+          ]
+        }
+      ],
+      "solution": "$0^1+0^2+0^3+0^4+0^5+0^6=0$."
+    },
+    {
+      "id": 73,
+      "text": "Expand and evaluate the series. Enter the number of terms and the sum.\n\n$\\sum_{n=-3}^0 8$",
+      "fields": [
+        {
+          "id": "count",
+          "label": "Number of terms",
+          "type": "number",
+          "accepted": [
+            "4"
+          ]
+        },
+        {
+          "id": "sum",
+          "label": "Sum",
+          "type": "number",
+          "accepted": [
+            "32"
+          ]
+        }
+      ],
+      "solution": "$8+8+8+8=32$ (indices −3, −2, −1, 0)."
+    },
+    {
+      "id": 74,
+      "text": "Expand the series by entering each of its five terms in order.\n\n$\\sum_{k=1}^5 ak$",
+      "fields": [
+        {
+          "id": "term_1",
+          "label": "Term 1",
+          "type": "expression",
+          "accepted": [
+            "a"
+          ]
+        },
+        {
+          "id": "term_2",
+          "label": "Term 2",
+          "type": "expression",
+          "accepted": [
+            "2*a"
+          ]
+        },
+        {
+          "id": "term_3",
+          "label": "Term 3",
+          "type": "expression",
+          "accepted": [
+            "3*a"
+          ]
+        },
+        {
+          "id": "term_4",
+          "label": "Term 4",
+          "type": "expression",
+          "accepted": [
+            "4*a"
+          ]
+        },
+        {
+          "id": "term_5",
+          "label": "Term 5",
+          "type": "expression",
+          "accepted": [
+            "5*a"
+          ]
+        }
+      ],
+      "solution": "$a+2a+3a+4a+5a=15a$."
+    },
+    {
+      "id": 75,
+      "text": "Find $a$.\n\n$\\sum_{k=1}^3(a\\cdot2^{k-1})=28$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "$a+2a+4a=7a=28$, hence $a=4$."
+    },
+    {
+      "id": 76,
+      "text": "Find $a$.\n\n$\\sum_{j=1}^4 2^{-j}=a$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "15/16"
+          ]
+        }
+      ],
+      "solution": "$a=1/2+1/4+1/8+1/16=15/16$."
+    },
+    {
+      "id": 77,
+      "text": "Write $\\frac19+\\frac13+1+3$ in sigma notation. Use the index $n$ starting at 1.",
+      "fields": [
+        {
+          "id": "upper",
+          "label": "Upper limit",
+          "type": "number",
+          "accepted": [
+            "4"
+          ]
+        },
+        {
+          "id": "summand",
+          "label": "Summand in terms of n",
+          "type": "expression",
+          "accepted": [
+            "3^(n-3)"
+          ]
+        }
+      ],
+      "solution": "The general term is $\\frac19(3)^{n-1}=3^{n-3}$, so the sum is $\\sum_{n=1}^{4}3^{n-3}$."
+    },
+    {
+      "id": 78,
+      "text": "Write the sum of the first 25 terms of $11+4-3-10+\\cdots$ in sigma notation. Use the index $n$ starting at 1.",
+      "fields": [
+        {
+          "id": "upper",
+          "label": "Upper limit",
+          "type": "number",
+          "accepted": [
+            "25"
+          ]
+        },
+        {
+          "id": "summand",
+          "label": "Summand in terms of n",
+          "type": "expression",
+          "accepted": [
+            "18-7*n"
+          ]
+        }
+      ],
+      "solution": "$a=11,d=-7$; $T_n=11-7(n-1)=18-7n$. The required sum is $\\sum_{n=1}^{25}(18-7n)$."
+    },
+    {
+      "id": 79,
+      "text": "Write the sum of the first 1000 positive odd numbers in sigma notation. Use the index $n$ starting at 1.",
+      "fields": [
+        {
+          "id": "upper",
+          "label": "Upper limit",
+          "type": "number",
+          "accepted": [
+            "1000"
+          ]
+        },
+        {
+          "id": "summand",
+          "label": "Summand in terms of n",
+          "type": "expression",
+          "accepted": [
+            "2*n-1"
+          ]
+        }
+      ],
+      "solution": "The $n$th odd number is $2n-1$. Thus $\\sum_{n=1}^{1000}(2n-1)$."
+    },
+    {
+      "id": 80,
+      "text": "Determine the positive integer $k$.\n\n$\\sum_{n=1}^{k}(-2n)=-20$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "$-2\\sum_{n=1}^k n=-k(k+1)=-20$. Thus $k^2+k-20=(k-4)(k+5)=0$. The positive solution is $4$."
+    },
+    {
+      "id": 81,
+      "text": "An arithmetic series has $S_n=\\frac n2(7n+15)$. How many terms must be added to give a sum of 425?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "10"
+          ]
+        }
+      ],
+      "solution": "$n(7n+15)=850$, so $7n^2+15n-850=(n-10)(7n+85)=0$. Take the positive integer $n=10$."
+    },
+    {
+      "id": 82,
+      "text": "An arithmetic series has $S_n=\\frac n2(7n+15)$. Determine its sixth term.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "46"
+          ]
+        }
+      ],
+      "solution": "$T_6=S_6-S_5=\\frac62(42+15)-\\frac52(35+15)=171-125=46$."
+    },
+    {
+      "id": 83,
+      "text": "An arithmetic series has common difference 3. Find both positive integer values of $n$ for which $T_n=93$ and $S_n=975$.",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "First value of n",
+          "type": "expression",
+          "accepted": [
+            "13"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "Second value of n",
+          "type": "expression",
+          "accepted": [
+            "50"
+          ]
+        }
+      ],
+      "solution": "$a=93-3(n-1)=96-3n$. Then $975=\\frac n2(a+93)=\\frac n2(189-3n)$. Rearrange to $n^2-63n+650=(n-13)(n-50)=0$. Both $n=13$ and $n=50$ are positive integers.",
+      "anyOrder": true
+    },
+    {
+      "id": 84,
+      "text": "An arithmetic series with common difference 3 satisfies $T_n=93$ and $S_n=975$ for $n=13$ or $n=50$. Explain why both answers are possible by calculating the first term in each case.",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "First term if n=13",
+          "type": "expression",
+          "accepted": [
+            "57"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "First term if n=50",
+          "type": "expression",
+          "accepted": [
+            "-54"
+          ]
+        }
+      ],
+      "solution": "$a=93-3(n-1)$. For $n=13$, $a=57$; for $n=50$, $a=-54$. They are two distinct arithmetic series, both with common difference 3, last term 93 and sum 975."
+    },
+    {
+      "id": 85,
+      "text": "The third term of an arithmetic sequence is $-7$ and the seventh term is 9. Determine the sum of its first 51 terms.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "4335"
+          ]
+        }
+      ],
+      "solution": "$4d=9-(-7)=16$, so $d=4$. $a=-7-8=-15$. $S_{51}=\\frac{51}{2}[2(-15)+50(4)]=4335$."
+    },
+    {
+      "id": 86,
+      "text": "Calculate the sum of the arithmetic series.\n\n$4+7+10+\\cdots+901$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "135750"
+          ]
+        }
+      ],
+      "solution": "$901=4+3(n-1)$ gives $n=300$. Then $S=300(4+901)/2=135750$."
+    },
+    {
+      "id": 87,
+      "text": "Evaluate without a calculator.\n\n$\\frac{4+8+12+\\cdots+100}{3+10+17+\\cdots+101}$",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "Numerator sum",
+          "type": "expression",
+          "accepted": [
+            "1300"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "Denominator sum",
+          "type": "expression",
+          "accepted": [
+            "780"
+          ]
+        },
+        {
+          "id": "field_3",
+          "label": "Quotient",
+          "type": "expression",
+          "accepted": [
+            "5/3"
+          ]
+        }
+      ],
+      "solution": "Numerator: 25 terms, sum $25(4+100)/2=1300$. Denominator: 15 terms, sum $15(3+101)/2=780$. The ratio is $1300/780=5/3$."
+    },
+    {
+      "id": 88,
+      "text": "The second term of an arithmetic sequence is $-4$ and the sum of the first six terms is $21$. Find the first term and common difference.",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "a",
+          "type": "expression",
+          "accepted": [
+            "-9"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "d",
+          "type": "expression",
+          "accepted": [
+            "5"
+          ]
+        }
+      ],
+      "solution": "$a+d=-4$. Also $3(2a+5d)=21$, so $2a+5d=7$. Subtract twice the first equation: $3d=15$, so $d=5$ and $a=-9$."
+    },
+    {
+      "id": 89,
+      "text": "The second term of an arithmetic sequence is $-4$ and $S_6=21$. Determine $T_{100}$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "486"
+          ]
+        }
+      ],
+      "solution": "$a=-9,d=5$ from $a+d=-4$ and $2a+5d=7$. $T_{100}=-9+99(5)=486$."
+    },
+    {
+      "id": 90,
+      "text": "Evaluate the sum.\n\n$\\sum_{w=0}^8(7w+8)$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "324"
+          ]
+        }
+      ],
+      "solution": "There are 9 terms from 8 to 64. $S=9(8+64)/2=324$."
+    },
+    {
+      "id": 91,
+      "text": "Evaluate. The 8 is added after the summation.\n\n$\\left(\\sum_{j=1}^{8}7j\\right)+8$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "260"
+          ]
+        }
+      ],
+      "solution": "$7(1+2+\\cdots+8)+8=7(36)+8=260$.",
+      "review": "Clarified scope of the +8 outside the sigma, consistent with the memo."
+    },
+    {
+      "id": 92,
+      "text": "Find the positive integer $n$.\n\n$\\sum_{c=1}^n(2-3c)=-330$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "15"
+          ]
+        }
+      ],
+      "solution": "$2n-3n(n+1)/2=-330$. Hence $3n^2-n-660=(n-15)(3n+44)=0$. The positive integer root is 15."
+    },
+    {
+      "id": 93,
+      "text": "The sum of $n$ terms of an arithmetic series is $5n^2-11n$. Determine the common difference.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "10"
+          ]
+        }
+      ],
+      "solution": "$T_1=S_1=-6$, $T_2=S_2-S_1=4$. Therefore $d=4-(-6)=10$."
+    },
+    {
+      "id": 94,
+      "text": "The sum of an arithmetic series is 100 times its nonzero first term $a$. Its last term is $9a$. Calculate the number of terms.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "20"
+          ]
+        }
+      ],
+      "solution": "$100a=\\frac n2(a+9a)=5na$. Since $a\\ne0$, $n=20$."
+    },
+    {
+      "id": 95,
+      "text": "Prove $a+ar+ar^2+\\cdots+ar^{n-1}=\\frac{a(r^n-1)}{r-1}$. In the proof, subtract $S_n$ from $rS_n$ and supply the remaining expression and the restriction on $r$.",
+      "fields": [
+        {
+          "id": "difference",
+          "label": "Expression for $rS_n-S_n$",
+          "type": "expression",
+          "accepted": [
+            "a*r^n-a"
+          ]
+        },
+        {
+          "id": "restriction",
+          "label": "Restriction",
+          "type": "choice",
+          "accepted": [
+            "r not equal to 1"
+          ],
+          "options": [
+            "r not equal to 1",
+            "r equal to 1",
+            "r strictly greater than 1"
+          ]
+        }
+      ],
+      "solution": "Write $S_n=a+ar+\\cdots+ar^{n-1}$ and $rS_n=ar+ar^2+\\cdots+ar^n$. Subtract to obtain $(r-1)S_n=ar^n-a$. For $r\\ne1$, divide by $r-1$ to obtain $S_n=\\frac{a(r^n-1)}{r-1}$. At $r=1$, $S_n=na$."
+    },
+    {
+      "id": 96,
+      "text": "Consider the geometric sequence $1;-3;9;\\ldots$. Find the eighth term.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "-2187"
+          ]
+        }
+      ],
+      "solution": "$a=1,r=-3$. $T_8=(-3)^7=-2187$."
+    },
+    {
+      "id": 97,
+      "text": "Consider the geometric sequence $1;-3;9;\\ldots$. Find the sum of the first eight terms.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "-1640"
+          ]
+        }
+      ],
+      "solution": "$S_8=\\frac{1-(-3)^8}{1-(-3)}=\\frac{1-6561}{4}=-1640$."
+    },
+    {
+      "id": 98,
+      "text": "Evaluate the sum.\n\n$\\sum_{n=1}^4 3\\cdot2^{n-1}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "45"
+          ]
+        }
+      ],
+      "solution": "$3+6+12+24=45$."
+    },
+    {
+      "id": 99,
+      "text": "Find the sum of the first 11 terms of $6+3+\\frac32+\\frac34+\\cdots$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "6141/512"
+          ]
+        }
+      ],
+      "solution": "$a=6,r=1/2$. Then $S_{11}=\\frac{6(1-(1/2)^{11})}{1-1/2}=\\frac{6141}{512}$."
+    },
+    {
+      "id": 100,
+      "text": "Show that the sum of the first $n$ terms of $54+18+6+\\cdots+54(\\frac13)^{n-1}$ is $81-3^{4-n}$. Determine the first term, common ratio and simplified sum.",
+      "fields": [
+        {
+          "id": "first",
+          "label": "First term",
+          "type": "expression",
+          "accepted": [
+            "54"
+          ]
+        },
+        {
+          "id": "ratio",
+          "label": "Ratio",
+          "type": "expression",
+          "accepted": [
+            "1/3"
+          ]
+        },
+        {
+          "id": "sum",
+          "label": "Sum in terms of n",
+          "type": "expression",
+          "accepted": [
+            "81-3^(4-n)"
+          ]
+        }
+      ],
+      "solution": "$a=54,r=1/3$. Thus $S_n=54\\frac{1-(1/3)^n}{1-1/3}=81(1-3^{-n})=81-3^{4-n}$.",
+      "review": "Original displayed final term 5(1/3)^(n-1), inconsistent with 54,18,6. Corrected to 54(1/3)^(n-1)."
+    },
+    {
+      "id": 101,
+      "text": "The eighth term of a geometric sequence is 640 and its third term is 20. Find the sum of the first seven terms.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "635"
+          ]
+        }
+      ],
+      "solution": "$ar^7=640$, $ar^2=20$. Divide to get $r^5=32$, so $r=2$ and $a=5$. $S_7=5(2^7-1)=635$."
+    },
+    {
+      "id": 102,
+      "text": "Given $\\sum_{t=1}^n8(\\frac12)^t$, find the first three terms of this series.",
+      "fields": [
+        {
+          "id": "term_1",
+          "label": "Term 1",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        },
+        {
+          "id": "term_2",
+          "label": "Term 2",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "term_3",
+          "label": "Term 3",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        }
+      ],
+      "solution": "Substitute $t=1,2,3$: $4;2;1$."
+    },
+    {
+      "id": 103,
+      "text": "Given $S_n=\\sum_{t=1}^n8(\\frac12)^t$, calculate $n$ if $S_n=7\\frac{63}{64}$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "9"
+          ]
+        }
+      ],
+      "solution": "$S_n=8(1-(1/2)^n)$. Hence $8-S_n=1/64$, so $8(1/2)^n=1/64$. This gives $2^n=512$ and $n=9$."
+    },
+    {
+      "id": 104,
+      "text": "The ratio of the sum of the first three terms of a geometric series to the sum of its fourth, fifth and sixth terms is $8:27$. The third term is 8. Determine the ratio and the first two terms.",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "r",
+          "type": "expression",
+          "accepted": [
+            "3/2"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "First term",
+          "type": "expression",
+          "accepted": [
+            "32/9"
+          ]
+        },
+        {
+          "id": "field_3",
+          "label": "Second term",
+          "type": "expression",
+          "accepted": [
+            "16/3"
+          ]
+        }
+      ],
+      "solution": "If $S_3$ is the first three terms, the next three sum to $r^3S_3$. Thus $1/r^3=8/27\\Rightarrow r=3/2$. Since $ar^2=8$, $a=32/9$ and $ar=16/3$."
+    },
+    {
+      "id": 105,
+      "text": "Given $T_n=2n$, identify the series, calculate $S_1,S_2,S_{10},S_{100}$ and determine whether the infinite series converges. Exact expressions are accepted.",
+      "fields": [
+        {
+          "id": "type",
+          "label": "Series type",
+          "type": "choice",
+          "accepted": [
+            "Arithmetic"
+          ],
+          "options": [
+            "Arithmetic",
+            "Geometric"
+          ]
+        },
+        {
+          "id": "sum_1",
+          "label": "S1",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "sum_2",
+          "label": "S2",
+          "type": "expression",
+          "accepted": [
+            "6"
+          ]
+        },
+        {
+          "id": "sum_10",
+          "label": "S10",
+          "type": "expression",
+          "accepted": [
+            "110"
+          ]
+        },
+        {
+          "id": "sum_100",
+          "label": "S100",
+          "type": "expression",
+          "accepted": [
+            "10100"
+          ]
+        },
+        {
+          "id": "convergence",
+          "label": "Convergence",
+          "type": "choice",
+          "accepted": [
+            "Divergent"
+          ],
+          "options": [
+            "Convergent",
+            "Divergent"
+          ]
+        }
+      ],
+      "solution": "$S_n=n(n+1)$, which grows without bound. Substituting the four values of $n$ gives:\n\n$S_1=2,\\ S_2=6,\\ S_{10}=110,\\ S_{100}=10100$. "
+    },
+    {
+      "id": 106,
+      "text": "Given $T_n=-n$, identify the series, calculate $S_1,S_2,S_{10},S_{100}$ and determine whether the infinite series converges. Exact expressions are accepted.",
+      "fields": [
+        {
+          "id": "type",
+          "label": "Series type",
+          "type": "choice",
+          "accepted": [
+            "Arithmetic"
+          ],
+          "options": [
+            "Arithmetic",
+            "Geometric"
+          ]
+        },
+        {
+          "id": "sum_1",
+          "label": "S1",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "sum_2",
+          "label": "S2",
+          "type": "expression",
+          "accepted": [
+            "-3"
+          ]
+        },
+        {
+          "id": "sum_10",
+          "label": "S10",
+          "type": "expression",
+          "accepted": [
+            "-55"
+          ]
+        },
+        {
+          "id": "sum_100",
+          "label": "S100",
+          "type": "expression",
+          "accepted": [
+            "-5050"
+          ]
+        },
+        {
+          "id": "convergence",
+          "label": "Convergence",
+          "type": "choice",
+          "accepted": [
+            "Divergent"
+          ],
+          "options": [
+            "Convergent",
+            "Divergent"
+          ]
+        }
+      ],
+      "solution": "$S_n=-n(n+1)/2$, which decreases without bound. Substituting the four values of $n$ gives:\n\n$S_1=-1,\\ S_2=-3,\\ S_{10}=-55,\\ S_{100}=-5050$. "
+    },
+    {
+      "id": 107,
+      "text": "Given $T_n=(\\frac23)^n$, identify the series, calculate $S_1,S_2,S_{10},S_{100}$ and determine whether the infinite series converges. Exact expressions are accepted.",
+      "fields": [
+        {
+          "id": "type",
+          "label": "Series type",
+          "type": "choice",
+          "accepted": [
+            "Geometric"
+          ],
+          "options": [
+            "Arithmetic",
+            "Geometric"
+          ]
+        },
+        {
+          "id": "sum_1",
+          "label": "S1",
+          "type": "expression",
+          "accepted": [
+            "2/3"
+          ]
+        },
+        {
+          "id": "sum_2",
+          "label": "S2",
+          "type": "expression",
+          "accepted": [
+            "10/9"
+          ]
+        },
+        {
+          "id": "sum_10",
+          "label": "S10",
+          "type": "expression",
+          "accepted": [
+            "2*(1-(2/3)^10)"
+          ]
+        },
+        {
+          "id": "sum_100",
+          "label": "S100",
+          "type": "expression",
+          "accepted": [
+            "2*(1-(2/3)^100)"
+          ]
+        },
+        {
+          "id": "convergence",
+          "label": "Convergence",
+          "type": "choice",
+          "accepted": [
+            "Convergent"
+          ],
+          "options": [
+            "Convergent",
+            "Divergent"
+          ]
+        }
+      ],
+      "solution": "$S_n=2[1-(2/3)^n]$. The ratio is $2/3$, so $S_n\\to2$. Substituting the four values of $n$ gives:\n\n$S_1=\\frac23,\\ S_2=\\frac{10}{9},\\ S_{10}=2[1-(\\frac23)^{10}],\\ S_{100}=2[1-(\\frac23)^{100}]$. "
+    },
+    {
+      "id": 108,
+      "text": "Given $T_n=2^n$, identify the series, calculate $S_1,S_2,S_{10},S_{100}$ and determine whether the infinite series converges. Exact expressions are accepted.",
+      "fields": [
+        {
+          "id": "type",
+          "label": "Series type",
+          "type": "choice",
+          "accepted": [
+            "Geometric"
+          ],
+          "options": [
+            "Arithmetic",
+            "Geometric"
+          ]
+        },
+        {
+          "id": "sum_1",
+          "label": "S1",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "sum_2",
+          "label": "S2",
+          "type": "expression",
+          "accepted": [
+            "6"
+          ]
+        },
+        {
+          "id": "sum_10",
+          "label": "S10",
+          "type": "expression",
+          "accepted": [
+            "2046"
+          ]
+        },
+        {
+          "id": "sum_100",
+          "label": "S100",
+          "type": "expression",
+          "accepted": [
+            "2^101-2"
+          ]
+        },
+        {
+          "id": "convergence",
+          "label": "Convergence",
+          "type": "choice",
+          "accepted": [
+            "Divergent"
+          ],
+          "options": [
+            "Convergent",
+            "Divergent"
+          ]
+        }
+      ],
+      "solution": "$S_n=2^{n+1}-2$, which grows without bound. Substituting the four values of $n$ gives:\n\n$S_1=2,\\ S_2=6,\\ S_{10}=2046,\\ S_{100}=2^{101}-2$. "
+    },
+    {
+      "id": 109,
+      "text": "As $n\\to\\infty$, what value does the term $(\\frac25)^n$ approach? Also find the sum of the infinite geometric series with these terms, starting at $n=1$.",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "Limit of individual term",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "Sum to infinity",
+          "type": "expression",
+          "accepted": [
+            "2/3"
+          ]
+        }
+      ],
+      "solution": "The individual term tends to 0 because $0<2/5<1$. The series sum is $\\frac{2/5}{1-2/5}=2/3$.",
+      "review": "Original prompt asked for term limit (0), but source memo calculated the infinite series sum (2/3). Distinguish both."
+    },
+    {
+      "id": 110,
+      "text": "Find the sum to infinity.\n\n$3+1+\\frac13+\\frac19+\\cdots$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "9/2"
+          ]
+        }
+      ],
+      "solution": "$a=3,r=1/3$ and $|r|<1$. $S_\\infty=3/(1-1/3)=9/2$."
+    },
+    {
+      "id": 111,
+      "text": "Find the values of $x$ for which $2+\\frac23(x+1)+\\frac29(x+1)^2+\\cdots$ converges. Give the endpoints of the open interval.",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "Lower endpoint (excluded)",
+          "type": "expression",
+          "accepted": [
+            "-4"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "Upper endpoint (excluded)",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "$r=(x+1)/3$. Convergence requires $-1<r<1$, so $-3<x+1<3$, hence $-4<x<2$."
+    },
+    {
+      "id": 112,
+      "text": "The sum to infinity of a geometric series with positive terms is $4\\frac16$ and the sum of the first two terms is $2\\frac23$. Find $a$ and $r$.",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "First term",
+          "type": "expression",
+          "accepted": [
+            "5/3"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "Ratio",
+          "type": "expression",
+          "accepted": [
+            "3/5"
+          ]
+        }
+      ],
+      "solution": "$S_\\infty=25/6$ and $S_2=8/3$. Then $S_2/S_\\infty=1-r^2=16/25$, so $r^2=9/25$. Terms are positive, hence $r=3/5$. $a=(25/6)(1-3/5)=5/3$."
+    },
+    {
+      "id": 113,
+      "text": "Use a sum to infinity to show that $0{,}\\overline9=1$. Write the decimal as a geometric series and enter its first term, ratio and sum.",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "First term",
+          "type": "expression",
+          "accepted": [
+            "9/10"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "Ratio",
+          "type": "expression",
+          "accepted": [
+            "1/10"
+          ]
+        },
+        {
+          "id": "field_3",
+          "label": "Sum to infinity",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        }
+      ],
+      "solution": "$0{,}\\overline9=9/10+9/100+9/1000+\\cdots$. Thus $a=9/10,r=1/10$ and $S_\\infty=(9/10)/(1-1/10)=1$."
+    },
+    {
+      "id": 114,
+      "text": "A shrub 110 cm tall is planted. After one year it is 120 cm tall. In each following year the growth is half the previous year’s growth. Show that the shrub never exceeds 130 cm, then prepare a graph of annual growth against time by entering the first four annual increases and the horizontal asymptote.",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "Year 1 growth (cm)",
+          "type": "expression",
+          "accepted": [
+            "10"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "Year 2 growth (cm)",
+          "type": "expression",
+          "accepted": [
+            "5"
+          ]
+        },
+        {
+          "id": "field_3",
+          "label": "Year 3 growth (cm)",
+          "type": "expression",
+          "accepted": [
+            "2.5"
+          ]
+        },
+        {
+          "id": "field_4",
+          "label": "Year 4 growth (cm)",
+          "type": "expression",
+          "accepted": [
+            "1.25"
+          ]
+        },
+        {
+          "id": "field_5",
+          "label": "Total limiting growth (cm)",
+          "type": "expression",
+          "accepted": [
+            "20"
+          ]
+        },
+        {
+          "id": "field_6",
+          "label": "Limiting height (cm)",
+          "type": "expression",
+          "accepted": [
+            "130"
+          ]
+        },
+        {
+          "id": "field_7",
+          "label": "Annual growth asymptote",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        }
+      ],
+      "solution": "Annual growth is $10;5;2.5;1.25;\\ldots$. The sum to infinity is $10/(1-1/2)=20$ cm, so the height approaches $110+20=130$ cm from below. Plot annual growth at $(1;10),(2;5),(3;2.5),(4;1.25)$; the points decrease exponentially towards the horizontal asymptote $y=0$.",
+      "review": "Replaced graph drawing with graded coordinates and the asymptote; retained the proof of the height bound."
+    },
+    {
+      "id": 115,
+      "text": "Find $p$, requiring the infinite series to converge.\n\n$\\sum_{k=1}^{\\infty}27p^k=\\sum_{t=1}^{12}(24-3t)$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "2/3"
+          ]
+        }
+      ],
+      "solution": "Right-hand side: $\\frac{12}{2}(21-12)=54$. Left-hand side: $27p/(1-p)$ for $|p|<1$. Then $27p=54(1-p)$, so $p=2/3$, which satisfies the convergence condition."
+    },
+    {
+      "id": 116,
+      "text": "Is the series finite or infinite?\n\n$1+2+3+4+\\cdots$",
+      "fields": [
+        {
+          "id": "type",
+          "label": "Type of series",
+          "type": "choice",
+          "accepted": [
+            "Infinite"
+          ],
+          "options": [
+            "Finite",
+            "Infinite"
+          ]
+        }
+      ],
+      "solution": "The dots indicate the series continues indefinitely with no final term."
+    },
+    {
+      "id": 117,
+      "text": "Eight soccer teams each play every other team exactly once. Calculate the total number of matches.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "28"
+          ]
+        }
+      ],
+      "solution": "Count each pair once: $7+6+5+4+3+2+1=28$."
+    },
+    {
+      "id": 118,
+      "text": "If $n$ soccer teams each play every other team exactly once, determine a formula for the total number of matches.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "n*(n-1)/2"
+          ]
+        }
+      ],
+      "solution": "Each of $n$ teams has $n-1$ opponents, but that counts each match twice. Number of matches $=n(n-1)/2$."
+    },
+    {
+      "id": 119,
+      "text": "Calculate the finite sum.\n\n$\\sum_{k=2}^{6}3(\\frac13)^{k+2}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "121/2187"
+          ]
+        }
+      ],
+      "solution": "$\\frac1{27}+\\frac1{81}+\\frac1{243}+\\frac1{729}+\\frac1{2187}=\\frac{81+27+9+3+1}{2187}=\\frac{121}{2187}$."
+    },
+    {
+      "id": 120,
+      "text": "The first three terms of a convergent geometric series are $x+1;x-1;2x-5$. Determine $x$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "Geometric terms satisfy $(x-1)^2=(x+1)(2x-5)$. Rearrange: $x^2-x-6=(x-3)(x+2)=0$. For $x=3$, the sequence $4;2;1$ has ratio $1/2$ and converges. For $x=-2$, the ratio is $3$, so reject it. Thus $x=3$."
+    },
+    {
+      "id": 121,
+      "text": "A convergent geometric series starts $x+1;x-1;2x-5$. Determine its sum to infinity.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "8"
+          ]
+        }
+      ],
+      "solution": "The convergent solution is $x=3$, so the first terms are $4;2;1$ with $r=1/2$. $S_\\infty=4/(1-1/2)=8$."
+    },
+    {
+      "id": 122,
+      "text": "Write the sum of the first twenty terms of $6+3+\\frac32+\\frac34+\\cdots$ in sigma notation. Use the index $n$ starting at 1.",
+      "fields": [
+        {
+          "id": "upper",
+          "label": "Upper limit",
+          "type": "number",
+          "accepted": [
+            "20"
+          ]
+        },
+        {
+          "id": "summand",
+          "label": "Summand in terms of n",
+          "type": "expression",
+          "accepted": [
+            "6*(1/2)^(n-1)"
+          ]
+        }
+      ],
+      "solution": "$T_n=6(1/2)^{n-1}$. The sum is $\\sum_{n=1}^{20}6(1/2)^{n-1}$."
+    },
+    {
+      "id": 123,
+      "text": "Evaluate the infinite sum.\n\n$\\sum_{k=1}^{\\infty}12(\\frac15)^{k-1}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "15"
+          ]
+        }
+      ],
+      "solution": "$a=12,r=1/5$. $S_\\infty=12/(1-1/5)=15$."
+    },
+    {
+      "id": 124,
+      "text": "A person receives an annual grant of R4 800 in year 1. It increases by a fixed amount each year. The total received over 20 years is R143 500. Find the annual increase (in rand).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "250"
+          ]
+        }
+      ],
+      "solution": "$143500=\\frac{20}{2}[2(4800)+19d]$. Thus $14350=9600+19d$, giving $d=250$."
+    },
+    {
+      "id": 125,
+      "text": "A grant is R4 800 in year 1 and increases by R250 each year. Annual expenditure starts at R2 600 and increases by R400 each year. In which numbered year does annual expenditure first exceed annual income? At the end of how many complete years does cumulative expenditure first exceed cumulative income?",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "First year annual expenses exceed annual income",
+          "type": "expression",
+          "accepted": [
+            "16"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "Complete years until cumulative expenses exceed cumulative income",
+          "type": "expression",
+          "accepted": [
+            "31"
+          ]
+        }
+      ],
+      "solution": "Annual: $2600+400(n-1)>4800+250(n-1)$ implies $n>15\\frac23$, so year 16. Cumulative: $\\frac n2[5200+400(n-1)]>\\frac n2[9600+250(n-1)]$ gives $150n>4550$, so the first whole number is $n=31$.",
+      "review": "Source wording was ambiguous about annual vs cumulative totals. Memo incorrectly rounded 30.333… down. Clarified both comparisons (year 16 and 31 complete years)."
+    },
+    {
+      "id": 126,
+      "text": "A square of side length 4 units is divided into four equal squares. Select one smaller square, then repeat the subdivision and selection indefinitely. Sum the areas of one selected smaller square at each stage, starting with area 4 (exclude the original large square).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "16/3"
+          ]
+        }
+      ],
+      "solution": "Areas: $4;1;1/4;\\ldots$, with ratio $1/4$. $S_\\infty=4/(1-1/4)=16/3$ square units.",
+      "review": "Clarified the memo’s intended one nested square per subdivision; counting all four squares at every stage would be a different sum."
+    },
+    {
+      "id": 127,
+      "text": "A book costs R29,50. Thembi saves R1,60 on day 1 and increases her daily savings by 30 cents each day. What is the first day on which she has enough money?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "10"
+          ]
+        }
+      ],
+      "solution": "$S_n=\\frac n2[2(1.60)+0.30(n-1)]$. Set $S_n=29.50$: $0.3n^2+2.9n-59=0$. The positive solution is $n=10$, with $S_9<29.50$.",
+      "review": "Original memo listed the third term as 2.10; it should be R2.20. Correct result remains 10 days."
+    },
+    {
+      "id": 128,
+      "text": "A plant reaches 118 mm after one year. It grows 12 mm in the next year and in each following year grows $5/8$ of the previous year’s increase. Show that its height will never exceed 150 mm. Determine the limiting additional growth and total height.",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "Limiting additional growth (mm)",
+          "type": "expression",
+          "accepted": [
+            "32"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "Limiting height (mm)",
+          "type": "expression",
+          "accepted": [
+            "150"
+          ]
+        }
+      ],
+      "solution": "Additional growth: $12+12(5/8)+12(5/8)^2+\\cdots$. Its sum is $12/(1-5/8)=32$ mm. Limiting height: $118+32=150$ mm."
+    },
+    {
+      "id": 129,
+      "text": "Find the positive integer $n$.\n\n$\\sum_{a=1}^n(20-4a)=-20$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "10"
+          ]
+        }
+      ],
+      "solution": "First term is 16 and difference −4. $S_n=\\frac n2[32-4(n-1)]=18n-2n^2$. Set equal to −20: $(n-10)(n+1)=0$. Hence $n=10$."
+    },
+    {
+      "id": 130,
+      "text": "Michael saves R400 in his first working month. Each subsequent month he saves 10% more than in the previous month. How much does he save in month 7? Enter the amount in rand to two decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "708.62"
+          ]
+        }
+      ],
+      "solution": "$T_7=400(1.1)^6=708.6244\\ldots\\approx708.62$ rand."
+    },
+    {
+      "id": 131,
+      "text": "Michael saves R400 in his first working month, increasing his monthly savings by 10% each month. How much does he save in total over his first 12 months? Enter the amount in rand to two decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "8553.71"
+          ]
+        }
+      ],
+      "solution": "$S_{12}=400\\frac{1.1^{12}-1}{1.1-1}=8553.7135\\ldots\\approx8553.71$ rand."
+    },
+    {
+      "id": 132,
+      "text": "A school quiz has 20 questions. A donation of R1 is made for the first correct answer, R2 for the second, R4 for the third, and so on. Find the donation for the 20th correct answer in rand.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "524288"
+          ]
+        }
+      ],
+      "solution": "$T_{20}=1(2^{19})=524288$."
+    },
+    {
+      "id": 133,
+      "text": "A school quiz has 20 questions. The donations for correct answers are R1, R2, R4, and so on. Find the total donation if all 20 questions are answered correctly, in rand.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "1048575"
+          ]
+        }
+      ],
+      "solution": "$S_{20}=\\frac{2^{20}-1}{2-1}=1048575$."
+    },
+    {
+      "id": 134,
+      "text": "A geometric sequence has first term 9. The ratio $S_8:S_4=97:81$ and all terms are positive. Find the first three terms.",
+      "fields": [
+        {
+          "id": "term_1",
+          "label": "Term 1",
+          "type": "expression",
+          "accepted": [
+            "9"
+          ]
+        },
+        {
+          "id": "term_2",
+          "label": "Term 2",
+          "type": "expression",
+          "accepted": [
+            "6"
+          ]
+        },
+        {
+          "id": "term_3",
+          "label": "Term 3",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "$S_8=S_4(1+r^4)$. Hence $1+r^4=97/81$, so $r^4=16/81$. Positivity gives $r=2/3$. Terms are $9;6;4$."
+    },
+    {
+      "id": 135,
+      "text": "Determine $p$ so that the sequence is geometric, where $p\\ne-6,-10$.\n\n$6+p;10+p;15+p;\\ldots$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "10"
+          ]
+        }
+      ],
+      "solution": "$(10+p)^2=(6+p)(15+p)$, so $100+20p+p^2=90+21p+p^2$. Thus $p=10$."
+    },
+    {
+      "id": 136,
+      "text": "For the geometric sequence, show that the common ratio is $5/4$ by finding the first term and the ratio.\n\n$6+p;10+p;15+p;\\ldots$",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "First term",
+          "type": "expression",
+          "accepted": [
+            "16"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "Ratio",
+          "type": "expression",
+          "accepted": [
+            "5/4"
+          ]
+        }
+      ],
+      "solution": "$p=10$ produces terms $16;20;25$. Thus $r=20/16=25/20=5/4$."
+    },
+    {
+      "id": 137,
+      "text": "Find the tenth term of the geometric sequence correct to one decimal place.\n\n$6+p;10+p;15+p;\\ldots$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "119.2"
+          ]
+        }
+      ],
+      "solution": "$p=10$, so $a=16,r=5/4$. $T_{10}=16(5/4)^9\\approx119.2$."
+    },
+    {
+      "id": 138,
+      "text": "The second and fourth terms of a convergent geometric series with positive terms are 36 and 16. Find its sum to infinity.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "162"
+          ]
+        }
+      ],
+      "solution": "$r^2=16/36=4/9$ and positive terms give $r=2/3$. Then $a=36/(2/3)=54$, and $S_\\infty=54/(1-2/3)=162$."
+    },
+    {
+      "id": 139,
+      "text": "Evaluate the finite sum.\n\n$\\sum_{k=2}^5\\frac{k(k+1)}2$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "34"
+          ]
+        }
+      ],
+      "solution": "$3+6+10+15=34$."
+    },
+    {
+      "id": 140,
+      "text": "$S_n=4n^2+1$ represents the sum of the first $n$ terms of a series. Find the second term.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "12"
+          ]
+        }
+      ],
+      "solution": "$S_2-S_1=(4\\cdot4+1)-(4+1)=17-5=12$."
+    },
+    {
+      "id": 141,
+      "text": "Determine whether the series converges for $x=-\\frac52$. If so, calculate the sum to infinity.\n\n$\\sum_{p=1}^\\infty(x+2)^p$",
+      "fields": [
+        {
+          "id": "converges",
+          "label": "Convergence",
+          "type": "choice",
+          "accepted": [
+            "Convergent"
+          ],
+          "options": [
+            "Convergent",
+            "Divergent"
+          ]
+        },
+        {
+          "id": "sum",
+          "label": "Sum to infinity",
+          "type": "expression",
+          "accepted": [
+            "-1/3"
+          ]
+        }
+      ],
+      "solution": "$r=x+2=-1/2$ and $a=-1/2$. Because $|r|<1$, the sum is $(-1/2)/(1+1/2)=-1/3$."
+    },
+    {
+      "id": 142,
+      "text": "Determine whether the series converges for $x=-5$. Enter the ratio and convergence status.\n\n$\\sum_{p=1}^\\infty(x+2)^p$",
+      "fields": [
+        {
+          "id": "ratio",
+          "label": "Common ratio",
+          "type": "expression",
+          "accepted": [
+            "-3"
+          ]
+        },
+        {
+          "id": "converges",
+          "label": "Convergence",
+          "type": "choice",
+          "accepted": [
+            "Divergent"
+          ],
+          "options": [
+            "Convergent",
+            "Divergent"
+          ]
+        }
+      ],
+      "solution": "$r=-5+2=-3$. Since $|r|=3>1$, the series diverges and has no finite sum to infinity."
+    },
+    {
+      "id": 143,
+      "text": "Calculate the sum to infinity.\n\n$\\sum_{i=1}^\\infty5(4^{-i})$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "5/3"
+          ]
+        }
+      ],
+      "solution": "$a=5/4,r=1/4$. $S_\\infty=(5/4)/(1-1/4)=5/3$."
+    },
+    {
+      "id": 144,
+      "text": "The sum of the first $p$ terms is $p(p+1)$. Find the tenth term.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "20"
+          ]
+        }
+      ],
+      "solution": "$T_{10}=S_{10}-S_9=10(11)-9(10)=20$."
+    },
+    {
+      "id": 145,
+      "text": "Remove every nonnegative integer power of 2 (including $2^0=1$) from the integers $1,2,3,\\ldots,2000$. Find the sum of the remaining integers.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "1998953"
+          ]
+        }
+      ],
+      "solution": "Total $=2000(2001)/2=2001000$. Powers removed: $1+2+\\cdots+1024=2^{11}-1=2047$. Remainder $=1998953$."
+    },
+    {
+      "id": 146,
+      "text": "Observe the letter pattern. If it continues, how many letters are in the column containing M?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "25"
+          ]
+        }
+      ],
+      "solution": "Columns contain $1,3,5,7,\\ldots$ letters. M is the 13th letter, so $T_{13}=2(13)-1=25$.",
+      "diagramType": "image",
+      "image": "pspicture/3f57f72e2fb0018579f9e39bfaf17ca9.png"
+    },
+    {
+      "id": 147,
+      "text": "Observe the letter pattern. The entire pattern contains 361 letters. Which letter is in the last column?",
+      "fields": [
+        {
+          "id": "letter",
+          "label": "Last letter",
+          "type": "text",
+          "accepted": [
+            "S"
+          ]
+        }
+      ],
+      "solution": "The first $n$ odd numbers sum to $n^2$. Solve $n^2=361$ to get $n=19$. The 19th letter is S.",
+      "diagramType": "image",
+      "image": "pspicture/3f57f72e2fb0018579f9e39bfaf17ca9.png"
+    },
+    {
+      "id": 148,
+      "text": "Write the recurring decimal $0{,}5\\overline7$ as a proper fraction.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "26/45"
+          ]
+        }
+      ],
+      "solution": "$0{,}5\\overline7=1/2+7/100+7/1000+\\cdots=1/2+\\frac{7/100}{1-1/10}=1/2+7/90=26/45$."
+    },
+    {
+      "id": 149,
+      "text": "For which values of $x$ does the series converge? Enter the endpoints of the open interval.\n\n$f(x)=\\sum_{p=1}^\\infty\\frac{(1+x)^p}{1-x}$",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "Lower endpoint (excluded)",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "Upper endpoint (excluded)",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        }
+      ],
+      "solution": "Common ratio $r=1+x$. For convergence, $-1<1+x<1$, hence $-2<x<0$. The denominator $1-x$ is nonzero throughout this interval."
+    },
+    {
+      "id": 150,
+      "text": "Determine $f(-\\frac12)$.\n\n$f(x)=\\sum_{p=1}^\\infty\\frac{(1+x)^p}{1-x}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "2/3"
+          ]
+        }
+      ],
+      "solution": "First term $=(1/2)/(3/2)=1/3$ and ratio $=1/2$. Sum to infinity $=(1/3)/(1-1/2)=2/3$."
+    },
+    {
+      "id": 151,
+      "text": "Deduce a formula for the sum of the first $n$ terms of $a^2+a^4+a^6+\\cdots$, for $a^2\\ne1$. Identify the first term and ratio and provide the sum formula.",
+      "fields": [
+        {
+          "id": "field_1",
+          "label": "First term",
+          "type": "expression",
+          "accepted": [
+            "a^2"
+          ]
+        },
+        {
+          "id": "field_2",
+          "label": "Common ratio",
+          "type": "expression",
+          "accepted": [
+            "a^2"
+          ]
+        },
+        {
+          "id": "field_3",
+          "label": "Sum in terms of a and n",
+          "type": "expression",
+          "accepted": [
+            "a^2*(1-a^(2*n))/(1-a^2)"
+          ]
+        }
+      ],
+      "solution": "The first term is $a^2$ and the common ratio is $a^2$. Therefore $S_n=\\frac{a^2(1-a^{2n})}{1-a^2}$ for $a^2\\ne1$. If $a=\\pm1$, the sum is $n$.",
+      "review": "Stated restriction a²≠1 explicitly and explained special case in solution."
+    },
+    {
+      "id": 152,
+      "text": "Calculate the tenth term if $S_n=2n+3n^2$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "59"
+          ]
+        }
+      ],
+      "solution": "$T_{10}=S_{10}-S_9=(20+300)-(18+243)=59$."
+    },
+    {
+      "id": 153,
+      "text": "A theatre fills with 4 people in the first minute, 6 in the second, 8 in the third, and so on. After six minutes it is half full. After how many minutes will the theatre be full?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "9"
+          ]
+        }
+      ],
+      "solution": "$S_6=\\frac62(4+14)=54$, so capacity is 108. In general $S_n=\\frac n2(8+2(n-1))=n(n+3)$. Solve $n(n+3)=108$, giving positive root $n=9$."
     }
   ]
 }

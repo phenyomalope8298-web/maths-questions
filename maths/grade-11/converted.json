@@ -405,6 +405,1695 @@
         }
       ],
       "solution": "$(-2)^5=-32$, so $\\sqrt[5]{-32}=-2$. It is an integer, rational and real.\n\n**Answer:** Integer, Rational, Real."
+    },
+    {
+      "id": 17,
+      "text": "Simplify the expression.\n\n$4\\times4^{2a}\\times4^2\\times4^a$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "4^(3*a+3)"
+          ]
+        }
+      ],
+      "solution": "$4^{1+2a+2+a}=4^{3a+3}$"
+    },
+    {
+      "id": 18,
+      "text": "Simplify the expression.\n\n$\\frac{3^2}{2^{-3}}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "72"
+          ]
+        }
+      ],
+      "solution": "$9\\div\\frac18=9\\times8=72$"
+    },
+    {
+      "id": 19,
+      "text": "Simplify the expression.\n\n$(3p^5)^2$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "9*p^10"
+          ]
+        }
+      ],
+      "solution": "$3^2p^{5\\times2}=9p^{10}$"
+    },
+    {
+      "id": 20,
+      "text": "Simplify the expression.\n\n$\\frac{k^2k^{3x-4}}{k^x}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "k^(2*x-2)"
+          ]
+        }
+      ],
+      "solution": "$k^{2+3x-4-x}=k^{2x-2}$"
+    },
+    {
+      "id": 21,
+      "text": "Simplify the expression.\n\n$(5^{z-1})^2+5^z$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "5^(2*z-2)+5^z"
+          ]
+        }
+      ],
+      "solution": "$5^{2(z-1)}+5^z=5^{2z-2}+5^z$"
+    },
+    {
+      "id": 22,
+      "text": "Simplify the expression.\n\n$\\left(\\frac14\\right)^0$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        }
+      ],
+      "solution": "$\\left(\\frac14\\right)^0=1$"
+    },
+    {
+      "id": 23,
+      "text": "Simplify the expression.\n\n$(x^2)^5$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "x^10"
+          ]
+        }
+      ],
+      "solution": "$x^{2\\times5}=x^{10}$"
+    },
+    {
+      "id": 24,
+      "text": "Simplify the expression.\n\n$\\left(\\frac ab\\right)^{-2}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "b^2/a^2"
+          ]
+        }
+      ],
+      "solution": "$\\left(\\frac ba\\right)^2=\\frac{b^2}{a^2}$"
+    },
+    {
+      "id": 25,
+      "text": "Simplify the expression.\n\n$(m+n)^{-1}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "1/(m+n)"
+          ]
+        }
+      ],
+      "solution": "$(m+n)^{-1}=\\frac{1}{m+n}$"
+    },
+    {
+      "id": 26,
+      "text": "Simplify the expression.\n\n$2(p^t)^s$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "2*p^(t*s)"
+          ]
+        }
+      ],
+      "solution": "$2(p^t)^s=2p^{ts}$"
+    },
+    {
+      "id": 27,
+      "text": "Simplify the expression.\n\n$\\frac{1}{(\\frac1a)^{-1}}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "1/a"
+          ]
+        }
+      ],
+      "solution": "$\\left(\\frac1a\\right)^{-1}=a\\quad\\Rightarrow\\quad\\frac1a$"
+    },
+    {
+      "id": 28,
+      "text": "Simplify the expression.\n\n$\\frac{k^0}{k^{-1}}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "k"
+          ]
+        }
+      ],
+      "solution": "$\\frac{1}{1/k}=k$"
+    },
+    {
+      "id": 29,
+      "text": "Simplify the expression.\n\n$\\frac{-2}{-2^{-a}}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "2^(a+1)"
+          ]
+        }
+      ],
+      "solution": "$\\frac{2^1}{2^{-a}}=2^{1+a}$"
+    },
+    {
+      "id": 30,
+      "text": "Simplify the expression.\n\n$\\frac{-h}{(-h)^{-3}}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "h^4"
+          ]
+        }
+      ],
+      "solution": "$(-h)^{1-(-3)}=(-h)^4=h^4$"
+    },
+    {
+      "id": 31,
+      "text": "Simplify the expression.\n\n$\\left(\\frac{a^2b^3}{c^3d}\\right)^2$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "a^4*b^6/(c^6*d^2)"
+          ]
+        }
+      ],
+      "solution": "$\\frac{a^4b^6}{c^6d^2}$"
+    },
+    {
+      "id": 32,
+      "text": "Simplify the expression.\n\n$10^7(7^0)\\times10^{-6}(-6)^0-6$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "$10^{7-6}\\times1\\times1-6=10-6=4$"
+    },
+    {
+      "id": 33,
+      "text": "Simplify the expression.\n\n$m^3n^2\\div nm^2\\times\\frac{mn}{2}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "m^2*n^2/2"
+          ]
+        }
+      ],
+      "solution": "$\\frac{m^3n^2}{nm^2}\\times\\frac{mn}{2}=mn\\times\\frac{mn}{2}=\\frac{m^2n^2}{2}$"
+    },
+    {
+      "id": 34,
+      "text": "Simplify the expression.\n\n$(2^{-2}-5^{-1})^{-2}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "400"
+          ]
+        }
+      ],
+      "solution": "$\\left(\\frac14-\\frac15\\right)^{-2}=\\left(\\frac1{20}\\right)^{-2}=400$"
+    },
+    {
+      "id": 35,
+      "text": "Simplify the expression.\n\n$(y^2)^{-3}\\div\\left(\\frac{x^2}{y^3}\\right)^{-1}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "x^2/y^9"
+          ]
+        }
+      ],
+      "solution": "$y^{-6}\\times\\frac{x^2}{y^3}=\\frac{x^2}{y^9}$",
+      "review": "Source memo had 1/y^7; corrected by multiplying by the reciprocal of the second factor."
+    },
+    {
+      "id": 36,
+      "text": "Simplify the expression.\n\n$\\frac{2^{c-5}}{2^{c-8}}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "8"
+          ]
+        }
+      ],
+      "solution": "$2^{c-5-(c-8)}=2^3=8$"
+    },
+    {
+      "id": 37,
+      "text": "Simplify the expression.\n\n$\\frac{2^{9a}\\times4^{6a}\\times2^2}{8^{5a}}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "2^(6*a+2)"
+          ]
+        }
+      ],
+      "solution": "$2^{9a+12a+2-15a}=2^{6a+2}$"
+    },
+    {
+      "id": 38,
+      "text": "Simplify the expression.\n\n$\\frac{20t^5p^{10}}{10t^4p^9}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "2*p*t"
+          ]
+        }
+      ],
+      "solution": "$2t^{5-4}p^{10-9}=2pt$"
+    },
+    {
+      "id": 39,
+      "text": "Simplify the expression.\n\n$\\left(\\frac{9q^{-2s}}{q^{-3s}y^{-4a-1}}\\right)^2$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "81*q^(2*s)*y^(8*a+2)"
+          ]
+        }
+      ],
+      "solution": "$(9q^{s}y^{4a+1})^2=81q^{2s}y^{8a+2}$"
+    },
+    {
+      "id": 40,
+      "text": "Simplify and write the answer with positive exponents.\n\n$\\sqrt{49}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "7"
+          ]
+        }
+      ],
+      "solution": "$\\sqrt{7^2}=7$"
+    },
+    {
+      "id": 41,
+      "text": "Simplify and write the answer with positive exponents.\n\n$\\sqrt{36^{-1}}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "1/6"
+          ]
+        }
+      ],
+      "solution": "$\\sqrt{\\frac1{36}}=\\frac16$"
+    },
+    {
+      "id": 42,
+      "text": "Simplify and write the answer with positive exponents.\n\n$\\sqrt[3]{6^{-2}}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "1/cbrt(36)",
+            "1/36^(1/3)"
+          ]
+        }
+      ],
+      "solution": "$6^{-2/3}=\\frac1{\\sqrt[3]{36}}$"
+    },
+    {
+      "id": 43,
+      "text": "Simplify and write the answer with positive exponents.\n\n$\\sqrt[3]{-\\frac{64}{27}}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "-4/3"
+          ]
+        }
+      ],
+      "solution": "$\\frac{\\sqrt[3]{-64}}{\\sqrt[3]{27}}=-\\frac43$"
+    },
+    {
+      "id": 44,
+      "text": "Simplify and write the answer with positive exponents.\n\n$\\sqrt[4]{(16x^4)^3}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "8*abs(x)^3",
+            "8|x|^3",
+            "8|x^3|"
+          ]
+        }
+      ],
+      "solution": "$\\sqrt[4]{16^3x^{12}}=8\\sqrt[4]{x^{12}}=8|x|^3$",
+      "review": "Even root gives absolute value for real x; original memo assumed x nonnegative."
+    },
+    {
+      "id": 45,
+      "text": "Simplify and write the answer with positive exponents.\n\n$s^{1/2}\\div s^{1/3}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "s^(1/6)"
+          ]
+        }
+      ],
+      "solution": "$s^{1/2-1/3}=s^{1/6}$"
+    },
+    {
+      "id": 46,
+      "text": "Simplify and write the answer with positive exponents.\n\n$(64m^6)^{2/3}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "16*m^4"
+          ]
+        }
+      ],
+      "solution": "$64^{2/3}m^{6(2/3)}=16m^4$"
+    },
+    {
+      "id": 47,
+      "text": "Simplify and write the answer with positive exponents.\n\n$\\frac{12m^{7/9}}{8m^{-11/9}}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "3*m^2/2"
+          ]
+        }
+      ],
+      "solution": "$\\frac32m^{7/9+11/9}=\\frac32m^2$"
+    },
+    {
+      "id": 48,
+      "text": "Simplify and write the answer with positive exponents.\n\n$(5x)^0+5x^0-(0{,}25)^{-0{,}5}+8^{2/3}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "8"
+          ]
+        }
+      ],
+      "solution": "$1+5-2+4=8$"
+    },
+    {
+      "id": 49,
+      "text": "Write as a single power of $x$.\n\n$x\\sqrt{x\\sqrt{x\\sqrt{x\\sqrt{x}}}}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "x^(31/16)"
+          ]
+        }
+      ],
+      "solution": "$x^{1+1/2+1/4+1/8+1/16}=x^{31/16}$"
+    },
+    {
+      "id": 50,
+      "text": "Simplify and write the answer with positive exponents.\n\n$\\sqrt[3]{16}\\times\\sqrt[3]{4}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "$\\sqrt[3]{16\\times4}=\\sqrt[3]{64}=4$"
+    },
+    {
+      "id": 51,
+      "text": "Simplify and write the answer with positive exponents.\n\n$\\sqrt{a^2b^3}\\times\\sqrt{b^5c^4}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "abs(a)*b^4*c^2",
+            "|a|b^4c^2"
+          ]
+        }
+      ],
+      "solution": "$\\sqrt{a^2b^8c^4}=|a|b^4c^2$",
+      "review": "Square root gives |a| for real variables on the usual nonnegative-radicand domain; original memo assumed a nonnegative."
+    },
+    {
+      "id": 52,
+      "text": "Simplify and write the answer with positive exponents.\n\n$\\frac{\\sqrt{12}}{\\sqrt3}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "$\\sqrt{12/3}=\\sqrt4=2$"
+    },
+    {
+      "id": 53,
+      "text": "Simplify and write the answer with positive exponents.\n\n$\\sqrt{x^2y^{13}}\\div\\sqrt{y^5}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "abs(x)*y^4",
+            "|x|y^4"
+          ]
+        }
+      ],
+      "solution": "$\\sqrt{\\frac{x^2y^{13}}{y^5}}=\\sqrt{x^2y^8}=|x|y^4$",
+      "review": "Square root gives |x|, not x, without a nonnegative assumption."
+    },
+    {
+      "id": 54,
+      "text": "Simplify and write the answer with positive exponents.\n\n$\\left(\\frac1a-\\frac1b\\right)^{-1}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "a*b/(b-a)"
+          ]
+        }
+      ],
+      "solution": "$\\left(\\frac{b-a}{ab}\\right)^{-1}=\\frac{ab}{b-a}$"
+    },
+    {
+      "id": 55,
+      "text": "Simplify and write the answer with positive exponents.\n\n$\\frac{b-a}{a^{1/2}-b^{1/2}}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "-sqrt(a)-sqrt(b)"
+          ]
+        }
+      ],
+      "solution": "$\\frac{-(\\sqrt a-\\sqrt b)(\\sqrt a+\\sqrt b)}{\\sqrt a-\\sqrt b}=-\\sqrt a-\\sqrt b$"
+    },
+    {
+      "id": 56,
+      "text": "Rationalise the denominator and simplify.\n\n$\\frac{10}{\\sqrt5}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "2*sqrt(5)"
+          ]
+        }
+      ],
+      "solution": "$\\frac{10\\sqrt5}{5}=2\\sqrt5$"
+    },
+    {
+      "id": 57,
+      "text": "Rationalise the denominator and simplify.\n\n$\\frac3{\\sqrt6}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "sqrt(6)/2"
+          ]
+        }
+      ],
+      "solution": "$\\frac{3\\sqrt6}{6}=\\frac{\\sqrt6}{2}$"
+    },
+    {
+      "id": 58,
+      "text": "Rationalise the denominator and simplify.\n\n$\\frac2{\\sqrt3}\\div\\frac{\\sqrt2}{3}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "sqrt(6)"
+          ]
+        }
+      ],
+      "solution": "$\\frac6{\\sqrt6}=\\frac{6\\sqrt6}{6}=\\sqrt6$"
+    },
+    {
+      "id": 59,
+      "text": "Rationalise the denominator and simplify.\n\n$\\frac3{\\sqrt5-1}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "(3*sqrt(5)+3)/4"
+          ]
+        }
+      ],
+      "solution": "$\\frac{3(\\sqrt5+1)}{(\\sqrt5-1)(\\sqrt5+1)}=\\frac{3\\sqrt5+3}4$"
+    },
+    {
+      "id": 60,
+      "text": "Rationalise the denominator and simplify.\n\n$\\frac{x}{\\sqrt y}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "x*sqrt(y)/y"
+          ]
+        }
+      ],
+      "solution": "$\\frac{x}{\\sqrt y}\\times\\frac{\\sqrt y}{\\sqrt y}=\\frac{x\\sqrt y}{y}$"
+    },
+    {
+      "id": 61,
+      "text": "Rationalise the denominator and simplify.\n\n$\\frac{\\sqrt3+\\sqrt7}{\\sqrt2}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "(sqrt(6)+sqrt(14))/2"
+          ]
+        }
+      ],
+      "solution": "$\\frac{(\\sqrt3+\\sqrt7)\\sqrt2}{2}=\\frac{\\sqrt6+\\sqrt{14}}2$"
+    },
+    {
+      "id": 62,
+      "text": "Rationalise the denominator and simplify.\n\n$\\frac{3\\sqrt p-4}{\\sqrt p}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "(3*p-4*sqrt(p))/p"
+          ]
+        }
+      ],
+      "solution": "$\\frac{(3\\sqrt p-4)\\sqrt p}{p}=\\frac{3p-4\\sqrt p}{p}$"
+    },
+    {
+      "id": 63,
+      "text": "Rationalise the denominator and simplify.\n\n$\\frac{t-4}{\\sqrt t+2}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "sqrt(t)-2"
+          ]
+        }
+      ],
+      "solution": "$\\frac{(\\sqrt t-2)(\\sqrt t+2)}{\\sqrt t+2}=\\sqrt t-2$"
+    },
+    {
+      "id": 64,
+      "text": "Rationalise the denominator, assuming $m\\geq0$ and $m\\ne 1$. If $m=1$, the original expression is $1/2$.\n\n$(1+\\sqrt m)^{-1}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "(1-sqrt(m))/(1-m)"
+          ]
+        }
+      ],
+      "solution": "$\\frac1{1+\\sqrt m}\\times\\frac{1-\\sqrt m}{1-\\sqrt m}=\\frac{1-\\sqrt m}{1-m}$",
+      "review": "Conjugate formula requires m≠1; original expression is 1/2 at m=1."
+    },
+    {
+      "id": 65,
+      "text": "Rationalise the denominator and simplify.\n\n$a(\\sqrt a\\div\\sqrt b)^{-1}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "sqrt(a*b)"
+          ]
+        }
+      ],
+      "solution": "$a\\frac{\\sqrt b}{\\sqrt a}=\\sqrt a\\sqrt b=\\sqrt{ab}$"
+    },
+    {
+      "id": 66,
+      "text": "Solve for $x$ over the real numbers. Check your solution.\n\n$2^{x+1}-32=0$",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "x = ",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "$2^{x+1}=32=2^5$, so $x+1=5$ and $x=4$."
+    },
+    {
+      "id": 67,
+      "text": "Solve for $p$ over the real numbers. Check your solution.\n\n$125(3^p)=27(5^p)$",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "p = ",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "$\\left(\\frac53\\right)^p=\\frac{125}{27}=\\left(\\frac53\\right)^3$, so $p=3$."
+    },
+    {
+      "id": 68,
+      "text": "Solve for $y$ over the real numbers. Enter both solutions, in either order.\n\n$2y^{1/2}-3y^{1/4}+1=0$",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "y =  (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "1/16"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "y =  (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        }
+      ],
+      "solution": "Let $u=y^{1/4}\\geq0$. Then $2u^2-3u+1=(2u-1)(u-1)=0$. Hence $u=1/2$ or $1$, giving $y=1/16$ or $1$. Both satisfy the original equation.",
+      "anyOrder": true
+    },
+    {
+      "id": 69,
+      "text": "Solve for $t$ over the real numbers. Check your solution.\n\n$t-1=\\sqrt{7-t}$",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "t = ",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "Require $t\\geq1$. Squaring: $(t-1)^2=7-t$, so $t^2-t-6=(t-3)(t+2)=0$. Test $3$ and $-2$: only $3$ satisfies the original equation."
+    },
+    {
+      "id": 70,
+      "text": "Solve for $z$ over the real numbers. Enter both solutions, in either order.\n\n$2z-7\\sqrt z+3=0$",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "z =  (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "1/4"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "z =  (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "9"
+          ]
+        }
+      ],
+      "solution": "Let $u=\\sqrt z\\geq0$. Then $(2u-1)(u-3)=0$, giving $u=1/2$ or $3$. Squaring yields $z=1/4$ or $9$; both satisfy the equation.",
+      "anyOrder": true
+    },
+    {
+      "id": 71,
+      "text": "Solve for $x$ over the real numbers. Enter both solutions, in either order.\n\n$x^{1/3}(x^{1/3}+1)=6$",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "x =  (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "8"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "x =  (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-27"
+          ]
+        }
+      ],
+      "solution": "Let $u=\\sqrt[3]x$. Then $u^2+u-6=(u+3)(u-2)=0$. Cube the two solutions: $x=-27$ or $8$.",
+      "anyOrder": true
+    },
+    {
+      "id": 72,
+      "text": "Solve for $n$ over the real numbers. Check your solution.\n\n$2^{4n}-\\frac1{\\sqrt[4]{16}}=0$",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "n = ",
+          "type": "expression",
+          "accepted": [
+            "-1/4"
+          ]
+        }
+      ],
+      "solution": "$2^{4n}=1/2=2^{-1}$, so $4n=-1$ and $n=-1/4$."
+    },
+    {
+      "id": 73,
+      "text": "Solve for $d$ over the real numbers. Enter both solutions, in either order.\n\n$\\sqrt{31-10d}=4-d$",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "d =  (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "d =  (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-5"
+          ]
+        }
+      ],
+      "solution": "Square both sides: $31-10d=16-8d+d^2$, so $d^2+2d-15=(d+5)(d-3)=0$. At $d=3$ both sides equal 1; at $d=-5$ both equal 9.",
+      "anyOrder": true
+    },
+    {
+      "id": 74,
+      "text": "Solve for $y$ over the real numbers. Enter both solutions, in either order.\n\n$y-10\\sqrt y+9=0$",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "y =  (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "y =  (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "81"
+          ]
+        }
+      ],
+      "solution": "Let $u=\\sqrt y\\geq0$. Then $(u-1)(u-9)=0$, so $u=1$ or $9$. Both squared solutions $y=1,81$ are valid.",
+      "anyOrder": true
+    },
+    {
+      "id": 75,
+      "text": "Solve for $f$ over the real numbers. Check your solution.\n\n$f=2+\\sqrt{19-2f}$",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "f = ",
+          "type": "expression",
+          "accepted": [
+            "5"
+          ]
+        }
+      ],
+      "solution": "Require $f\\geq2$. Squaring $f-2=\\sqrt{19-2f}$ gives $f^2-2f-15=(f-5)(f+3)=0$. Only $f=5$ is valid; $5=2+\\sqrt9$."
+    },
+    {
+      "id": 76,
+      "text": "A principal of R5 530 grows to R9 622,20 in 6 years with annual compounding. Find the annual compound interest rate, rounded to one decimal place. Enter the percentage value without the percent sign.",
+      "fields": [
+        {
+          "id": "rate",
+          "label": "Annual rate (%)",
+          "type": "number",
+          "accepted": [
+            "9.7"
+          ],
+          "tolerance": 1e-06
+        }
+      ],
+      "solution": "$9622.20=5530(1+i)^6$. Thus $i=(9622.20/5530)^{1/6}-1\\approx0.096709$. The percentage rate is $9.7\\%$."
+    },
+    {
+      "id": 77,
+      "text": "A population of 3 885 840 grows by 0,7% per year. Estimate its population after 13 years. Round to the nearest person.",
+      "fields": [
+        {
+          "id": "population",
+          "label": "Population",
+          "type": "number",
+          "accepted": [
+            "4254691"
+          ],
+          "tolerance": 0
+        }
+      ],
+      "solution": "$P=3\\,885\\,840(1+0.007)^{13}\\approx4\\,254\\,691$. Round to the nearest person."
+    },
+    {
+      "id": 78,
+      "text": "On day 1 Abiona stacks 3 books. Each following day she doubles the number of books. On which numbered day will there be 192 books?",
+      "fields": [
+        {
+          "id": "day",
+          "label": "Day number",
+          "type": "number",
+          "accepted": [
+            "7"
+          ]
+        }
+      ],
+      "solution": "On day 1 there are 3 books. On day $n$ there are $3(2)^{n-1}$. Solve $3(2)^{n-1}=192$, so $2^{n-1}=64=2^6$, giving $n=7$. This is 6 elapsed days after the first day.",
+      "review": "Clarified day numbering: day 7 is six elapsed days after day 1."
+    },
+    {
+      "id": 79,
+      "text": "A model starts with 45 mould cells and grows by 40% every hour. Determine the number of cells after 19 hours, rounded to the nearest cell.",
+      "fields": [
+        {
+          "id": "cells",
+          "label": "Number of cells",
+          "type": "number",
+          "accepted": [
+            "26893"
+          ]
+        }
+      ],
+      "solution": "$P=45(1+0.4)^{19}\\approx26\\,893$ cells, rounded to the nearest cell."
+    },
+    {
+      "id": 80,
+      "text": "Simplify the expression.\n\n$8^{-2/3}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "1/4"
+          ]
+        }
+      ],
+      "solution": "$\\frac1{(\\sqrt[3]8)^2}=\\frac14$"
+    },
+    {
+      "id": 81,
+      "text": "Simplify the expression.\n\n$\\sqrt{16}+8^{-2/3}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "17/4"
+          ]
+        }
+      ],
+      "solution": "$4+\\frac14=\\frac{17}{4}$"
+    },
+    {
+      "id": 82,
+      "text": "Simplify the expression.\n\n$(x^3)^{4/3}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "x^4"
+          ]
+        }
+      ],
+      "solution": "$(\\sqrt[3]{x^3})^4=x^4$"
+    },
+    {
+      "id": 83,
+      "text": "Simplify the expression.\n\n$(s^2)^{1/2}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "abs(s)",
+            "|s|"
+          ]
+        }
+      ],
+      "solution": "$\\sqrt{s^2}=|s|$",
+      "review": "Principal square root is |s| for real s; original memo omitted absolute value."
+    },
+    {
+      "id": 84,
+      "text": "Simplify the expression.\n\n$(m^5)^{5/3}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "m^(25/3)",
+            "cbrt(m)^25"
+          ]
+        }
+      ],
+      "solution": "$\\left(\\sqrt[3]{m^5}\\right)^5=m^{25/3}$"
+    },
+    {
+      "id": 85,
+      "text": "Simplify the expression.\n\n$(-m^2)^{4/3}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "m^(8/3)",
+            "cbrt(m)^8"
+          ]
+        }
+      ],
+      "solution": "$\\left(-\\sqrt[3]{m^2}\\right)^4=m^{8/3}$"
+    },
+    {
+      "id": 86,
+      "text": "Simplify the expression.\n\n$-(m^2)^{4/3}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "-m^(8/3)",
+            "-cbrt(m)^8"
+          ]
+        }
+      ],
+      "solution": "$-m^{8/3}$"
+    },
+    {
+      "id": 87,
+      "text": "Simplify the expression.\n\n$(3y^{4/3})^4$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "81*y^(16/3)",
+            "81*cbrt(y)^16"
+          ]
+        }
+      ],
+      "solution": "$3^4y^{(4/3)4}=81y^{16/3}$"
+    },
+    {
+      "id": 88,
+      "text": "Simplify using positive exponents. Assume $a,b,c$ are positive.\n\n$\\frac{3a^{-2}b^{15}c^{-5}}{(a^{-4}b^3c)^{-5/2}}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "3*b^(45/2)/(a^12*c^(5/2))"
+          ]
+        }
+      ],
+      "solution": "$\\frac{3a^{-2}b^{15}c^{-5}}{a^{10}b^{-15/2}c^{-5/2}}=\\frac{3b^{45/2}}{a^{12}c^{5/2}}$"
+    },
+    {
+      "id": 89,
+      "text": "Simplify the expression.\n\n$(9a^6b^4)^{1/2}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "3*abs(a)^3*b^2",
+            "3|a|^3b^2"
+          ]
+        }
+      ],
+      "solution": "$\\sqrt{9a^6b^4}=3|a|^3b^2$",
+      "review": "Principal square root requires absolute value for unrestricted real a."
+    },
+    {
+      "id": 90,
+      "text": "Simplify the expression.\n\n$(a^{3/2}b^{3/4})^{16}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "a^24*b^12"
+          ]
+        }
+      ],
+      "solution": "$a^{(3/2)16}b^{(3/4)16}=a^{24}b^{12}$"
+    },
+    {
+      "id": 91,
+      "text": "Simplify the expression.\n\n$x^3\\sqrt x$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "x^(7/2)"
+          ]
+        }
+      ],
+      "solution": "$x^{3+1/2}=x^{7/2}$"
+    },
+    {
+      "id": 92,
+      "text": "Simplify the expression.\n\n$\\sqrt[3]{x^4b^5}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "x^(4/3)*b^(5/3)",
+            "cbrt(x)^4*cbrt(b)^5"
+          ]
+        }
+      ],
+      "solution": "$(x^4b^5)^{1/3}=x^{4/3}b^{5/3}$"
+    },
+    {
+      "id": 93,
+      "text": "Write as a single power of $x$.\n\n$\\frac{x\\sqrt{x\\sqrt{x\\sqrt{x\\sqrt x}}}}{x^2}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "x^(-1/16)"
+          ]
+        }
+      ],
+      "solution": "$x^{31/16-2}=x^{-1/16}=\\frac1{x^{1/16}}$"
+    },
+    {
+      "id": 94,
+      "text": "Expand and simplify.\n\n$(\\sqrt x-\\sqrt2)(\\sqrt x+\\sqrt2)$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "x-2"
+          ]
+        }
+      ],
+      "solution": "$(\\sqrt x)^2-(\\sqrt2)^2=x-2$"
+    },
+    {
+      "id": 95,
+      "text": "Rationalise the denominator and simplify, for $x>0$ and $x\ne1$.\n\n$\\frac{10}{\\sqrt x-\\frac1x}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "10*x*(x*sqrt(x)+1)/(x^3-1)"
+          ]
+        }
+      ],
+      "solution": "$\\frac{10x}{x\\sqrt x-1}\\times\\frac{x\\sqrt x+1}{x\\sqrt x+1}=\\frac{10x(x\\sqrt x+1)}{x^3-1}$",
+      "review": "Source memo rationalised sqrt(x)-1 rather than sqrt(x)-1/x; corrected using conjugate x√x+1."
+    },
+    {
+      "id": 96,
+      "text": "Write as a single term with a rational denominator.\n\n$\\frac3{2\\sqrt x}+\\sqrt x$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "(3*sqrt(x)+2*x*sqrt(x))/(2*x)"
+          ]
+        }
+      ],
+      "solution": "$\\frac{3\\sqrt x}{2x}+\\frac{2x\\sqrt x}{2x}=\\frac{3\\sqrt x+2x\\sqrt x}{2x}$"
+    },
+    {
+      "id": 97,
+      "text": "Simplify the expression.\n\n$\\sqrt{72}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "6*sqrt(2)"
+          ]
+        }
+      ],
+      "solution": "$\\sqrt{36\\times2}=6\\sqrt2$"
+    },
+    {
+      "id": 98,
+      "text": "Simplify the expression.\n\n$\\sqrt{45}+\\sqrt{80}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "7*sqrt(5)"
+          ]
+        }
+      ],
+      "solution": "$3\\sqrt5+4\\sqrt5=7\\sqrt5$"
+    },
+    {
+      "id": 99,
+      "text": "Simplify the expression.\n\n$\\frac{\\sqrt{48}}{\\sqrt{12}}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "$\\sqrt{48/12}=\\sqrt4=2$"
+    },
+    {
+      "id": 100,
+      "text": "Simplify the expression.\n\n$\\frac{\\sqrt{18}\\div\\sqrt{72}}{\\sqrt8}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "sqrt(2)/8"
+          ]
+        }
+      ],
+      "solution": "$\\frac{1/2}{2\\sqrt2}=\\frac1{4\\sqrt2}=\\frac{\\sqrt2}{8}$"
+    },
+    {
+      "id": 101,
+      "text": "Simplify the expression.\n\n$\\frac4{\\sqrt8\\div\\sqrt2}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "$\\frac4{\\sqrt{8/2}}=\\frac42=2$"
+    },
+    {
+      "id": 102,
+      "text": "Simplify the expression.\n\n$\\frac{16}{\\sqrt{20}\\div\\sqrt{12}}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "16*sqrt(15)/5"
+          ]
+        }
+      ],
+      "solution": "$16\\sqrt{12/20}=16\\sqrt{3/5}=\\frac{16\\sqrt{15}}5$"
+    },
+    {
+      "id": 103,
+      "text": "Simplify the expression.\n\n$(2+\\sqrt2)^2$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "6+4*sqrt(2)"
+          ]
+        }
+      ],
+      "solution": "$4+4\\sqrt2+2=6+4\\sqrt2$"
+    },
+    {
+      "id": 104,
+      "text": "Simplify the expression.\n\n$(2+\\sqrt2)(1+\\sqrt8)$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "6+5*sqrt(2)"
+          ]
+        }
+      ],
+      "solution": "$(2+\\sqrt2)(1+2\\sqrt2)=2+4\\sqrt2+\\sqrt2+4=6+5\\sqrt2$"
+    },
+    {
+      "id": 105,
+      "text": "Simplify the expression.\n\n$(1+\\sqrt3)(1+\\sqrt8+\\sqrt3)$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "4+2*sqrt(2)+2*sqrt(3)+2*sqrt(6)"
+          ]
+        }
+      ],
+      "solution": "$1+2\\sqrt2+\\sqrt3+\\sqrt3+2\\sqrt6+3=4+2\\sqrt2+2\\sqrt3+2\\sqrt6$"
+    },
+    {
+      "id": 106,
+      "text": "Simplify the expression.\n\n$\\sqrt5(\\sqrt{45}+2\\sqrt{80})$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "55"
+          ]
+        }
+      ],
+      "solution": "$\\sqrt5(3\\sqrt5+8\\sqrt5)=11\\times5=55$"
+    },
+    {
+      "id": 107,
+      "text": "Simplify the expression.\n\n$\\frac{\\sqrt{98}-\\sqrt8}{\\sqrt{50}}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        }
+      ],
+      "solution": "$\\frac{7\\sqrt2-2\\sqrt2}{5\\sqrt2}=1$"
+    },
+    {
+      "id": 108,
+      "text": "Simplify the expression.\n\n$\\sqrt{98x^6}+\\sqrt{128x^6}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "15*sqrt(2)*abs(x)^3",
+            "15sqrt(2)|x|^3"
+          ]
+        }
+      ],
+      "solution": "$7\\sqrt2|x|^3+8\\sqrt2|x|^3=15\\sqrt2|x|^3$",
+      "review": "Square roots of x^6 give |x|^3 for all real x, unlike the source memo."
+    },
+    {
+      "id": 109,
+      "text": "Rationalise the denominator and simplify.\n\n$\\frac{\\sqrt5+2}{\\sqrt5}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "1+2*sqrt(5)/5"
+          ]
+        }
+      ],
+      "solution": "$\\frac{5+2\\sqrt5}{5}=1+\\frac{2\\sqrt5}5$"
+    },
+    {
+      "id": 110,
+      "text": "Rationalise the denominator and simplify.\n\n$\\frac{y-4}{\\sqrt y-2}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "sqrt(y)+2"
+          ]
+        }
+      ],
+      "solution": "$\\frac{(\\sqrt y-2)(\\sqrt y+2)}{\\sqrt y-2}=\\sqrt y+2$",
+      "review": "Simplified the source memo expression fully."
+    },
+    {
+      "id": 111,
+      "text": "Rationalise the denominator and simplify.\n\n$\\frac{2x-20}{\\sqrt x-\\sqrt{10}}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "2*sqrt(x)+2*sqrt(10)"
+          ]
+        }
+      ],
+      "solution": "$\\frac{2(\\sqrt x-\\sqrt{10})(\\sqrt x+\\sqrt{10})}{\\sqrt x-\\sqrt{10}}=2\\sqrt x+2\\sqrt{10}$"
+    },
+    {
+      "id": 112,
+      "text": "Evaluate exactly without a calculator.\n\n$\\left(2-\\frac{\\sqrt7}{2}\\right)^{1/2}\\left(2+\\frac{\\sqrt7}{2}\\right)^{1/2}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "3/2"
+          ]
+        }
+      ],
+      "solution": "$\\sqrt{4-\\frac74}=\\sqrt{\\frac94}=\\frac32$"
+    },
+    {
+      "id": 113,
+      "text": "Show the identity by rationalising each surd. Express the left side as the sum of two terms over denominator 6; enter the coefficients of the two indicated surds.\n\n$\\sqrt{\\frac83}+5\\sqrt{\\frac53}-\\sqrt{\\frac16}=\\frac{10\\sqrt{15}+3\\sqrt6}{6}$",
+      "fields": [
+        {
+          "id": "coef15",
+          "label": "Coefficient of $\\sqrt{15}$",
+          "type": "number",
+          "accepted": [
+            "10"
+          ]
+        },
+        {
+          "id": "coef6",
+          "label": "Coefficient of $\\sqrt6$",
+          "type": "number",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "$\\sqrt{8/3}=2\\sqrt6/3$, $5\\sqrt{5/3}=5\\sqrt{15}/3$, and $\\sqrt{1/6}=\\sqrt6/6$. Hence $\\frac{4\\sqrt6+10\\sqrt{15}-\\sqrt6}{6}=\\frac{10\\sqrt{15}+3\\sqrt6}{6}$."
+    },
+    {
+      "id": 114,
+      "text": "Simplify completely, without a calculator.\n\n$3^{-1/2}\\left[\\sqrt{12}+\\sqrt[3]{3\\sqrt3}\\right]$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "$\\frac1{\\sqrt3}(2\\sqrt3+3^{(3/2)/3})=\\frac{3\\sqrt3}{\\sqrt3}=3$"
+    },
+    {
+      "id": 115,
+      "text": "Find the missing surd.\n\n$-3\\sqrt6\\times(-2\\sqrt{24})=-\\sqrt{18}\\times\\ldots$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "-sqrt(288)"
+          ]
+        }
+      ],
+      "solution": "$-3\\sqrt6(-2\\sqrt{24})=6\\sqrt{144}=72;\\quad\\frac{72}{-\\sqrt{18}}=-\\sqrt{288}=-12\\sqrt2$"
+    },
+    {
+      "id": 116,
+      "text": "Solve for $x$ over the real numbers. Check your solution.\n\n$3^{x-1}-27=0$",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "x = ",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "$3^{x-1}=3^3$, so $x-1=3$ and $x=4$."
+    },
+    {
+      "id": 117,
+      "text": "Solve for $x$ over the real numbers. Check your solution.\n\n$8^x-\\frac1{\\sqrt[3]8}=0$",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "x = ",
+          "type": "expression",
+          "accepted": [
+            "-1/3"
+          ]
+        }
+      ],
+      "solution": "$8^x=8^{-1/3}$, so $x=-1/3$."
+    },
+    {
+      "id": 118,
+      "text": "Solve for $x$ over the real numbers. Check your solution.\n\n$27(4^x)=64(3^x)$",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "x = ",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "$\\left(\\frac43\\right)^x=\\frac{64}{27}=\\left(\\frac43\\right)^3$, so $x=3$."
+    },
+    {
+      "id": 119,
+      "text": "Solve over the real numbers. Enter the solution or \"no solution\".\n\n$\\sqrt{2x-5}=2-x$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Solution",
+          "type": "text",
+          "accepted": [
+            "no solution",
+            "no real solution",
+            "none",
+            "empty set"
+          ]
+        }
+      ],
+      "solution": "The radicand must be nonnegative: $x\\geq5/2$. The right side must be nonnegative: $x\\leq2$. No real number satisfies both conditions."
+    },
+    {
+      "id": 120,
+      "text": "Solve for $x$ over the real numbers. Enter both solutions, in either order.\n\n$2x^{2/3}+3x^{1/3}-2=0$",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "x =  (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "1/8"
+          ]
+        },
+        {
+          "id": "root_2",
+          "label": "x =  (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "-8"
+          ]
+        }
+      ],
+      "solution": "Let $u=\\sqrt[3]x$. Then $2u^2+3u-2=(2u-1)(u+2)=0$, so $u=1/2$ or $-2$. Cube: $x=1/8$ or $-8$.",
+      "anyOrder": true
+    },
+    {
+      "id": 121,
+      "text": "Show that the expression equals 3 by simplifying the quotient, then the entire expression.\n\n$\\sqrt{\\frac{3^{x+1}-3^x}{3^{x-1}}+3}$",
+      "fields": [
+        {
+          "id": "quotient",
+          "label": "Value of quotient",
+          "type": "number",
+          "accepted": [
+            "6"
+          ]
+        },
+        {
+          "id": "result",
+          "label": "Value of expression",
+          "type": "number",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "$\\frac{3^{x+1}}{3^{x-1}}-\\frac{3^x}{3^{x-1}}=3^2-3^1=6$. The radicand is $6+3=9$, whose principal square root is $3$."
+    },
+    {
+      "id": 122,
+      "text": "Solve for $x$ over the real numbers. Check your solution.\n\n$\\sqrt{\\frac{3^{x+1}-3^x}{3^{x-1}}+3}=\\left(\\frac13\\right)^{x-2}$",
+      "fields": [
+        {
+          "id": "root_1",
+          "label": "x = ",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        }
+      ],
+      "solution": "The left side simplifies to $\\sqrt{9}=3$. Hence $3^1=3^{2-x}$, so $1=2-x$ and $x=1$."
     }
   ]
 }
