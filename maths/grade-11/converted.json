@@ -9819,6 +9819,2946 @@
         }
       ],
       "solution": "Substitute $a=D/2$, $b=d-3D/2$ and $c=T_1-d+D$ into $T_n=an^2+bn+c$. Thus $T_n=\\frac{D}{2}n^2+(d-\\frac{3}{2}D)n+(T_1-d+D)$."
+    },
+    {
+      "id": 409,
+      "text": "Determine the distance between $P\\left(-3;5\\right)$ and $Q\\left(-1;-5\\right)$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Length PQ",
+          "type": "expression",
+          "accepted": [
+            "2*sqrt(26)"
+          ]
+        }
+      ],
+      "solution": "Use $d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$. $PQ=\\sqrt{(2)^2+(-10)^2}=2 \\sqrt{26}$. "
+    },
+    {
+      "id": 410,
+      "text": "Determine the distance between $R\\left(\\frac{3}{4};3\\right)$ and $S\\left(\\frac{3}{4};-4\\right)$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Length RS",
+          "type": "expression",
+          "accepted": [
+            "7"
+          ]
+        }
+      ],
+      "solution": "Use $d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$. $RS=\\sqrt{(0)^2+(-7)^2}=7$. "
+    },
+    {
+      "id": 411,
+      "text": "Determine the distance between $T\\left(2 x;y - 2\\right)$ and $U\\left(3 x + 1;y - 2\\right)$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Length TU",
+          "type": "expression",
+          "accepted": [
+            "abs(x + 1)"
+          ]
+        }
+      ],
+      "solution": "Use $d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$. $TU=\\sqrt{(x + 1)^2+(0)^2}=\\left|{x + 1}\\right|$. A distance cannot be negative, so $\\sqrt{(x+1)^2}=|x+1|$. ",
+      "review": "Memo omits absolute value; unrestricted x requires |x+1|."
+    },
+    {
+      "id": 412,
+      "text": "Given $Q(4;1)$ and $T(p;3)$, with $QT=\\sqrt{8}$, determine both possible values of $p$.",
+      "fields": [
+        {
+          "id": "root1",
+          "label": "$p$ (solution 1)",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "root2",
+          "label": "$p$ (solution 2)",
+          "type": "expression",
+          "accepted": [
+            "6"
+          ]
+        }
+      ],
+      "solution": "$8=(p-4)^2+(3-1)^2$. Therefore $(p-4)^2=4$, giving $p=4\\pm2$, or $2$ and $6$.",
+      "anyOrder": true
+    },
+    {
+      "id": 413,
+      "text": "Find the gradient of line $AB$ with $A\\left(-5;3\\right)$ and $B\\left(-7;4\\right)$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Gradient",
+          "type": "expression",
+          "accepted": [
+            "-1/2"
+          ]
+        }
+      ],
+      "solution": "Use $m=(y_2-y_1)/(x_2-x_1)$. $m=\\frac{1}{-2}=- \\frac{1}{2}$. "
+    },
+    {
+      "id": 414,
+      "text": "Find the gradient of line $AB$ with $A\\left(3;-2\\right)$ and $B\\left(1;-8\\right)$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Gradient",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "Use $m=(y_2-y_1)/(x_2-x_1)$. $m=\\frac{-6}{-2}=3$. "
+    },
+    {
+      "id": 415,
+      "text": "Prove that the line through $P(0;3)$ and $Q(5;5)$ is parallel to $5y+5=2x$.",
+      "fields": [
+        {
+          "id": "m1",
+          "label": "Gradient of $PQ$",
+          "type": "expression",
+          "accepted": [
+            "2/5"
+          ]
+        },
+        {
+          "id": "m2",
+          "label": "Gradient of given line",
+          "type": "expression",
+          "accepted": [
+            "2/5"
+          ]
+        }
+      ],
+      "solution": "$m_{PQ}=(5-3)/(5-0)=2/5$. Rearrange $5y+5=2x$ to $y=2x/5-1$. Equal gradients and distinct intercepts imply parallel lines."
+    },
+    {
+      "id": 416,
+      "text": "Given $A(-1;-1)$, $B(2;5)$, $C(-1;-5/2)$ and $D(x;-4)$, with $AB\\perp CD$, determine $x$.",
+      "fields": [
+        {
+          "id": "m",
+          "label": "$m_{AB}$",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "x",
+          "label": "$x$",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "$m_{AB}=6/3=2$. Thus $m_{CD}=-1/2$. Now $m_{CD}=(-4+5/2)/(x+1)=-3/[2(x+1)]$. Equate to $-1/2$: $x+1=3$, so $x=2$."
+    },
+    {
+      "id": 417,
+      "text": "Calculate the coordinates of midpoint $P$ of $M\\left(3;5\\right)$ and $N\\left(-1;-1\\right)$.",
+      "fields": [
+        {
+          "id": "coord_x",
+          "label": "P $x$",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "coord_y",
+          "label": "P $y$",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "$M=\\left(\\frac{3+(-1)}{2};\\frac{5+(-1)}{2}\\right)=\\left(1;2\\right)$."
+    },
+    {
+      "id": 418,
+      "text": "Calculate the coordinates of midpoint $P$ of $A\\left(-3;-4\\right)$ and $B\\left(2;3\\right)$.",
+      "fields": [
+        {
+          "id": "coord_x",
+          "label": "P $x$",
+          "type": "expression",
+          "accepted": [
+            "-1/2"
+          ]
+        },
+        {
+          "id": "coord_y",
+          "label": "P $y$",
+          "type": "expression",
+          "accepted": [
+            "-1/2"
+          ]
+        }
+      ],
+      "solution": "$M=\\left(\\frac{-3+(2)}{2};\\frac{-4+(3)}{2}\\right)=\\left(- \\frac{1}{2};- \\frac{1}{2}\\right)$."
+    },
+    {
+      "id": 419,
+      "text": "The line joining $A(-2;4)$ and $B(x;y)$ has midpoint $C(1;3)$. Determine $x$ and $y$.",
+      "fields": [
+        {
+          "id": "coord_x",
+          "label": "B $x$",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        },
+        {
+          "id": "coord_y",
+          "label": "B $y$",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "$(-2+x)/2=1$ gives $x=4$. $(4+y)/2=3$ gives $y=2$."
+    },
+    {
+      "id": 420,
+      "text": "Given quadrilateral $ABCD$ with $A(0;3)$, $B(4;3)$, $C(5;-1)$ and $D(1;-1)$. Determine the equations of $AD$ and $BC$.",
+      "fields": [
+        {
+          "id": "ad",
+          "label": "Equation of AD",
+          "type": "equation",
+          "accepted": [
+            "y=3 - 4*x"
+          ]
+        },
+        {
+          "id": "bc",
+          "label": "Equation of BC",
+          "type": "equation",
+          "accepted": [
+            "y=19 - 4*x"
+          ]
+        }
+      ],
+      "solution": "$m_{AD}=\\frac{-4}{1}=-4$. Use $y-y_1=m(x-x_1)$ with $m=-4$ and $\\left(0;3\\right)$. Simplify to $y=3 - 4 x$. $m_{BC}=\\frac{-4}{1}=-4$. Use $y-y_1=m(x-x_1)$ with $m=-4$ and $\\left(4;3\\right)$. Simplify to $y=19 - 4 x$."
+    },
+    {
+      "id": 421,
+      "text": "Given quadrilateral $ABCD$ with $A(0;3)$, $B(4;3)$, $C(5;-1)$ and $D(1;-1)$. Show that $AD\\parallel BC$ by finding both gradients.",
+      "fields": [
+        {
+          "id": "ad",
+          "label": "$m_{AD}$",
+          "type": "expression",
+          "accepted": [
+            "-4"
+          ]
+        },
+        {
+          "id": "bc",
+          "label": "$m_{BC}$",
+          "type": "expression",
+          "accepted": [
+            "-4"
+          ]
+        }
+      ],
+      "solution": "$m_{AD}=\\frac{-4}{1}=-4$. $m_{BC}=\\frac{-4}{1}=-4$. Equal gradients and different intercepts give parallel lines."
+    },
+    {
+      "id": 422,
+      "text": "Given quadrilateral $ABCD$ with $A(0;3)$, $B(4;3)$, $C(5;-1)$ and $D(1;-1)$. Calculate the lengths of $AD$ and $BC$.",
+      "fields": [
+        {
+          "id": "ad",
+          "label": "AD",
+          "type": "expression",
+          "accepted": [
+            "sqrt(17)"
+          ]
+        },
+        {
+          "id": "bc",
+          "label": "BC",
+          "type": "expression",
+          "accepted": [
+            "sqrt(17)"
+          ]
+        }
+      ],
+      "solution": "$AD=\\sqrt{(1)^2+(-4)^2}=\\sqrt{17}$. $BC=\\sqrt{(1)^2+(-4)^2}=\\sqrt{17}$. "
+    },
+    {
+      "id": 423,
+      "text": "Given quadrilateral $ABCD$ with $A(0;3)$, $B(4;3)$, $C(5;-1)$ and $D(1;-1)$. Determine the equation of diagonal $BD$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=4*x/3 - 7/3"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{-4}{-3}=\\frac{4}{3}$. Use $y-y_1=m(x-x_1)$ with $m=\\frac{4}{3}$ and $\\left(4;3\\right)$. Simplify to $y=\\frac{4 x}{3} - \\frac{7}{3}$."
+    },
+    {
+      "id": 424,
+      "text": "Given quadrilateral $ABCD$ with $A(0;3)$, $B(4;3)$, $C(5;-1)$ and $D(1;-1)$. Classify the quadrilateral.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Shape",
+          "type": "choice",
+          "accepted": [
+            "Parallelogram"
+          ],
+          "options": [
+            "Parallelogram",
+            "Rectangle",
+            "Rhombus",
+            "Trapezium",
+            "Kite"
+          ]
+        }
+      ],
+      "solution": "$m_{AB}=m_{DC}=0$ and $m_{AD}=m_{BC}=-4$. Opposite sides are parallel, adjacent sides unequal and not perpendicular. It is a parallelogram."
+    },
+    {
+      "id": 425,
+      "text": "$MPQN$ is a parallelogram with $M(-5;3)$, $P(-1;5)$, $Q(4;5)$. Sketch it on paper, then find $N(x;y)$.",
+      "fields": [
+        {
+          "id": "coord_x",
+          "label": "N $x$",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "coord_y",
+          "label": "N $y$",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "Opposite vectors agree: $\\overrightarrow{MN}=\\overrightarrow{PQ}=(5;0)$. Add to $M(-5;3)$ to get $N(0;3)$.",
+      "review": "Sketch checked by missing point coordinates."
+    },
+    {
+      "id": 426,
+      "text": "Given $P(-3;1)$, $Q(1;3)$, $R(6;1)$ and $S(2;-1)$ forming quadrilateral $PQRS$. Determine the lengths of $PQ$ and $SR$.",
+      "fields": [
+        {
+          "id": "pq",
+          "label": "PQ",
+          "type": "expression",
+          "accepted": [
+            "2*sqrt(5)"
+          ]
+        },
+        {
+          "id": "sr",
+          "label": "SR",
+          "type": "expression",
+          "accepted": [
+            "2*sqrt(5)"
+          ]
+        }
+      ],
+      "solution": "$PQ=\\sqrt{(4)^2+(2)^2}=2 \\sqrt{5}$. $SR=\\sqrt{(4)^2+(2)^2}=2 \\sqrt{5}$. "
+    },
+    {
+      "id": 427,
+      "text": "Given $P(-3;1)$, $Q(1;3)$, $R(6;1)$ and $S(2;-1)$ forming quadrilateral $PQRS$. Determine the midpoint of $PR$.",
+      "fields": [
+        {
+          "id": "coord_x",
+          "label": "Midpoint $x$",
+          "type": "expression",
+          "accepted": [
+            "3/2"
+          ]
+        },
+        {
+          "id": "coord_y",
+          "label": "Midpoint $y$",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        }
+      ],
+      "solution": "$M=\\left(\\frac{-3+(6)}{2};\\frac{1+(1)}{2}\\right)=\\left(\\frac{3}{2};1\\right)$."
+    },
+    {
+      "id": 428,
+      "text": "Given $P(-3;1)$, $Q(1;3)$, $R(6;1)$ and $S(2;-1)$ forming quadrilateral $PQRS$. Show that $PQ\\parallel SR$.",
+      "fields": [
+        {
+          "id": "pq",
+          "label": "$m_{PQ}$",
+          "type": "expression",
+          "accepted": [
+            "1/2"
+          ]
+        },
+        {
+          "id": "sr",
+          "label": "$m_{SR}$",
+          "type": "expression",
+          "accepted": [
+            "1/2"
+          ]
+        }
+      ],
+      "solution": "$m_{PQ}=\\frac{2}{4}=\\frac{1}{2}$. $m_{SR}=\\frac{2}{4}=\\frac{1}{2}$. Equal gradients establish parallel sides."
+    },
+    {
+      "id": 429,
+      "text": "Given $P(-3;1)$, $Q(1;3)$, $R(6;1)$ and $S(2;-1)$ forming quadrilateral $PQRS$. Determine the equations of $PS$ and $SR$.",
+      "fields": [
+        {
+          "id": "ps",
+          "label": "Equation PS",
+          "type": "equation",
+          "accepted": [
+            "y=-2*x/5 - 1/5"
+          ]
+        },
+        {
+          "id": "sr",
+          "label": "Equation SR",
+          "type": "equation",
+          "accepted": [
+            "y=x/2 - 2"
+          ]
+        }
+      ],
+      "solution": "$m_{PS}=\\frac{-2}{5}=- \\frac{2}{5}$. Use $y-y_1=m(x-x_1)$ with $m=- \\frac{2}{5}$ and $\\left(-3;1\\right)$. Simplify to $y=- \\frac{2 x}{5} - \\frac{1}{5}$. $m_{SR}=\\frac{2}{4}=\\frac{1}{2}$. Use $y-y_1=m(x-x_1)$ with $m=\\frac{1}{2}$ and $\\left(2;-1\\right)$. Simplify to $y=\\frac{x}{2} - 2$."
+    },
+    {
+      "id": 430,
+      "text": "Given $P(-3;1)$, $Q(1;3)$, $R(6;1)$ and $S(2;-1)$ forming quadrilateral $PQRS$. Is $PS\\perp SR$? Find the gradient product.",
+      "fields": [
+        {
+          "id": "product",
+          "label": "Gradient product",
+          "type": "expression",
+          "accepted": [
+            "-1/5"
+          ]
+        },
+        {
+          "id": "choice",
+          "label": "Perpendicular?",
+          "type": "choice",
+          "accepted": [
+            "No"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        }
+      ],
+      "solution": "$m_{PS}=-2/5$ and $m_{SR}=1/2$. Their product is $-1/5$, not $-1$, so the lines are not perpendicular."
+    },
+    {
+      "id": 431,
+      "text": "Given $P(-3;1)$, $Q(1;3)$, $R(6;1)$ and $S(2;-1)$ forming quadrilateral $PQRS$. What type of quadrilateral is $PQRS$?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Shape",
+          "type": "choice",
+          "accepted": [
+            "Parallelogram"
+          ],
+          "options": [
+            "Rectangle",
+            "Rhombus",
+            "Parallelogram",
+            "Trapezium",
+            "Kite"
+          ]
+        }
+      ],
+      "solution": "$m_{PQ}=m_{SR}=1/2$ and $m_{QR}=m_{PS}=-2/5$. Both pairs are parallel, adjacent sides unequal and not perpendicular."
+    },
+    {
+      "id": 432,
+      "text": "Determine the equation of the straight line through $\\left(3;7\\right)$ and $\\left(-6;1\\right)$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=2*x/3 + 5"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{-6}{-9}=\\frac{2}{3}$. Use $y-y_1=m(x-x_1)$ with $m=\\frac{2}{3}$ and $\\left(3;7\\right)$. Simplify to $y=\\frac{2 x}{3} + 5$."
+    },
+    {
+      "id": 433,
+      "text": "Determine the equation of the straight line through $\\left(1;- \\frac{11}{4}\\right)$ and $\\left(\\frac{2}{3};- \\frac{7}{4}\\right)$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=1/4 - 3*x"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{1}{- \\frac{1}{3}}=-3$. Use $y-y_1=m(x-x_1)$ with $m=-3$ and $\\left(1;- \\frac{11}{4}\\right)$. Simplify to $y=\\frac{1}{4} - 3 x$."
+    },
+    {
+      "id": 434,
+      "text": "Determine the equation of the straight line through $\\left(-2;1\\right)$ and $\\left(3;6\\right)$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=x + 3"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{5}{5}=1$. Use $y-y_1=m(x-x_1)$ with $m=1$ and $\\left(-2;1\\right)$. Simplify to $y=x + 3$."
+    },
+    {
+      "id": 435,
+      "text": "Determine the equation of the straight line through $\\left(2;3\\right)$ and $\\left(3;5\\right)$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=2*x - 1"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{2}{1}=2$. Use $y-y_1=m(x-x_1)$ with $m=2$ and $\\left(2;3\\right)$. Simplify to $y=2 x - 1$."
+    },
+    {
+      "id": 436,
+      "text": "Determine the equation of the straight line through $\\left(1;-5\\right)$ and $\\left(-7;-5\\right)$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=-5"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{0}{-8}=0$. Use $y-y_1=m(x-x_1)$ with $m=0$ and $\\left(1;-5\\right)$. Simplify to $y=-5$."
+    },
+    {
+      "id": 437,
+      "text": "Determine the equation of the straight line through $\\left(-4;0\\right)$ and $\\left(1;\\frac{15}{4}\\right)$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=3*x/4 + 3"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{\\frac{15}{4}}{5}=\\frac{3}{4}$. Use $y-y_1=m(x-x_1)$ with $m=\\frac{3}{4}$ and $\\left(-4;0\\right)$. Simplify to $y=\\frac{3 x}{4} + 3$."
+    },
+    {
+      "id": 438,
+      "text": "Determine the equation through $\\left(s;t\\right)$ and $\\left(t;s\\right)$ assuming $s\\ne t$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=s + t - x"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{s - t}{- s + t}=-1$. Use $y-y_1=m(x-x_1)$ with $m=-1$ and $\\left(s;t\\right)$. Simplify to $y=s + t - x$."
+    },
+    {
+      "id": 439,
+      "text": "Determine the equation of the straight line through $\\left(-2;-8\\right)$ and $\\left(1;7\\right)$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=5*x + 2"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{15}{3}=5$. Use $y-y_1=m(x-x_1)$ with $m=5$ and $\\left(-2;-8\\right)$. Simplify to $y=5 x + 2$."
+    },
+    {
+      "id": 440,
+      "text": "Determine the equation through $\\left(2 p;q\\right)$ and $\\left(0;- q\\right)$ assuming $p\\ne0$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=q*(-p + x)/p"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{- 2 q}{- 2 p}=\\frac{q}{p}$. Use $y-y_1=m(x-x_1)$ with $m=\\frac{q}{p}$ and $\\left(2 p;q\\right)$. Simplify to $y=\\frac{q \\left(- p + x\\right)}{p}$."
+    },
+    {
+      "id": 441,
+      "text": "Determine the equation of the straight line through $\\left(-1;\\frac{10}{3}\\right)$ with $m=\\frac{2}{3}$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=2*x/3 + 4"
+          ]
+        }
+      ],
+      "solution": "Use $y-y_1=m(x-x_1)$ with $m=\\frac{2}{3}$ and $\\left(-1;\\frac{10}{3}\\right)$. Simplify to $y=\\frac{2 x}{3} + 4$."
+    },
+    {
+      "id": 442,
+      "text": "Determine the equation of the straight line through $\\left(-2;0\\right)$ with $m=-1$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=-x - 2"
+          ]
+        }
+      ],
+      "solution": "Use $y-y_1=m(x-x_1)$ with $m=-1$ and $\\left(-2;0\\right)$. Simplify to $y=- x - 2$."
+    },
+    {
+      "id": 443,
+      "text": "Determine the equation of the straight line through $\\left(3;-1\\right)$ with $m=- \\frac{1}{3}$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=-x/3"
+          ]
+        }
+      ],
+      "solution": "Use $y-y_1=m(x-x_1)$ with $m=- \\frac{1}{3}$ and $\\left(3;-1\\right)$. Simplify to $y=- \\frac{x}{3}$."
+    },
+    {
+      "id": 444,
+      "text": "Determine the equation of the line parallel to the x-axis through $(0;11)$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=11"
+          ]
+        }
+      ],
+      "solution": "Use $y-y_1=m(x-x_1)$ with $m=0$ and $\\left(0;11\\right)$. Simplify to $y=11$."
+    },
+    {
+      "id": 445,
+      "text": "Determine the equation of the straight line through $\\left(1;5\\right)$ with $m=-2$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=7 - 2*x"
+          ]
+        }
+      ],
+      "solution": "Use $y-y_1=m(x-x_1)$ with $m=-2$ and $\\left(1;5\\right)$. Simplify to $y=7 - 2 x$."
+    },
+    {
+      "id": 446,
+      "text": "Determine the equation of the line perpendicular to the x-axis through $(-3/2;0)$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "x=-3/2"
+          ]
+        }
+      ],
+      "solution": "A vertical line has a constant x-coordinate, so $x=- \\frac{3}{2}$."
+    },
+    {
+      "id": 447,
+      "text": "Determine the equation of the straight line through $\\left(10;-7\\right)$ with $m=- \\frac{4}{5}$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=1 - 4*x/5"
+          ]
+        }
+      ],
+      "solution": "Use $y-y_1=m(x-x_1)$ with $m=- \\frac{4}{5}$ and $\\left(10;-7\\right)$. Simplify to $y=1 - \\frac{4 x}{5}$."
+    },
+    {
+      "id": 448,
+      "text": "Determine the equation of the straight line through $\\left(4;0\\right)$ with undefined gradient.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "x=4"
+          ]
+        }
+      ],
+      "solution": "A vertical line has a constant x-coordinate, so $x=4$."
+    },
+    {
+      "id": 449,
+      "text": "Determine the equation of the straight line through $\\left(-2;- 6 a + b\\right)$ with $m=3 a$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=3*a*x + b"
+          ]
+        }
+      ],
+      "solution": "Use $y-y_1=m(x-x_1)$ with $m=3 a$ and $\\left(-2;- 6 a + b\\right)$. Simplify to $y=3 a x + b$."
+    },
+    {
+      "id": 450,
+      "text": "Determine the equation of the straight line through $\\left(\\frac{1}{2};4\\right)$ with $m=2$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=2*x + 3"
+          ]
+        }
+      ],
+      "solution": "Use $y-y_1=m(x-x_1)$ with $m=2$ and $\\left(\\frac{1}{2};4\\right)$. Simplify to $y=2 x + 3$."
+    },
+    {
+      "id": 451,
+      "text": "Determine the equation of the straight line through $\\left(\\frac{1}{2};-2\\right)$ and $\\left(2;4\\right)$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=4*x - 4"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{6}{\\frac{3}{2}}=4$. Use $y-y_1=m(x-x_1)$ with $m=4$ and $\\left(\\frac{1}{2};-2\\right)$. Simplify to $y=4 x - 4$."
+    },
+    {
+      "id": 452,
+      "text": "Determine the equation of the straight line through $\\left(2;-3\\right)$ and $\\left(-1;0\\right)$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=-x - 1"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{3}{-3}=-1$. Use $y-y_1=m(x-x_1)$ with $m=-1$ and $\\left(2;-3\\right)$. Simplify to $y=- x - 1$."
+    },
+    {
+      "id": 453,
+      "text": "Determine the equation of the straight line through $\\left(2;- \\frac{6}{7}\\right)$ with $m=- \\frac{3}{7}$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=-3*x/7"
+          ]
+        }
+      ],
+      "solution": "Use $y-y_1=m(x-x_1)$ with $m=- \\frac{3}{7}$ and $\\left(2;- \\frac{6}{7}\\right)$. Simplify to $y=- \\frac{3 x}{7}$."
+    },
+    {
+      "id": 454,
+      "text": "Determine the equation of the line cutting the y-axis at $y=-1/5$ and having gradient $1/2$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=x/2 - 1/5"
+          ]
+        }
+      ],
+      "solution": "Use $y-y_1=m(x-x_1)$ with $m=\\frac{1}{2}$ and $\\left(0;- \\frac{1}{5}\\right)$. Simplify to $y=\\frac{x}{2} - \\frac{1}{5}$."
+    },
+    {
+      "id": 455,
+      "text": "Determine the equation of the line in the given diagram.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=2*x - 2"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{6}{3}=2$. Use $y-y_1=m(x-x_1)$ with $m=2$ and $\\left(-1;-4\\right)$. Simplify to $y=2 x - 2$.",
+      "diagramType": "image",
+      "image": "pspicture/38f8197ad26d08f10671d363fdeed719.png"
+    },
+    {
+      "id": 456,
+      "text": "Determine the equation of the line in the given diagram.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=-3/2"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{0}{1}=0$. Use $y-y_1=m(x-x_1)$ with $m=0$ and $\\left(0;- \\frac{3}{2}\\right)$. Simplify to $y=- \\frac{3}{2}$.",
+      "diagramType": "image",
+      "image": "pspicture/94f60595735a27d20b36d2adae7cfa43.png"
+    },
+    {
+      "id": 457,
+      "text": "Determine the equation of the line in the given diagram.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=3*x + 4"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{6}{2}=3$. Use $y-y_1=m(x-x_1)$ with $m=3$ and $\\left(-2;-2\\right)$. Simplify to $y=3 x + 4$.",
+      "diagramType": "image",
+      "image": "pspicture/06509bedbfd84d29eaa080bc240ad1c3.png"
+    },
+    {
+      "id": 458,
+      "text": "Determine the equation of the line in the given diagram.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=-5*x"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{-10}{2}=-5$. Use $y-y_1=m(x-x_1)$ with $m=-5$ and $\\left(-2;10\\right)$. Simplify to $y=- 5 x$.",
+      "diagramType": "image",
+      "image": "pspicture/f39713002841f3d240ba58a0bc945e32.png"
+    },
+    {
+      "id": 459,
+      "text": "Determine the gradient of a straight line with angle of inclination $60^\\circ$ to one decimal place.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Gradient",
+          "type": "number",
+          "accepted": [
+            "1.7"
+          ]
+        }
+      ],
+      "solution": "Use $m=\\tan\\theta$. Thus $m=\\tan60^\\circ\\approx 1.7$."
+    },
+    {
+      "id": 460,
+      "text": "Determine the gradient of a straight line with angle of inclination $135^\\circ$ to one decimal place.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Gradient",
+          "type": "number",
+          "accepted": [
+            "-1.0"
+          ]
+        }
+      ],
+      "solution": "Use $m=\\tan\\theta$. Thus $m=\\tan135^\\circ\\approx -1.0$."
+    },
+    {
+      "id": 461,
+      "text": "Determine the gradient of a straight line with angle of inclination $0^\\circ$ to one decimal place.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Gradient",
+          "type": "number",
+          "accepted": [
+            "0.0"
+          ]
+        }
+      ],
+      "solution": "Use $m=\\tan\\theta$. Thus $m=\\tan0^\\circ\\approx 0.0$."
+    },
+    {
+      "id": 462,
+      "text": "Determine the gradient of a straight line with angle of inclination $54^\\circ$ to one decimal place.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Gradient",
+          "type": "number",
+          "accepted": [
+            "1.4"
+          ]
+        }
+      ],
+      "solution": "Use $m=\\tan\\theta$. Thus $m=\\tan54^\\circ\\approx 1.4$."
+    },
+    {
+      "id": 463,
+      "text": "Calculate the gradient of a line with inclination $90^\\circ$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Gradient",
+          "type": "text",
+          "accepted": [
+            "undefined",
+            "no gradient",
+            "not defined",
+            "infinite"
+          ]
+        }
+      ],
+      "solution": "A vertical line has undefined gradient; $\\tan90^\\circ$ is undefined."
+    },
+    {
+      "id": 464,
+      "text": "Determine the gradient of a straight line with angle of inclination $45^\\circ$ to one decimal place.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Gradient",
+          "type": "number",
+          "accepted": [
+            "1.0"
+          ]
+        }
+      ],
+      "solution": "Use $m=\\tan\\theta$. Thus $m=\\tan45^\\circ\\approx 1.0$."
+    },
+    {
+      "id": 465,
+      "text": "Determine the gradient of a straight line with angle of inclination $140^\\circ$ to one decimal place.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Gradient",
+          "type": "number",
+          "accepted": [
+            "-0.8"
+          ]
+        }
+      ],
+      "solution": "Use $m=\\tan\\theta$. Thus $m=\\tan140^\\circ\\approx -0.8$."
+    },
+    {
+      "id": 466,
+      "text": "Determine the gradient of a straight line with angle of inclination $180^\\circ$ to one decimal place.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Gradient",
+          "type": "number",
+          "accepted": [
+            "-0.0"
+          ]
+        }
+      ],
+      "solution": "Use $m=\\tan\\theta$. Thus $m=\\tan180^\\circ\\approx -0.0$."
+    },
+    {
+      "id": 467,
+      "text": "Determine the gradient of a straight line with angle of inclination $75^\\circ$ to one decimal place.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Gradient",
+          "type": "number",
+          "accepted": [
+            "3.7"
+          ]
+        }
+      ],
+      "solution": "Use $m=\\tan\\theta$. Thus $m=\\tan75^\\circ\\approx 3.7$."
+    },
+    {
+      "id": 468,
+      "text": "Determine the angle of inclination of a line with $m=3/4$. Give the answer in degrees, rounded to 1 decimal place.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "36.9"
+          ]
+        }
+      ],
+      "solution": "Use $\\tan\\theta=m$. The angle in $0^\\circ\\leq\\theta<180^\\circ$ is $36.9^\\circ$."
+    },
+    {
+      "id": 469,
+      "text": "Determine the angle of inclination of $- x + 2 y=6$. Give the answer in degrees, rounded to 1 decimal place.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "26.6"
+          ]
+        }
+      ],
+      "solution": "Rearrange into slope-intercept form. Use $\\tan\\theta=m$. The angle in $0^\\circ\\leq\\theta<180^\\circ$ is $26.6^\\circ$."
+    },
+    {
+      "id": 470,
+      "text": "Determine the angle of inclination through $(-4;-1)$ and $(2;5)$. Give the answer in degrees, rounded to 1 decimal place.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "45.0"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{6}{6}=1$. Use $\\tan\\theta=m$. The angle in $0^\\circ\\leq\\theta<180^\\circ$ is $45.0^\\circ$."
+    },
+    {
+      "id": 471,
+      "text": "Determine the angle of inclination of $y=4$. Give the answer in degrees, rounded to 1 decimal place.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "0.0"
+          ]
+        }
+      ],
+      "solution": "Rearrange into slope-intercept form. Use $\\tan\\theta=m$. The angle in $0^\\circ\\leq\\theta<180^\\circ$ is $0.0^\\circ$."
+    },
+    {
+      "id": 472,
+      "text": "Determine the angle of inclination of $x=3 y + \\frac{1}{2}$. Give the answer in degrees, rounded to 1 decimal place.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "18.4"
+          ]
+        }
+      ],
+      "solution": "Rearrange into slope-intercept form. Use $\\tan\\theta=m$. The angle in $0^\\circ\\leq\\theta<180^\\circ$ is $18.4^\\circ$."
+    },
+    {
+      "id": 473,
+      "text": "Determine the angle of inclination of $x=- \\frac{1}{4}$. Give the answer in degrees, rounded to 1 decimal place.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "90.0"
+          ]
+        }
+      ],
+      "solution": "Vertical lines have inclination 90°."
+    },
+    {
+      "id": 474,
+      "text": "Determine the angle of inclination through $(2;5)$ and $(2/3;1)$. Give the answer in degrees, rounded to 1 decimal place.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "71.6"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{-4}{- \\frac{4}{3}}=3$. Use $\\tan\\theta=m$. The angle in $0^\\circ\\leq\\theta<180^\\circ$ is $71.6^\\circ$."
+    },
+    {
+      "id": 475,
+      "text": "Determine the angle of inclination of a line with $m=0.577$. Give the answer in degrees, rounded to 1 decimal place.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "30.0"
+          ]
+        }
+      ],
+      "solution": "Use $\\tan\\theta=m$. The angle in $0^\\circ\\leq\\theta<180^\\circ$ is $30.0^\\circ$."
+    },
+    {
+      "id": 476,
+      "text": "Determine the angle of inclination of a line with $m=4/5$. Give the answer in degrees, rounded to 2 decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "38.66"
+          ]
+        }
+      ],
+      "solution": "Use $\\tan\\theta=m$. The angle in $0^\\circ\\leq\\theta<180^\\circ$ is $38.66^\\circ$."
+    },
+    {
+      "id": 477,
+      "text": "Determine the angle of inclination of $x + y + 1=0$. Give the answer in degrees, rounded to 2 decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "135.00"
+          ]
+        }
+      ],
+      "solution": "Rearrange into slope-intercept form. Use $\\tan\\theta=m$. The angle in $0^\\circ\\leq\\theta<180^\\circ$ is $135.00^\\circ$. For a negative gradient, add 180° to the negative inverse-tangent angle."
+    },
+    {
+      "id": 478,
+      "text": "Determine the angle of inclination of a line with $m=5.69$. Give the answer in degrees, rounded to 2 decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "80.03"
+          ]
+        }
+      ],
+      "solution": "Use $\\tan\\theta=m$. The angle in $0^\\circ\\leq\\theta<180^\\circ$ is $80.03^\\circ$."
+    },
+    {
+      "id": 479,
+      "text": "Determine the angle of inclination through $(1;1)$ and $(-2;7)$. Give the answer in degrees, rounded to 2 decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "116.57"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{6}{-3}=-2$. Use $\\tan\\theta=m$. The angle in $0^\\circ\\leq\\theta<180^\\circ$ is $116.57^\\circ$. For a negative gradient, add 180° to the negative inverse-tangent angle."
+    },
+    {
+      "id": 480,
+      "text": "Determine the angle of inclination of $3 - 2 y=9 x$. Give the answer in degrees, rounded to 2 decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "102.53"
+          ]
+        }
+      ],
+      "solution": "Rearrange into slope-intercept form. Use $\\tan\\theta=m$. The angle in $0^\\circ\\leq\\theta<180^\\circ$ is $102.53^\\circ$. For a negative gradient, add 180° to the negative inverse-tangent angle."
+    },
+    {
+      "id": 481,
+      "text": "Determine the angle of inclination through $(-1;-6)$ and $(-1/2;-11/2)$. Give the answer in degrees, rounded to 2 decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "45.00"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{\\frac{1}{2}}{\\frac{1}{2}}=1$. Use $\\tan\\theta=m$. The angle in $0^\\circ\\leq\\theta<180^\\circ$ is $45.00^\\circ$."
+    },
+    {
+      "id": 482,
+      "text": "Determine the angle of inclination of $5=- 15 x + 10 y$. Give the answer in degrees, rounded to 2 decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "56.31"
+          ]
+        }
+      ],
+      "solution": "Rearrange into slope-intercept form. Use $\\tan\\theta=m$. The angle in $0^\\circ\\leq\\theta<180^\\circ$ is $56.31^\\circ$."
+    },
+    {
+      "id": 483,
+      "text": "Determine the angle of inclination of the line shown. Give the answer in degrees, rounded to 2 decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "63.43"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{4}{2}=2$. Use $\\tan\\theta=m$. The angle in $0^\\circ\\leq\\theta<180^\\circ$ is $63.43^\\circ$.",
+      "diagramType": "image",
+      "image": "pspicture/eac407e9dd9cd9785c3604d0a765f9ea.png"
+    },
+    {
+      "id": 484,
+      "text": "Determine the angle of inclination of the line shown. Give the answer in degrees, rounded to 2 decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "161.57"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{-2}{6}=- \\frac{1}{3}$. Use $\\tan\\theta=m$. The angle in $0^\\circ\\leq\\theta<180^\\circ$ is $161.57^\\circ$. For a negative gradient, add 180° to the negative inverse-tangent angle.",
+      "diagramType": "image",
+      "image": "pspicture/7a5178bda313aacfa0f9a273f0f149ad.png"
+    },
+    {
+      "id": 485,
+      "text": "Determine the angle of inclination of the line shown. Give the answer in degrees, rounded to 2 decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "90.00"
+          ]
+        }
+      ],
+      "solution": "The x-coordinates are identical, so the gradient is undefined. Vertical lines have inclination 90°.",
+      "diagramType": "image",
+      "image": "pspicture/00b449f31794316657e839c6a9ad0c73.png"
+    },
+    {
+      "id": 486,
+      "text": "Find the acute angle between the line through $A(-2;1/5)$, $B(0;1)$ and the line through $C(1;0)$, $D(-2;6)$. Give degrees to two decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Angle (degrees)",
+          "type": "number",
+          "accepted": [
+            "85.24"
+          ]
+        }
+      ],
+      "solution": "$m_1=\\frac{\\frac{4}{5}}{2}=\\frac{2}{5}$. $m_2=\\frac{6}{-3}=-2$. The inclinations are 21.8014° and 116.5651°. The smaller angle between the lines is 85.24°."
+    },
+    {
+      "id": 487,
+      "text": "Determine the smaller angle between $y+x=3$ and $x=y+1/2$. Give degrees to two decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Angle (degrees)",
+          "type": "number",
+          "accepted": [
+            "90.00"
+          ]
+        }
+      ],
+      "solution": "Rearrange to obtain gradients −1 and 1. The inclinations are 135.0000° and 45.0000°. The smaller angle between the lines is 90.00°."
+    },
+    {
+      "id": 488,
+      "text": "Find the smaller angle between $y=2x$ and the line through $(-1;7/3)$ and $(0;2)$. Give degrees to two decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Angle (degrees)",
+          "type": "number",
+          "accepted": [
+            "81.87"
+          ]
+        }
+      ],
+      "solution": "First gradient is 2; $m_2=\\frac{- \\frac{1}{3}}{1}=- \\frac{1}{3}$. The inclinations are 63.4349° and 161.5651°. The smaller angle between the lines is 81.87°."
+    },
+    {
+      "id": 489,
+      "text": "Determine whether $2 x + y=1$ and $3 - 2 x=y$ are parallel.",
+      "fields": [
+        {
+          "id": "m1",
+          "label": "Gradient of first line",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        },
+        {
+          "id": "m2",
+          "label": "Gradient of second line",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        },
+        {
+          "id": "relation",
+          "label": "Are the lines parallel?",
+          "type": "choice",
+          "accepted": [
+            "Yes"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        }
+      ],
+      "solution": "Use $m=(y_2-y_1)/(x_2-x_1)$ for points, or rearrange each equation to $y=mx+c$. The gradients are $-2$ and $-2$. Parallel straight lines have equal gradients (or both are vertical). Here the lines are parallel."
+    },
+    {
+      "id": 490,
+      "text": "Determine whether $x + \\frac{y}{3} + 5=0$ and $6 x + 2 y=1$ are parallel.",
+      "fields": [
+        {
+          "id": "m1",
+          "label": "Gradient of first line",
+          "type": "expression",
+          "accepted": [
+            "-3"
+          ]
+        },
+        {
+          "id": "m2",
+          "label": "Gradient of second line",
+          "type": "expression",
+          "accepted": [
+            "-3"
+          ]
+        },
+        {
+          "id": "relation",
+          "label": "Are the lines parallel?",
+          "type": "choice",
+          "accepted": [
+            "Yes"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        }
+      ],
+      "solution": "Use $m=(y_2-y_1)/(x_2-x_1)$ for points, or rearrange each equation to $y=mx+c$. The gradients are $-3$ and $-3$. Parallel straight lines have equal gradients (or both are vertical). Here the lines are parallel."
+    },
+    {
+      "id": 491,
+      "text": "Determine whether $y=2 x - 7$ and the line through $\\left(1;-2\\right)$ and $\\left(\\frac{1}{2};-1\\right)$ are parallel.",
+      "fields": [
+        {
+          "id": "m1",
+          "label": "Gradient of first line",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "m2",
+          "label": "Gradient of second line",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        },
+        {
+          "id": "relation",
+          "label": "Are the lines parallel?",
+          "type": "choice",
+          "accepted": [
+            "No"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        }
+      ],
+      "solution": "Use $m=(y_2-y_1)/(x_2-x_1)$ for points, or rearrange each equation to $y=mx+c$. The gradients are $2$ and $-2$. Parallel straight lines have equal gradients (or both are vertical). Here the lines are not parallel."
+    },
+    {
+      "id": 492,
+      "text": "Determine whether $y + 1=x$ and $x + y=3$ are parallel.",
+      "fields": [
+        {
+          "id": "m1",
+          "label": "Gradient of first line",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "m2",
+          "label": "Gradient of second line",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "relation",
+          "label": "Are the lines parallel?",
+          "type": "choice",
+          "accepted": [
+            "No"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        }
+      ],
+      "solution": "Use $m=(y_2-y_1)/(x_2-x_1)$ for points, or rearrange each equation to $y=mx+c$. The gradients are $1$ and $-1$. Parallel straight lines have equal gradients (or both are vertical). Here the lines are not parallel."
+    },
+    {
+      "id": 493,
+      "text": "Determine whether the line through $\\left(-2;-1\\right)$ and $\\left(-4;-3\\right)$ and $x - y - 4=0$ are parallel.",
+      "fields": [
+        {
+          "id": "m1",
+          "label": "Gradient of first line",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "m2",
+          "label": "Gradient of second line",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "relation",
+          "label": "Are the lines parallel?",
+          "type": "choice",
+          "accepted": [
+            "Yes"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        }
+      ],
+      "solution": "Use $m=(y_2-y_1)/(x_2-x_1)$ for points, or rearrange each equation to $y=mx+c$. The gradients are $1$ and $1$. Parallel straight lines have equal gradients (or both are vertical). Here the lines are parallel."
+    },
+    {
+      "id": 494,
+      "text": "Determine whether $y - 1=\\frac{x}{3}$ and the line through $\\left(-2;4\\right)$ and $\\left(1;5\\right)$ are parallel.",
+      "fields": [
+        {
+          "id": "m1",
+          "label": "Gradient of first line",
+          "type": "expression",
+          "accepted": [
+            "1/3"
+          ]
+        },
+        {
+          "id": "m2",
+          "label": "Gradient of second line",
+          "type": "expression",
+          "accepted": [
+            "1/3"
+          ]
+        },
+        {
+          "id": "relation",
+          "label": "Are the lines parallel?",
+          "type": "choice",
+          "accepted": [
+            "Yes"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        }
+      ],
+      "solution": "Use $m=(y_2-y_1)/(x_2-x_1)$ for points, or rearrange each equation to $y=mx+c$. The gradients are $\\frac{1}{3}$ and $\\frac{1}{3}$. Parallel straight lines have equal gradients (or both are vertical). Here the lines are parallel."
+    },
+    {
+      "id": 495,
+      "text": "Determine the equation of the line through $\\left(1;-5\\right)$ parallel to $2 x + y - 1=0$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=-2*x - 3"
+          ]
+        }
+      ],
+      "solution": "The given line has gradient $-2$. Keep the same gradient. Use $y-y_1=m(x-x_1)$ with $m=-2$ and $\\left(1;-5\\right)$. Simplify to $y=- 2 x - 3$."
+    },
+    {
+      "id": 496,
+      "text": "Determine the equation of the line through $\\left(-2;-6\\right)$ parallel to $2 y + 1=6 x$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=3*x"
+          ]
+        }
+      ],
+      "solution": "The given line has gradient $3$. Keep the same gradient. Use $y-y_1=m(x-x_1)$ with $m=3$ and $\\left(-2;-6\\right)$. Simplify to $y=3 x$."
+    },
+    {
+      "id": 497,
+      "text": "Determine the equation through $\\left(-2;-2\\right)$ parallel to a line of inclination $56.31^\\circ$. Round the gradient to two decimals before forming the equation.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=3*x/2 + 1"
+          ]
+        }
+      ],
+      "solution": "Parallel lines have equal gradients. $m=\\tan(56.31^\\circ)\\approx 1.50$. Use $y-y_1=m(x-x_1)$ with $m=\\frac{3}{2}$ and $\\left(-2;-2\\right)$. Simplify to $y=\\frac{3 x}{2} + 1$."
+    },
+    {
+      "id": 498,
+      "text": "Determine the equation through $\\left(-2;\\frac{2}{5}\\right)$ parallel to a line of inclination $145^\\circ$. Round the gradient to two decimals before forming the equation.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=-7*x/10 - 1"
+          ]
+        }
+      ],
+      "solution": "Parallel lines have equal gradients. $m=\\tan(145^\\circ)\\approx -0.70$. Use $y-y_1=m(x-x_1)$ with $m=- \\frac{7}{10}$ and $\\left(-2;\\frac{2}{5}\\right)$. Simplify to $y=- \\frac{7 x}{10} - 1$."
+    },
+    {
+      "id": 499,
+      "text": "Determine whether $y - 1=4 x$ and $x + 4 y + 2=0$ are perpendicular.",
+      "fields": [
+        {
+          "id": "m1",
+          "label": "Gradient of first line",
+          "type": "expression",
+          "accepted": [
+            "4"
+          ]
+        },
+        {
+          "id": "m2",
+          "label": "Gradient of second line",
+          "type": "expression",
+          "accepted": [
+            "-1/4"
+          ]
+        },
+        {
+          "id": "relation",
+          "label": "Are the lines perpendicular?",
+          "type": "choice",
+          "accepted": [
+            "Yes"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        }
+      ],
+      "solution": "Use $m=(y_2-y_1)/(x_2-x_1)$ for points, or rearrange each equation to $y=mx+c$. The gradients are $4$ and $- \\frac{1}{4}$. Perpendicular lines have gradient product −1, or one is horizontal and the other vertical. Here the lines are perpendicular."
+    },
+    {
+      "id": 500,
+      "text": "Determine whether $10 x=5 y - 1$ and $- x + 5 y - 10=0$ are perpendicular.",
+      "fields": [
+        {
+          "id": "m1",
+          "label": "Gradient of first line",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "m2",
+          "label": "Gradient of second line",
+          "type": "expression",
+          "accepted": [
+            "1/5"
+          ]
+        },
+        {
+          "id": "relation",
+          "label": "Are the lines perpendicular?",
+          "type": "choice",
+          "accepted": [
+            "No"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        }
+      ],
+      "solution": "Use $m=(y_2-y_1)/(x_2-x_1)$ for points, or rearrange each equation to $y=mx+c$. The gradients are $2$ and $\\frac{1}{5}$. Perpendicular lines have gradient product −1, or one is horizontal and the other vertical. Here the lines are not perpendicular."
+    },
+    {
+      "id": 501,
+      "text": "Determine whether $x=y - 5$ and the line through $\\left(-1;\\frac{5}{4}\\right)$ and $\\left(3;- \\frac{11}{4}\\right)$ are perpendicular.",
+      "fields": [
+        {
+          "id": "m1",
+          "label": "Gradient of first line",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "m2",
+          "label": "Gradient of second line",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "relation",
+          "label": "Are the lines perpendicular?",
+          "type": "choice",
+          "accepted": [
+            "Yes"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        }
+      ],
+      "solution": "Use $m=(y_2-y_1)/(x_2-x_1)$ for points, or rearrange each equation to $y=mx+c$. The gradients are $1$ and $-1$. Perpendicular lines have gradient product −1, or one is horizontal and the other vertical. Here the lines are perpendicular."
+    },
+    {
+      "id": 502,
+      "text": "Determine whether $y=2$ and $x=1$ are perpendicular.",
+      "fields": [
+        {
+          "id": "m1",
+          "label": "Gradient of first line",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "m2",
+          "label": "Gradient of second line",
+          "type": "text",
+          "accepted": [
+            "undefined",
+            "no gradient",
+            "not defined",
+            "infinite"
+          ]
+        },
+        {
+          "id": "relation",
+          "label": "Are the lines perpendicular?",
+          "type": "choice",
+          "accepted": [
+            "Yes"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        }
+      ],
+      "solution": "Use $m=(y_2-y_1)/(x_2-x_1)$ for points, or rearrange each equation to $y=mx+c$. The gradients are $0$ and undefined. Perpendicular lines have gradient product −1, or one is horizontal and the other vertical. Here the lines are perpendicular."
+    },
+    {
+      "id": 503,
+      "text": "Determine whether $\\frac{y}{3}=x$ and $x + 3 y=9$ are perpendicular.",
+      "fields": [
+        {
+          "id": "m1",
+          "label": "Gradient of first line",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "m2",
+          "label": "Gradient of second line",
+          "type": "expression",
+          "accepted": [
+            "-1/3"
+          ]
+        },
+        {
+          "id": "relation",
+          "label": "Are the lines perpendicular?",
+          "type": "choice",
+          "accepted": [
+            "Yes"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        }
+      ],
+      "solution": "Use $m=(y_2-y_1)/(x_2-x_1)$ for points, or rearrange each equation to $y=mx+c$. The gradients are $3$ and $- \\frac{1}{3}$. Perpendicular lines have gradient product −1, or one is horizontal and the other vertical. Here the lines are perpendicular."
+    },
+    {
+      "id": 504,
+      "text": "Determine whether $1 - 2 x=y$ and the line through $\\left(2;-1\\right)$ and $\\left(-1;5\\right)$ are perpendicular.",
+      "fields": [
+        {
+          "id": "m1",
+          "label": "Gradient of first line",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        },
+        {
+          "id": "m2",
+          "label": "Gradient of second line",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        },
+        {
+          "id": "relation",
+          "label": "Are the lines perpendicular?",
+          "type": "choice",
+          "accepted": [
+            "No"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        }
+      ],
+      "solution": "Use $m=(y_2-y_1)/(x_2-x_1)$ for points, or rearrange each equation to $y=mx+c$. The gradients are $-2$ and $-2$. Perpendicular lines have gradient product −1, or one is horizontal and the other vertical. Here the lines are not perpendicular."
+    },
+    {
+      "id": 505,
+      "text": "Determine whether $y=x + 2$ and $2 y + 1=2 x$ are perpendicular.",
+      "fields": [
+        {
+          "id": "m1",
+          "label": "Gradient of first line",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "m2",
+          "label": "Gradient of second line",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "relation",
+          "label": "Are the lines perpendicular?",
+          "type": "choice",
+          "accepted": [
+            "No"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        }
+      ],
+      "solution": "Use $m=(y_2-y_1)/(x_2-x_1)$ for points, or rearrange each equation to $y=mx+c$. The gradients are $1$ and $1$. Perpendicular lines have gradient product −1, or one is horizontal and the other vertical. Here the lines are not perpendicular."
+    },
+    {
+      "id": 506,
+      "text": "Determine the equation of the line through $\\left(-2;-4\\right)$ perpendicular to $2 x + y=1$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=x/2 - 3"
+          ]
+        }
+      ],
+      "solution": "The given line has gradient $-2$. Use the negative reciprocal, or switch horizontal and vertical. Use $y-y_1=m(x-x_1)$ with $m=\\frac{1}{2}$ and $\\left(-2;-4\\right)$. Simplify to $y=\\frac{x}{2} - 3$."
+    },
+    {
+      "id": 507,
+      "text": "Determine the equation of the line through $\\left(2;-7\\right)$ perpendicular to $- x + 5 y=0$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=3 - 5*x"
+          ]
+        }
+      ],
+      "solution": "The given line has gradient $\\frac{1}{5}$. Use the negative reciprocal, or switch horizontal and vertical. Use $y-y_1=m(x-x_1)$ with $m=-5$ and $\\left(2;-7\\right)$. Simplify to $y=3 - 5 x$."
+    },
+    {
+      "id": 508,
+      "text": "Determine the equation of a line through $(3;-1)$ perpendicular to a line of inclination $135^\\circ$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=x - 4"
+          ]
+        }
+      ],
+      "solution": "The first slope is $\\tan135^\\circ=-1$, hence the perpendicular slope is 1. Use $y-y_1=m(x-x_1)$ with $m=1$ and $\\left(3;-1\\right)$. Simplify to $y=x - 4$."
+    },
+    {
+      "id": 509,
+      "text": "Determine the equation of the line through $\\left(-2;\\frac{2}{5}\\right)$ perpendicular to $y=\\frac{4}{3}$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "x=-2"
+          ]
+        }
+      ],
+      "solution": "The given line has gradient $0$. Use the negative reciprocal, or switch horizontal and vertical. A vertical line has a constant x-coordinate, so $x=-2$."
+    },
+    {
+      "id": 510,
+      "text": "Determine the equation of the straight line through $\\left(-1;3\\right)$ and $\\left(1;4\\right)$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=x/2 + 7/2"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{1}{2}=\\frac{1}{2}$. Use $y-y_1=m(x-x_1)$ with $m=\\frac{1}{2}$ and $\\left(-1;3\\right)$. Simplify to $y=\\frac{x}{2} + \\frac{7}{2}$."
+    },
+    {
+      "id": 511,
+      "text": "Determine the equation of the straight line through $\\left(7;-3\\right)$ and $\\left(0;4\\right)$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=4 - x"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{7}{-7}=-1$. Use $y-y_1=m(x-x_1)$ with $m=-1$ and $\\left(7;-3\\right)$. Simplify to $y=4 - x$."
+    },
+    {
+      "id": 512,
+      "text": "Determine the equation of the line through $\\left(-2;3\\right)$ parallel to $y=\\frac{x}{2} + 3$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=x/2 + 4"
+          ]
+        }
+      ],
+      "solution": "The given line has gradient $\\frac{1}{2}$. Keep the same gradient. Use $y-y_1=m(x-x_1)$ with $m=\\frac{1}{2}$ and $\\left(-2;3\\right)$. Simplify to $y=\\frac{x}{2} + 4$."
+    },
+    {
+      "id": 513,
+      "text": "Determine the equation of the line through $\\left(-1;2\\right)$ perpendicular to $y=3 - \\frac{x}{2}$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=2*x + 4"
+          ]
+        }
+      ],
+      "solution": "The given line has gradient $- \\frac{1}{2}$. Use the negative reciprocal, or switch horizontal and vertical. Use $y-y_1=m(x-x_1)$ with $m=2$ and $\\left(-1;2\\right)$. Simplify to $y=2 x + 4$."
+    },
+    {
+      "id": 514,
+      "text": "Determine the equation of the line through $\\left(0;0\\right)$ perpendicular to $x + 3 y=6$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=3*x"
+          ]
+        }
+      ],
+      "solution": "The given line has gradient $- \\frac{1}{3}$. Use the negative reciprocal, or switch horizontal and vertical. Use $y-y_1=m(x-x_1)$ with $m=3$ and $\\left(0;0\\right)$. Simplify to $y=3 x$."
+    },
+    {
+      "id": 515,
+      "text": "Determine the angle of inclination of $y=2 x - 3$. Give the answer in degrees, rounded to 2 decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "63.43"
+          ]
+        }
+      ],
+      "solution": "Rearrange into slope-intercept form. Use $\\tan\\theta=m$. The angle in $0^\\circ\\leq\\theta<180^\\circ$ is $63.43^\\circ$."
+    },
+    {
+      "id": 516,
+      "text": "Determine the angle of inclination of $y=\\frac{x}{3} - 7$. Give the answer in degrees, rounded to 2 decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "18.43"
+          ]
+        }
+      ],
+      "solution": "Rearrange into slope-intercept form. Use $\\tan\\theta=m$. The angle in $0^\\circ\\leq\\theta<180^\\circ$ is $18.43^\\circ$."
+    },
+    {
+      "id": 517,
+      "text": "Determine the angle of inclination of $4 y=3 x + 8$. Give the answer in degrees, rounded to 2 decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "36.87"
+          ]
+        }
+      ],
+      "solution": "Rearrange into slope-intercept form. Use $\\tan\\theta=m$. The angle in $0^\\circ\\leq\\theta<180^\\circ$ is $36.87^\\circ$."
+    },
+    {
+      "id": 518,
+      "text": "Determine the angle of inclination of $y=3 - \\frac{2 x}{3}$. Give the answer in degrees, rounded to 2 decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "146.31"
+          ]
+        }
+      ],
+      "solution": "Rearrange into slope-intercept form. Use $\\tan\\theta=m$. The angle in $0^\\circ\\leq\\theta<180^\\circ$ is $146.31^\\circ$. For a negative gradient, add 180° to the negative inverse-tangent angle."
+    },
+    {
+      "id": 519,
+      "text": "Determine the angle of inclination of $x + 3 y - 3=0$. Give the answer in degrees, rounded to 2 decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "161.57"
+          ]
+        }
+      ],
+      "solution": "Rearrange into slope-intercept form. Use $\\tan\\theta=m$. The angle in $0^\\circ\\leq\\theta<180^\\circ$ is $161.57^\\circ$. For a negative gradient, add 180° to the negative inverse-tangent angle."
+    },
+    {
+      "id": 520,
+      "text": "Triangle $PQR$ has vertices $P(2;3)$, $Q(-4;0)$ and $R(5;-3)$. Line $PR$ intersects the x-axis at $S$. Find the equation of $PR$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=7 - 2*x"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{-6}{3}=-2$. Use $y-y_1=m(x-x_1)$ with $m=-2$ and $\\left(2;3\\right)$. Simplify to $y=7 - 2 x$."
+    },
+    {
+      "id": 521,
+      "text": "Triangle $PQR$ has vertices $P(2;3)$, $Q(-4;0)$ and $R(5;-3)$. Line $PR$ intersects the x-axis at $S$. Find the coordinates of $S$.",
+      "fields": [
+        {
+          "id": "coord_x",
+          "label": "S $x$",
+          "type": "expression",
+          "accepted": [
+            "7/2"
+          ]
+        },
+        {
+          "id": "coord_y",
+          "label": "S $y$",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        }
+      ],
+      "solution": "$PR:y=-2x+7$. Set $y=0$ to find $x=7/2$. Therefore $S(7/2;0)$."
+    },
+    {
+      "id": 522,
+      "text": "Triangle $PQR$ has vertices $P(2;3)$, $Q(-4;0)$ and $R(5;-3)$. Line $PR$ intersects the x-axis at $S$. Find the angle of inclination of $PR$. Give the answer in degrees, rounded to 2 decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Inclination (degrees)",
+          "type": "number",
+          "accepted": [
+            "116.57"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{-6}{3}=-2$. Use $\\tan\\theta=m$. The angle in $0^\\circ\\leq\\theta<180^\\circ$ is $116.57^\\circ$. For a negative gradient, add 180° to the negative inverse-tangent angle."
+    },
+    {
+      "id": 523,
+      "text": "Triangle $PQR$ has vertices $P(2;3)$, $Q(-4;0)$ and $R(5;-3)$. Line $PR$ intersects the x-axis at $S$. Find the gradient of $PQ$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Gradient",
+          "type": "expression",
+          "accepted": [
+            "1/2"
+          ]
+        }
+      ],
+      "solution": "$m_{PQ}=\\frac{-3}{-6}=\\frac{1}{2}$. "
+    },
+    {
+      "id": 524,
+      "text": "Triangle $PQR$ has vertices $P(2;3)$, $Q(-4;0)$ and $R(5;-3)$. Line $PR$ intersects the x-axis at $S$. Find angle $\\angle QPR$ to two decimals.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Angle (degrees)",
+          "type": "number",
+          "accepted": [
+            "90.00"
+          ]
+        }
+      ],
+      "solution": "The gradients of $PQ$ and $PR$ are $1/2$ and $-2$; their product is $-1$, so they are perpendicular and $\\angle QPR=90^\\circ$."
+    },
+    {
+      "id": 525,
+      "text": "Triangle $PQR$ has vertices $P(2;3)$, $Q(-4;0)$ and $R(5;-3)$. Line $PR$ intersects the x-axis at $S$. Find the equation of the line through the origin perpendicular to $PQ$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=-2*x"
+          ]
+        }
+      ],
+      "solution": "$m_{PQ}=1/2$, so the perpendicular gradient is −2. Use $y-y_1=m(x-x_1)$ with $m=-2$ and $\\left(0;0\\right)$. Simplify to $y=- 2 x$."
+    },
+    {
+      "id": 526,
+      "text": "Triangle $PQR$ has vertices $P(2;3)$, $Q(-4;0)$ and $R(5;-3)$. Line $PR$ intersects the x-axis at $S$. Find midpoint $M$ of $QR$.",
+      "fields": [
+        {
+          "id": "coord_x",
+          "label": "M $x$",
+          "type": "expression",
+          "accepted": [
+            "1/2"
+          ]
+        },
+        {
+          "id": "coord_y",
+          "label": "M $y$",
+          "type": "expression",
+          "accepted": [
+            "-3/2"
+          ]
+        }
+      ],
+      "solution": "$M=\\left(\\frac{-4+(5)}{2};\\frac{0+(-3)}{2}\\right)=\\left(\\frac{1}{2};- \\frac{3}{2}\\right)$."
+    },
+    {
+      "id": 527,
+      "text": "Triangle $PQR$ has vertices $P(2;3)$, $Q(-4;0)$ and $R(5;-3)$. Line $PR$ intersects the x-axis at $S$. Find the equation of the line parallel to $PR$ through midpoint $M$ of $QR$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=-2*x - 1/2"
+          ]
+        }
+      ],
+      "solution": "Midpoint $M=(1/2;-3/2)$; same slope as $PR$: −2. Use $y-y_1=m(x-x_1)$ with $m=-2$ and $\\left(\\frac{1}{2};- \\frac{3}{2}\\right)$. Simplify to $y=- 2 x - \\frac{1}{2}$."
+    },
+    {
+      "id": 528,
+      "text": "Given $A\\left(-3;5\\right)$, $B\\left(-7;-4\\right)$, $C\\left(2;0\\right)$. Plot the points on paper, then identify the quadrant or axis for each.",
+      "fields": [
+        {
+          "id": "A",
+          "label": "A location",
+          "type": "choice",
+          "accepted": [
+            "Quadrant II"
+          ],
+          "options": [
+            "Quadrant I",
+            "Quadrant II",
+            "Quadrant III",
+            "Quadrant IV",
+            "Positive x-axis",
+            "Negative x-axis",
+            "Positive y-axis",
+            "Negative y-axis",
+            "Origin"
+          ]
+        },
+        {
+          "id": "B",
+          "label": "B location",
+          "type": "choice",
+          "accepted": [
+            "Quadrant III"
+          ],
+          "options": [
+            "Quadrant I",
+            "Quadrant II",
+            "Quadrant III",
+            "Quadrant IV",
+            "Positive x-axis",
+            "Negative x-axis",
+            "Positive y-axis",
+            "Negative y-axis",
+            "Origin"
+          ]
+        },
+        {
+          "id": "C",
+          "label": "C location",
+          "type": "choice",
+          "accepted": [
+            "Positive x-axis"
+          ],
+          "options": [
+            "Quadrant I",
+            "Quadrant II",
+            "Quadrant III",
+            "Quadrant IV",
+            "Positive x-axis",
+            "Negative x-axis",
+            "Positive y-axis",
+            "Negative y-axis",
+            "Origin"
+          ]
+        }
+      ],
+      "solution": "Plot each coordinate pair by moving horizontally by x and vertically by y: A lies in/on Quadrant II, B lies in/on Quadrant III, C lies in/on Positive x-axis.",
+      "review": "Plotting verified through quadrant/axis fields; sketch is on paper."
+    },
+    {
+      "id": 529,
+      "text": "Given $A(-3;5)$, $B(-7;-4)$ and $C(2;0)$. Determine $D$ if $ABCD$ is a parallelogram.",
+      "fields": [
+        {
+          "id": "coord_x",
+          "label": "D $x$",
+          "type": "expression",
+          "accepted": [
+            "6"
+          ]
+        },
+        {
+          "id": "coord_y",
+          "label": "D $y$",
+          "type": "expression",
+          "accepted": [
+            "9"
+          ]
+        }
+      ],
+      "solution": "The vector $\\overrightarrow{BC}=(9;4)$ equals $\\overrightarrow{AD}$. Add $(9;4)$ to $A(-3;5)$ to get $D(6;9)$."
+    },
+    {
+      "id": 530,
+      "text": "Given $A(-3;5)$, $B(-7;-4)$ and $C(2;0)$. If $ABCD$ is a parallelogram with $D(6;9)$, prove that it is a rhombus using two adjacent side lengths.",
+      "fields": [
+        {
+          "id": "ab",
+          "label": "AB",
+          "type": "expression",
+          "accepted": [
+            "sqrt(97)"
+          ]
+        },
+        {
+          "id": "ad",
+          "label": "AD",
+          "type": "expression",
+          "accepted": [
+            "sqrt(97)"
+          ]
+        }
+      ],
+      "solution": "$AB=\\sqrt{(-4)^2+(-9)^2}=\\sqrt{97}$. $AD=\\sqrt{(9)^2+(4)^2}=\\sqrt{97}$. Adjacent sides are equal; opposite sides of a parallelogram are equal. All four sides are equal, so it is a rhombus."
+    },
+    {
+      "id": 531,
+      "text": "Use the given sketch of the lines $y=-x-3$, $y=3$ and $y=5x/2+1/2$. Find coordinates of $N$.",
+      "fields": [
+        {
+          "id": "coord_x",
+          "label": "N $x$",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "coord_y",
+          "label": "N $y$",
+          "type": "expression",
+          "accepted": [
+            "-2"
+          ]
+        }
+      ],
+      "solution": "Set $-x-3=5x/2+1/2$. Then $7x/2=-7/2$ so $x=-1$, $y=-2$.",
+      "diagramType": "image",
+      "image": "pspicture/3f536a1a89dd309ffcdb4654136f472f.png"
+    },
+    {
+      "id": 532,
+      "text": "Use the given sketch of the lines $y=-x-3$, $y=3$ and $y=5x/2+1/2$. Find coordinates of $P$.",
+      "fields": [
+        {
+          "id": "coord_x",
+          "label": "P $x$",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "coord_y",
+          "label": "P $y$",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "At $P$, $y=3=5x/2+1/2$. Then $5x/2=5/2$, giving $x=1$, so $P(1;3)$.",
+      "review": "Corrects source memorandum P(8;3), inconsistent with line equations and diagram.",
+      "diagramType": "image",
+      "image": "pspicture/3f536a1a89dd309ffcdb4654136f472f.png"
+    },
+    {
+      "id": 533,
+      "text": "Use the given sketch of the lines $y=-x-3$, $y=3$ and $y=5x/2+1/2$. Find the equation of the vertical line $MN$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation",
+          "type": "equation",
+          "accepted": [
+            "x=-1"
+          ]
+        }
+      ],
+      "solution": "$N(-1;-2)$, so every point on the vertical line has $x=-1$.",
+      "diagramType": "image",
+      "image": "pspicture/3f536a1a89dd309ffcdb4654136f472f.png"
+    },
+    {
+      "id": 534,
+      "text": "Use the given sketch of the lines $y=-x-3$, $y=3$ and $y=5x/2+1/2$. Determine the length of $MN$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Length",
+          "type": "expression",
+          "accepted": [
+            "5"
+          ]
+        }
+      ],
+      "solution": "$N(-1;-2)$ and $M(-1;3)$, giving $|3-(-2)|=5$.",
+      "diagramType": "image",
+      "image": "pspicture/3f536a1a89dd309ffcdb4654136f472f.png"
+    },
+    {
+      "id": 535,
+      "text": "Use the given sketch of the lines $y=-x-3$, $y=3$ and $y=5x/2+1/2$. Find angle $\\angle MNP$ to two decimals.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Angle (degrees)",
+          "type": "number",
+          "accepted": [
+            "21.80"
+          ]
+        }
+      ],
+      "solution": "Triangle $MNP$ is right-angled at $M$, with $MN=5$ and $MP=2$, so $\\tan\\angle MNP=2/5$. The angle is 21.80°.",
+      "diagramType": "image",
+      "image": "pspicture/3f536a1a89dd309ffcdb4654136f472f.png"
+    },
+    {
+      "id": 536,
+      "text": "Use the given sketch of the lines $y=-x-3$, $y=3$ and $y=5x/2+1/2$. Determine equation of the line through $M$ parallel to $NP$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=5*x/2 + 11/2"
+          ]
+        }
+      ],
+      "solution": "From the diagram $M=(-1;3)$ and $m_{NP}=5/2$. Use $y-y_1=m(x-x_1)$ with $m=\\frac{5}{2}$ and $\\left(-1;3\\right)$. Simplify to $y=\\frac{5 x}{2} + \\frac{11}{2}$.",
+      "diagramType": "image",
+      "image": "pspicture/3f536a1a89dd309ffcdb4654136f472f.png"
+    },
+    {
+      "id": 537,
+      "text": "Given $A\\left(-2;3\\right)$, $B\\left(2;4\\right)$, $C\\left(3;0\\right)$. Plot the points on paper, then identify the quadrant or axis for each.",
+      "fields": [
+        {
+          "id": "A",
+          "label": "A location",
+          "type": "choice",
+          "accepted": [
+            "Quadrant II"
+          ],
+          "options": [
+            "Quadrant I",
+            "Quadrant II",
+            "Quadrant III",
+            "Quadrant IV",
+            "Positive x-axis",
+            "Negative x-axis",
+            "Positive y-axis",
+            "Negative y-axis",
+            "Origin"
+          ]
+        },
+        {
+          "id": "B",
+          "label": "B location",
+          "type": "choice",
+          "accepted": [
+            "Quadrant I"
+          ],
+          "options": [
+            "Quadrant I",
+            "Quadrant II",
+            "Quadrant III",
+            "Quadrant IV",
+            "Positive x-axis",
+            "Negative x-axis",
+            "Positive y-axis",
+            "Negative y-axis",
+            "Origin"
+          ]
+        },
+        {
+          "id": "C",
+          "label": "C location",
+          "type": "choice",
+          "accepted": [
+            "Positive x-axis"
+          ],
+          "options": [
+            "Quadrant I",
+            "Quadrant II",
+            "Quadrant III",
+            "Quadrant IV",
+            "Positive x-axis",
+            "Negative x-axis",
+            "Positive y-axis",
+            "Negative y-axis",
+            "Origin"
+          ]
+        }
+      ],
+      "solution": "Plot each coordinate pair by moving horizontally by x and vertically by y: A lies in/on Quadrant II, B lies in/on Quadrant I, C lies in/on Positive x-axis.",
+      "review": "Plotting verified through quadrant/axis fields; sketch is on paper."
+    },
+    {
+      "id": 538,
+      "text": "Given $A(-2;3)$, $B(2;4)$ and $C(3;0)$. Prove $\\triangle ABC$ is right-angled and isosceles.",
+      "fields": [
+        {
+          "id": "ab",
+          "label": "AB",
+          "type": "expression",
+          "accepted": [
+            "sqrt(17)"
+          ]
+        },
+        {
+          "id": "bc",
+          "label": "BC",
+          "type": "expression",
+          "accepted": [
+            "sqrt(17)"
+          ]
+        },
+        {
+          "id": "product",
+          "label": "$m_{AB}m_{BC}$",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "vertex",
+          "label": "Right angle at",
+          "type": "choice",
+          "accepted": [
+            "B"
+          ],
+          "options": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ],
+      "solution": "$AB=\\sqrt{(4)^2+(1)^2}=\\sqrt{17}$. $BC=\\sqrt{(1)^2+(-4)^2}=\\sqrt{17}$. Also $m_{AB}=1/4$, $m_{BC}=-4$, product −1. Thus equal adjacent sides meet at a right angle at B."
+    },
+    {
+      "id": 539,
+      "text": "Given $A(-2;3)$, $B(2;4)$ and $C(3;0)$. Determine the equation of $AB$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=x/4 + 7/2"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{1}{4}=\\frac{1}{4}$. Use $y-y_1=m(x-x_1)$ with $m=\\frac{1}{4}$ and $\\left(-2;3\\right)$. Simplify to $y=\\frac{x}{4} + \\frac{7}{2}$."
+    },
+    {
+      "id": 540,
+      "text": "Given $A(-2;3)$, $B(2;4)$ and $C(3;0)$. Find $D$ if $ABCD$ is a square.",
+      "fields": [
+        {
+          "id": "coord_x",
+          "label": "D $x$",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        },
+        {
+          "id": "coord_y",
+          "label": "D $y$",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        }
+      ],
+      "solution": "As a parallelogram, $D=A+C-B=(-2;3)+(3;0)-(2;4)=(-1;-1)$."
+    },
+    {
+      "id": 541,
+      "text": "Given $A(-2;3)$, $B(2;4)$ and $C(3;0)$. Determine $E$, the midpoint of $BC$.",
+      "fields": [
+        {
+          "id": "coord_x",
+          "label": "E $x$",
+          "type": "expression",
+          "accepted": [
+            "5/2"
+          ]
+        },
+        {
+          "id": "coord_y",
+          "label": "E $y$",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "$M=\\left(\\frac{2+(3)}{2};\\frac{4+(0)}{2}\\right)=\\left(\\frac{5}{2};2\\right)$."
+    },
+    {
+      "id": 542,
+      "text": "Given $S(2;5)$, $T(-3;-4)$ and $V(4;-2)$. Determine the equation of $ST$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=9*x/5 + 7/5"
+          ]
+        }
+      ],
+      "solution": "$m=\\frac{-9}{-5}=\\frac{9}{5}$. Use $y-y_1=m(x-x_1)$ with $m=\\frac{9}{5}$ and $\\left(2;5\\right)$. Simplify to $y=\\frac{9 x}{5} + \\frac{7}{5}$."
+    },
+    {
+      "id": 543,
+      "text": "Given $S(2;5)$, $T(-3;-4)$ and $V(4;-2)$. Find angle $\\angle TSV$ to two decimals.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Angle (degrees)",
+          "type": "number",
+          "accepted": [
+            "45.00"
+          ]
+        }
+      ],
+      "solution": "Using slopes $m_{ST}=9/5$, $m_{SV}=-7/2$, or the cosine rule, the angle between the rays is 45.00°. By the cosine rule, $\\cos S=(ST^2+SV^2-TV^2)/(2ST\\cdot SV)=53/\\sqrt{106\\cdot53}$."
+    },
+    {
+      "id": 544,
+      "text": "Triangle $FGH$ has $F(-1;3)$, $G(2;1)$ and $H(4;4)$. Plot the points on paper, then identify the quadrant or axis for each.",
+      "fields": [
+        {
+          "id": "F",
+          "label": "F location",
+          "type": "choice",
+          "accepted": [
+            "Quadrant II"
+          ],
+          "options": [
+            "Quadrant I",
+            "Quadrant II",
+            "Quadrant III",
+            "Quadrant IV",
+            "Positive x-axis",
+            "Negative x-axis",
+            "Positive y-axis",
+            "Negative y-axis",
+            "Origin"
+          ]
+        },
+        {
+          "id": "G",
+          "label": "G location",
+          "type": "choice",
+          "accepted": [
+            "Quadrant I"
+          ],
+          "options": [
+            "Quadrant I",
+            "Quadrant II",
+            "Quadrant III",
+            "Quadrant IV",
+            "Positive x-axis",
+            "Negative x-axis",
+            "Positive y-axis",
+            "Negative y-axis",
+            "Origin"
+          ]
+        },
+        {
+          "id": "H",
+          "label": "H location",
+          "type": "choice",
+          "accepted": [
+            "Quadrant I"
+          ],
+          "options": [
+            "Quadrant I",
+            "Quadrant II",
+            "Quadrant III",
+            "Quadrant IV",
+            "Positive x-axis",
+            "Negative x-axis",
+            "Positive y-axis",
+            "Negative y-axis",
+            "Origin"
+          ]
+        }
+      ],
+      "solution": "Plot each coordinate pair by moving horizontally by x and vertically by y: F lies in/on Quadrant II, G lies in/on Quadrant I, H lies in/on Quadrant I.",
+      "review": "Plotting verified through quadrant/axis fields; sketch is on paper."
+    },
+    {
+      "id": 545,
+      "text": "Triangle $FGH$ has $F(-1;3)$, $G(2;1)$ and $H(4;4)$. Show it is isosceles by calculating $FG$ and $GH$.",
+      "fields": [
+        {
+          "id": "fg",
+          "label": "FG",
+          "type": "expression",
+          "accepted": [
+            "sqrt(13)"
+          ]
+        },
+        {
+          "id": "gh",
+          "label": "GH",
+          "type": "expression",
+          "accepted": [
+            "sqrt(13)"
+          ]
+        }
+      ],
+      "solution": "$FG=\\sqrt{(3)^2+(-2)^2}=\\sqrt{13}$. $GH=\\sqrt{(2)^2+(3)^2}=\\sqrt{13}$. Equal lengths establish an isosceles triangle."
+    },
+    {
+      "id": 546,
+      "text": "Triangle $FGH$ has $F(-1;3)$, $G(2;1)$ and $H(4;4)$. Find the equation of perpendicular bisector $PQ$ of $FH$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=11 - 5*x"
+          ]
+        }
+      ],
+      "solution": "$M=\\left(\\frac{-1+(4)}{2};\\frac{3+(4)}{2}\\right)=\\left(\\frac{3}{2};\\frac{7}{2}\\right)$. $m_{FH}=\\frac{1}{5}=\\frac{1}{5}$. The perpendicular slope is −5. Use $y-y_1=m(x-x_1)$ with $m=-5$ and $\\left(\\frac{3}{2};\\frac{7}{2}\\right)$. Simplify to $y=11 - 5 x$."
+    },
+    {
+      "id": 547,
+      "text": "Triangle $FGH$ has $F(-1;3)$, $G(2;1)$ and $H(4;4)$. Does $G$ lie on the perpendicular bisector $PQ: y=-5x+11$ of $FH$?",
+      "fields": [
+        {
+          "id": "y",
+          "label": "Predicted y at x=2",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "yes",
+          "label": "Lies on line?",
+          "type": "choice",
+          "accepted": [
+            "Yes"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        }
+      ],
+      "solution": "Substitute $x=2$: $y=-5(2)+11=1$, which is the y-coordinate of $G(2;1)$."
+    },
+    {
+      "id": 548,
+      "text": "Triangle $FGH$ has $F(-1;3)$, $G(2;1)$ and $H(4;4)$. Determine equation of the line parallel to $GH$ passing through $F$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Equation (include x or y and =)",
+          "type": "equation",
+          "accepted": [
+            "y=3*x/2 + 9/2"
+          ]
+        }
+      ],
+      "solution": "$m_{GH}=\\frac{3}{2}=\\frac{3}{2}$. Use $y-y_1=m(x-x_1)$ with $m=\\frac{3}{2}$ and $\\left(-1;3\\right)$. Simplify to $y=\\frac{3 x}{2} + \\frac{9}{2}$."
+    },
+    {
+      "id": 549,
+      "text": "Given $A(-1;5)$, $B(5;-3)$ and $C(0;-6)$, with $M$ midpoint of $AB$ and $N$ midpoint of $AC$. Plot the points on paper, then identify the quadrant or axis for each.",
+      "fields": [
+        {
+          "id": "A",
+          "label": "A location",
+          "type": "choice",
+          "accepted": [
+            "Quadrant II"
+          ],
+          "options": [
+            "Quadrant I",
+            "Quadrant II",
+            "Quadrant III",
+            "Quadrant IV",
+            "Positive x-axis",
+            "Negative x-axis",
+            "Positive y-axis",
+            "Negative y-axis",
+            "Origin"
+          ]
+        },
+        {
+          "id": "B",
+          "label": "B location",
+          "type": "choice",
+          "accepted": [
+            "Quadrant IV"
+          ],
+          "options": [
+            "Quadrant I",
+            "Quadrant II",
+            "Quadrant III",
+            "Quadrant IV",
+            "Positive x-axis",
+            "Negative x-axis",
+            "Positive y-axis",
+            "Negative y-axis",
+            "Origin"
+          ]
+        },
+        {
+          "id": "C",
+          "label": "C location",
+          "type": "choice",
+          "accepted": [
+            "Negative y-axis"
+          ],
+          "options": [
+            "Quadrant I",
+            "Quadrant II",
+            "Quadrant III",
+            "Quadrant IV",
+            "Positive x-axis",
+            "Negative x-axis",
+            "Positive y-axis",
+            "Negative y-axis",
+            "Origin"
+          ]
+        }
+      ],
+      "solution": "Plot each coordinate pair by moving horizontally by x and vertically by y: A lies in/on Quadrant II, B lies in/on Quadrant IV, C lies in/on Negative y-axis.",
+      "review": "Plotting verified through quadrant/axis fields; sketch is on paper."
+    },
+    {
+      "id": 550,
+      "text": "Given $A(-1;5)$, $B(5;-3)$ and $C(0;-6)$, with $M$ midpoint of $AB$ and $N$ midpoint of $AC$. Show that $M(2;1)$ and $N(-1/2;-1/2)$ by calculating their coordinates.",
+      "fields": [
+        {
+          "id": "m_x",
+          "label": "M $x$",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "m_y",
+          "label": "M $y$",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        },
+        {
+          "id": "n_x",
+          "label": "N $x$",
+          "type": "expression",
+          "accepted": [
+            "-1/2"
+          ]
+        },
+        {
+          "id": "n_y",
+          "label": "N $y$",
+          "type": "expression",
+          "accepted": [
+            "-1/2"
+          ]
+        }
+      ],
+      "solution": "$M=\\left(\\frac{-1+(5)}{2};\\frac{5+(-3)}{2}\\right)=\\left(2;1\\right)$. For $N$, $M=\\left(\\frac{-1+(0)}{2};\\frac{5+(-6)}{2}\\right)=\\left(- \\frac{1}{2};- \\frac{1}{2}\\right)$."
+    },
+    {
+      "id": 551,
+      "text": "Given $A(-1;5)$, $B(5;-3)$ and $C(0;-6)$, with $M$ midpoint of $AB$ and $N$ midpoint of $AC$. Prove the midpoint theorem, $NM\\parallel CB$ and $NM=\\frac12 CB$, using gradients and lengths.",
+      "fields": [
+        {
+          "id": "mn",
+          "label": "$m_{NM}$",
+          "type": "expression",
+          "accepted": [
+            "3/5"
+          ]
+        },
+        {
+          "id": "cb",
+          "label": "$m_{CB}$",
+          "type": "expression",
+          "accepted": [
+            "3/5"
+          ]
+        },
+        {
+          "id": "length1",
+          "label": "NM",
+          "type": "expression",
+          "accepted": [
+            "sqrt(34)/2"
+          ]
+        },
+        {
+          "id": "length2",
+          "label": "CB",
+          "type": "expression",
+          "accepted": [
+            "sqrt(34)"
+          ]
+        }
+      ],
+      "solution": "$m_{NM}=\\frac{\\frac{3}{2}}{\\frac{5}{2}}=\\frac{3}{5}$. $m_{CB}=\\frac{3}{5}=\\frac{3}{5}$. $NM=\\sqrt{(\\frac{5}{2})^2+(\\frac{3}{2})^2}=\\frac{\\sqrt{34}}{2}$. $CB=\\sqrt{(5)^2+(3)^2}=\\sqrt{34}$. Equal gradients imply parallel lines; the first length is half the second."
     }
   ]
 }

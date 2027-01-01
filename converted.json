@@ -12563,6 +12563,4099 @@
       ],
       "solution": "$x(1+i)^6=3x(1.08)^3$. For $x>0$, $(1+i)^6=3(1.08)^3$, hence $i=\\sqrt[6]{3(1.08)^3}-1\\approx 0.248050$. Since $x+3x=20000$, $x=5000$ and Thabani deposited R15 000. He earns interest for 3 years: $15000[(1.08)^3-1]$ = R3 895.68.",
       "review": "Clarifies total investment means total principal, and Thabani invests for three years, as per source memo."
+    },
+    {
+      "id": 489,
+      "text": "Given $\\sin31^\\circ=A$, express in terms of A (enter a lowercase a). $\\sin149^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "a"
+          ]
+        }
+      ],
+      "solution": "sin(180°−31°)=sin31°."
+    },
+    {
+      "id": 490,
+      "text": "Given $\\sin31^\\circ=A$, express in terms of A (enter a lowercase a). $\\cos(-59^\\circ)$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "a"
+          ]
+        }
+      ],
+      "solution": "Cosine is even and cos59°=sin31°."
+    },
+    {
+      "id": 491,
+      "text": "Given $\\sin31^\\circ=A$, express in terms of A (enter a lowercase a). $\\cos329^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "sqrt(1-a^2)"
+          ]
+        }
+      ],
+      "solution": "cos329°=cos31°; the cosine is positive in quadrant I."
+    },
+    {
+      "id": 492,
+      "text": "Given $\\sin31^\\circ=A$, express in terms of A (enter a lowercase a). $\\tan211^\\circ\\cos211^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "-a"
+          ]
+        }
+      ],
+      "solution": "tan u cos u=sin u. sin211°=−sin31°."
+    },
+    {
+      "id": 493,
+      "text": "Given $\\sin31^\\circ=A$, express in terms of A (enter a lowercase a). $\\tan31^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "a/sqrt(1-a^2)"
+          ]
+        }
+      ],
+      "solution": "Use tan31°=sin31°/cos31°, with positive cosine."
+    },
+    {
+      "id": 494,
+      "text": "Simplify P. Enter t for θ. $P=\\sin(360^\\circ+\\theta)\\cos(180^\\circ+\\theta)\\tan(360^\\circ+\\theta)$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "-sin(t)^2"
+          ]
+        }
+      ],
+      "solution": "Reduce the factors to sinθ, −cosθ and tanθ. Multiplying gives −sin²θ."
+    },
+    {
+      "id": 495,
+      "text": "Simplify Q. Enter t for θ. $Q=\\frac{\\cos(\\theta-360^\\circ)\\sin(90^\\circ+\\theta)\\sin(-\\theta)}{\\sin(\\theta+180^\\circ)}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "cos(t)^2"
+          ]
+        }
+      ],
+      "solution": "The numerator is cosθ cosθ (−sinθ); the denominator is −sinθ. Cancel where defined."
+    },
+    {
+      "id": 496,
+      "text": "Using P and Q from the previous questions, simplify $P+Q$ and $Q/P$. Enter t for θ.",
+      "fields": [
+        {
+          "id": "sum",
+          "label": "P + Q",
+          "type": "expression",
+          "accepted": [
+            "cos(2*t)",
+            "cos(t)^2-sin(t)^2"
+          ]
+        },
+        {
+          "id": "ratio",
+          "label": "Q/P",
+          "type": "expression",
+          "accepted": [
+            "-cos(t)^2/sin(t)^2"
+          ]
+        }
+      ],
+      "solution": "$P=-\\sin^2\\theta$, $Q=\\cos^2\\theta$. Therefore $P+Q=\\cos 2\\theta$ and $Q/P=-\\cos^2\\theta/\\sin^2\\theta$."
+    },
+    {
+      "id": 497,
+      "text": "If p=sin β, simplify in terms of p. $\\frac{\\cos(\\beta+360^\\circ)\\tan(\\beta-360^\\circ)\\cos(\\beta+90^\\circ)}{\\sin^2(\\beta+180^\\circ)\\cos(\\beta-90^\\circ)}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "-1/p"
+          ]
+        }
+      ],
+      "solution": "Reduction gives $-\\sin^2\\beta/\\sin^3\\beta=-1/\\sin\\beta=-1/p$."
+    },
+    {
+      "id": 498,
+      "text": "Simplify exactly. Use t for any angle variable. $\\frac{\\cos(-120^\\circ)}{\\tan150^\\circ}+\\cos390^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "sqrt(3)"
+          ]
+        }
+      ],
+      "solution": "Using −1/2, −1/√3 and √3/2 gives √3/2+√3/2=√3."
+    },
+    {
+      "id": 499,
+      "text": "Simplify exactly. Use t for any angle variable. $(1-\\sin45^\\circ)(1-\\sin225^\\circ)$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "1/2"
+          ]
+        }
+      ],
+      "solution": "sin225°=−sin45°, hence the product is $1-\\sin^245^\\circ=1/2$."
+    },
+    {
+      "id": 500,
+      "text": "Simplify exactly. Use t for any angle variable. $\\tan^2\\beta-\\frac1{\\cos^2\\beta}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        }
+      ],
+      "solution": "Combine over cos²β: $(\\sin^2\\beta-1)/\\cos^2\\beta=-1$."
+    },
+    {
+      "id": 501,
+      "text": "Simplify exactly. Use t for any angle variable. $\\sin^2(90^\\circ+\\theta)\\tan^2\\theta+\\tan^2\\theta\\cos^2(90^\\circ-\\theta)$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "tan(t)^2"
+          ]
+        }
+      ],
+      "solution": "Factor tan²θ; the bracket becomes cos²θ+sin²θ=1."
+    },
+    {
+      "id": 502,
+      "text": "Simplify exactly. Use t for any angle variable. $\\sin\\alpha\\cos\\alpha\\tan\\alpha-1$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "-cos(t)^2"
+          ]
+        }
+      ],
+      "solution": "Substitute tanα=sinα/cosα: sin²α−1=−cos²α."
+    },
+    {
+      "id": 503,
+      "text": "Simplify exactly. Use t for any angle variable. $\\tan^2\\theta+\\frac{\\cos^2\\theta-1}{\\cos^2\\theta}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        }
+      ],
+      "solution": "The second term is −sin²θ/cos²θ=−tan²θ."
+    },
+    {
+      "id": 504,
+      "text": "Simplify exactly. Use t for any angle variable. $\\frac{\\sin(180^\\circ+\\theta)\\tan(720^\\circ+\\theta)\\cos(-\\theta)}{\\cos(90^\\circ+\\theta)}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "sin(t)"
+          ]
+        }
+      ],
+      "solution": "Reduce to $( -\\sin\\theta)\\tan\\theta\\cos\\theta/(-\\sin\\theta)=\\sin\\theta$."
+    },
+    {
+      "id": 505,
+      "text": "Simplify exactly. Use t for any angle variable. $\\sin570^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "-1/2"
+          ]
+        }
+      ],
+      "solution": "570°−360°=210°, so sin210°=−sin30°=−1/2."
+    },
+    {
+      "id": 506,
+      "text": "Troy begins with $\\frac{\\cos\\theta}{1+\\sin\\theta}=\\frac{1-\\sin\\theta}{\\cos\\theta}$, cross-multiplies, and obtains $\\cos^2\\theta=\\cos^2\\theta$. Assess his proof and complete a proof starting from the left side (use t for θ).",
+      "fields": [
+        {
+          "id": "valid",
+          "label": "Does assuming the equality alone constitute a proof?",
+          "type": "choice",
+          "accepted": [
+            "No"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        },
+        {
+          "id": "num",
+          "label": "Numerator after multiplying by 1−sin θ",
+          "type": "expression",
+          "accepted": [
+            "cos(t)*(1-sin(t))"
+          ]
+        },
+        {
+          "id": "den",
+          "label": "Denominator after multiplying by 1−sin θ",
+          "type": "expression",
+          "accepted": [
+            "cos(t)^2",
+            "1-sin(t)^2"
+          ]
+        }
+      ],
+      "solution": "Starting with the conclusion is not sufficient unless every step is reversible on the domain. Multiply the LHS by $(1-\\sin\\theta)/(1-\\sin\\theta)$ to get $\\cos\\theta(1-\\sin\\theta)/\\cos^2\\theta=(1-\\sin\\theta)/\\cos\\theta$ where defined."
+    },
+    {
+      "id": 507,
+      "text": "Prove the identity by completing the intermediate steps. $\\sin^2\\alpha+(\\cos\\alpha-\\tan\\alpha)(\\cos\\alpha+\\tan\\alpha)=1-\\tan^2\\alpha$. Enter the expanded product. Also find all angles from 0° to 360° inclusive for which the original expressions are undefined. Use t for the angle.",
+      "fields": [
+        {
+          "id": "intermediate",
+          "label": "Simplified intermediate expression",
+          "type": "expression",
+          "accepted": [
+            "cos(t)^2-tan(t)^2"
+          ]
+        },
+        {
+          "id": "excluded1",
+          "label": "Excluded angle 1 (degrees, increasing order)",
+          "type": "number",
+          "accepted": [
+            "90"
+          ]
+        },
+        {
+          "id": "excluded2",
+          "label": "Excluded angle 2 (degrees, increasing order)",
+          "type": "number",
+          "accepted": [
+            "270"
+          ]
+        }
+      ],
+      "solution": "Use difference of squares, then sin²α+cos²α=1. The excluded angles are 90°, 270°."
+    },
+    {
+      "id": 508,
+      "text": "Prove the identity by completing the intermediate steps. $\\frac1{\\cos\\theta}-\\cos\\theta\\tan^2\\theta=\\cos\\theta$. Enter the numerator over the common denominator cos θ. Also find all angles from 0° to 360° inclusive for which the original expressions are undefined. Use t for the angle.",
+      "fields": [
+        {
+          "id": "intermediate",
+          "label": "Simplified intermediate expression",
+          "type": "expression",
+          "accepted": [
+            "1-sin(t)^2"
+          ]
+        },
+        {
+          "id": "excluded1",
+          "label": "Excluded angle 1 (degrees, increasing order)",
+          "type": "number",
+          "accepted": [
+            "90"
+          ]
+        },
+        {
+          "id": "excluded2",
+          "label": "Excluded angle 2 (degrees, increasing order)",
+          "type": "number",
+          "accepted": [
+            "270"
+          ]
+        }
+      ],
+      "solution": "Replace tan²θ by sin²θ/cos²θ, giving $(1-\\sin^2\\theta)/\\cos\\theta=\\cos\\theta$. The excluded angles are 90°, 270°."
+    },
+    {
+      "id": 509,
+      "text": "Prove the identity by completing the intermediate steps. $\\frac{2\\sin\\theta\\cos\\theta}{\\sin\\theta+\\cos\\theta}=\\sin\\theta+\\cos\\theta-\\frac1{\\sin\\theta+\\cos\\theta}$. Enter the combined numerator on the right. Also find all angles from 0° to 360° inclusive for which the original expressions are undefined. Use t for the angle.",
+      "fields": [
+        {
+          "id": "intermediate",
+          "label": "Simplified intermediate expression",
+          "type": "expression",
+          "accepted": [
+            "2*sin(t)*cos(t)"
+          ]
+        },
+        {
+          "id": "excluded1",
+          "label": "Excluded angle 1 (degrees, increasing order)",
+          "type": "number",
+          "accepted": [
+            "135"
+          ]
+        },
+        {
+          "id": "excluded2",
+          "label": "Excluded angle 2 (degrees, increasing order)",
+          "type": "number",
+          "accepted": [
+            "315"
+          ]
+        }
+      ],
+      "solution": "Combine the RHS: $(\\sin\\theta+\\cos\\theta)^2-1=2\\sin\\theta\\cos\\theta$. The excluded angles are 135°, 315°."
+    },
+    {
+      "id": 510,
+      "text": "Prove the identity by completing the intermediate steps. $(\\frac{\\cos\\beta}{\\sin\\beta}+\\tan\\beta)\\cos\\beta=\\frac1{\\sin\\beta}$. Enter the combined numerator over sin β. Also find all angles from 0° to 360° inclusive for which the original expressions are undefined. Use t for the angle.",
+      "fields": [
+        {
+          "id": "intermediate",
+          "label": "Simplified intermediate expression",
+          "type": "expression",
+          "accepted": [
+            "sin(t)^2+cos(t)^2"
+          ]
+        },
+        {
+          "id": "excluded1",
+          "label": "Excluded angle 1 (degrees, increasing order)",
+          "type": "number",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "excluded2",
+          "label": "Excluded angle 2 (degrees, increasing order)",
+          "type": "number",
+          "accepted": [
+            "90"
+          ]
+        },
+        {
+          "id": "excluded3",
+          "label": "Excluded angle 3 (degrees, increasing order)",
+          "type": "number",
+          "accepted": [
+            "180"
+          ]
+        },
+        {
+          "id": "excluded4",
+          "label": "Excluded angle 4 (degrees, increasing order)",
+          "type": "number",
+          "accepted": [
+            "270"
+          ]
+        },
+        {
+          "id": "excluded5",
+          "label": "Excluded angle 5 (degrees, increasing order)",
+          "type": "number",
+          "accepted": [
+            "360"
+          ]
+        }
+      ],
+      "solution": "Expand to cos²β/sinβ+sinβ, then combine to 1/sinβ. The excluded angles are 0°, 90°, 180°, 270°, 360°."
+    },
+    {
+      "id": 511,
+      "text": "Prove the identity by completing the intermediate steps. $\\frac1{1+\\sin\\theta}+\\frac1{1-\\sin\\theta}=\\frac{2\\tan\\theta}{\\sin\\theta\\cos\\theta}$. Enter the combined LHS denominator. Also find all angles from 0° to 360° inclusive for which the original expressions are undefined. Use t for the angle.",
+      "fields": [
+        {
+          "id": "intermediate",
+          "label": "Simplified intermediate expression",
+          "type": "expression",
+          "accepted": [
+            "1-sin(t)^2"
+          ]
+        },
+        {
+          "id": "excluded1",
+          "label": "Excluded angle 1 (degrees, increasing order)",
+          "type": "number",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "excluded2",
+          "label": "Excluded angle 2 (degrees, increasing order)",
+          "type": "number",
+          "accepted": [
+            "90"
+          ]
+        },
+        {
+          "id": "excluded3",
+          "label": "Excluded angle 3 (degrees, increasing order)",
+          "type": "number",
+          "accepted": [
+            "180"
+          ]
+        },
+        {
+          "id": "excluded4",
+          "label": "Excluded angle 4 (degrees, increasing order)",
+          "type": "number",
+          "accepted": [
+            "270"
+          ]
+        },
+        {
+          "id": "excluded5",
+          "label": "Excluded angle 5 (degrees, increasing order)",
+          "type": "number",
+          "accepted": [
+            "360"
+          ]
+        }
+      ],
+      "solution": "The LHS is $2/(1-\\sin^2\\theta)=2/\\cos^2\\theta$. Simplify tan θ on the RHS to obtain the same. The excluded angles are 0°, 90°, 180°, 270°, 360°."
+    },
+    {
+      "id": 512,
+      "text": "Prove the identity by completing the intermediate steps. $(1+\\tan^2\\alpha)\\cos\\alpha=\\frac{1-\\tan\\alpha}{\\cos\\alpha-\\sin\\alpha}$. Enter the simplified expression shared by both sides. Also find all angles from 0° to 360° inclusive for which the original expressions are undefined. Use t for the angle.",
+      "fields": [
+        {
+          "id": "intermediate",
+          "label": "Simplified intermediate expression",
+          "type": "expression",
+          "accepted": [
+            "1/cos(t)"
+          ]
+        },
+        {
+          "id": "excluded1",
+          "label": "Excluded angle 1 (degrees, increasing order)",
+          "type": "number",
+          "accepted": [
+            "45"
+          ]
+        },
+        {
+          "id": "excluded2",
+          "label": "Excluded angle 2 (degrees, increasing order)",
+          "type": "number",
+          "accepted": [
+            "90"
+          ]
+        },
+        {
+          "id": "excluded3",
+          "label": "Excluded angle 3 (degrees, increasing order)",
+          "type": "number",
+          "accepted": [
+            "225"
+          ]
+        },
+        {
+          "id": "excluded4",
+          "label": "Excluded angle 4 (degrees, increasing order)",
+          "type": "number",
+          "accepted": [
+            "270"
+          ]
+        }
+      ],
+      "solution": "Use $1+\\tan^2\\alpha=1/\\cos^2\\alpha$. On the right the numerator is $(\\cos\\alpha-\\sin\\alpha)/\\cos\\alpha$. Cancel only where defined. The excluded angles are 45°, 90°, 225°, 270°."
+    },
+    {
+      "id": 513,
+      "text": "Decide whether the statement holds for acute angles (including boundary angles where defined). $\\cos(180^\\circ-\\theta)=-1-\\cos\\theta$ Use the specified counterexample.",
+      "fields": [
+        {
+          "id": "truth",
+          "label": "True or false?",
+          "type": "choice",
+          "accepted": [
+            "False"
+          ],
+          "options": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "id": "lhs",
+          "label": "Left side at θ=60°",
+          "type": "expression",
+          "accepted": [
+            "-1/2"
+          ]
+        },
+        {
+          "id": "rhs",
+          "label": "Right side at θ=60°",
+          "type": "expression",
+          "accepted": [
+            "-3/2"
+          ]
+        }
+      ],
+      "solution": "cos(180°−θ)=−cosθ, not −1−cosθ."
+    },
+    {
+      "id": 514,
+      "text": "Decide whether the statement holds for acute angles (including boundary angles where defined). $\\sin(\\alpha+\\beta)=\\sin\\alpha+\\sin\\beta$ Use the specified counterexample.",
+      "fields": [
+        {
+          "id": "truth",
+          "label": "True or false?",
+          "type": "choice",
+          "accepted": [
+            "False"
+          ],
+          "options": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "id": "lhs",
+          "label": "Left side at α=β=30°",
+          "type": "expression",
+          "accepted": [
+            "sqrt(3)/2"
+          ]
+        },
+        {
+          "id": "rhs",
+          "label": "Right side at α=β=30°",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        }
+      ],
+      "solution": "sin60°=√3/2, while sin30°+sin30°=1."
+    },
+    {
+      "id": 515,
+      "text": "Decide whether the statement holds for acute angles (including boundary angles where defined). $\\sin\\alpha=2\\sin(\\alpha/2)\\sin(\\alpha/2)$ Use the specified counterexample.",
+      "fields": [
+        {
+          "id": "truth",
+          "label": "True or false?",
+          "type": "choice",
+          "accepted": [
+            "False"
+          ],
+          "options": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "id": "lhs",
+          "label": "Left side at α=60°",
+          "type": "expression",
+          "accepted": [
+            "sqrt(3)/2"
+          ]
+        },
+        {
+          "id": "rhs",
+          "label": "Right side at α=60°",
+          "type": "expression",
+          "accepted": [
+            "1/2"
+          ]
+        }
+      ],
+      "solution": "The double-angle identity is sinα=2sin(α/2)cos(α/2)."
+    },
+    {
+      "id": 516,
+      "text": "Decide whether the statement holds for acute angles (including boundary angles where defined). $\\frac13\\sin3\\alpha=\\sin\\alpha$ Use the specified counterexample.",
+      "fields": [
+        {
+          "id": "truth",
+          "label": "True or false?",
+          "type": "choice",
+          "accepted": [
+            "False"
+          ],
+          "options": [
+            "True",
+            "False"
+          ]
+        },
+        {
+          "id": "lhs",
+          "label": "Left side at α=30°",
+          "type": "expression",
+          "accepted": [
+            "1/3"
+          ]
+        },
+        {
+          "id": "rhs",
+          "label": "Right side at α=30°",
+          "type": "expression",
+          "accepted": [
+            "1/2"
+          ]
+        }
+      ],
+      "solution": "sin90°/3=1/3, not 1/2."
+    },
+    {
+      "id": 517,
+      "text": "Decide whether the statement holds for acute angles (including boundary angles where defined). $\\cos\\beta=\\sqrt{1-\\sin^2\\beta}$",
+      "fields": [
+        {
+          "id": "truth",
+          "label": "True or false?",
+          "type": "choice",
+          "accepted": [
+            "True"
+          ],
+          "options": [
+            "True",
+            "False"
+          ]
+        }
+      ],
+      "solution": "The positive square root equals |cosβ|. Cos β is nonnegative on 0°–90°, so this holds on the stated interval."
+    },
+    {
+      "id": 518,
+      "text": "Decide whether the statement holds for acute angles (including boundary angles where defined). $\\sin\\theta=\\tan\\theta\\cos\\theta$",
+      "fields": [
+        {
+          "id": "truth",
+          "label": "True or false?",
+          "type": "choice",
+          "accepted": [
+            "True"
+          ],
+          "options": [
+            "True",
+            "False"
+          ]
+        }
+      ],
+      "solution": "For cosθ≠0, tanθ=sinθ/cosθ. At 90° the RHS is undefined."
+    },
+    {
+      "id": 519,
+      "text": "Given $13\\sin\\alpha+5=0$ with $0^\\circ<\\alpha<270^\\circ$, and $13\\cos\\beta-12=0$ with $90^\\circ<\\beta<360^\\circ$, calculate exactly. $\\tan\\alpha-\\tan\\beta$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "5/6"
+          ]
+        }
+      ],
+      "solution": "sinα=−5/13, cosα=−12/13; sinβ=−5/13, cosβ=12/13. α is in quadrant III, β in IV: tanα=5/12, tanβ=−5/12."
+    },
+    {
+      "id": 520,
+      "text": "Given $13\\sin\\alpha+5=0$ with $0^\\circ<\\alpha<270^\\circ$, and $13\\cos\\beta-12=0$ with $90^\\circ<\\beta<360^\\circ$, calculate exactly. $\\sin(\\beta-\\alpha)$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "120/169"
+          ]
+        }
+      ],
+      "solution": "sinα=−5/13, cosα=−12/13; sinβ=−5/13, cosβ=12/13. sinβ cosα−cosβ sinα=(−5/13)(−12/13)−(12/13)(−5/13)=120/169."
+    },
+    {
+      "id": 521,
+      "text": "Given $13\\sin\\alpha+5=0$ with $0^\\circ<\\alpha<270^\\circ$, and $13\\cos\\beta-12=0$ with $90^\\circ<\\beta<360^\\circ$, calculate exactly. $\\cos(\\alpha+\\beta)$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        }
+      ],
+      "solution": "sinα=−5/13, cosα=−12/13; sinβ=−5/13, cosβ=12/13. cosα cosβ−sinα sinβ=−144/169−25/169=−1."
+    },
+    {
+      "id": 522,
+      "text": "Calculate exactly without a calculator. $\\sin105^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "(sqrt(6)+sqrt(2))/4"
+          ]
+        }
+      ],
+      "solution": "Expand sin(60°+45°) using the sum formula."
+    },
+    {
+      "id": 523,
+      "text": "Calculate exactly without a calculator. $\\cos15^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "(sqrt(6)+sqrt(2))/4"
+          ]
+        }
+      ],
+      "solution": "Expand cos(45°−30°)."
+    },
+    {
+      "id": 524,
+      "text": "Calculate exactly without a calculator. $\\sin15^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "(sqrt(6)-sqrt(2))/4"
+          ]
+        }
+      ],
+      "solution": "Expand sin(45°−30°)."
+    },
+    {
+      "id": 525,
+      "text": "Calculate exactly without a calculator. $\\tan15^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "2-sqrt(3)"
+          ]
+        }
+      ],
+      "solution": "Use tan(45°−30°)=(1−1/√3)/(1+1/√3); rationalise."
+    },
+    {
+      "id": 526,
+      "text": "Calculate exactly without a calculator. $\\cos20^\\circ\\cos40^\\circ-\\sin20^\\circ\\sin40^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "1/2"
+          ]
+        }
+      ],
+      "solution": "Use cos(20°+40°)=cos60°."
+    },
+    {
+      "id": 527,
+      "text": "Calculate exactly without a calculator. $\\sin10^\\circ\\cos80^\\circ+\\cos10^\\circ\\sin80^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "1"
+          ]
+        }
+      ],
+      "solution": "Use sin(10°+80°)=sin90°."
+    },
+    {
+      "id": 528,
+      "text": "Calculate exactly without a calculator. $\\cos(45^\\circ-x)\\cos x-\\sin(45^\\circ-x)\\sin x$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "sqrt(2)/2"
+          ]
+        }
+      ],
+      "solution": "Use cos((45°−x)+x)=cos45°."
+    },
+    {
+      "id": 529,
+      "text": "Calculate exactly without a calculator. $\\cos^215^\\circ-\\sin^215^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "sqrt(3)/2"
+          ]
+        }
+      ],
+      "solution": "Use cos(2×15°)=cos30°."
+    },
+    {
+      "id": 530,
+      "text": "Prove the identity by completing the intermediate steps. $\\sin(60^\\circ-x)+\\sin(60^\\circ+x)=\\sqrt3\\cos x$.",
+      "fields": [
+        {
+          "id": "coeff",
+          "label": "Combined coefficient of cos x",
+          "type": "expression",
+          "accepted": [
+            "sqrt(3)"
+          ]
+        },
+        {
+          "id": "cancel",
+          "label": "Combined coefficient of sin x",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        }
+      ],
+      "solution": "Expand both sine expressions. The opposite cos60° sin x terms cancel; the remaining terms are 2sin60° cos x=√3 cos x."
+    },
+    {
+      "id": 531,
+      "text": "Use the identity to calculate exactly. $\\sin15^\\circ+\\sin105^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "sqrt(6)/2"
+          ]
+        }
+      ],
+      "solution": "Apply the previous identity with x=45°: √3 cos45°=√6/2."
+    },
+    {
+      "id": 532,
+      "text": "Use your calculator to check the value of $\\sin15^\\circ+\\sin105^\\circ$. Round to 2 decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Value",
+          "type": "number",
+          "accepted": [
+            "1.22"
+          ]
+        }
+      ],
+      "solution": "In degree mode, the sum is approximately 1.224744871, or 1.22 to 2 decimal places."
+    },
+    {
+      "id": 533,
+      "text": "Simplify. $\\frac{\\sin p\\cos(45^\\circ-p)+\\cos p\\sin(45^\\circ-p)}{\\cos p\\cos(60^\\circ-p)-\\sin p\\sin(60^\\circ-p)}$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "sqrt(2)"
+          ]
+        }
+      ],
+      "solution": "Apply the compound angle identities: sin45°/cos60°=(√2/2)/(1/2)=√2."
+    },
+    {
+      "id": 534,
+      "text": "Prove the identity by completing the intermediate steps. $\\sin(A+B)-\\sin(A-B)=2\\cos A\\sin B$.",
+      "fields": [
+        {
+          "id": "cancel",
+          "label": "Coefficient of sin A cos B",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "coeff",
+          "label": "Coefficient of cos A sin B",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "Expand sin(A+B)=sin A cos B+cos A sin B and sin(A−B)=sin A cos B−cos A sin B. Subtract to obtain 2cos A sin B."
+    },
+    {
+      "id": 535,
+      "text": "Simplify. $\\cos75^\\circ\\sin15^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "(2-sqrt(3))/4"
+          ]
+        }
+      ],
+      "solution": "Use the previous identity: [sin90°−sin60°]/2=(1−√3/2)/2."
+    },
+    {
+      "id": 536,
+      "text": "Prove the identity by completing the intermediate steps. Use the circle of radius 2 and points P and Q in the diagram to prove $\\cos(\\theta-\\beta)=\\cos\\theta\\cos\\beta+\\sin\\theta\\sin\\beta$. Enter t for θ, b for β.",
+      "fields": [
+        {
+          "id": "distance",
+          "label": "Squared distance by coordinates",
+          "type": "expression",
+          "accepted": [
+            "(2*cos(t)-2*cos(b))^2+(2*sin(t)-2*sin(b))^2"
+          ]
+        },
+        {
+          "id": "rule",
+          "label": "Squared distance by cosine rule",
+          "type": "expression",
+          "accepted": [
+            "8-8*cos(t-b)"
+          ]
+        }
+      ],
+      "solution": "The coordinate formula expands to $8-8(\\cos\\theta\\cos\\beta+\\sin\\theta\\sin\\beta)$. The cosine rule gives $8-8\\cos(\\theta-\\beta)$. Equate and divide by −8.",
+      "diagramType": "image",
+      "image": "tikzpicture/6b1bc3afc546a86ab37d10386a1b135e.png"
+    },
+    {
+      "id": 537,
+      "text": "Given $5\\cos\\theta=-3$ and $0^\\circ\\leq\\theta<180^\\circ$, determine exactly. $\\cos2\\theta$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "-7/25"
+          ]
+        }
+      ],
+      "solution": "θ is in quadrant II, so sinθ=4/5. 2cos²θ−1=18/25−1=−7/25."
+    },
+    {
+      "id": 538,
+      "text": "Given $5\\cos\\theta=-3$ and $0^\\circ\\leq\\theta<180^\\circ$, determine exactly. $\\sin(180^\\circ-2\\theta)$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "-24/25"
+          ]
+        }
+      ],
+      "solution": "θ is in quadrant II, so sinθ=4/5. sin(180°−2θ)=sin2θ=2(4/5)(−3/5)=−24/25."
+    },
+    {
+      "id": 539,
+      "text": "Given $5\\cos\\theta=-3$ and $0^\\circ\\leq\\theta<180^\\circ$, determine exactly. $\\tan2\\theta$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "24/7"
+          ]
+        }
+      ],
+      "solution": "θ is in quadrant II, so sinθ=4/5. sin2θ/cos2θ=(−24/25)/(−7/25)=24/7."
+    },
+    {
+      "id": 540,
+      "text": "Given cos40°=t, express in terms of t. $\\cos140^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "-t"
+          ]
+        }
+      ],
+      "solution": "cos(180°−40°)=−cos40°."
+    },
+    {
+      "id": 541,
+      "text": "Given cos40°=t, express in terms of t. $\\sin40^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "sqrt(1-t^2)"
+          ]
+        }
+      ],
+      "solution": "sin40° is positive; sin²40°=1−cos²40°."
+    },
+    {
+      "id": 542,
+      "text": "Given cos40°=t, express in terms of t. $\\sin50^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "t"
+          ]
+        }
+      ],
+      "solution": "sin(90°−40°)=cos40°."
+    },
+    {
+      "id": 543,
+      "text": "Given cos40°=t, express in terms of t. $\\cos80^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "2*t^2-1"
+          ]
+        }
+      ],
+      "solution": "Apply cos2u=2cos²u−1."
+    },
+    {
+      "id": 544,
+      "text": "Given cos40°=t, express in terms of t. $\\cos860^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "-t"
+          ]
+        }
+      ],
+      "solution": "Subtract 720° to get cos140°."
+    },
+    {
+      "id": 545,
+      "text": "Given cos40°=t, express in terms of t. $\\cos(-1160^\\circ)$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "2*t^2-1"
+          ]
+        }
+      ],
+      "solution": "Add 1080° to get cos(−80°)=cos80°. Use the double-angle formula."
+    },
+    {
+      "id": 546,
+      "text": "Prove the identity by completing the intermediate steps. $\\frac1{\\sin2A}-\\frac1{\\tan2A}=\\tan A$. Use a for A.",
+      "fields": [
+        {
+          "id": "num",
+          "label": "Combined numerator",
+          "type": "expression",
+          "accepted": [
+            "1-cos(2*a)"
+          ]
+        },
+        {
+          "id": "den",
+          "label": "Combined denominator",
+          "type": "expression",
+          "accepted": [
+            "sin(2*a)"
+          ]
+        }
+      ],
+      "solution": "Combine over sin2A. Substitute $1-\\cos2A=2\\sin^2 A$ and $\\sin2A=2\\sin A\\cos A$, then cancel where defined."
+    },
+    {
+      "id": 547,
+      "text": "Solve $\\frac1{\\sin2A}-\\frac1{\\tan2A}=0.75$ for $0^\\circ<A<360^\\circ$. Enter all solutions in degrees (in any order) rounded to two decimal places.",
+      "fields": [
+        {
+          "id": "root1",
+          "label": "Solution 1",
+          "type": "number",
+          "accepted": [
+            "36.87"
+          ]
+        },
+        {
+          "id": "root2",
+          "label": "Solution 2",
+          "type": "number",
+          "accepted": [
+            "216.87"
+          ]
+        }
+      ],
+      "solution": "Use the previous identity, so tan A=0.75. Both solutions satisfy the original domain. Solutions: 36.87°, 216.87°.",
+      "anyOrder": true
+    },
+    {
+      "id": 548,
+      "text": "Find the exact value. $\\sin22.5^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "sqrt(2-sqrt(2))/2"
+          ]
+        }
+      ],
+      "solution": "Use $\\cos45^\\circ=1-2\\sin^222.5^\\circ$, solve and take the positive root."
+    },
+    {
+      "id": 549,
+      "text": "Find the exact value. $\\cos67.5^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "sqrt(2-sqrt(2))/2"
+          ]
+        }
+      ],
+      "solution": "cos67.5°=sin22.5°."
+    },
+    {
+      "id": 550,
+      "text": "Prove the identity by completing the intermediate steps. $\\tan2x+\\frac1{\\cos2x}=\\frac{\\sin x+\\cos x}{\\cos x-\\sin x}$.",
+      "fields": [
+        {
+          "id": "num",
+          "label": "Combined numerator expressed using sin x and cos x",
+          "type": "expression",
+          "accepted": [
+            "(sin(x)+cos(x))^2"
+          ]
+        },
+        {
+          "id": "den",
+          "label": "Factorised denominator",
+          "type": "expression",
+          "accepted": [
+            "(cos(x)-sin(x))*(cos(x)+sin(x))"
+          ]
+        }
+      ],
+      "solution": "Combine $(\\sin2x+1)/\\cos2x$. Substitute the double-angle identities and 1=sin²x+cos²x, factor and cancel the common nonzero factor."
+    },
+    {
+      "id": 551,
+      "text": "Explain why the identity in the previous question is undefined for x=45°.",
+      "fields": [
+        {
+          "id": "left",
+          "label": "cos 2x at x=45°",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "right",
+          "label": "cos x−sin x at x=45°",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        }
+      ],
+      "solution": "Both denominators vanish at x=45°, so division by zero makes the expressions undefined."
+    },
+    {
+      "id": 552,
+      "text": "Solve $\\sin2x=\\tan28^\\circ$. Give the complete general solution as offset + period × k, where k is any integer. Choose each offset in [0, period), order families by increasing offset, and round non-exact offsets to 2 decimal places.",
+      "fields": [
+        {
+          "id": "offset1",
+          "label": "Family 1: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "16.06"
+          ]
+        },
+        {
+          "id": "period1",
+          "label": "Family 1: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "180"
+          ]
+        },
+        {
+          "id": "offset2",
+          "label": "Family 2: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "73.94"
+          ]
+        },
+        {
+          "id": "period2",
+          "label": "Family 2: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "180"
+          ]
+        }
+      ],
+      "solution": "Let u=arcsin(tan28°). Then 2x=u+360°k or 180°−u+360°k. Hence 16.06° + 180°k; 73.94° + 180°k, k an integer."
+    },
+    {
+      "id": 553,
+      "text": "Solve $\\cos y=\\sin2y$. Give the complete general solution as offset + period × k, where k is any integer. Choose each offset in [0, period), order families by increasing offset, and round non-exact offsets to 2 decimal places.",
+      "fields": [
+        {
+          "id": "offset1",
+          "label": "Family 1: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "30.00"
+          ]
+        },
+        {
+          "id": "period1",
+          "label": "Family 1: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "360"
+          ]
+        },
+        {
+          "id": "offset2",
+          "label": "Family 2: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "90.00"
+          ]
+        },
+        {
+          "id": "period2",
+          "label": "Family 2: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "180"
+          ]
+        },
+        {
+          "id": "offset3",
+          "label": "Family 3: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "150.00"
+          ]
+        },
+        {
+          "id": "period3",
+          "label": "Family 3: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "360"
+          ]
+        }
+      ],
+      "solution": "Factor cos y(1−2sin y)=0. Either cos y=0 or sin y=1/2. Hence 30.00° + 360°k; 90.00° + 180°k; 150.00° + 360°k, k an integer."
+    },
+    {
+      "id": 554,
+      "text": "Solve $\\sin2\\alpha=\\cos2\\alpha$. Give the complete general solution as offset + period × k, where k is any integer. Choose each offset in [0, period), order families by increasing offset, and round non-exact offsets to 2 decimal places.",
+      "fields": [
+        {
+          "id": "offset1",
+          "label": "Family 1: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "22.50"
+          ]
+        },
+        {
+          "id": "period1",
+          "label": "Family 1: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "90"
+          ]
+        }
+      ],
+      "solution": "cos2α cannot be zero at a solution. Divide to obtain tan2α=1. Hence 22.50° + 90°k, k an integer."
+    },
+    {
+      "id": 555,
+      "text": "Solve $\\sin3p=\\sin2p$. Give the complete general solution as offset + period × k, where k is any integer. Choose each offset in [0, period), order families by increasing offset, and round non-exact offsets to 2 decimal places.",
+      "fields": [
+        {
+          "id": "offset1",
+          "label": "Family 1: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "0.00"
+          ]
+        },
+        {
+          "id": "period1",
+          "label": "Family 1: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "360"
+          ]
+        },
+        {
+          "id": "offset2",
+          "label": "Family 2: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "36.00"
+          ]
+        },
+        {
+          "id": "period2",
+          "label": "Family 2: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "72"
+          ]
+        }
+      ],
+      "solution": "Either 3p=2p+360°k or 3p=180°−2p+360°k. Solve each family. Hence 0.00° + 360°k; 36.00° + 72°k, k an integer."
+    },
+    {
+      "id": 556,
+      "text": "Solve $\\tan A=\\frac1{\\tan A}$. Give the complete general solution as offset + period × k, where k is any integer. Choose each offset in [0, period), order families by increasing offset, and round non-exact offsets to 2 decimal places.",
+      "fields": [
+        {
+          "id": "offset1",
+          "label": "Family 1: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "45.00"
+          ]
+        },
+        {
+          "id": "period1",
+          "label": "Family 1: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "90"
+          ]
+        }
+      ],
+      "solution": "Multiply by tan A≠0: tan²A=1; tan A=±1. Hence 45.00° + 90°k, k an integer."
+    },
+    {
+      "id": 557,
+      "text": "Solve $\\sin x\\tan x=1$. Give the complete general solution as offset + period × k, where k is any integer. Choose each offset in [0, period), order families by increasing offset, and round non-exact offsets to 2 decimal places.",
+      "fields": [
+        {
+          "id": "offset1",
+          "label": "Family 1: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "51.83"
+          ]
+        },
+        {
+          "id": "period1",
+          "label": "Family 1: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "360"
+          ]
+        },
+        {
+          "id": "offset2",
+          "label": "Family 2: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "308.17"
+          ]
+        },
+        {
+          "id": "period2",
+          "label": "Family 2: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "360"
+          ]
+        }
+      ],
+      "solution": "Multiply by cos x≠0: sin²x=cos x. Rearrange cos²x+cos x−1=0. The only possible cosine is (√5−1)/2. Hence 51.83° + 360°k; 308.17° + 360°k, k an integer."
+    },
+    {
+      "id": 558,
+      "text": "Solve $\\sin t\\sin2t+\\cos2t=1$. Give the complete general solution as offset + period × k, where k is any integer. Choose each offset in [0, period), order families by increasing offset, and round non-exact offsets to 2 decimal places.",
+      "fields": [
+        {
+          "id": "offset1",
+          "label": "Family 1: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "0.00"
+          ]
+        },
+        {
+          "id": "period1",
+          "label": "Family 1: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "180"
+          ]
+        }
+      ],
+      "solution": "Use sin2t=2sin t cos t and cos2t=1−2sin²t. Factor 2sin²t(cos t−1)=0; sin t=0 covers both cases. Hence 0.00° + 180°k, k an integer."
+    },
+    {
+      "id": 559,
+      "text": "Solve $\\sin60^\\circ\\cos x+\\cos60^\\circ\\sin x=1$. Give the complete general solution as offset + period × k, where k is any integer. Choose each offset in [0, period), order families by increasing offset, and round non-exact offsets to 2 decimal places.",
+      "fields": [
+        {
+          "id": "offset1",
+          "label": "Family 1: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "30.00"
+          ]
+        },
+        {
+          "id": "period1",
+          "label": "Family 1: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "360"
+          ]
+        }
+      ],
+      "solution": "The LHS is sin(x+60°), which is 1 when x+60°=90°+360°k. Hence 30.00° + 360°k, k an integer."
+    },
+    {
+      "id": 560,
+      "text": "Solve $\\sin x\\cos x=\\sqrt3\\sin^2x$ for $0^\\circ\\leq x\\leq360^\\circ$. Enter all solutions in degrees (in any order).",
+      "fields": [
+        {
+          "id": "root1",
+          "label": "Solution 1",
+          "type": "number",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "root2",
+          "label": "Solution 2",
+          "type": "number",
+          "accepted": [
+            "30"
+          ]
+        },
+        {
+          "id": "root3",
+          "label": "Solution 3",
+          "type": "number",
+          "accepted": [
+            "180"
+          ]
+        },
+        {
+          "id": "root4",
+          "label": "Solution 4",
+          "type": "number",
+          "accepted": [
+            "210"
+          ]
+        },
+        {
+          "id": "root5",
+          "label": "Solution 5",
+          "type": "number",
+          "accepted": [
+            "360"
+          ]
+        }
+      ],
+      "solution": "Factor sin x(cos x−√3 sin x)=0. Thus sin x=0 or tan x=1/√3. Solutions: 0°, 30°, 180°, 210°, 360°.",
+      "anyOrder": true
+    },
+    {
+      "id": 561,
+      "text": "Sketch $y=\\sin x\\cos x$ and $y=\\sqrt3\\sin^2x$ on $0^\\circ\\leq x\\leq360^\\circ$ on paper, and indicate their intersection points. Complete the graph checks.",
+      "fields": [
+        {
+          "id": "period",
+          "label": "Common period (degrees)",
+          "type": "expression",
+          "accepted": [
+            "180"
+          ]
+        },
+        {
+          "id": "max1",
+          "label": "Maximum of first function",
+          "type": "expression",
+          "accepted": [
+            "1/2"
+          ]
+        },
+        {
+          "id": "max2",
+          "label": "Maximum of second function",
+          "type": "expression",
+          "accepted": [
+            "sqrt(3)"
+          ]
+        },
+        {
+          "id": "x1",
+          "label": "Intersection x-coordinate 1 (increasing order)",
+          "type": "number",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "Intersection x-coordinate 2 (increasing order)",
+          "type": "number",
+          "accepted": [
+            "30"
+          ]
+        },
+        {
+          "id": "x3",
+          "label": "Intersection x-coordinate 3 (increasing order)",
+          "type": "number",
+          "accepted": [
+            "180"
+          ]
+        },
+        {
+          "id": "x4",
+          "label": "Intersection x-coordinate 4 (increasing order)",
+          "type": "number",
+          "accepted": [
+            "210"
+          ]
+        },
+        {
+          "id": "x5",
+          "label": "Intersection x-coordinate 5 (increasing order)",
+          "type": "number",
+          "accepted": [
+            "360"
+          ]
+        }
+      ],
+      "solution": "The first function is ½sin2x, the second √3 sin²x. Both repeat every 180°. Intersections satisfy the equation in the preceding question, at x=0°,30°,180°,210°,360°."
+    },
+    {
+      "id": 562,
+      "text": "Solve $1+\\tan^22A=5\\tan2A-5$. Give the complete general solution as offset + period × k, where k is any integer. Choose each offset in [0, period), order families by increasing offset, and round non-exact offsets to 2 decimal places.",
+      "fields": [
+        {
+          "id": "offset1",
+          "label": "Family 1: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "31.72"
+          ]
+        },
+        {
+          "id": "period1",
+          "label": "Family 1: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "90"
+          ]
+        },
+        {
+          "id": "offset2",
+          "label": "Family 2: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "35.78"
+          ]
+        },
+        {
+          "id": "period2",
+          "label": "Family 2: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "90"
+          ]
+        }
+      ],
+      "solution": "Set t=tan2A, then t²−5t+6=(t−2)(t−3)=0. Hence 31.72° + 90°k; 35.78° + 90°k, k an integer."
+    },
+    {
+      "id": 563,
+      "text": "How many solutions of $1+\\tan^22A=5\\tan2A-5$ lie in $[-90^\\circ,360^\\circ]$?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "10"
+          ]
+        }
+      ],
+      "solution": "Each of the two families from the preceding question has period 90° and five representatives in the given interval. Total: 10."
+    },
+    {
+      "id": 564,
+      "text": "Solve $\\cos(A-25^\\circ)+\\cos(A+25^\\circ)=\\cos25^\\circ$ for $-360^\\circ\\leq A\\leq360^\\circ$. Enter all solutions in degrees (in any order).",
+      "fields": [
+        {
+          "id": "root1",
+          "label": "Solution 1",
+          "type": "number",
+          "accepted": [
+            "-300"
+          ]
+        },
+        {
+          "id": "root2",
+          "label": "Solution 2",
+          "type": "number",
+          "accepted": [
+            "-60"
+          ]
+        },
+        {
+          "id": "root3",
+          "label": "Solution 3",
+          "type": "number",
+          "accepted": [
+            "60"
+          ]
+        },
+        {
+          "id": "root4",
+          "label": "Solution 4",
+          "type": "number",
+          "accepted": [
+            "300"
+          ]
+        }
+      ],
+      "solution": "Expand both cosines; the sine terms cancel. Divide by 2cos25° to get cos A=1/2. Solutions: -300°, -60°, 60°, 300°.",
+      "anyOrder": true
+    },
+    {
+      "id": 565,
+      "text": "Solve $\\sin x\\cos3x+\\cos x\\sin3x=\\tan140^\\circ$. Give the complete general solution as offset + period × k, where k is any integer. Choose each offset in [0, period), order families by increasing offset, and round non-exact offsets to 2 decimal places.",
+      "fields": [
+        {
+          "id": "offset1",
+          "label": "Family 1: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "59.26"
+          ]
+        },
+        {
+          "id": "period1",
+          "label": "Family 1: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "90"
+          ]
+        },
+        {
+          "id": "offset2",
+          "label": "Family 2: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "75.74"
+          ]
+        },
+        {
+          "id": "period2",
+          "label": "Family 2: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "90"
+          ]
+        }
+      ],
+      "solution": "The left side is sin4x. Use the two sine families and divide all terms by four. Hence 59.26° + 90°k; 75.74° + 90°k, k an integer."
+    },
+    {
+      "id": 566,
+      "text": "Sketch the graphs of $1+\\tan^22A$ and $5\\tan2A-5$ for $0^\\circ\\leq A\\leq90^\\circ$ on paper to illustrate the solutions. Enter their key features.",
+      "fields": [
+        {
+          "id": "asym",
+          "label": "Interior vertical asymptote (degrees)",
+          "type": "number",
+          "accepted": [
+            "45"
+          ]
+        },
+        {
+          "id": "x1",
+          "label": "First intersection A",
+          "type": "number",
+          "accepted": [
+            "31.72"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "Second intersection A",
+          "type": "number",
+          "accepted": [
+            "35.78"
+          ]
+        },
+        {
+          "id": "y1",
+          "label": "First intersection y-value",
+          "type": "expression",
+          "accepted": [
+            "5"
+          ]
+        },
+        {
+          "id": "y2",
+          "label": "Second intersection y-value",
+          "type": "expression",
+          "accepted": [
+            "10"
+          ]
+        }
+      ],
+      "solution": "The common asymptote is at 2A=90°. The intersections correspond to tan2A=2 or 3, giving y=5 or 10."
+    },
+    {
+      "id": 567,
+      "text": "Explain why the general solution of $\\cos\\theta=a$ requires two branches in general, while $\\tan\\theta=a$ requires only one. Complete the period and symmetry checks.",
+      "fields": [
+        {
+          "id": "branches",
+          "label": "Cosine branches",
+          "type": "choice",
+          "accepted": [
+            "± inverse cosine"
+          ],
+          "options": [
+            "Only positive inverse cosine",
+            "± inverse cosine"
+          ]
+        },
+        {
+          "id": "pc",
+          "label": "Cosine period (degrees)",
+          "type": "number",
+          "accepted": [
+            "360"
+          ]
+        },
+        {
+          "id": "pt",
+          "label": "Tangent period (degrees)",
+          "type": "number",
+          "accepted": [
+            "180"
+          ]
+        }
+      ],
+      "solution": "For −1<a<1, cosine is even: θ=±arccos(a)+360°k. Tangent repeats every 180° and takes each real value once per period, so θ=arctan(a)+180°k. At a=±1 the cosine branches coincide; outside [−1,1] no real cosine solution exists."
+    },
+    {
+      "id": 568,
+      "text": "Solve $\\sqrt3\\sin x+\\cos x=2$. Give the complete general solution as offset + period × k, where k is any integer. Choose each offset in [0, period), order families by increasing offset, and round non-exact offsets to 2 decimal places.",
+      "fields": [
+        {
+          "id": "offset1",
+          "label": "Family 1: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "60.00"
+          ]
+        },
+        {
+          "id": "period1",
+          "label": "Family 1: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "360"
+          ]
+        }
+      ],
+      "solution": "Divide by 2 to obtain sin x cos30°+cos x sin30°=1, hence sin(x+30°)=1. Hence 60.00° + 360°k, k an integer."
+    },
+    {
+      "id": 569,
+      "text": "O is the centre of semicircle BAE as shown. Find angle AOC in terms of θ. Use t for θ.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Angle AOC",
+          "type": "expression",
+          "accepted": [
+            "2*t"
+          ]
+        }
+      ],
+      "solution": "OA=OE, hence angle OAE=θ. The exterior angle AOC is θ+θ=2θ.",
+      "diagramType": "image",
+      "image": "pspicture/963a75082a06fb3f2d0b2d1f571ff23c.png"
+    },
+    {
+      "id": 570,
+      "text": "O is the centre of semicircle BAE as shown. In triangle ABE, determine an expression for cos θ. Enter the side names separately.",
+      "fields": [
+        {
+          "id": "num",
+          "label": "Numerator",
+          "type": "text",
+          "accepted": [
+            "AE",
+            "EA"
+          ]
+        },
+        {
+          "id": "den",
+          "label": "Denominator",
+          "type": "text",
+          "accepted": [
+            "BE",
+            "EB"
+          ]
+        }
+      ],
+      "solution": "Angle BAE is 90° (angle in a semicircle). The required ratio is AE/BE.",
+      "diagramType": "image",
+      "image": "pspicture/963a75082a06fb3f2d0b2d1f571ff23c.png"
+    },
+    {
+      "id": 571,
+      "text": "O is the centre of semicircle BAE as shown. In triangle ACE, determine an expression for sin θ. Enter the side names separately.",
+      "fields": [
+        {
+          "id": "num",
+          "label": "Numerator",
+          "type": "text",
+          "accepted": [
+            "CA",
+            "AC"
+          ]
+        },
+        {
+          "id": "den",
+          "label": "Denominator",
+          "type": "text",
+          "accepted": [
+            "AE",
+            "EA"
+          ]
+        }
+      ],
+      "solution": "ACE is a right angle. The required ratio is CA/AE.",
+      "diagramType": "image",
+      "image": "pspicture/963a75082a06fb3f2d0b2d1f571ff23c.png"
+    },
+    {
+      "id": 572,
+      "text": "O is the centre of semicircle BAE as shown. In triangle ACO, determine an expression for sin 2θ. Enter the side names separately.",
+      "fields": [
+        {
+          "id": "num",
+          "label": "Numerator",
+          "type": "text",
+          "accepted": [
+            "CA",
+            "AC"
+          ]
+        },
+        {
+          "id": "den",
+          "label": "Denominator",
+          "type": "text",
+          "accepted": [
+            "AO",
+            "OA"
+          ]
+        }
+      ],
+      "solution": "ACO is a right angle and AOC=2θ. The required ratio is CA/AO.",
+      "diagramType": "image",
+      "image": "pspicture/963a75082a06fb3f2d0b2d1f571ff23c.png"
+    },
+    {
+      "id": 573,
+      "text": "Prove the identity by completing the intermediate steps. O is the centre of semicircle BAE as shown. Use the previous results to show $\\sin2\\theta=2\\sin\\theta\\cos\\theta$. Let r=OA and t=θ.",
+      "fields": [
+        {
+          "id": "ae",
+          "label": "AE in terms of r and t",
+          "type": "expression",
+          "accepted": [
+            "2*r*cos(t)"
+          ]
+        },
+        {
+          "id": "ca",
+          "label": "CA in terms of r and t",
+          "type": "expression",
+          "accepted": [
+            "2*r*sin(t)*cos(t)"
+          ]
+        }
+      ],
+      "solution": "AE=BE cosθ=2r cosθ; CA=AE sinθ=2r cosθ sinθ. But sin2θ=CA/OA=CA/r. Substitute.",
+      "diagramType": "image",
+      "image": "pspicture/963a75082a06fb3f2d0b2d1f571ff23c.png"
+    },
+    {
+      "id": 574,
+      "text": "Prove the identity by completing the intermediate steps. DC is a diameter of a circle with centre O and radius r. CA=r, AE=2DE and $\\angle DOE=\\theta$. Show $\\cos\\theta=1/4$. Let k=DE and t=θ.",
+      "fields": [
+        {
+          "id": "de",
+          "label": "DE² from cosine rule",
+          "type": "expression",
+          "accepted": [
+            "2*r^2-2*r^2*cos(t)"
+          ]
+        },
+        {
+          "id": "ae",
+          "label": "AE² from cosine rule",
+          "type": "expression",
+          "accepted": [
+            "5*r^2+4*r^2*cos(t)"
+          ]
+        },
+        {
+          "id": "cos",
+          "label": "cos θ",
+          "type": "expression",
+          "accepted": [
+            "1/4"
+          ]
+        }
+      ],
+      "solution": "OA=2r. In DOE, $k^2=2r^2-2r^2\\cos\\theta$. In AOE, $4k^2=5r^2+4r^2\\cos\\theta$. Multiply the first equation by 4 and equate; $12r^2\\cos\\theta=3r^2$, so cosθ=1/4.",
+      "diagramType": "image",
+      "image": "pspicture/cd7c40c9ceea0caac55e4697eaf7933e.png"
+    },
+    {
+      "id": 575,
+      "text": "Prove the identity by completing the intermediate steps. ABCD is cyclic with $\\frac{BC}{CD}=\\frac{AD}{AB}$. Let a=AB, b=BC, c=CD, d=DA, u=angle B and v=angle D. Show the area is $DC\\cdot DA\\sin D$.",
+      "fields": [
+        {
+          "id": "adc",
+          "label": "Area ADC",
+          "type": "expression",
+          "accepted": [
+            "c*d*sin(v)/2"
+          ]
+        },
+        {
+          "id": "abc",
+          "label": "Area ABC",
+          "type": "expression",
+          "accepted": [
+            "a*b*sin(u)/2"
+          ]
+        },
+        {
+          "id": "sin",
+          "label": "sin B in terms of v",
+          "type": "expression",
+          "accepted": [
+            "sin(v)"
+          ]
+        }
+      ],
+      "solution": "Opposite angles are supplementary, so sin B=sin D. Also AB·BC=AD·CD. Add the two triangle areas to obtain CD·DA sin D.",
+      "diagramType": "image",
+      "image": "pspicture/d8c5d16784479eb97919ee46d301168a.png"
+    },
+    {
+      "id": 576,
+      "text": "ABCD is cyclic with $\\frac{BC}{CD}=\\frac{AD}{AB}$. Let a=AB, b=BC, c=CD, d=DA, u=angle B and v=angle D. Write the two cosine-rule expressions for CA².",
+      "fields": [
+        {
+          "id": "adc",
+          "label": "In triangle ADC",
+          "type": "expression",
+          "accepted": [
+            "c^2+d^2-2*c*d*cos(v)"
+          ]
+        },
+        {
+          "id": "abc",
+          "label": "In triangle ABC",
+          "type": "expression",
+          "accepted": [
+            "a^2+b^2-2*a*b*cos(u)"
+          ]
+        }
+      ],
+      "solution": "Apply the cosine rule to each triangle sharing diagonal CA.",
+      "diagramType": "image",
+      "image": "pspicture/d8c5d16784479eb97919ee46d301168a.png"
+    },
+    {
+      "id": 577,
+      "text": "Prove the identity by completing the intermediate steps. ABCD is cyclic with $\\frac{BC}{CD}=\\frac{AD}{AB}$. Let a=AB, b=BC, c=CD, d=DA, u=angle B and v=angle D. Show $2CA^2=CD^2+DA^2+AB^2+BC^2$.",
+      "fields": [
+        {
+          "id": "cos",
+          "label": "cos B in terms of v",
+          "type": "expression",
+          "accepted": [
+            "-cos(v)"
+          ]
+        },
+        {
+          "id": "product",
+          "label": "Product AB·BC in terms of c and d",
+          "type": "expression",
+          "accepted": [
+            "c*d"
+          ]
+        }
+      ],
+      "solution": "Add the previous cosine-rule equations. Since AB·BC=CD·DA and cos B=−cos D, the cross terms cancel, leaving the sum of the four squared sides.",
+      "diagramType": "image",
+      "image": "pspicture/d8c5d16784479eb97919ee46d301168a.png"
+    },
+    {
+      "id": 578,
+      "text": "ABCD is cyclic with $\\frac{BC}{CD}=\\frac{AD}{AB}$. Let a=AB, b=BC, c=CD, d=DA, u=angle B and v=angle D. Given BC=10, CD=15, AD=4 and AB=6 units, calculate CA² to one decimal place.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "CA² (square units)",
+          "type": "number",
+          "accepted": [
+            "188.5"
+          ]
+        }
+      ],
+      "solution": "From the preceding result, 2CA²=100+225+16+36=377, so CA²=188.5.",
+      "diagramType": "image",
+      "image": "pspicture/d8c5d16784479eb97919ee46d301168a.png"
+    },
+    {
+      "id": 579,
+      "text": "ABCD is cyclic with $\\frac{BC}{CD}=\\frac{AD}{AB}$. Let a=AB, b=BC, c=CD, d=DA, u=angle B and v=angle D. With BC=10, CD=15, AD=4 and AB=6, find angle B (2 decimal places) and hence the area of ABCD (1 decimal place).",
+      "fields": [
+        {
+          "id": "b",
+          "label": "Angle B (degrees)",
+          "type": "number",
+          "accepted": [
+            "115.94"
+          ]
+        },
+        {
+          "id": "area",
+          "label": "Area (square units)",
+          "type": "number",
+          "accepted": [
+            "54.0"
+          ]
+        }
+      ],
+      "solution": "Cosine rule gives cos B=(36+100−188.5)/120=−0.4375. B≈115.94°. D=180°−B and sin D=sin B. Area=15×4×sin B≈54.0.",
+      "diagramType": "image",
+      "image": "pspicture/d8c5d16784479eb97919ee46d301168a.png"
+    },
+    {
+      "id": 580,
+      "text": "Two vertical towers AB and CD have heights 30 m and 27 m respectively. Point P lies between their bases, with elevation angles to A and C of 50° and 35°. Determine the minimum cable length connecting A and C to the nearest metre.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Cable length (m)",
+          "type": "number",
+          "accepted": [
+            "64"
+          ]
+        }
+      ],
+      "solution": "BP=30/tan50° and PD=27/tan35°. The horizontal separation is 63.73 m and the difference in height is 3 m. Pythagoras gives AC=√(63.73²+3²)≈63.80 m.",
+      "diagramType": "image",
+      "image": "tikzpicture/3e063f28e6010aee5ce34d1e170abf24.png"
+    },
+    {
+      "id": 581,
+      "text": "Two vertical towers AB and CD have heights 30 m and 27 m respectively. Point P lies between their bases, with elevation angles to A and C of 50° and 35°. How far apart are the tower bases, to the nearest metre?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "BD (m)",
+          "type": "number",
+          "accepted": [
+            "64"
+          ]
+        }
+      ],
+      "solution": "BD=BP+PD=30/tan50°+27/tan35°≈63.73 m.",
+      "diagramType": "image",
+      "image": "tikzpicture/3e063f28e6010aee5ce34d1e170abf24.png"
+    },
+    {
+      "id": 582,
+      "text": "BC is a vertical tower, B its base. The angle of elevation from D to C is θ. BA=AD=x and angle ADB=α. Express BC in terms of x, α and θ (use a for α and t for θ).",
+      "fields": [
+        {
+          "id": "bd",
+          "label": "BD",
+          "type": "expression",
+          "accepted": [
+            "2*x*cos(a)"
+          ]
+        },
+        {
+          "id": "bc",
+          "label": "BC",
+          "type": "expression",
+          "accepted": [
+            "2*x*cos(a)*tan(t)"
+          ]
+        }
+      ],
+      "solution": "In isosceles BAD, the perpendicular bisector of BD gives BD=2x cosα. Then tanθ=BC/BD, so BC=2x cosα tanθ.",
+      "diagramType": "image",
+      "image": "pspicture/0c3f844fc86635e62f8894413aeaa827.png"
+    },
+    {
+      "id": 583,
+      "text": "BC is a vertical tower, B its base. The angle of elevation from D to C is θ. BA=AD=x and angle ADB=α. Find BC when x=140 m, α=21° and θ=9°. Round to 2 decimal places.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "BC (m)",
+          "type": "number",
+          "accepted": [
+            "41.40"
+          ]
+        }
+      ],
+      "solution": "BC=2(140)cos21°tan9°≈41.40 m.",
+      "diagramType": "image",
+      "image": "pspicture/0c3f844fc86635e62f8894413aeaa827.png"
+    },
+    {
+      "id": 584,
+      "text": "P is the top of a mast, Q its base, A and B on the horizontal plane. Elevation from B to P is z; AB=d, angle QAB=x, angle QBA=y. Derive a formula for PQ.",
+      "fields": [
+        {
+          "id": "bq",
+          "label": "BQ",
+          "type": "expression",
+          "accepted": [
+            "d*sin(x)/sin(x+y)"
+          ]
+        },
+        {
+          "id": "pq",
+          "label": "PQ",
+          "type": "expression",
+          "accepted": [
+            "d*sin(x)*tan(z)/sin(x+y)"
+          ]
+        }
+      ],
+      "solution": "In ABQ, angle AQB=180°−(x+y). The sine rule gives BQ=d sin x/sin(x+y). In right triangle BPQ, PQ=BQ tan z.",
+      "diagramType": "image",
+      "image": "tikzpicture/f01baf8218b61b0d0cd911b893970472.png"
+    },
+    {
+      "id": 585,
+      "text": "P is the top of a mast, Q its base, A and B on the horizontal plane. Elevation from B to P is z; AB=d, angle QAB=x, angle QBA=y. If d=50 m, x=46°, y=15°, z=20°, calculate PQ to the nearest metre.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "PQ (m)",
+          "type": "number",
+          "accepted": [
+            "15"
+          ]
+        }
+      ],
+      "solution": "PQ=50 sin46° tan20°/sin61°≈14.97 m.",
+      "diagramType": "image",
+      "image": "tikzpicture/f01baf8218b61b0d0cd911b893970472.png"
+    },
+    {
+      "id": 586,
+      "text": "Prove the identity by completing the intermediate steps. PR is a block of flats, R at its base, S and Q in the same horizontal plane. SR=q, angle SQR=120°, angle SRQ=α and angle RQP=θ. Show $PR=q\\tan\\theta(\\cos\\alpha-\\frac{\\sqrt3}{3}\\sin\\alpha)$. Use a for α, t for θ.",
+      "fields": [
+        {
+          "id": "angle",
+          "label": "Angle RSQ (degrees)",
+          "type": "expression",
+          "accepted": [
+            "60-a"
+          ]
+        },
+        {
+          "id": "qr",
+          "label": "QR in terms of q and a",
+          "type": "expression",
+          "accepted": [
+            "q*(cos(a)-sin(a)/sqrt(3))"
+          ]
+        }
+      ],
+      "solution": "Angle RSQ=60°−α. By the sine rule QR=q sin(60°−α)/sin120°. Expand the sine difference to obtain q(cosα−sinα/√3). Multiply by tanθ for PR.",
+      "diagramType": "image",
+      "image": "tikzpicture/e098233ea0d6190ab91cc2ecef5ce06b.png"
+    },
+    {
+      "id": 587,
+      "text": "PR is a block of flats, R at its base, S and Q in the same horizontal plane. SR=q, angle SQR=120°, angle SRQ=α and angle RQP=θ. Calculate PR if q=35 m, α=16°, θ=30° (one decimal place).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "PR (m)",
+          "type": "number",
+          "accepted": [
+            "16.2"
+          ]
+        }
+      ],
+      "solution": "Substitute in PR=35 tan30°(cos16°−sin16°/√3)≈16.2 m.",
+      "diagramType": "image",
+      "image": "tikzpicture/e098233ea0d6190ab91cc2ecef5ce06b.png"
+    },
+    {
+      "id": 588,
+      "text": "PR is a block of flats, R at its base, S and Q in the same horizontal plane. SR=q, angle SQR=120°, angle SRQ=α and angle RQP=θ. Using q=35 m, α=16°, θ=30°, estimate the number of levels if each is 2.5 m high.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Number of levels",
+          "type": "number",
+          "accepted": [
+            "6"
+          ]
+        }
+      ],
+      "solution": "PR≈16.21 m. Divide by 2.5 m per level: 6.48, so approximately 6 levels.",
+      "diagramType": "image",
+      "image": "tikzpicture/e098233ea0d6190ab91cc2ecef5ce06b.png"
+    },
+    {
+      "id": 589,
+      "text": "Prove the identity by completing the intermediate steps. Two ships S and B are each 200 m from the top H of a lighthouse with base L. Elevation from S to H is α, angle HBS=β, angle SLB=θ. Show $SB=400\\cos\\beta$. Use b for β.",
+      "fields": [
+        {
+          "id": "angle",
+          "label": "Angle SHB (degrees)",
+          "type": "expression",
+          "accepted": [
+            "180-2*b"
+          ]
+        },
+        {
+          "id": "sb",
+          "label": "SB² after using double angle formula",
+          "type": "expression",
+          "accepted": [
+            "160000*cos(b)^2"
+          ]
+        }
+      ],
+      "solution": "HS=HB=200, so base angles are β. Cosine rule gives SB²=80000−80000cos(180°−2β)=80000(1+cos2β)=160000cos²β. Take the positive root.",
+      "diagramType": "image",
+      "image": "tikzpicture/274264dc18df63b618426530d551a0c2.png"
+    },
+    {
+      "id": 590,
+      "text": "Prove the identity by completing the intermediate steps. Two ships S and B are each 200 m from the top H of a lighthouse with base L. Elevation from S to H is α, angle HBS=β, angle SLB=θ. Derive the correct expression for the area of triangle LSB. Use a for α and t for θ.",
+      "fields": [
+        {
+          "id": "side",
+          "label": "LS and LB (each)",
+          "type": "expression",
+          "accepted": [
+            "200*cos(a)"
+          ]
+        },
+        {
+          "id": "area",
+          "label": "Area",
+          "type": "expression",
+          "accepted": [
+            "20000*cos(a)^2*sin(t)"
+          ]
+        }
+      ],
+      "solution": "Both right triangles HSL and HBL share height HL and equal hypotenuses, so LS=LB=200cosα. Area=½(200cosα)²sinθ=20000cos²α sinθ.",
+      "review": "Corrected source coefficient 2000 to 20000 using the stated 200 m distances.",
+      "diagramType": "image",
+      "image": "tikzpicture/274264dc18df63b618426530d551a0c2.png"
+    },
+    {
+      "id": 591,
+      "text": "Two ships S and B are each 200 m from the top H of a lighthouse with base L. Elevation from S to H is α, angle HBS=β, angle SLB=θ. Calculate the area of LSB if α=10° and θ=85° (one decimal place).",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Area (m²)",
+          "type": "number",
+          "accepted": [
+            "19323.1"
+          ]
+        }
+      ],
+      "solution": "Using the corrected formula 20000cos²α sinθ gives 20000cos²10° sin85°≈19323.1 m².",
+      "review": "Source memo uses 2000 instead of 20000; corrected consistently with the previous question.",
+      "diagramType": "image",
+      "image": "tikzpicture/274264dc18df63b618426530d551a0c2.png"
+    },
+    {
+      "id": 592,
+      "text": "ABC is a horizontal lookout platform, D vertically below C, CD=13 m. Depression angles from A and B to D are 34° and 28°, respectively, with angle ACB=76°. Calculate the area of ABC to the nearest square metre.",
+      "fields": [
+        {
+          "id": "ac",
+          "label": "AC (m, 2 decimals)",
+          "type": "number",
+          "accepted": [
+            "19.27"
+          ]
+        },
+        {
+          "id": "bc",
+          "label": "BC (m, 2 decimals)",
+          "type": "number",
+          "accepted": [
+            "24.45"
+          ]
+        },
+        {
+          "id": "area",
+          "label": "Area (m²)",
+          "type": "number",
+          "accepted": [
+            "229"
+          ]
+        }
+      ],
+      "solution": "AC=13/tan34°≈19.27, BC=13/tan28°≈24.45. Area=½AC·BC sin76°≈228.61 m².",
+      "diagramType": "image",
+      "image": "tikzpicture/775a81764d2fc832ca917f488459e913.png"
+    },
+    {
+      "id": 593,
+      "text": "Prove the identity by completing the intermediate steps. In the modified lookout platform diagram, both depression angles are 45°, CD=d, AB=x, and angle ACB=θ. Show $\\cos\\theta=1-\\frac{x^2}{2d^2}$. Use t for θ.",
+      "fields": [
+        {
+          "id": "side",
+          "label": "AC and BC (each)",
+          "type": "expression",
+          "accepted": [
+            "d"
+          ]
+        },
+        {
+          "id": "cosrule",
+          "label": "AB² from cosine rule",
+          "type": "expression",
+          "accepted": [
+            "2*d^2-2*d^2*cos(t)"
+          ]
+        }
+      ],
+      "solution": "Each right triangle gives AC=BC=d/tan45°=d. Cosine rule: x²=2d²−2d²cosθ. Rearrange.",
+      "diagramType": "image",
+      "image": "tikzpicture/b916afde95f1f0d0fa18f55995e27322.png"
+    },
+    {
+      "id": 594,
+      "text": "In the modified lookout platform diagram, both depression angles are 45°, CD=d, AB=x, and angle ACB=θ. For AB=25 m, CD=13 m, find θ to the nearest degree.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "θ (degrees)",
+          "type": "number",
+          "accepted": [
+            "148"
+          ]
+        }
+      ],
+      "solution": "cosθ=1−625/338. Therefore θ=arccos(1−625/338)≈148.12°.",
+      "diagramType": "image",
+      "image": "tikzpicture/775a81764d2fc832ca917f488459e913.png"
+    },
+    {
+      "id": 595,
+      "text": "Calculate the exact value without a calculator. $\\cos15^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "(sqrt(6)+sqrt(2))/4"
+          ]
+        }
+      ],
+      "solution": "Expand cos(45°−30°)."
+    },
+    {
+      "id": 596,
+      "text": "Calculate the exact value without a calculator. $\\cos75^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "(sqrt(6)-sqrt(2))/4"
+          ]
+        }
+      ],
+      "solution": "Expand cos(45°+30°)."
+    },
+    {
+      "id": 597,
+      "text": "Calculate the exact value without a calculator. $\\tan75^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "2+sqrt(3)"
+          ]
+        }
+      ],
+      "solution": "Expand tan(45°+30°), then rationalise."
+    },
+    {
+      "id": 598,
+      "text": "Calculate the exact value without a calculator. $\\cos3^\\circ\\cos42^\\circ-\\sin3^\\circ\\sin42^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "sqrt(2)/2"
+          ]
+        }
+      ],
+      "solution": "This is cos45°."
+    },
+    {
+      "id": 599,
+      "text": "Calculate the exact value without a calculator. $1-2\\sin^222.5^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "sqrt(2)/2"
+          ]
+        }
+      ],
+      "solution": "This is cos(2×22.5°)=cos45°."
+    },
+    {
+      "id": 600,
+      "text": "If cos θ=0.7, determine cos 2θ and cos 4θ.",
+      "fields": [
+        {
+          "id": "double",
+          "label": "cos 2θ",
+          "type": "expression",
+          "accepted": [
+            "-0.02"
+          ]
+        },
+        {
+          "id": "quad",
+          "label": "cos 4θ",
+          "type": "expression",
+          "accepted": [
+            "-0.9992"
+          ]
+        }
+      ],
+      "solution": "cos2θ=2(0.7)²−1=−0.02; cos4θ=2(−0.02)²−1=−0.9992."
+    },
+    {
+      "id": 601,
+      "text": "Given $7\\sin\\alpha=3$ and $90^\\circ<\\alpha<180^\\circ$, determine exactly. $\\cos2\\alpha$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "31/49"
+          ]
+        }
+      ],
+      "solution": "Use 1−2sin²α=1−18/49=31/49."
+    },
+    {
+      "id": 602,
+      "text": "Given $7\\sin\\alpha=3$ and $90^\\circ<\\alpha<180^\\circ$, determine exactly. $\\tan2\\alpha$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "-12*sqrt(10)/31"
+          ]
+        }
+      ],
+      "solution": "cosα=−2√10/7. sin2α=−12√10/49 and cos2α=31/49. Divide.",
+      "review": "The source specifies α>90°; the stated quadrant II restriction makes its intended answer unique."
+    },
+    {
+      "id": 603,
+      "text": "Given 4tan A+3=0 and 0°≤A<270°, determine exactly. $(\\sin(A/2)-\\cos(A/2))(\\sin(A/2)+\\cos(A/2))$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "4/5"
+          ]
+        }
+      ],
+      "solution": "The product is sin²(A/2)−cos²(A/2)=−cos A. tan A=−3/4 in quadrant II, so cos A=−4/5."
+    },
+    {
+      "id": 604,
+      "text": "Calculate exactly. $\\cos67^\\circ\\cos7^\\circ+\\cos23^\\circ\\cos83^\\circ$",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "1/2"
+          ]
+        }
+      ],
+      "solution": "cos23°=sin67°, cos83°=sin7°. Apply cos(67°−7°)=cos60°."
+    },
+    {
+      "id": 605,
+      "text": "Solve $\\cos3\\theta\\cos\\theta-\\sin3\\theta\\sin\\theta=-\\frac12$ for $-90^\\circ\\leq\\theta\\leq90^\\circ$. Enter all solutions in degrees (in any order).",
+      "fields": [
+        {
+          "id": "root1",
+          "label": "Solution 1",
+          "type": "number",
+          "accepted": [
+            "-60"
+          ]
+        },
+        {
+          "id": "root2",
+          "label": "Solution 2",
+          "type": "number",
+          "accepted": [
+            "-30"
+          ]
+        },
+        {
+          "id": "root3",
+          "label": "Solution 3",
+          "type": "number",
+          "accepted": [
+            "30"
+          ]
+        },
+        {
+          "id": "root4",
+          "label": "Solution 4",
+          "type": "number",
+          "accepted": [
+            "60"
+          ]
+        }
+      ],
+      "solution": "Use cos4θ=−1/2. Solve 4θ=120°+360°k or 240°+360°k, then restrict. Solutions: -60°, -30°, 30°, 60°.",
+      "anyOrder": true
+    },
+    {
+      "id": 606,
+      "text": "Solve $3\\sin\\theta=2\\cos^2\\theta$. Give the complete general solution as offset + period × k, where k is any integer. Choose each offset in [0, period), order families by increasing offset, and round non-exact offsets to 2 decimal places.",
+      "fields": [
+        {
+          "id": "offset1",
+          "label": "Family 1: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "30.00"
+          ]
+        },
+        {
+          "id": "period1",
+          "label": "Family 1: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "360"
+          ]
+        },
+        {
+          "id": "offset2",
+          "label": "Family 2: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "150.00"
+          ]
+        },
+        {
+          "id": "period2",
+          "label": "Family 2: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "360"
+          ]
+        }
+      ],
+      "solution": "Substitute cos²θ=1−sin²θ. Factor (2sinθ−1)(sinθ+2)=0. Only sinθ=1/2 is valid. Hence 30.00° + 360°k; 150.00° + 360°k, k an integer."
+    },
+    {
+      "id": 607,
+      "text": "Solve $2\\sin2x-2\\cos x=\\sqrt2-2\\sqrt2\\sin x$. Give the complete general solution as offset + period × k, where k is any integer. Choose each offset in [0, period), order families by increasing offset, and round non-exact offsets to 2 decimal places.",
+      "fields": [
+        {
+          "id": "offset1",
+          "label": "Family 1: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "30.00"
+          ]
+        },
+        {
+          "id": "period1",
+          "label": "Family 1: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "360"
+          ]
+        },
+        {
+          "id": "offset2",
+          "label": "Family 2: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "135.00"
+          ]
+        },
+        {
+          "id": "period2",
+          "label": "Family 2: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "360"
+          ]
+        },
+        {
+          "id": "offset3",
+          "label": "Family 3: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "150.00"
+          ]
+        },
+        {
+          "id": "period3",
+          "label": "Family 3: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "360"
+          ]
+        },
+        {
+          "id": "offset4",
+          "label": "Family 4: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "225.00"
+          ]
+        },
+        {
+          "id": "period4",
+          "label": "Family 4: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "360"
+          ]
+        }
+      ],
+      "solution": "Rearrange and factor (2sin x−1)(2cos x+√2)=0. Then sin x=1/2 or cos x=−√2/2. Hence 30.00° + 360°k; 135.00° + 360°k; 150.00° + 360°k; 225.00° + 360°k, k an integer."
+    },
+    {
+      "id": 608,
+      "text": "Solve $\\cos x\\cos10^\\circ+\\sin x\\cos100^\\circ=1-2\\sin^2 x$. Give the complete general solution as offset + period × k, where k is any integer. Choose each offset in [0, period), order families by increasing offset, and round non-exact offsets to 2 decimal places.",
+      "fields": [
+        {
+          "id": "offset1",
+          "label": "Family 1: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "10.00"
+          ]
+        },
+        {
+          "id": "period1",
+          "label": "Family 1: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "360"
+          ]
+        },
+        {
+          "id": "offset2",
+          "label": "Family 2: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "116.67"
+          ]
+        },
+        {
+          "id": "period2",
+          "label": "Family 2: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "120"
+          ]
+        }
+      ],
+      "solution": "The left side is cos(x+10°); the right is cos2x. Thus x+10°=2x+360°k or x+10°=−2x+360°k. The second offset −10/3° is congruent to 350/3° modulo 120°. Hence 10.00° + 360°k; 116.67° + 120°k, k an integer."
+    },
+    {
+      "id": 609,
+      "text": "Solve $6\\sin^2\\alpha+2\\sin2\\alpha-1=0$. Give the complete general solution as offset + period × k, where k is any integer. Choose each offset in [0, period), order families by increasing offset, and round non-exact offsets to 2 decimal places.",
+      "fields": [
+        {
+          "id": "offset1",
+          "label": "Family 1: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "11.31"
+          ]
+        },
+        {
+          "id": "period1",
+          "label": "Family 1: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "180"
+          ]
+        },
+        {
+          "id": "offset2",
+          "label": "Family 2: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "135.00"
+          ]
+        },
+        {
+          "id": "period2",
+          "label": "Family 2: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "180"
+          ]
+        }
+      ],
+      "solution": "Substitute sin2α=2sinα cosα and 1=sin²α+cos²α. cosα=0 is not a solution. Divide by cos²α, then factor (5tanα−1)(tanα+1)=0. Exact first offset is arctan(1/5). Hence 11.31° + 180°k; 135.00° + 180°k, k an integer."
+    },
+    {
+      "id": 610,
+      "text": "Prove the identity by completing the intermediate steps. $\\sin^3\\theta=\\frac{3\\sin\\theta-\\sin3\\theta}{4}$. Enter t for θ.",
+      "fields": [
+        {
+          "id": "triple",
+          "label": "sin 3θ in terms of sin θ",
+          "type": "expression",
+          "accepted": [
+            "3*sin(t)-4*sin(t)^3"
+          ]
+        }
+      ],
+      "solution": "Expand sin(2θ+θ) and replace sin2θ and cos2θ using double-angle formulas. This simplifies to sin3θ=3sinθ−4sin³θ. Rearrange."
+    },
+    {
+      "id": 611,
+      "text": "Hence solve $3\\sin\\theta-\\sin3\\theta=2$ for $0^\\circ\\leq\\theta\\leq360^\\circ$. Enter all solutions in degrees (in any order) rounded to two decimal places.",
+      "fields": [
+        {
+          "id": "root1",
+          "label": "Solution 1",
+          "type": "number",
+          "accepted": [
+            "52.53"
+          ]
+        },
+        {
+          "id": "root2",
+          "label": "Solution 2",
+          "type": "number",
+          "accepted": [
+            "127.47"
+          ]
+        }
+      ],
+      "solution": "The previous identity gives 4sin³θ=2, hence sinθ=∛(1/2). Both positive sine solutions lie in quadrants I and II. Solutions: 52.53°, 127.47°.",
+      "anyOrder": true
+    },
+    {
+      "id": 612,
+      "text": "Prove the identity by completing the intermediate steps. $\\cos^2\\alpha(1-\\tan^2\\alpha)=\\cos2\\alpha$. Enter t for α.",
+      "fields": [
+        {
+          "id": "expand",
+          "label": "Expanded left-hand side",
+          "type": "expression",
+          "accepted": [
+            "cos(t)^2-sin(t)^2"
+          ]
+        }
+      ],
+      "solution": "Expand and replace tan²α=sin²α/cos²α where defined. The result is cos²α−sin²α=cos2α."
+    },
+    {
+      "id": 613,
+      "text": "Prove the identity by completing the intermediate steps. $4\\sin\\theta\\cos\\theta\\cos2\\theta=\\sin4\\theta$. Enter t for θ.",
+      "fields": [
+        {
+          "id": "double",
+          "label": "Replace the first two trigonometric factors using sin2θ",
+          "type": "expression",
+          "accepted": [
+            "2*sin(2*t)*cos(2*t)"
+          ]
+        }
+      ],
+      "solution": "4sinθcosθcos2θ=2sin2θcos2θ=sin4θ."
+    },
+    {
+      "id": 614,
+      "text": "Prove the identity by completing the intermediate steps. $4\\cos^3x-3\\cos x=\\cos3x$.",
+      "fields": [
+        {
+          "id": "expand",
+          "label": "Expand cos(2x+x), using double-angle identities",
+          "type": "expression",
+          "accepted": [
+            "(2*cos(x)^2-1)*cos(x)-2*sin(x)^2*cos(x)"
+          ]
+        }
+      ],
+      "solution": "cos3x=cos2x cos x−sin2x sin x. Substitute and use sin²x=1−cos²x to obtain 4cos³x−3cos x."
+    },
+    {
+      "id": 615,
+      "text": "Prove the identity by completing the intermediate steps. $\\cos2A+2\\sin2A+2=(3\\cos A+\\sin A)(\\cos A+\\sin A)$. Enter a for A.",
+      "fields": [
+        {
+          "id": "expand",
+          "label": "Expanded right-hand side",
+          "type": "expression",
+          "accepted": [
+            "3*cos(a)^2+4*sin(a)*cos(a)+sin(a)^2"
+          ]
+        }
+      ],
+      "solution": "The right-hand side expands to 3cos²A+4sin A cos A+sin²A. The left becomes cos²A−sin²A+4sin A cos A+2(cos²A+sin²A), the same expression."
+    },
+    {
+      "id": 616,
+      "text": "Prove the identity by completing the intermediate steps. $\\frac{\\cos2x}{(\\cos x+\\sin x)^3}=\\frac{\\cos x-\\sin x}{1+\\sin2x}$.",
+      "fields": [
+        {
+          "id": "num",
+          "label": "Factorised numerator",
+          "type": "expression",
+          "accepted": [
+            "(cos(x)-sin(x))*(cos(x)+sin(x))"
+          ]
+        },
+        {
+          "id": "den",
+          "label": "Denominator after cancelling common factor, simplified",
+          "type": "expression",
+          "accepted": [
+            "1+sin(2*x)"
+          ]
+        }
+      ],
+      "solution": "Factor cos2x=(cos x−sin x)(cos x+sin x). Cancel one factor and expand (cos x+sin x)²=1+sin2x."
+    },
+    {
+      "id": 617,
+      "text": "Prove the identity by completing the intermediate steps. $\\tan y=\\frac{\\sin2y}{\\cos2y+1}$.",
+      "fields": [
+        {
+          "id": "num",
+          "label": "Expanded numerator",
+          "type": "expression",
+          "accepted": [
+            "2*sin(y)*cos(y)"
+          ]
+        },
+        {
+          "id": "den",
+          "label": "Denominator simplified",
+          "type": "expression",
+          "accepted": [
+            "2*cos(y)^2"
+          ]
+        }
+      ],
+      "solution": "Apply sin2y=2sin y cos y and cos2y+1=2cos²y. Cancel the common factor where cos y≠0."
+    },
+    {
+      "id": 618,
+      "text": "For which values of y is the identity in the previous question undefined? Give the complete general solution as offset + period × k, where k is any integer. Choose each offset in [0, period), order families by increasing offset, and round non-exact offsets to 2 decimal places.",
+      "fields": [
+        {
+          "id": "offset1",
+          "label": "Family 1: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "90.00"
+          ]
+        },
+        {
+          "id": "period1",
+          "label": "Family 1: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "180"
+          ]
+        }
+      ],
+      "solution": "cos y=0 precisely at 90°+180°k. The denominator cos2y+1 is also zero there. Hence 90.00° + 180°k, k an integer."
+    },
+    {
+      "id": 619,
+      "text": "Solve $1+\\tan^23\\theta-3\\tan3\\theta=5$. Give the complete general solution as offset + period × k, where k is any integer. Choose each offset in [0, period), order families by increasing offset, and round non-exact offsets to 2 decimal places.",
+      "fields": [
+        {
+          "id": "offset1",
+          "label": "Family 1: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "25.32"
+          ]
+        },
+        {
+          "id": "period1",
+          "label": "Family 1: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "60"
+          ]
+        },
+        {
+          "id": "offset2",
+          "label": "Family 2: offset (degrees)",
+          "type": "number",
+          "accepted": [
+            "45.00"
+          ]
+        },
+        {
+          "id": "period2",
+          "label": "Family 2: period (degrees)",
+          "type": "number",
+          "accepted": [
+            "60"
+          ]
+        }
+      ],
+      "solution": "Let t=tan3θ. Factor t²−3t−4=(t−4)(t+1)=0. Divide general solutions by 3. Hence 25.32° + 60°k; 45.00° + 60°k, k an integer."
+    },
+    {
+      "id": 620,
+      "text": "Find solutions of $1+\\tan^23\\theta-3\\tan3\\theta=5$ for $0^\\circ\\leq\\theta\\leq90^\\circ$. Enter all solutions in degrees (in any order) rounded to two decimal places.",
+      "fields": [
+        {
+          "id": "root1",
+          "label": "Solution 1",
+          "type": "number",
+          "accepted": [
+            "25.32"
+          ]
+        },
+        {
+          "id": "root2",
+          "label": "Solution 2",
+          "type": "number",
+          "accepted": [
+            "45.00"
+          ]
+        },
+        {
+          "id": "root3",
+          "label": "Solution 3",
+          "type": "number",
+          "accepted": [
+            "85.32"
+          ]
+        }
+      ],
+      "solution": "Take the general families from the previous question and restrict to the interval. Solutions: 25.32°, 45.00°, 85.32°.",
+      "anyOrder": true
+    },
+    {
+      "id": 621,
+      "text": "Sketch $y=\\tan3\\theta$ for $0^\\circ\\leq\\theta\\leq90^\\circ$ and illustrate the solutions to the preceding equation. Enter the graph features.",
+      "fields": [
+        {
+          "id": "a1",
+          "label": "First vertical asymptote (degrees)",
+          "type": "number",
+          "accepted": [
+            "30"
+          ]
+        },
+        {
+          "id": "a2",
+          "label": "Second vertical asymptote (degrees)",
+          "type": "number",
+          "accepted": [
+            "90"
+          ]
+        },
+        {
+          "id": "x1",
+          "label": "First intersection θ",
+          "type": "number",
+          "accepted": [
+            "25.32"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "Second intersection θ",
+          "type": "number",
+          "accepted": [
+            "45"
+          ]
+        },
+        {
+          "id": "x3",
+          "label": "Third intersection θ",
+          "type": "number",
+          "accepted": [
+            "85.32"
+          ]
+        }
+      ],
+      "solution": "The tangent has period 60° and asymptotes 30°,90°. The horizontal lines y=4 and y=−1 meet it at the listed solution angles."
+    },
+    {
+      "id": 622,
+      "text": "Solve $\\tan3\\theta<-1$ for $0^\\circ\\leq\\theta\\leq90^\\circ$.",
+      "fields": [
+        {
+          "id": "low",
+          "label": "Lower boundary (degrees)",
+          "type": "number",
+          "accepted": [
+            "30"
+          ]
+        },
+        {
+          "id": "high",
+          "label": "Upper boundary (degrees)",
+          "type": "number",
+          "accepted": [
+            "45"
+          ]
+        },
+        {
+          "id": "inclusive",
+          "label": "Endpoint inclusivity",
+          "type": "choice",
+          "accepted": [
+            "Neither included"
+          ],
+          "options": [
+            "Both included",
+            "Neither included",
+            "Only lower included",
+            "Only upper included"
+          ]
+        }
+      ],
+      "solution": "Between 30° and 90° the tangent increases from −∞ to +∞, crossing −1 at 45°. The solution is 30°<θ<45°, excluding the asymptote and equality."
+    },
+    {
+      "id": 623,
+      "text": "Prove the identity by completing the intermediate steps. $\\sin(A+B)-\\sin(A-B)=2\\cos A\\sin B$.",
+      "fields": [
+        {
+          "id": "one",
+          "label": "Coefficient of sin A cos B",
+          "type": "expression",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "two",
+          "label": "Coefficient of cos A sin B",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "Expand both compound-angle expressions and subtract. The sin A cos B terms cancel and the cos A sin B terms add."
+    },
+    {
+      "id": 624,
+      "text": "Solve $\\sin3x-\\sin x=0$ for $-180^\\circ\\leq x\\leq360^\\circ$. Enter all solutions in degrees (in any order).",
+      "fields": [
+        {
+          "id": "root1",
+          "label": "Solution 1",
+          "type": "number",
+          "accepted": [
+            "-180"
+          ]
+        },
+        {
+          "id": "root2",
+          "label": "Solution 2",
+          "type": "number",
+          "accepted": [
+            "-135"
+          ]
+        },
+        {
+          "id": "root3",
+          "label": "Solution 3",
+          "type": "number",
+          "accepted": [
+            "-45"
+          ]
+        },
+        {
+          "id": "root4",
+          "label": "Solution 4",
+          "type": "number",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "root5",
+          "label": "Solution 5",
+          "type": "number",
+          "accepted": [
+            "45"
+          ]
+        },
+        {
+          "id": "root6",
+          "label": "Solution 6",
+          "type": "number",
+          "accepted": [
+            "135"
+          ]
+        },
+        {
+          "id": "root7",
+          "label": "Solution 7",
+          "type": "number",
+          "accepted": [
+            "180"
+          ]
+        },
+        {
+          "id": "root8",
+          "label": "Solution 8",
+          "type": "number",
+          "accepted": [
+            "225"
+          ]
+        },
+        {
+          "id": "root9",
+          "label": "Solution 9",
+          "type": "number",
+          "accepted": [
+            "315"
+          ]
+        },
+        {
+          "id": "root10",
+          "label": "Solution 10",
+          "type": "number",
+          "accepted": [
+            "360"
+          ]
+        }
+      ],
+      "solution": "Use sin3x−sin x=2cos2x sin x. Thus sin x=0 or cos2x=0, producing x=180°k or 45°+90°k. Solutions: -180°, -135°, -45°, 0°, 45°, 135°, 180°, 225°, 315°, 360°.",
+      "anyOrder": true
+    },
+    {
+      "id": 625,
+      "text": "Sketch $y=\\sin3x$ and $y=\\sin x$ for $0^\\circ\\leq x\\leq360^\\circ$ and mark their intersections.",
+      "fields": [
+        {
+          "id": "period",
+          "label": "Period of sin 3x (degrees)",
+          "type": "number",
+          "accepted": [
+            "120"
+          ]
+        },
+        {
+          "id": "x1",
+          "label": "Intersection x-coordinate 1 (increasing order)",
+          "type": "number",
+          "accepted": [
+            "0"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "Intersection x-coordinate 2 (increasing order)",
+          "type": "number",
+          "accepted": [
+            "45"
+          ]
+        },
+        {
+          "id": "x3",
+          "label": "Intersection x-coordinate 3 (increasing order)",
+          "type": "number",
+          "accepted": [
+            "135"
+          ]
+        },
+        {
+          "id": "x4",
+          "label": "Intersection x-coordinate 4 (increasing order)",
+          "type": "number",
+          "accepted": [
+            "180"
+          ]
+        },
+        {
+          "id": "x5",
+          "label": "Intersection x-coordinate 5 (increasing order)",
+          "type": "number",
+          "accepted": [
+            "225"
+          ]
+        },
+        {
+          "id": "x6",
+          "label": "Intersection x-coordinate 6 (increasing order)",
+          "type": "number",
+          "accepted": [
+            "315"
+          ]
+        },
+        {
+          "id": "x7",
+          "label": "Intersection x-coordinate 7 (increasing order)",
+          "type": "number",
+          "accepted": [
+            "360"
+          ]
+        }
+      ],
+      "solution": "The functions agree where 2cos2x sin x=0: x=0°,45°,135°,180°,225°,315°,360°. The period of sin3x is 120°."
+    },
+    {
+      "id": 626,
+      "text": "Solve $\\cos2x=\\sin x$ for $0^\\circ\\leq x\\leq360^\\circ$. Enter all solutions in degrees (in any order).",
+      "fields": [
+        {
+          "id": "root1",
+          "label": "Solution 1",
+          "type": "number",
+          "accepted": [
+            "30"
+          ]
+        },
+        {
+          "id": "root2",
+          "label": "Solution 2",
+          "type": "number",
+          "accepted": [
+            "150"
+          ]
+        },
+        {
+          "id": "root3",
+          "label": "Solution 3",
+          "type": "number",
+          "accepted": [
+            "270"
+          ]
+        }
+      ],
+      "solution": "Put s=sin x; 1−2s²=s gives (2s−1)(s+1)=0. Thus sin x=1/2 or −1. Solutions: 30°, 150°, 270°.",
+      "anyOrder": true
+    },
+    {
+      "id": 627,
+      "text": "Sketch $y=\\cos2x$ and $y=\\sin x$ for $0^\\circ\\leq x\\leq360^\\circ$. Indicate the intersections.",
+      "fields": [
+        {
+          "id": "period",
+          "label": "Period of cos 2x (degrees)",
+          "type": "number",
+          "accepted": [
+            "180"
+          ]
+        },
+        {
+          "id": "x1",
+          "label": "First intersection x",
+          "type": "number",
+          "accepted": [
+            "30"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "Second intersection x",
+          "type": "number",
+          "accepted": [
+            "150"
+          ]
+        },
+        {
+          "id": "x3",
+          "label": "Third intersection x",
+          "type": "number",
+          "accepted": [
+            "270"
+          ]
+        },
+        {
+          "id": "y3",
+          "label": "y at third intersection",
+          "type": "expression",
+          "accepted": [
+            "-1"
+          ]
+        }
+      ],
+      "solution": "From the preceding equation, the intersections are (30°,½), (150°,½), and (270°,−1). Cos2x has period 180°."
+    },
+    {
+      "id": 628,
+      "text": "The graphs show $f(x)=a\\sin x$ and $g(x)=\\cos bx$ for $0^\\circ\\leq x\\leq360^\\circ$. Explain why a=2 and b=1/2 by identifying the amplitude and period.",
+      "fields": [
+        {
+          "id": "amp",
+          "label": "Amplitude of f",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "period",
+          "label": "Period of g (degrees)",
+          "type": "number",
+          "accepted": [
+            "720"
+          ]
+        },
+        {
+          "id": "b",
+          "label": "b",
+          "type": "expression",
+          "accepted": [
+            "1/2"
+          ]
+        }
+      ],
+      "solution": "The sine graph reaches 2 and −2, so a=2. The cosine graph completes half a cycle in 360°, so its period is 720° and b=360/720=1/2.",
+      "diagramType": "image",
+      "image": "pspicture/0ed8485408a55bc0edf23db78512b285.png"
+    },
+    {
+      "id": 629,
+      "text": "The graphs show $f(x)=a\\sin x$ and $g(x)=\\cos bx$ for $0^\\circ\\leq x\\leq360^\\circ$. For how many x-values does f(x)−g(x)=0?",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Answer",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "The curves meet three times in the interval, near 29°, 180°, and 331°.",
+      "diagramType": "image",
+      "image": "pspicture/0ed8485408a55bc0edf23db78512b285.png"
+    },
+    {
+      "id": 630,
+      "text": "The graphs show $f(x)=a\\sin x$ and $g(x)=\\cos bx$ for $0^\\circ\\leq x\\leq360^\\circ$. Use the graph to solve f(x)−g(x)=1. Estimate to the nearest degree; check numerically if necessary.",
+      "fields": [
+        {
+          "id": "x1",
+          "label": "First x (degrees)",
+          "type": "number",
+          "accepted": [
+            "67"
+          ]
+        },
+        {
+          "id": "x2",
+          "label": "Second x (degrees)",
+          "type": "number",
+          "accepted": [
+            "137"
+          ]
+        },
+        {
+          "id": "x3",
+          "label": "Third x (degrees)",
+          "type": "number",
+          "accepted": [
+            "360"
+          ]
+        }
+      ],
+      "solution": "The vertical separation f−g is 1 at three places: 67°, 137°, 360°. The source memo lists only 360°; the two additional intersections follow by solving 2sin x−cos(x/2)=1 numerically.",
+      "review": "Source memo omits two solutions; all three are included.",
+      "diagramType": "image",
+      "image": "pspicture/0ed8485408a55bc0edf23db78512b285.png"
+    },
+    {
+      "id": 631,
+      "text": "The graphs show $f(x)=a\\sin x$ and $g(x)=\\cos bx$ for $0^\\circ\\leq x\\leq360^\\circ$. Solve $a\\sin x=\\cos bx$ on the given interval using trigonometric identities. Enter all solutions in degrees (in any order) rounded to two decimal places.",
+      "fields": [
+        {
+          "id": "root1",
+          "label": "Solution 1",
+          "type": "number",
+          "accepted": [
+            "28.96"
+          ]
+        },
+        {
+          "id": "root2",
+          "label": "Solution 2",
+          "type": "number",
+          "accepted": [
+            "180.00"
+          ]
+        },
+        {
+          "id": "root3",
+          "label": "Solution 3",
+          "type": "number",
+          "accepted": [
+            "331.04"
+          ]
+        }
+      ],
+      "solution": "Substitute a=2, b=1/2. Then 2sin x−cos(x/2)=cos(x/2)(4sin(x/2)−1)=0. The first factor gives 180°; the second gives x/2=arcsin(1/4) or 180°−arcsin(1/4). Solutions: 28.96°, 180.00°, 331.04°.",
+      "anyOrder": true,
+      "diagramType": "image",
+      "image": "pspicture/0ed8485408a55bc0edf23db78512b285.png"
+    },
+    {
+      "id": 632,
+      "text": "The graphs show $f(x)=a\\sin x$ and $g(x)=\\cos bx$ for $0^\\circ\\leq x\\leq360^\\circ$. For which x-values is $\\frac12\\cos(x/2)\\leq\\sin x$? Enter boundaries to 2 decimal places, in increasing order.",
+      "fields": [
+        {
+          "id": "a",
+          "label": "First interval start",
+          "type": "number",
+          "accepted": [
+            "28.96"
+          ]
+        },
+        {
+          "id": "b",
+          "label": "First interval end",
+          "type": "number",
+          "accepted": [
+            "180.00"
+          ]
+        },
+        {
+          "id": "c",
+          "label": "Second interval start",
+          "type": "number",
+          "accepted": [
+            "331.04"
+          ]
+        },
+        {
+          "id": "d",
+          "label": "Second interval end",
+          "type": "number",
+          "accepted": [
+            "360.00"
+          ]
+        },
+        {
+          "id": "inclusive",
+          "label": "Are all endpoints included?",
+          "type": "choice",
+          "accepted": [
+            "Yes"
+          ],
+          "options": [
+            "Yes",
+            "No"
+          ]
+        }
+      ],
+      "solution": "This is f−g≥0. By the three intersections and the sign of the difference on each interval, the solution is [28.96°,180°] ∪ [331.04°,360°].",
+      "diagramType": "image",
+      "image": "pspicture/0ed8485408a55bc0edf23db78512b285.png"
+    },
+    {
+      "id": 633,
+      "text": "Prove the identity by completing the intermediate steps. In right triangle ABC, AB=c, BC=a, CA=b and angle C=90°. Show $\\sin2A=2ab/c^2$.",
+      "fields": [
+        {
+          "id": "sin",
+          "label": "sin A",
+          "type": "expression",
+          "accepted": [
+            "a/c"
+          ]
+        },
+        {
+          "id": "cos",
+          "label": "cos A",
+          "type": "expression",
+          "accepted": [
+            "b/c"
+          ]
+        }
+      ],
+      "solution": "sin2A=2sin A cos A=2(a/c)(b/c)=2ab/c².",
+      "diagramType": "image",
+      "image": "tikzpicture/cd6b7e088124ca969789a51d3663d3e3.png"
+    },
+    {
+      "id": 634,
+      "text": "Prove the identity by completing the intermediate steps. In right triangle ABC, AB=c, BC=a, CA=b and angle C=90°. Show $\\cos2A=(b^2-a^2)/c^2$.",
+      "fields": [
+        {
+          "id": "cos",
+          "label": "cos² A",
+          "type": "expression",
+          "accepted": [
+            "b^2/c^2"
+          ]
+        },
+        {
+          "id": "sin",
+          "label": "sin² A",
+          "type": "expression",
+          "accepted": [
+            "a^2/c^2"
+          ]
+        }
+      ],
+      "solution": "cos2A=cos²A−sin²A=(b²−a²)/c².",
+      "diagramType": "image",
+      "image": "tikzpicture/cd6b7e088124ca969789a51d3663d3e3.png"
+    },
+    {
+      "id": 635,
+      "text": "Given the graphs $f(\\theta)=p\\sin k\\theta$ and $g(\\theta)=q\\tan\\theta$, determine p, k and q.",
+      "fields": [
+        {
+          "id": "p",
+          "label": "p",
+          "type": "expression",
+          "accepted": [
+            "3/2"
+          ]
+        },
+        {
+          "id": "k",
+          "label": "k",
+          "type": "expression",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "q",
+          "label": "q",
+          "type": "expression",
+          "accepted": [
+            "-3/2"
+          ]
+        }
+      ],
+      "solution": "The sine graph has amplitude 1.5 and period 180°, so p=3/2 and k=2. The tangent graph is reflected and is −1.5 at 45°, giving q=−3/2.",
+      "diagramType": "image",
+      "image": "pspicture/dde397dcd495158b64581797eec6e091.png"
+    },
+    {
+      "id": 636,
+      "text": "Prove the identity by completing the intermediate steps. RST is an acute-angled triangle with RS=ST=t. Show that its area is $t^2\\sin T\\cos T$. Use u for angle T.",
+      "fields": [
+        {
+          "id": "s",
+          "label": "Angle S (degrees)",
+          "type": "expression",
+          "accepted": [
+            "180-2*u"
+          ]
+        },
+        {
+          "id": "area",
+          "label": "Area from double angle",
+          "type": "expression",
+          "accepted": [
+            "t^2*sin(u)*cos(u)"
+          ]
+        }
+      ],
+      "solution": "The base angles R and T are equal, so S=180°−2T. Area=½t²sin S=½t²sin2T=t²sin T cos T.",
+      "diagramType": "image",
+      "image": "tikzpicture/cd6b7e088124ca969789a51d3663d3e3.png"
+    },
+    {
+      "id": 637,
+      "text": "RSTU is cyclic with RU=6 cm, UT=7.5 cm, RT=11 cm and RS=9.5 cm. Calculate angle U to one decimal place.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Angle U (degrees)",
+          "type": "number",
+          "accepted": [
+            "108.6"
+          ]
+        }
+      ],
+      "solution": "Cos U=(6²+7.5²−11²)/(2×6×7.5) by the cosine rule. The angle is 108.6°.",
+      "diagramType": "image",
+      "image": "tikzpicture/1364208b3394402912241d6b58595363.png"
+    },
+    {
+      "id": 638,
+      "text": "RSTU is cyclic with RU=6 cm, UT=7.5 cm, RT=11 cm and RS=9.5 cm. Calculate angle S to one decimal place.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Angle S (degrees)",
+          "type": "number",
+          "accepted": [
+            "71.4"
+          ]
+        }
+      ],
+      "solution": "Opposite angles of a cyclic quadrilateral are supplementary, so S=180°−U. The angle is 71.4°.",
+      "diagramType": "image",
+      "image": "tikzpicture/1364208b3394402912241d6b58595363.png"
+    },
+    {
+      "id": 639,
+      "text": "RSTU is cyclic with RU=6 cm, UT=7.5 cm, RT=11 cm and RS=9.5 cm. Calculate angle RTS to one decimal place.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Angle RTS (degrees)",
+          "type": "number",
+          "accepted": [
+            "54.9"
+          ]
+        }
+      ],
+      "solution": "In triangle RST, sin(RTS)/9.5=sin(S)/11. The supplementary sine angle would make the sum of angles exceed 180°, so take the acute solution. The angle is 54.9°.",
+      "diagramType": "image",
+      "image": "tikzpicture/1364208b3394402912241d6b58595363.png"
+    },
+    {
+      "id": 640,
+      "text": "Prove the identity by completing the intermediate steps. BCDE is cyclic in a horizontal plane. AB is a vertical pole with base B. Elevation from E to A is x°, angle CDE=y°, and BE=BC. Show $\\angle BCE=y/2$.",
+      "fields": [
+        {
+          "id": "b",
+          "label": "Angle CBE (degrees)",
+          "type": "expression",
+          "accepted": [
+            "180-y"
+          ]
+        },
+        {
+          "id": "e",
+          "label": "Angle BEC (degrees)",
+          "type": "expression",
+          "accepted": [
+            "y/2"
+          ]
+        }
+      ],
+      "solution": "Opposite angles in a cyclic quadrilateral are supplementary, so CBE=180°−y. Base angles BCE and BEC are equal because BE=BC; each is y/2.",
+      "diagramType": "image",
+      "image": "tikzpicture/7ee3d13b9ed352f6948b8a47123ed720.png"
+    },
+    {
+      "id": 641,
+      "text": "Prove the identity by completing the intermediate steps. BCDE is cyclic in a horizontal plane. AB is a vertical pole with base B. Elevation from E to A is x°, angle CDE=y°, and BE=BC. Show $CE=2BE\\cos(y/2)$. Use b=BE.",
+      "fields": [
+        {
+          "id": "rule",
+          "label": "CE from sine rule",
+          "type": "expression",
+          "accepted": [
+            "b*sin(y)/sin(y/2)"
+          ]
+        }
+      ],
+      "solution": "By the sine rule, CE=b sin(180°−y)/sin(y/2). Replace sin y by 2sin(y/2)cos(y/2) and cancel.",
+      "diagramType": "image",
+      "image": "tikzpicture/7ee3d13b9ed352f6948b8a47123ed720.png"
+    },
+    {
+      "id": 642,
+      "text": "BCDE is cyclic in a horizontal plane. AB is a vertical pole with base B. Elevation from E to A is x°, angle CDE=y°, and BE=BC. If AB=2.6 m, x=37°, y=109°, calculate CE to 2 decimal places.",
+      "fields": [
+        {
+          "id": "be",
+          "label": "BE (m)",
+          "type": "number",
+          "accepted": [
+            "3.45"
+          ]
+        },
+        {
+          "id": "ce",
+          "label": "CE (m)",
+          "type": "number",
+          "accepted": [
+            "4.01"
+          ]
+        }
+      ],
+      "solution": "BE=2.6/tan37°. CE=2BE cos(109°/2)≈4.01 m.",
+      "diagramType": "image",
+      "image": "tikzpicture/7ee3d13b9ed352f6948b8a47123ed720.png"
+    },
+    {
+      "id": 643,
+      "text": "A rectangular box has SR=8 cm, PS=6 cm and PA=4 cm. Its lid ABCD is opened 30° to position XYCD. Give the length, breadth and diagonal of the lid XYCD.",
+      "fields": [
+        {
+          "id": "length",
+          "label": "Length (cm)",
+          "type": "expression",
+          "accepted": [
+            "8"
+          ]
+        },
+        {
+          "id": "width",
+          "label": "Breadth (cm)",
+          "type": "expression",
+          "accepted": [
+            "6"
+          ]
+        },
+        {
+          "id": "diag",
+          "label": "Diagonal (cm)",
+          "type": "expression",
+          "accepted": [
+            "10"
+          ]
+        }
+      ],
+      "solution": "Opening the lid leaves its dimensions unchanged: 8 cm by 6 cm. Pythagoras gives √(8²+6²)=10 cm.",
+      "diagramType": "image",
+      "image": [
+        "tikzpicture/f535d0a35bc53aaff8a53e5716382da1.png",
+        "tikzpicture/25fc5eac50e5fc6dec044c70de16a4aa.png"
+      ]
+    },
+    {
+      "id": 644,
+      "text": "A rectangular box has SR=8 cm, PS=6 cm and PA=4 cm. Its lid ABCD is opened 30° to position XYCD. Calculate XZ, the perpendicular height of X above the base of the box.",
+      "fields": [
+        {
+          "id": "xt",
+          "label": "XT (cm)",
+          "type": "expression",
+          "accepted": [
+            "3"
+          ]
+        },
+        {
+          "id": "xz",
+          "label": "XZ (cm)",
+          "type": "expression",
+          "accepted": [
+            "7"
+          ]
+        }
+      ],
+      "solution": "XT=XD sin30°=6×½=3 cm. TZ=PA=4 cm, so XZ=7 cm.",
+      "diagramType": "image",
+      "image": [
+        "tikzpicture/f535d0a35bc53aaff8a53e5716382da1.png",
+        "tikzpicture/25fc5eac50e5fc6dec044c70de16a4aa.png"
+      ]
+    },
+    {
+      "id": 645,
+      "text": "A rectangular box has SR=8 cm, PS=6 cm and PA=4 cm. Its lid ABCD is opened 30° to position XYCD. Calculate $\\frac{\\sin\\angle XZC}{\\sin\\angle XCZ}$.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Ratio",
+          "type": "expression",
+          "accepted": [
+            "10/7"
+          ]
+        }
+      ],
+      "solution": "Apply sine rule in triangle XZC: sin XZC/XC=sin XCZ/XZ. The ratio is XC/XZ=10/7.",
+      "diagramType": "image",
+      "image": [
+        "tikzpicture/f535d0a35bc53aaff8a53e5716382da1.png",
+        "tikzpicture/25fc5eac50e5fc6dec044c70de16a4aa.png"
+      ]
+    },
+    {
+      "id": 646,
+      "text": "AB is a vertical pole on horizontal plane BCD. DC=a metres, elevation from D to A is θ, angle ACD=α, angle ADC=β. Name the two right angles marked at the base of the pole.",
+      "fields": [
+        {
+          "id": "c",
+          "label": "Right angle involving C",
+          "type": "text",
+          "accepted": [
+            "ABC",
+            "CBA"
+          ]
+        },
+        {
+          "id": "d",
+          "label": "Right angle involving D",
+          "type": "text",
+          "accepted": [
+            "ABD",
+            "DBA"
+          ]
+        }
+      ],
+      "solution": "AB is perpendicular to the horizontal plane BCD, so ABC and ABD are right angles.",
+      "diagramType": "image",
+      "image": "tikzpicture/8434da65f80c00f7d67f71daf768a585.png"
+    },
+    {
+      "id": 647,
+      "text": "Prove the identity by completing the intermediate steps. AB is a vertical pole on horizontal plane BCD. DC=a metres, elevation from D to A is θ, angle ACD=α, angle ADC=β. Show $AB=\\frac{a\\sin\\alpha\\sin\\theta}{\\sin(\\alpha+\\beta)}$. Use u=α, v=β and t=θ.",
+      "fields": [
+        {
+          "id": "ad",
+          "label": "AD from sine rule",
+          "type": "expression",
+          "accepted": [
+            "a*sin(u)/sin(u+v)"
+          ]
+        },
+        {
+          "id": "ratio",
+          "label": "AB/AD",
+          "type": "expression",
+          "accepted": [
+            "sin(t)"
+          ]
+        }
+      ],
+      "solution": "In triangle ADC, angle DAC=180°−(α+β). Sine rule gives AD=a sinα/sin(α+β). In right triangle ABD, AB=AD sinθ. Substitute.",
+      "diagramType": "image",
+      "image": "tikzpicture/8434da65f80c00f7d67f71daf768a585.png"
+    },
+    {
+      "id": 648,
+      "text": "Prove the identity by completing the intermediate steps. AB is a vertical pole on horizontal plane BCD. DC=a metres, elevation from D to A is θ, angle ACD=α, angle ADC=β. If AD=AC, show $AB=\\frac{a\\sin\\theta}{2\\cos\\alpha}$. Use u=α, v=β and t=θ.",
+      "fields": [
+        {
+          "id": "beta",
+          "label": "β in terms of α",
+          "type": "expression",
+          "accepted": [
+            "u"
+          ]
+        },
+        {
+          "id": "den",
+          "label": "sin(α+β) using the double-angle identity",
+          "type": "expression",
+          "accepted": [
+            "2*sin(u)*cos(u)"
+          ]
+        }
+      ],
+      "solution": "Since AD=AC, α=β. Substitute β=α in the formula from the preceding question and use sin2α=2sinα cosα. Cancel sinα.",
+      "diagramType": "image",
+      "image": "tikzpicture/8434da65f80c00f7d67f71daf768a585.png"
+    },
+    {
+      "id": 649,
+      "text": "AB is a vertical pole on horizontal plane BCD. DC=a metres, elevation from D to A is θ, angle ACD=α, angle ADC=β. Find AB if a=13 m, θ=33°, α=β=65°. Round to one decimal place.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "AB (m)",
+          "type": "number",
+          "accepted": [
+            "8.4"
+          ]
+        }
+      ],
+      "solution": "AB=13 sin33°/(2cos65°)≈8.4 m.",
+      "diagramType": "image",
+      "image": "tikzpicture/8434da65f80c00f7d67f71daf768a585.png"
+    },
+    {
+      "id": 650,
+      "text": "Prove the identity by completing the intermediate steps. AB is a flagpole on top of a building BC. AB=f units; D is on ground level with C. Elevation angles from D to A and B are α and β. Show $f=\\frac{BC\\sin(\\alpha-\\beta)}{\\sin\\beta\\cos\\alpha}$. Use h=BC, a=α and b=β.",
+      "fields": [
+        {
+          "id": "db",
+          "label": "DB",
+          "type": "expression",
+          "accepted": [
+            "h/sin(b)"
+          ]
+        },
+        {
+          "id": "ab",
+          "label": "AB in terms of DB (use d=DB)",
+          "type": "expression",
+          "accepted": [
+            "d*sin(a-b)/cos(a)"
+          ]
+        }
+      ],
+      "solution": "In right triangle BDC, DB=BC/sinβ. In ABD, sine rule gives AB=DB sin(α−β)/sin(90°−α)=DB sin(α−β)/cosα. Substitute.",
+      "diagramType": "image",
+      "image": "tikzpicture/f608037365d9371b64d46750e12f75f9.png"
+    },
+    {
+      "id": 651,
+      "text": "AB is a flagpole on top of a building BC. AB=f units; D is on ground level with C. Elevation angles from D to A and B are α and β. Calculate the flagpole height to the nearest metre when BC=7 m, α=63°, β=57°.",
+      "fields": [
+        {
+          "id": "answer",
+          "label": "Height (m)",
+          "type": "number",
+          "accepted": [
+            "2"
+          ]
+        }
+      ],
+      "solution": "AB=7sin(63°−57°)/(sin57° cos63°)≈1.92 m, so 2 m.",
+      "diagramType": "image",
+      "image": "tikzpicture/f608037365d9371b64d46750e12f75f9.png"
     }
   ]
 }
