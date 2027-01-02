@@ -1,5 +1,5 @@
 {
-  "attribution": "Original practice questions, diagrams and solutions by The Dancing Tutor. Curriculum reference: DBE Grade 12 Life Sciences Learner Textbook, Chapters 1–2 (printed pp. 6–60); DBE 2021 examination guidelines, DNA and meiosis topics. No textbook exercise or illustration is reproduced.",
+  "attribution": "Original practice questions, diagrams and solutions by The Dancing Tutor. Curriculum reference: DBE Grade 12 Life Sciences Learner Textbook, Chapters 1–3 (printed pp. 6–69); DBE 2021 examination guidelines, DNA, meiosis and vertebrate reproductive strategies. No textbook exercise or illustration is reproduced.",
   "referenceUrl": "https://www.education.gov.za/Portals/0/Documents/Manuals/Digital%20Content/Grade%2010-12%20Life%20Science_2020/Grade%2012%20Life%20Sciences_Learner%20Book.pdf",
   "questions": [
     {
@@ -865,6 +865,330 @@
       "intro": "",
       "question": "<p>A micrograph shows two cell nuclei, each with three duplicated chromosomes. The original diploid cell had six chromosomes. Select the best interpretation.</p>",
       "answer": "<p>After meiosis I, the two nuclei are haploid but still contain replicated chromosomes.</p>"
+    },
+    {
+      "id": 97,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.1 — Fertilisation strategies",
+      "intro": "",
+      "question": "<p>A population of stream-breeding amphibians releases eggs and sperm into shallow water. Name the type of fertilisation and identify one property of water that helps gametes meet.</p>",
+      "answer": "<p>Fertilisation occurs outside the female's body. A watery medium allows sperm to move towards eggs.</p>"
+    },
+    {
+      "id": 98,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.1 — Fertilisation strategies",
+      "intro": "",
+      "question": "<p>In a fictional reptile species, the sperm joins the egg before the egg leaves the female. What is the fertilisation strategy?</p>",
+      "answer": "<p>The fusion of gametes occurs inside the female's body, so fertilisation is internal.</p>"
+    },
+    {
+      "id": 99,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.1 — Fertilisation strategies",
+      "intro": "",
+      "question": "<p>In a freshwater fish species, the adults arrive at a spawning site at the same time. Which two features would most directly increase the chance of gametes meeting?</p>",
+      "answer": "<p>Releasing many gametes close together in space and time increases the likelihood that sperm reach eggs.</p>"
+    },
+    {
+      "id": 100,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.1 — Fertilisation strategies",
+      "intro": "",
+      "question": "<p>An animal lives in a dry habitat. Why can internal fertilisation be advantageous compared with fertilisation in exposed pools?</p>",
+      "answer": "<p>Internal fertilisation reduces dependence on external water for sperm movement and limits exposure of gametes to drying conditions.</p>"
+    },
+    {
+      "id": 101,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.1 — Fertilisation strategies",
+      "intro": "",
+      "question": "<p>Classify the fertilisation in these two observed vertebrates. Species P is a pond fish whose eggs and sperm fuse in water; species Q is a ground-nesting bird whose eggs are fertilised before being laid.</p>",
+      "answer": "<p>P has external fertilisation, while Q has internal fertilisation. Laying eggs does not by itself indicate external fertilisation.</p>"
+    },
+    {
+      "id": 102,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.1 — Fertilisation strategies",
+      "intro": "",
+      "question": "<p>A learner argues that any vertebrate laying eggs must use external fertilisation. Select the observation that disproves the claim.</p>",
+      "answer": "<p>An egg-laying bird can use internal fertilisation; the site of fertilisation and the site of embryo development are different aspects of reproduction.</p>"
+    },
+    {
+      "id": 103,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.2 — Ovipary, ovovivipary and vivipary",
+      "intro": "",
+      "question": "<p>A desert lizard lays fertilised eggs in a nest. The embryo develops outside the female, using nutrients stored in the egg. Name this reproductive strategy.</p>",
+      "answer": "<p>Ovipary involves eggs being laid and embryonic development continuing outside the maternal body.</p>"
+    },
+    {
+      "id": 104,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.2 — Ovipary, ovovivipary and vivipary",
+      "intro": "",
+      "question": "<p>In a hypothetical snake species, eggs are retained inside the female until they hatch. The developing young obtain nutrients from egg yolk rather than directly from the mother. Identify the strategy.</p>",
+      "answer": "<p>In ovovivipary the eggs remain within the female until hatching, and the embryos rely mainly on stored yolk.</p>"
+    },
+    {
+      "id": 105,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.2 — Ovipary, ovovivipary and vivipary",
+      "intro": "",
+      "question": "<p>A hoofed mammal carries a developing embryo and supplies nutrients through a placenta. Name the reproductive strategy and the structure through which nutrients are exchanged.</p>",
+      "answer": "<p>This is vivipary. In placental mammals the placenta allows exchange between maternal and embryonic blood supplies.</p>"
+    },
+    {
+      "id": 106,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.2 — Ovipary, ovovivipary and vivipary",
+      "intro": "",
+      "question": "<p>For each fictional species choose the reproductive mode. Species A lays eggs in gravel. Species B retains eggs until hatching, with yolk as the nutrient source. Species C carries young that receive nourishment through a placenta.</p>",
+      "answer": "<p>A lays eggs, B retains yolk-dependent eggs until hatching, and C receives maternal nourishment during development.</p>"
+    },
+    {
+      "id": 107,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.2 — Ovipary, ovovivipary and vivipary",
+      "intro": "",
+      "question": "<p>Which distinction is the most useful when comparing ovovivipary with vivipary in the examples used in this chapter?</p>",
+      "answer": "<p>Both can produce live young. The main contrast in the CAPS examples is the source of embryonic nourishment.</p>"
+    },
+    {
+      "id": 108,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.2 — Ovipary, ovovivipary and vivipary",
+      "intro": "",
+      "question": "<p>A species retains its eggs while the embryos develop. What additional observation would support ovovivipary rather than placental vivipary?</p>",
+      "answer": "<p>Yolk-based nourishment in retained eggs is characteristic of ovovivipary.</p>"
+    },
+    {
+      "id": 109,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.3 — The amniotic egg",
+      "intro": "<p>Diagram description: Simplified cross-section of an egg. A points to the thick tan outer boundary, B to the thin green line just inside it, C to the blue oval boundary around the embryo, and D to the golden oval below the embryo.</p>",
+      "question": "<p>In the simplified egg cross-section, identify structures A, B, C and D.</p>",
+      "answer": "<p>A is the shell, B the chorion, C the amnion and D the yolk sac. They respectively provide outer protection, aid exchange, surround the embryo with protective fluid and supply stored nutrients.</p>"
+    },
+    {
+      "id": 110,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.3 — The amniotic egg",
+      "intro": "",
+      "question": "<p>An embryo is surrounded by a fluid-filled sac. Name the membrane enclosing this fluid and identify the main benefit of the fluid during movement of the egg.</p>",
+      "answer": "<p>The amnion encloses amniotic fluid, which cushions and protects the developing embryo.</p>"
+    },
+    {
+      "id": 111,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.3 — The amniotic egg",
+      "intro": "",
+      "question": "<p>Name the extra-embryonic structure that stores nitrogenous wastes and may also assist gas exchange in an amniotic egg.</p>",
+      "answer": "<p>The allantois collects waste and, alongside the chorion, plays a role in gaseous exchange.</p>"
+    },
+    {
+      "id": 112,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.3 — The amniotic egg",
+      "intro": "",
+      "question": "<p>An intact egg has a shell with microscopic pores. Select TWO functions of this shell that contribute to successful development on land.</p>",
+      "answer": "<p>A porous protective shell limits drying while still allowing oxygen and carbon dioxide to diffuse.</p>"
+    },
+    {
+      "id": 113,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.3 — The amniotic egg",
+      "intro": "",
+      "question": "<p>Match each need to a structure in an amniotic egg: (a) a reservoir of nutrients; (b) a membrane close to the shell involved in respiratory gas exchange.</p>",
+      "answer": "<p>The yolk sac provides stored nourishment and the chorion forms an outer membrane involved in gas exchange.</p>"
+    },
+    {
+      "id": 114,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.3 — The amniotic egg",
+      "intro": "",
+      "question": "<p>A fictional egg develops a fault that greatly reduces its shell's permeability to oxygen. Which process is most directly affected and what is the most likely consequence for the embryo?</p>",
+      "answer": "<p>Oxygen is required for aerobic respiration, which releases energy needed for development.</p>"
+    },
+    {
+      "id": 115,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.4 — Precocial and altricial development",
+      "intro": "<p>Diagram description: Observation table showing two fictional birds. At hatching, species R eyes open, has down, walks. Species S eyes closed, little down, stays in nest.</p>",
+      "question": "<p>Using the observations of species R and S, classify their development at hatching.</p>",
+      "answer": "<p>R is mobile and relatively developed at hatching, indicating precocial development. S is less developed and more dependent on care, indicating altricial development.</p>"
+    },
+    {
+      "id": 116,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.4 — Precocial and altricial development",
+      "intro": "",
+      "question": "<p>A newborn antelope can stand and follow its parent shortly after birth. Name the development pattern.</p>",
+      "answer": "<p>Relatively mature, mobile offspring at birth show precocial development.</p>"
+    },
+    {
+      "id": 117,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.4 — Precocial and altricial development",
+      "intro": "",
+      "question": "<p>A nestling remains in the nest with limited mobility and depends on adults for food and warmth. Name its development pattern.</p>",
+      "answer": "<p>Altricial young are born or hatched less developed and require substantial parental care.</p>"
+    },
+    {
+      "id": 118,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.4 — Precocial and altricial development",
+      "intro": "",
+      "question": "<p>Select TWO observations that would support classifying a hatchling as precocial.</p>",
+      "answer": "<p>Early mobility and open eyes are typical evidence of relatively advanced development at hatching.</p>"
+    },
+    {
+      "id": 119,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.4 — Precocial and altricial development",
+      "intro": "",
+      "question": "<p>Two birds have altricial young. Which parental behaviour is especially important during the early nestling period?</p>",
+      "answer": "<p>Altricial nestlings often cannot gather their own food and depend on adults to feed them.</p>"
+    },
+    {
+      "id": 120,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.4 — Precocial and altricial development",
+      "intro": "",
+      "question": "<p>A learner claims that precocial young never receive parental care. Which example is the clearest counterexample?</p>",
+      "answer": "<p>Precocial young may move and feed relatively independently but still benefit from protection, guidance and other parental care.</p>"
+    },
+    {
+      "id": 121,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.5 — Parental care and reproductive success",
+      "intro": "",
+      "question": "<p>A nest-building fish defends its eggs until they hatch. Which direct benefit is most likely to improve reproductive success?</p>",
+      "answer": "<p>Guarding young or eggs can reduce predation, increasing the chance that offspring survive.</p>"
+    },
+    {
+      "id": 122,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.5 — Parental care and reproductive success",
+      "intro": "",
+      "question": "<p>A parent bird sits on eggs, adjusting its position to maintain warmth. Name this behaviour and select its benefit.</p>",
+      "answer": "<p>Incubation maintains an appropriate thermal environment for developing eggs.</p>"
+    },
+    {
+      "id": 123,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.5 — Parental care and reproductive success",
+      "intro": "",
+      "question": "<p>A fictional population of small mammals produces relatively few young but feeds and protects them for an extended period. What trade-off is illustrated?</p>",
+      "answer": "<p>Intensive care can increase survival per offspring, but it costs parental time and energy. Outcomes depend on the environment.</p>"
+    },
+    {
+      "id": 124,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.5 — Parental care and reproductive success",
+      "intro": "",
+      "question": "<p>Select TWO behaviours that count as parental care after fertilisation.</p>",
+      "answer": "<p>Feeding and guarding are adult behaviours that can directly benefit offspring.</p>"
+    },
+    {
+      "id": 125,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.5 — Parental care and reproductive success",
+      "intro": "",
+      "question": "<p>A fictional fish produces 160 eggs and 40 survive to a specified juvenile stage. What percentage of the original eggs survived? Enter a number without the percent sign.</p>",
+      "answer": "<p>Survival = 40 ÷ 160 × 100 = 25%.</p>"
+    },
+    {
+      "id": 126,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.5 — Parental care and reproductive success",
+      "intro": "",
+      "question": "<p>Two same-species nests are monitored. Nest X starts with 12 hatchlings and 9 survive; nest Y starts with 16 hatchlings and 8 survive. Calculate the survival percentage in each nest.</p>",
+      "answer": "<p>X: 9 ÷ 12 × 100 = 75%. Y: 8 ÷ 16 × 100 = 50%. A percentage allows comparison despite unequal starting numbers.</p>"
+    },
+    {
+      "id": 127,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.6 — Mixed data and investigation",
+      "intro": "<p>Diagram description: Illustrative bar chart of juvenile survival from 60 eggs per group: Group A 42, group B 24, group C 36. The vertical axis runs from 0 to 60.</p>",
+      "question": "<p>The graph shows invented observations of juvenile survival in three groups of the same species: A had continuous guarding, B no guarding, and C intermittent guarding. Each began with 60 eggs. Which group had the highest survival percentage, and what was that percentage?</p>",
+      "answer": "<p>Group A had 42 survivors. 42 ÷ 60 × 100 = 70%. The invented results illustrate an association, not proof of causation.</p>"
+    },
+    {
+      "id": 128,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.6 — Mixed data and investigation",
+      "intro": "",
+      "question": "<p>In a classroom dataset, guarded nests averaged 35 surviving young per 50 eggs and unguarded nests averaged 20 per 50. How many percentage points higher was survival in guarded nests?</p>",
+      "answer": "<p>Guarded: 35 ÷ 50 × 100 = 70%. Unguarded: 20 ÷ 50 × 100 = 40%. Difference: 30 percentage points.</p>"
+    },
+    {
+      "id": 129,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.6 — Mixed data and investigation",
+      "intro": "",
+      "question": "<p>Researchers compare previously recorded survival rates of the same bird species at nests with different lengths of parental attendance. Identify the independent variable and the dependent variable in their comparison.</p>",
+      "answer": "<p>Parental attendance is the factor being compared; the outcome measured is survival rate.</p>"
+    },
+    {
+      "id": 130,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.6 — Mixed data and investigation",
+      "intro": "",
+      "question": "<p>A research group compares species of different sizes to investigate parental care and survival. Which method would improve the validity of a comparison of parental care itself?</p>",
+      "answer": "<p>Using the same species and similar conditions reduces the effects of other variables that could explain differing survival.</p>"
+    },
+    {
+      "id": 131,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.6 — Mixed data and investigation",
+      "intro": "",
+      "question": "<p>Researchers record these invented results for two strategies: species L lays 240 eggs with 12 surviving; species M produces 10 young with 8 surviving. Calculate the survival percentage for each and identify the species with more surviving offspring in absolute numbers.</p>",
+      "answer": "<p>L has 12 ÷ 240 × 100 = 5%; M has 8 ÷ 10 × 100 = 80%. L has greater absolute offspring survival (12 versus 8), despite a lower percentage.</p>"
+    },
+    {
+      "id": 132,
+      "chapter": 3,
+      "chapterName": "Reproductive Strategies in Vertebrates",
+      "exercise": "Exercise 3.6 — Mixed data and investigation",
+      "intro": "",
+      "question": "<p>A small fictional dataset shows 70% survival with parental guarding and 40% without. Which conclusion is best supported by these observations alone?</p>",
+      "answer": "<p>These observations support an association in this dataset. Stronger conclusions require larger samples and careful control or accounting for other variables.</p>"
     }
   ]
 }
