@@ -23170,6 +23170,2071 @@
    "diagramType": "image",
    "image": "tikzpicture/895693703ab79879543f3f6cca1ae17e.png",
    "review": "Removed unrelated inherited tangent instructions. Specified two decimal places and used unrounded distances."
+  },
+  {
+   "id": 1292,
+   "text": "Write $(-\\infty;7]$ in set-builder notation. Complete the condition in $\\{x:x\\in\\mathbb R,\\ x\\ \\square\\ b\\}$ by selecting the relation and entering the boundary $b$.",
+   "fields": [
+    {
+     "id": "relation",
+     "label": "Relation",
+     "type": "choice",
+     "accepted": [
+      "$\\leq$"
+     ],
+     "options": [
+      "$<$",
+      "$\\leq$"
+     ]
+    },
+    {
+     "id": "boundary",
+     "label": "Boundary $b$",
+     "type": "expression",
+     "accepted": [
+      "7"
+     ]
+    }
+   ],
+   "solution": "An included finite endpoint gives $\\{x:x\\in\\mathbb R,\\ x\\leq 7\\}$."
+  },
+  {
+   "id": 1293,
+   "text": "Write $[-13;4)$ in set-builder notation. Complete $\\{x:x\\in\\mathbb R,\\ a\\ \\square\\ x\\ \\square\\ b\\}$.",
+   "fields": [
+    {
+     "id": "lower",
+     "label": "Lower boundary $a$",
+     "type": "expression",
+     "accepted": [
+      "-13"
+     ]
+    },
+    {
+     "id": "left",
+     "label": "Relation between $a$ and $x$",
+     "type": "choice",
+     "accepted": [
+      "$\\leq$"
+     ],
+     "options": [
+      "$<$",
+      "$\\leq$"
+     ]
+    },
+    {
+     "id": "right",
+     "label": "Relation between $x$ and $b$",
+     "type": "choice",
+     "accepted": [
+      "$<$"
+     ],
+     "options": [
+      "$<$",
+      "$\\leq$"
+     ]
+    },
+    {
+     "id": "upper",
+     "label": "Upper boundary $b$",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "$\\{x:x\\in\\mathbb R,\\ -13\\leq x<4\\}$."
+  },
+  {
+   "id": 1294,
+   "text": "Write $(35;\\infty)$ in set-builder notation. Complete the condition in $\\{x:x\\in\\mathbb R,\\ x\\ \\square\\ b\\}$ by selecting the relation and entering the boundary $b$.",
+   "fields": [
+    {
+     "id": "relation",
+     "label": "Relation",
+     "type": "choice",
+     "accepted": [
+      "$>$"
+     ],
+     "options": [
+      "$>$",
+      "$\\geq$"
+     ]
+    },
+    {
+     "id": "boundary",
+     "label": "Boundary $b$",
+     "type": "expression",
+     "accepted": [
+      "35"
+     ]
+    }
+   ],
+   "solution": "An excluded finite endpoint gives $\\{x:x\\in\\mathbb R,\\ x> 35\\}$."
+  },
+  {
+   "id": 1295,
+   "text": "Write $[\\frac34;21)$ in set-builder notation. Complete $\\{x:x\\in\\mathbb R,\\ a\\ \\square\\ x\\ \\square\\ b\\}$.",
+   "fields": [
+    {
+     "id": "lower",
+     "label": "Lower boundary $a$",
+     "type": "expression",
+     "accepted": [
+      "3/4"
+     ]
+    },
+    {
+     "id": "left",
+     "label": "Relation between $a$ and $x$",
+     "type": "choice",
+     "accepted": [
+      "$\\leq$"
+     ],
+     "options": [
+      "$<$",
+      "$\\leq$"
+     ]
+    },
+    {
+     "id": "right",
+     "label": "Relation between $x$ and $b$",
+     "type": "choice",
+     "accepted": [
+      "$<$"
+     ],
+     "options": [
+      "$<$",
+      "$\\leq$"
+     ]
+    },
+    {
+     "id": "upper",
+     "label": "Upper boundary $b$",
+     "type": "expression",
+     "accepted": [
+      "21"
+     ]
+    }
+   ],
+   "solution": "$\\{x:x\\in\\mathbb R,\\ 3/4\\leq x<21\\}$."
+  },
+  {
+   "id": 1296,
+   "text": "Write $[-\\frac12;\\frac12]$ in set-builder notation. Complete $\\{x:x\\in\\mathbb R,\\ a\\ \\square\\ x\\ \\square\\ b\\}$.",
+   "fields": [
+    {
+     "id": "lower",
+     "label": "Lower boundary $a$",
+     "type": "expression",
+     "accepted": [
+      "-1/2"
+     ]
+    },
+    {
+     "id": "left",
+     "label": "Relation between $a$ and $x$",
+     "type": "choice",
+     "accepted": [
+      "$\\leq$"
+     ],
+     "options": [
+      "$<$",
+      "$\\leq$"
+     ]
+    },
+    {
+     "id": "right",
+     "label": "Relation between $x$ and $b$",
+     "type": "choice",
+     "accepted": [
+      "$\\leq$"
+     ],
+     "options": [
+      "$<$",
+      "$\\leq$"
+     ]
+    },
+    {
+     "id": "upper",
+     "label": "Upper boundary $b$",
+     "type": "expression",
+     "accepted": [
+      "1/2"
+     ]
+    }
+   ],
+   "solution": "$\\{x:x\\in\\mathbb R,\\ -1/2\\leq x\\leq 1/2\\}$."
+  },
+  {
+   "id": 1297,
+   "text": "Write $(-\\sqrt3;\\infty)$ in set-builder notation. Complete the condition in $\\{x:x\\in\\mathbb R,\\ x\\ \\square\\ b\\}$ by selecting the relation and entering the boundary $b$.",
+   "fields": [
+    {
+     "id": "relation",
+     "label": "Relation",
+     "type": "choice",
+     "accepted": [
+      "$>$"
+     ],
+     "options": [
+      "$>$",
+      "$\\geq$"
+     ]
+    },
+    {
+     "id": "boundary",
+     "label": "Boundary $b$",
+     "type": "expression",
+     "accepted": [
+      "-sqrt(3)"
+     ]
+    }
+   ],
+   "solution": "An excluded finite endpoint gives $\\{x:x\\in\\mathbb R,\\ x> -\\sqrt3\\}$."
+  },
+  {
+   "id": 1298,
+   "text": "Convert $\\{p:p\\in\\mathbb R,\\ p\\leq6\\}$ to interval notation. Select both brackets and enter the endpoints. Use infinity or -infinity when there is no finite boundary.",
+   "fields": [
+    {
+     "id": "left_bracket",
+     "label": "Left bracket",
+     "type": "choice",
+     "accepted": [
+      "("
+     ],
+     "options": [
+      "(",
+      "["
+     ]
+    },
+    {
+     "id": "lower",
+     "label": "Lower endpoint",
+     "type": "text",
+     "accepted": [
+      "-infinity",
+      "-inf",
+      "-∞",
+      "−∞",
+      "negative infinity"
+     ]
+    },
+    {
+     "id": "upper",
+     "label": "Upper endpoint",
+     "type": "expression",
+     "accepted": [
+      "6"
+     ]
+    },
+    {
+     "id": "right_bracket",
+     "label": "Right bracket",
+     "type": "choice",
+     "accepted": [
+      "]"
+     ],
+     "options": [
+      ")",
+      "]"
+     ]
+    }
+   ],
+   "solution": "$(-\\infty;6]$; all real numbers up to and including 6."
+  },
+  {
+   "id": 1299,
+   "text": "Convert $\\{k:k\\in\\mathbb R,\\ -5<k<5\\}$ to interval notation. Select both brackets and enter the endpoints. Use infinity or -infinity when there is no finite boundary.",
+   "fields": [
+    {
+     "id": "left_bracket",
+     "label": "Left bracket",
+     "type": "choice",
+     "accepted": [
+      "("
+     ],
+     "options": [
+      "(",
+      "["
+     ]
+    },
+    {
+     "id": "lower",
+     "label": "Lower endpoint",
+     "type": "expression",
+     "accepted": [
+      "-5"
+     ]
+    },
+    {
+     "id": "upper",
+     "label": "Upper endpoint",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    },
+    {
+     "id": "right_bracket",
+     "label": "Right bracket",
+     "type": "choice",
+     "accepted": [
+      ")"
+     ],
+     "options": [
+      ")",
+      "]"
+     ]
+    }
+   ],
+   "solution": "$(-5;5)$; neither endpoint is included."
+  },
+  {
+   "id": 1300,
+   "text": "Convert $\\{x:x\\in\\mathbb R,\\ x>\\frac15\\}$ to interval notation. Select both brackets and enter the endpoints. Use infinity or -infinity when there is no finite boundary.",
+   "fields": [
+    {
+     "id": "left_bracket",
+     "label": "Left bracket",
+     "type": "choice",
+     "accepted": [
+      "("
+     ],
+     "options": [
+      "(",
+      "["
+     ]
+    },
+    {
+     "id": "lower",
+     "label": "Lower endpoint",
+     "type": "expression",
+     "accepted": [
+      "1/5"
+     ]
+    },
+    {
+     "id": "upper",
+     "label": "Upper endpoint",
+     "type": "text",
+     "accepted": [
+      "infinity",
+      "inf",
+      "∞",
+      "+∞",
+      "+infinity",
+      "+inf",
+      "positive infinity"
+     ]
+    },
+    {
+     "id": "right_bracket",
+     "label": "Right bracket",
+     "type": "choice",
+     "accepted": [
+      ")"
+     ],
+     "options": [
+      ")",
+      "]"
+     ]
+    }
+   ],
+   "solution": "$(\\frac15;\\infty)$; the finite endpoint is excluded."
+  },
+  {
+   "id": 1301,
+   "text": "Convert $\\{z:z\\in\\mathbb R,\\ 21\\leq z<41\\}$ to interval notation. Select both brackets and enter the endpoints. Use infinity or -infinity when there is no finite boundary.",
+   "fields": [
+    {
+     "id": "left_bracket",
+     "label": "Left bracket",
+     "type": "choice",
+     "accepted": [
+      "["
+     ],
+     "options": [
+      "(",
+      "["
+     ]
+    },
+    {
+     "id": "lower",
+     "label": "Lower endpoint",
+     "type": "expression",
+     "accepted": [
+      "21"
+     ]
+    },
+    {
+     "id": "upper",
+     "label": "Upper endpoint",
+     "type": "expression",
+     "accepted": [
+      "41"
+     ]
+    },
+    {
+     "id": "right_bracket",
+     "label": "Right bracket",
+     "type": "choice",
+     "accepted": [
+      ")"
+     ],
+     "options": [
+      ")",
+      "]"
+     ]
+    }
+   ],
+   "solution": "$[21;41)$; include 21 but not 41.",
+   "review": "The set uses z; corrected inconsistent x in the printed condition."
+  },
+  {
+   "id": 1302,
+   "text": "Complete the three missing outputs using a direct-proportion rule, then enter the rule for $y$ in terms of $x$.\n\n$\\begin{array}{c|rrrrrr}x&1&2&3&4&5&6\\\\\\hline y&5&10&?&20&?&?\\end{array}$",
+   "fields": [
+    {
+     "id": "y3",
+     "label": "Output when $x=3$",
+     "type": "expression",
+     "accepted": [
+      "15"
+     ]
+    },
+    {
+     "id": "y5",
+     "label": "Output when $x=5$",
+     "type": "expression",
+     "accepted": [
+      "25"
+     ]
+    },
+    {
+     "id": "y6",
+     "label": "Output when $x=6$",
+     "type": "expression",
+     "accepted": [
+      "30"
+     ]
+    },
+    {
+     "id": "rule",
+     "label": "$y=$",
+     "type": "expression",
+     "accepted": [
+      "5x"
+     ]
+    }
+   ],
+   "solution": "The ratio $y/x$ is 5, so $y=5x$. The missing outputs are 15, 25 and 30."
+  },
+  {
+   "id": 1303,
+   "text": "Complete the table with consecutive integer inputs 1 to 6 and the same constant output, then enter the function rule.\n\n$\\begin{array}{c|rrrrrr}x&1&?&3&4&?&6\\\\\\hline y&5&5&?&?&5&5\\end{array}$",
+   "fields": [
+    {
+     "id": "x2",
+     "label": "Second input",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "id": "x5",
+     "label": "Fifth input",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    },
+    {
+     "id": "y3",
+     "label": "Output when $x=3$",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    },
+    {
+     "id": "y4",
+     "label": "Output when $x=4$",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    },
+    {
+     "id": "rule",
+     "label": "$y=$",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "The missing inputs are 2 and 5. All outputs are 5, so $y=5$.",
+   "review": "Specified consecutive inputs and constant output; otherwise the missing input values are not uniquely determined."
+  },
+  {
+   "id": 1304,
+   "text": "Complete the missing inputs and outputs using the direct-proportion pattern. Enter the function rule.\n\n$\\begin{array}{c|rrrrrr}x&2&?&?&8&10&12\\\\\\hline y&1&2&3&?&?&6\\end{array}$",
+   "fields": [
+    {
+     "id": "x2",
+     "label": "Input when $y=2$",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    },
+    {
+     "id": "x3",
+     "label": "Input when $y=3$",
+     "type": "expression",
+     "accepted": [
+      "6"
+     ]
+    },
+    {
+     "id": "y8",
+     "label": "Output when $x=8$",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    },
+    {
+     "id": "y10",
+     "label": "Output when $x=10$",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    },
+    {
+     "id": "rule",
+     "label": "$y=$",
+     "type": "expression",
+     "accepted": [
+      "x/2"
+     ]
+    }
+   ],
+   "solution": "Each output is half its input: $y=x/2$. The missing inputs are 4 and 6; the missing outputs are 4 and 5."
+  },
+  {
+   "id": 1305,
+   "text": "Plot the table values on paper. Enter the six ordered pairs (x; y), the gradient of the straight-line pattern, and its y-intercept.\n\n$\\begin{array}{c|rrrrrr}x&1&2&3&4&5&6\\\\\\hline y&0.1&0.2&0.3&0.4&0.5&0.6\\end{array}$",
+   "fields": [
+    {
+     "id": "p1",
+     "label": "Point with $x=1$",
+     "type": "coordinate",
+     "accepted": [
+      "(1;0.1)"
+     ]
+    },
+    {
+     "id": "p2",
+     "label": "Point with $x=2$",
+     "type": "coordinate",
+     "accepted": [
+      "(2;0.2)"
+     ]
+    },
+    {
+     "id": "p3",
+     "label": "Point with $x=3$",
+     "type": "coordinate",
+     "accepted": [
+      "(3;0.3)"
+     ]
+    },
+    {
+     "id": "p4",
+     "label": "Point with $x=4$",
+     "type": "coordinate",
+     "accepted": [
+      "(4;0.4)"
+     ]
+    },
+    {
+     "id": "p5",
+     "label": "Point with $x=5$",
+     "type": "coordinate",
+     "accepted": [
+      "(5;0.5)"
+     ]
+    },
+    {
+     "id": "p6",
+     "label": "Point with $x=6$",
+     "type": "coordinate",
+     "accepted": [
+      "(6;0.6)"
+     ]
+    },
+    {
+     "id": "gradient",
+     "label": "Gradient",
+     "type": "expression",
+     "accepted": [
+      "1/10"
+     ]
+    },
+    {
+     "id": "intercept",
+     "label": "Y-intercept value",
+     "type": "expression",
+     "accepted": [
+      "0"
+     ]
+    }
+   ],
+   "solution": "Plot (1;0.1), (2;0.2), (3;0.3), (4;0.4), (5;0.5), (6;0.6). The points lie on $y=x/10$, of gradient $1/10$ and y-intercept $0$.",
+   "review": "Added measurable gradient/intercept checks to the plotting task. The learner sketches on paper; the website marks coordinates and graph properties."
+  },
+  {
+   "id": 1306,
+   "text": "Plot the table values on paper. Enter the six ordered pairs (x; y), the gradient of the straight-line pattern, and its y-intercept.\n\n$\\begin{array}{c|rrrrrr}x&1&2&3&4&5&6\\\\\\hline y&5&9&13&17&21&25\\end{array}$",
+   "fields": [
+    {
+     "id": "p1",
+     "label": "Point with $x=1$",
+     "type": "coordinate",
+     "accepted": [
+      "(1;5)"
+     ]
+    },
+    {
+     "id": "p2",
+     "label": "Point with $x=2$",
+     "type": "coordinate",
+     "accepted": [
+      "(2;9)"
+     ]
+    },
+    {
+     "id": "p3",
+     "label": "Point with $x=3$",
+     "type": "coordinate",
+     "accepted": [
+      "(3;13)"
+     ]
+    },
+    {
+     "id": "p4",
+     "label": "Point with $x=4$",
+     "type": "coordinate",
+     "accepted": [
+      "(4;17)"
+     ]
+    },
+    {
+     "id": "p5",
+     "label": "Point with $x=5$",
+     "type": "coordinate",
+     "accepted": [
+      "(5;21)"
+     ]
+    },
+    {
+     "id": "p6",
+     "label": "Point with $x=6$",
+     "type": "coordinate",
+     "accepted": [
+      "(6;25)"
+     ]
+    },
+    {
+     "id": "gradient",
+     "label": "Gradient",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    },
+    {
+     "id": "intercept",
+     "label": "Y-intercept value",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "Plot (1;5), (2;9), (3;13), (4;17), (5;21), (6;25). The points lie on $y=4x+1$, of gradient $4$ and y-intercept $1$.",
+   "review": "Added measurable gradient/intercept checks to the plotting task. The learner sketches on paper; the website marks coordinates and graph properties."
+  },
+  {
+   "id": 1307,
+   "text": "Make a table of five points for $y=\\frac12x+2$. Enter the y-value at each specified x, then sketch the line on paper.",
+   "fields": [
+    {
+     "id": "y0",
+     "label": "When $x=-4$, $y=$",
+     "type": "expression",
+     "accepted": [
+      "0"
+     ]
+    },
+    {
+     "id": "y1",
+     "label": "When $x=-2$, $y=$",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    },
+    {
+     "id": "y2",
+     "label": "When $x=0$, $y=$",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "id": "y3",
+     "label": "When $x=2$, $y=$",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    },
+    {
+     "id": "y4",
+     "label": "When $x=4$, $y=$",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "Substitute each x into $y=\\frac12x+2$. Plot (-4;0), (-2;1), (0;2), (2;3), (4;4) and draw the straight line through them.",
+   "review": "Specified five x-values so the original table-and-sketch task can be automatically checked."
+  },
+  {
+   "id": 1308,
+   "text": "Make a table of five points for $y=x-3$. Enter the y-value at each specified x, then sketch the line on paper.",
+   "fields": [
+    {
+     "id": "y0",
+     "label": "When $x=-1$, $y=$",
+     "type": "expression",
+     "accepted": [
+      "-4"
+     ]
+    },
+    {
+     "id": "y1",
+     "label": "When $x=0$, $y=$",
+     "type": "expression",
+     "accepted": [
+      "-3"
+     ]
+    },
+    {
+     "id": "y2",
+     "label": "When $x=1$, $y=$",
+     "type": "expression",
+     "accepted": [
+      "-2"
+     ]
+    },
+    {
+     "id": "y3",
+     "label": "When $x=2$, $y=$",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    },
+    {
+     "id": "y4",
+     "label": "When $x=3$, $y=$",
+     "type": "expression",
+     "accepted": [
+      "0"
+     ]
+    }
+   ],
+   "solution": "Substitute each x into $y=x-3$. Plot (-1;-4), (0;-3), (1;-2), (2;-1), (3;0) and draw the straight line through them.",
+   "review": "Specified five x-values so the original table-and-sketch task can be automatically checked."
+  },
+  {
+   "id": 1309,
+   "text": "Given $f(x)=x^2+1$, $g(x)=x-4$, $h(x)=7-x^2$ and $k(x)=3$, evaluate $f(-1)$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Value",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "$f(-1)=(-1)^2+1=2$."
+  },
+  {
+   "id": 1310,
+   "text": "Given $f(x)=x^2+1$, $g(x)=x-4$, $h(x)=7-x^2$ and $k(x)=3$, evaluate $g(-7)$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Value",
+     "type": "expression",
+     "accepted": [
+      "-11"
+     ]
+    }
+   ],
+   "solution": "$g(-7)=-7-4=-11$."
+  },
+  {
+   "id": 1311,
+   "text": "Given $f(x)=x^2+1$, $g(x)=x-4$, $h(x)=7-x^2$ and $k(x)=3$, evaluate $h(3)$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Value",
+     "type": "expression",
+     "accepted": [
+      "-2"
+     ]
+    }
+   ],
+   "solution": "$h(3)=7-9=-2$."
+  },
+  {
+   "id": 1312,
+   "text": "Given $f(x)=x^2+1$, $g(x)=x-4$, $h(x)=7-x^2$ and $k(x)=3$, evaluate $k(100)$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Value",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "$k$ is constant: $k(100)=3$."
+  },
+  {
+   "id": 1313,
+   "text": "Given $f(x)=x^2+1$, $g(x)=x-4$, $h(x)=7-x^2$ and $k(x)=3$, evaluate $f(-2)+h(2)$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Value",
+     "type": "expression",
+     "accepted": [
+      "8"
+     ]
+    }
+   ],
+   "solution": "$f(-2)=5$ and $h(2)=3$; their sum is 8."
+  },
+  {
+   "id": 1314,
+   "text": "Given $f(x)=x^2+1$, $g(x)=x-4$, $h(x)=7-x^2$ and $k(x)=3$, evaluate $k(-5)+h(3)$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Value",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "$3+(-2)=1$."
+  },
+  {
+   "id": 1315,
+   "text": "Given $f(x)=x^2+1$, $g(x)=x-4$, $h(x)=7-x^2$ and $k(x)=3$, evaluate $f(g(1))$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Value",
+     "type": "expression",
+     "accepted": [
+      "10"
+     ]
+    }
+   ],
+   "solution": "$g(1)=-3$, so $f(-3)=9+1=10$."
+  },
+  {
+   "id": 1316,
+   "text": "Given $f(x)=x^2+1$, $g(x)=x-4$, $h(x)=7-x^2$ and $k(x)=3$, evaluate $k(f(6))$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Value",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "$f(6)=37$, then $k(37)=3$ because $k$ is constant."
+  },
+  {
+   "id": 1317,
+   "text": "In a hypothetical fuel-price problem, $P(V)=13.61V$ and $D(V)=12.46V$ give the costs in rand of $V$ litres of petrol and diesel respectively. Calculate $P(8)$ in rand.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Cost (R)",
+     "type": "decimal",
+     "accepted": [
+      "108.88"
+     ]
+    }
+   ],
+   "solution": "$P(8)=13.61(8)=108.88$."
+  },
+  {
+   "id": 1318,
+   "text": "In a hypothetical fuel-price problem, $P(V)=13.61V$ and $D(V)=12.46V$ give the costs in rand of $V$ litres of petrol and diesel respectively. Calculate $D(16)$ in rand.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Cost (R)",
+     "type": "decimal",
+     "accepted": [
+      "199.36"
+     ]
+    }
+   ],
+   "solution": "$D(16)=12.46(16)=199.36$."
+  },
+  {
+   "id": 1319,
+   "text": "In a hypothetical fuel-price problem, $P(V)=13.61V$ and $D(V)=12.46V$ give the costs in rand of $V$ litres of petrol and diesel respectively. Find how many litres of petrol R300 buys, to two decimal places.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Litres",
+     "type": "decimal",
+     "accepted": [
+      "22.04"
+     ]
+    }
+   ],
+   "solution": "$13.61V=300$, so $V=300/13.61\\approx22.04$."
+  },
+  {
+   "id": 1320,
+   "text": "In a hypothetical fuel-price problem, $P(V)=13.61V$ and $D(V)=12.46V$ give the costs in rand of $V$ litres of petrol and diesel respectively. Find how many litres of petrol R275 buys, to two decimal places.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Litres",
+     "type": "decimal",
+     "accepted": [
+      "20.21"
+     ]
+    }
+   ],
+   "solution": "$13.61V=275$, so $V=275/13.61\\approx20.21$.",
+   "review": "Followed the printed petrol question (P), rather than substituting the diesel price."
+  },
+  {
+   "id": 1321,
+   "text": "In a hypothetical fuel-price problem, $P(V)=13.61V$ and $D(V)=12.46V$ give the costs in rand of $V$ litres of petrol and diesel respectively. Write a function giving the difference in cost, petrol minus diesel.",
+   "fields": [
+    {
+     "id": "difference",
+     "label": "$P(V)-D(V)=$",
+     "type": "expression",
+     "accepted": [
+      "1.15*V"
+     ]
+    }
+   ],
+   "solution": "$P(V)-D(V)=(13.61-12.46)V=1.15V$."
+  },
+  {
+   "id": 1322,
+   "text": "The graph shows the remaining distance of a rolling ball as a function of elapsed time. How far does the ball still need to roll at 6 seconds?",
+   "fields": [
+    {
+     "id": "distance",
+     "label": "Remaining distance (m)",
+     "type": "expression",
+     "accepted": [
+      "7"
+     ]
+    }
+   ],
+   "solution": "The straight line falls from 10 m at $t=0$ to 0 m at $t=20$. At $t=6$, $10-6/2=7$ m.",
+   "diagramType": "image",
+   "image": "tikzpicture/5470e5c823eb52859c46a59730d6cb60.png"
+  },
+  {
+   "id": 1323,
+   "text": "The graph shows the remaining distance of a rolling ball as a function of elapsed time. Give the range in interval notation by completing the brackets and endpoints.",
+   "fields": [
+    {
+     "id": "left_bracket",
+     "label": "Left bracket",
+     "type": "choice",
+     "accepted": [
+      "["
+     ],
+     "options": [
+      "(",
+      "["
+     ]
+    },
+    {
+     "id": "lower",
+     "label": "Lower endpoint",
+     "type": "expression",
+     "accepted": [
+      "0"
+     ]
+    },
+    {
+     "id": "upper",
+     "label": "Upper endpoint",
+     "type": "expression",
+     "accepted": [
+      "10"
+     ]
+    },
+    {
+     "id": "right_bracket",
+     "label": "Right bracket",
+     "type": "choice",
+     "accepted": [
+      "]"
+     ],
+     "options": [
+      ")",
+      "]"
+     ]
+    }
+   ],
+   "solution": "The remaining distances run from 0 to 10 m, both inclusive. Range: $[0;10]$.",
+   "diagramType": "image",
+   "image": "tikzpicture/5470e5c823eb52859c46a59730d6cb60.png"
+  },
+  {
+   "id": 1324,
+   "text": "The graph shows the remaining distance of a rolling ball as a function of elapsed time. Give the domain in interval notation and select what it represents.",
+   "fields": [
+    {
+     "id": "left_bracket",
+     "label": "Left bracket",
+     "type": "choice",
+     "accepted": [
+      "["
+     ],
+     "options": [
+      "(",
+      "["
+     ]
+    },
+    {
+     "id": "lower",
+     "label": "Lower endpoint",
+     "type": "expression",
+     "accepted": [
+      "0"
+     ]
+    },
+    {
+     "id": "upper",
+     "label": "Upper endpoint",
+     "type": "expression",
+     "accepted": [
+      "20"
+     ]
+    },
+    {
+     "id": "right_bracket",
+     "label": "Right bracket",
+     "type": "choice",
+     "accepted": [
+      "]"
+     ],
+     "options": [
+      ")",
+      "]"
+     ]
+    },
+    {
+     "id": "meaning",
+     "label": "Interpretation",
+     "type": "choice",
+     "accepted": [
+      "Elapsed time from release until the ball reaches the bottom"
+     ],
+     "options": [
+      "Elapsed time from release until the ball reaches the bottom",
+      "Remaining distance of the ball",
+      "Speed of the ball"
+     ]
+    }
+   ],
+   "solution": "The possible time values are from 0 to 20 seconds inclusive, so the domain is $[0;20]$. It describes elapsed time while the ball is rolling.",
+   "diagramType": "image",
+   "image": "tikzpicture/5470e5c823eb52859c46a59730d6cb60.png"
+  },
+  {
+   "id": 1325,
+   "text": "Two paths from a starting height above the river are modelled by $y=-\\frac1{20}x^2+5$ (James) and $y=-\\frac1{45}x^2+5$ (Themba). Use the diagram and equations; x is the horizontal distance and y is the height in metres. Find the starting height above the river.",
+   "fields": [
+    {
+     "id": "height",
+     "label": "Height (m)",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "Both graphs start at $(0;5)$, so the height is 5 m.",
+   "diagramType": "image",
+   "image": "tikzpicture/ba562313023ab1ade42026cdb1cdb267.png"
+  },
+  {
+   "id": 1326,
+   "text": "Two paths from a starting height above the river are modelled by $y=-\\frac1{20}x^2+5$ (James) and $y=-\\frac1{45}x^2+5$ (Themba). Use the diagram and equations; x is the horizontal distance and y is the height in metres. Find James’s horizontal distance when the path meets the river.",
+   "fields": [
+    {
+     "id": "distance",
+     "label": "Horizontal distance (m)",
+     "type": "expression",
+     "accepted": [
+      "10"
+     ]
+    }
+   ],
+   "solution": "Set $0=-x^2/20+5$, giving $x^2=100$. For the forward path $x\\geq0$, hence $x=10$ m.",
+   "diagramType": "image",
+   "image": "tikzpicture/ba562313023ab1ade42026cdb1cdb267.png"
+  },
+  {
+   "id": 1327,
+   "text": "Two paths from a starting height above the river are modelled by $y=-\\frac1{20}x^2+5$ (James) and $y=-\\frac1{45}x^2+5$ (Themba). Use the diagram and equations; x is the horizontal distance and y is the height in metres. How much greater is Themba’s horizontal distance?",
+   "fields": [
+    {
+     "id": "difference",
+     "label": "Difference (m)",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "For Themba, set $0=-x^2/45+5$, so $x^2=225$ and $x=15$ on the forward path. For James, $x^2=100$ and $x=10$. The difference is $15-10=5$ m.",
+   "diagramType": "image",
+   "image": "tikzpicture/ba562313023ab1ade42026cdb1cdb267.png"
+  },
+  {
+   "id": 1328,
+   "text": "Determine the intercepts of $y=x-1$. Enter ordered pairs; if an intercept does not exist, enter none.",
+   "fields": [
+    {
+     "id": "x_intercept",
+     "label": "X-intercept (x; y)",
+     "type": "coordinate",
+     "accepted": [
+      "(1;0)"
+     ]
+    },
+    {
+     "id": "y_intercept",
+     "label": "Y-intercept (x; y)",
+     "type": "coordinate",
+     "accepted": [
+      "(0;-1)"
+     ]
+    }
+   ],
+   "solution": "Set $y=0$ to get the x-intercept $(1;0)$. Set $x=0$ to get the y-intercept $(0;-1)$."
+  },
+  {
+   "id": 1329,
+   "text": "Determine the intercepts of $y=x+2$. Enter ordered pairs; if an intercept does not exist, enter none.",
+   "fields": [
+    {
+     "id": "x_intercept",
+     "label": "X-intercept (x; y)",
+     "type": "coordinate",
+     "accepted": [
+      "(-2;0)"
+     ]
+    },
+    {
+     "id": "y_intercept",
+     "label": "Y-intercept (x; y)",
+     "type": "coordinate",
+     "accepted": [
+      "(0;2)"
+     ]
+    }
+   ],
+   "solution": "Set $y=0$ to get the x-intercept $(-2;0)$. Set $x=0$ to get the y-intercept $(0;2)$."
+  },
+  {
+   "id": 1330,
+   "text": "Determine the intercepts of $y=x-3$. Enter ordered pairs; if an intercept does not exist, enter none.",
+   "fields": [
+    {
+     "id": "x_intercept",
+     "label": "X-intercept (x; y)",
+     "type": "coordinate",
+     "accepted": [
+      "(3;0)"
+     ]
+    },
+    {
+     "id": "y_intercept",
+     "label": "Y-intercept (x; y)",
+     "type": "coordinate",
+     "accepted": [
+      "(0;-3)"
+     ]
+    }
+   ],
+   "solution": "Set $y=0$ to get the x-intercept $(3;0)$. Set $x=0$ to get the y-intercept $(0;-3)$."
+  },
+  {
+   "id": 1331,
+   "text": "Use the labelled points on the graph to determine the gradient $m$ and y-intercept $c$.",
+   "fields": [
+    {
+     "id": "m",
+     "label": "Gradient $m$",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "Y-intercept $c$",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    }
+   ],
+   "solution": "Use the points $(0;-1)$ and $(1;2)$. The gradient is $(2-(-1))/(1-0)=3$ and the y-intercept is $-1$.",
+   "diagramType": "image",
+   "image": "tikzpicture/764b6f8759848c372d5bb0e48d5bd40b.png"
+  },
+  {
+   "id": 1332,
+   "text": "Use the labelled points on the graph to determine the gradient $m$ and y-intercept $c$.",
+   "fields": [
+    {
+     "id": "m",
+     "label": "Gradient $m$",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "Y-intercept $c$",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    }
+   ],
+   "solution": "Use the points $(0;-1)$ and $(1;0)$. The gradient is $(0-(-1))/(1-0)=1$ and the y-intercept is $-1$.",
+   "diagramType": "image",
+   "image": "tikzpicture/06c94ccd07971c523f8ba915393a29f5.png"
+  },
+  {
+   "id": 1333,
+   "text": "Determine the intercepts of $y=x+1$. Enter ordered pairs; if an intercept does not exist, enter none. Classify the function as increasing, decreasing or constant.",
+   "fields": [
+    {
+     "id": "x_intercept",
+     "label": "X-intercept (x; y)",
+     "type": "coordinate",
+     "accepted": [
+      "(-1;0)"
+     ]
+    },
+    {
+     "id": "y_intercept",
+     "label": "Y-intercept (x; y)",
+     "type": "coordinate",
+     "accepted": [
+      "(0;1)"
+     ]
+    },
+    {
+     "id": "trend",
+     "label": "Behaviour",
+     "type": "choice",
+     "accepted": [
+      "Increasing"
+     ],
+     "options": [
+      "Increasing",
+      "Decreasing",
+      "Constant"
+     ]
+    }
+   ],
+   "solution": "Set $y=0$ to get the x-intercept $(-1;0)$. Set $x=0$ to get the y-intercept $(0;1)$. The gradient is positive, so the function is increasing."
+  },
+  {
+   "id": 1334,
+   "text": "Determine the intercepts of $y=x-1$. Enter ordered pairs; if an intercept does not exist, enter none. Classify the function as increasing, decreasing or constant.",
+   "fields": [
+    {
+     "id": "x_intercept",
+     "label": "X-intercept (x; y)",
+     "type": "coordinate",
+     "accepted": [
+      "(1;0)"
+     ]
+    },
+    {
+     "id": "y_intercept",
+     "label": "Y-intercept (x; y)",
+     "type": "coordinate",
+     "accepted": [
+      "(0;-1)"
+     ]
+    },
+    {
+     "id": "trend",
+     "label": "Behaviour",
+     "type": "choice",
+     "accepted": [
+      "Increasing"
+     ],
+     "options": [
+      "Increasing",
+      "Decreasing",
+      "Constant"
+     ]
+    }
+   ],
+   "solution": "Set $y=0$ to get the x-intercept $(1;0)$. Set $x=0$ to get the y-intercept $(0;-1)$. The gradient is positive, so the function is increasing."
+  },
+  {
+   "id": 1335,
+   "text": "Determine the intercepts of $h(x)=2x+1$. Enter ordered pairs; if an intercept does not exist, enter none. Classify the function as increasing, decreasing or constant.",
+   "fields": [
+    {
+     "id": "x_intercept",
+     "label": "X-intercept (x; y)",
+     "type": "coordinate",
+     "accepted": [
+      "(-1/2;0)"
+     ]
+    },
+    {
+     "id": "y_intercept",
+     "label": "Y-intercept (x; y)",
+     "type": "coordinate",
+     "accepted": [
+      "(0;1)"
+     ]
+    },
+    {
+     "id": "trend",
+     "label": "Behaviour",
+     "type": "choice",
+     "accepted": [
+      "Increasing"
+     ],
+     "options": [
+      "Increasing",
+      "Decreasing",
+      "Constant"
+     ]
+    }
+   ],
+   "solution": "Set $y=0$ to get the x-intercept $(-1/2;0)$. Set $x=0$ to get the y-intercept $(0;1)$. The gradient is positive, so the function is increasing."
+  },
+  {
+   "id": 1336,
+   "text": "Determine the intercepts of $y+3x=1$. Enter ordered pairs; if an intercept does not exist, enter none. Classify the function as increasing, decreasing or constant.",
+   "fields": [
+    {
+     "id": "x_intercept",
+     "label": "X-intercept (x; y)",
+     "type": "coordinate",
+     "accepted": [
+      "(1/3;0)"
+     ]
+    },
+    {
+     "id": "y_intercept",
+     "label": "Y-intercept (x; y)",
+     "type": "coordinate",
+     "accepted": [
+      "(0;1)"
+     ]
+    },
+    {
+     "id": "trend",
+     "label": "Behaviour",
+     "type": "choice",
+     "accepted": [
+      "Decreasing"
+     ],
+     "options": [
+      "Increasing",
+      "Decreasing",
+      "Constant"
+     ]
+    }
+   ],
+   "solution": "Set $y=0$ to get the x-intercept $(1/3;0)$. Set $x=0$ to get the y-intercept $(0;1)$. The gradient is negative, so the function is decreasing."
+  },
+  {
+   "id": 1337,
+   "text": "Determine the intercepts of $3y-2x=6$. Enter ordered pairs; if an intercept does not exist, enter none. Classify the function as increasing, decreasing or constant.",
+   "fields": [
+    {
+     "id": "x_intercept",
+     "label": "X-intercept (x; y)",
+     "type": "coordinate",
+     "accepted": [
+      "(-3;0)"
+     ]
+    },
+    {
+     "id": "y_intercept",
+     "label": "Y-intercept (x; y)",
+     "type": "coordinate",
+     "accepted": [
+      "(0;2)"
+     ]
+    },
+    {
+     "id": "trend",
+     "label": "Behaviour",
+     "type": "choice",
+     "accepted": [
+      "Increasing"
+     ],
+     "options": [
+      "Increasing",
+      "Decreasing",
+      "Constant"
+     ]
+    }
+   ],
+   "solution": "Set $y=0$ to get the x-intercept $(-3;0)$. Set $x=0$ to get the y-intercept $(0;2)$. The gradient is positive, so the function is increasing."
+  },
+  {
+   "id": 1338,
+   "text": "Determine the intercepts of $k(x)=-3$. Enter ordered pairs; if an intercept does not exist, enter none. Classify the function as increasing, decreasing or constant.",
+   "fields": [
+    {
+     "id": "x_intercept",
+     "label": "X-intercept",
+     "type": "text",
+     "accepted": [
+      "none",
+      "no x-intercept",
+      "does not exist",
+      "no intercept"
+     ]
+    },
+    {
+     "id": "y_intercept",
+     "label": "Y-intercept (x; y)",
+     "type": "coordinate",
+     "accepted": [
+      "(0;-3)"
+     ]
+    },
+    {
+     "id": "trend",
+     "label": "Behaviour",
+     "type": "choice",
+     "accepted": [
+      "Constant"
+     ],
+     "options": [
+      "Increasing",
+      "Decreasing",
+      "Constant"
+     ]
+    }
+   ],
+   "solution": "There is no x-intercept because the constant nonzero function never equals zero. Set $x=0$ to get the y-intercept $(0;-3)$. The gradient is zero, so the function is constant."
+  },
+  {
+   "id": 1339,
+   "text": "Determine the intercepts of $x=3y$. Enter ordered pairs; if an intercept does not exist, enter none. Classify the function as increasing, decreasing or constant.",
+   "fields": [
+    {
+     "id": "x_intercept",
+     "label": "X-intercept (x; y)",
+     "type": "coordinate",
+     "accepted": [
+      "(0;0)"
+     ]
+    },
+    {
+     "id": "y_intercept",
+     "label": "Y-intercept (x; y)",
+     "type": "coordinate",
+     "accepted": [
+      "(0;0)"
+     ]
+    },
+    {
+     "id": "trend",
+     "label": "Behaviour",
+     "type": "choice",
+     "accepted": [
+      "Increasing"
+     ],
+     "options": [
+      "Increasing",
+      "Decreasing",
+      "Constant"
+     ]
+    }
+   ],
+   "solution": "Set $y=0$ to get the x-intercept $(0;0)$. Set $x=0$ to get the y-intercept $(0;0)$. The gradient is positive, so the function is increasing."
+  },
+  {
+   "id": 1340,
+   "text": "Determine the intercepts of $\\frac{x}{2}-\\frac{y}{3}=1$. Enter ordered pairs; if an intercept does not exist, enter none. Classify the function as increasing, decreasing or constant.",
+   "fields": [
+    {
+     "id": "x_intercept",
+     "label": "X-intercept (x; y)",
+     "type": "coordinate",
+     "accepted": [
+      "(2;0)"
+     ]
+    },
+    {
+     "id": "y_intercept",
+     "label": "Y-intercept (x; y)",
+     "type": "coordinate",
+     "accepted": [
+      "(0;-3)"
+     ]
+    },
+    {
+     "id": "trend",
+     "label": "Behaviour",
+     "type": "choice",
+     "accepted": [
+      "Increasing"
+     ],
+     "options": [
+      "Increasing",
+      "Decreasing",
+      "Constant"
+     ]
+    }
+   ],
+   "solution": "Set $y=0$ to get the x-intercept $(2;0)$. Set $x=0$ to get the y-intercept $(0;-3)$. The gradient is positive, so the function is increasing."
+  },
+  {
+   "id": 1341,
+   "text": "True or false? The gradient of $2y=3x-1$ is $3$.",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Statement",
+     "type": "choice",
+     "accepted": [
+      "False"
+     ],
+     "options": [
+      "True",
+      "False"
+     ]
+    }
+   ],
+   "solution": "$y=\\frac32x-\\frac12$, so $m=\\frac32$."
+  },
+  {
+   "id": 1342,
+   "text": "True or false? The y-intercept value of $y=x+4$ is $4$.",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Statement",
+     "type": "choice",
+     "accepted": [
+      "True"
+     ],
+     "options": [
+      "True",
+      "False"
+     ]
+    }
+   ],
+   "solution": "At $x=0$, $y=4$."
+  },
+  {
+   "id": 1343,
+   "text": "True or false? The gradient of $2-y=2x-1$ is $-2$.",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Statement",
+     "type": "choice",
+     "accepted": [
+      "True"
+     ],
+     "options": [
+      "True",
+      "False"
+     ]
+    }
+   ],
+   "solution": "Rearrange to $y=3-2x$, so $m=-2$."
+  },
+  {
+   "id": 1344,
+   "text": "True or false? The gradient of $y=\\frac12x-1$ is $-1$.",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Statement",
+     "type": "choice",
+     "accepted": [
+      "False"
+     ],
+     "options": [
+      "True",
+      "False"
+     ]
+    }
+   ],
+   "solution": "The coefficient of x is $\\frac12$; $-1$ is the y-intercept."
+  },
+  {
+   "id": 1345,
+   "text": "True or false? The y-intercept value of $2y=3x-6$ is $6$.",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Statement",
+     "type": "choice",
+     "accepted": [
+      "False"
+     ],
+     "options": [
+      "True",
+      "False"
+     ]
+    }
+   ],
+   "solution": "At $x=0$, $2y=-6$ and $y=-3$."
+  },
+  {
+   "id": 1346,
+   "text": "Rearrange $2y+3x=1$ to the form $y=mx+c$. Enter the right-hand side.",
+   "fields": [
+    {
+     "id": "rhs",
+     "label": "$y=$",
+     "type": "expression",
+     "accepted": [
+      "-3x/2+1/2"
+     ]
+    }
+   ],
+   "solution": "$2y=1-3x$, so $y=-\\frac32x+\\frac12$."
+  },
+  {
+   "id": 1347,
+   "text": "Rearrange $3x-y=5$ to the form $y=mx+c$. Enter the right-hand side.",
+   "fields": [
+    {
+     "id": "rhs",
+     "label": "$y=$",
+     "type": "expression",
+     "accepted": [
+      "3x-5"
+     ]
+    }
+   ],
+   "solution": "$-y=5-3x$, so $y=3x-5$."
+  },
+  {
+   "id": 1348,
+   "text": "Rearrange $3y-4=x$ to the form $y=mx+c$. Enter the right-hand side.",
+   "fields": [
+    {
+     "id": "rhs",
+     "label": "$y=$",
+     "type": "expression",
+     "accepted": [
+      "x/3+4/3"
+     ]
+    }
+   ],
+   "solution": "$3y=x+4$, so $y=\\frac13x+\\frac43$."
+  },
+  {
+   "id": 1349,
+   "text": "Rearrange $y+2x-3=1$ to the form $y=mx+c$. Enter the right-hand side.",
+   "fields": [
+    {
+     "id": "rhs",
+     "label": "$y=$",
+     "type": "expression",
+     "accepted": [
+      "-2x+4"
+     ]
+    }
+   ],
+   "solution": "$y=1+3-2x=-2x+4$."
+  },
+  {
+   "id": 1350,
+   "text": "Choose the graph which exactly matches $y=5-2x$.",
+   "fields": [
+    {
+     "id": "graph",
+     "label": "Graph",
+     "type": "choice",
+     "accepted": [
+      "E"
+     ],
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "None of these"
+     ]
+    }
+   ],
+   "solution": "The y-intercept is 5 and the gradient is $-2$: line E.",
+   "diagramType": "image",
+   "image": "tikzpicture/4d2be6bcbeb3d056f6393ba79501cbcf.png"
+  },
+  {
+   "id": 1351,
+   "text": "Choose the graph which exactly matches $y=x+5$.",
+   "fields": [
+    {
+     "id": "graph",
+     "label": "Graph",
+     "type": "choice",
+     "accepted": [
+      "A"
+     ],
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "None of these"
+     ]
+    }
+   ],
+   "solution": "The y-intercept is 5 and the gradient is 1: line A.",
+   "diagramType": "image",
+   "image": "tikzpicture/4d2be6bcbeb3d056f6393ba79501cbcf.png",
+   "review": "Printed equation lacks y=; clarified the intended equation."
+  },
+  {
+   "id": 1352,
+   "text": "Choose the graph which exactly matches $y=2x-6$.",
+   "fields": [
+    {
+     "id": "graph",
+     "label": "Graph",
+     "type": "choice",
+     "accepted": [
+      "B"
+     ],
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "None of these"
+     ]
+    }
+   ],
+   "solution": "The y-intercept is $-6$ and the gradient is 2: line B.",
+   "diagramType": "image",
+   "image": "tikzpicture/4d2be6bcbeb3d056f6393ba79501cbcf.png"
+  },
+  {
+   "id": 1353,
+   "text": "Choose the graph which exactly matches $y=-3x$.",
+   "fields": [
+    {
+     "id": "graph",
+     "label": "Graph",
+     "type": "choice",
+     "accepted": [
+      "F"
+     ],
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "None of these"
+     ]
+    }
+   ],
+   "solution": "The line passes through the origin with gradient $-3$: line F.",
+   "diagramType": "image",
+   "image": "tikzpicture/4d2be6bcbeb3d056f6393ba79501cbcf.png"
+  },
+  {
+   "id": 1354,
+   "text": "Choose the graph which exactly matches $y=1$.",
+   "fields": [
+    {
+     "id": "graph",
+     "label": "Graph",
+     "type": "choice",
+     "accepted": [
+      "D"
+     ],
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "None of these"
+     ]
+    }
+   ],
+   "solution": "The horizontal line at height 1 is D.",
+   "diagramType": "image",
+   "image": "tikzpicture/4d2be6bcbeb3d056f6393ba79501cbcf.png"
+  },
+  {
+   "id": 1355,
+   "text": "Choose the graph which exactly matches $y=\\frac12x$.",
+   "fields": [
+    {
+     "id": "graph",
+     "label": "Graph",
+     "type": "choice",
+     "accepted": [
+      "None of these"
+     ],
+     "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "None of these"
+     ]
+    }
+   ],
+   "solution": "The required line would pass through the origin and rise 1 unit for every 2 units to the right. Line C passes through $(0;0)$ and $(8;2)$, giving gradient $\\frac14$, not $\\frac12$. None matches exactly.",
+   "diagramType": "image",
+   "image": "tikzpicture/4d2be6bcbeb3d056f6393ba79501cbcf.png",
+   "review": "Printed diagram C has slope 1/4 rather than 1/2; retained printed equation and graph, added None of these as a mathematically valid answer."
+  },
+  {
+   "id": 1356,
+   "text": "Determine the equation of line $a$ in the diagram. Enter the right-hand side.",
+   "fields": [
+    {
+     "id": "rhs",
+     "label": "$a(x)=$",
+     "type": "expression",
+     "accepted": [
+      "-3x/4+3"
+     ]
+    }
+   ],
+   "solution": "Line a passes through $(0;3)$ and $(4;0)$, so $m=-3/4$ and $a(x)=-3x/4+3$.",
+   "diagramType": "image",
+   "image": "tikzpicture/b2595ea9850191dd2fd3ad25d39cf772.png"
+  },
+  {
+   "id": 1357,
+   "text": "Determine the equation of line $b$ in the diagram. Enter the right-hand side.",
+   "fields": [
+    {
+     "id": "rhs",
+     "label": "$b(x)=$",
+     "type": "expression",
+     "accepted": [
+      "3x/2-6"
+     ]
+    }
+   ],
+   "solution": "Line b passes through $(0;-6)$ and $(4;0)$, so $m=6/4=3/2$ and $b(x)=3x/2-6$.",
+   "diagramType": "image",
+   "image": "tikzpicture/b2595ea9850191dd2fd3ad25d39cf772.png"
+  },
+  {
+   "id": 1358,
+   "text": "Determine the equation of line $c$ in the diagram. Enter the right-hand side.",
+   "fields": [
+    {
+     "id": "rhs",
+     "label": "$c(x)=$",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "Line c is horizontal at $y=3$, hence $c(x)=3$.",
+   "diagramType": "image",
+   "image": "tikzpicture/b2595ea9850191dd2fd3ad25d39cf772.png"
+  },
+  {
+   "id": 1359,
+   "text": "Determine the equation of line $d$ in the diagram. Enter the right-hand side.",
+   "fields": [
+    {
+     "id": "rhs",
+     "label": "$d(x)=$",
+     "type": "expression",
+     "accepted": [
+      "-3x/4"
+     ]
+    }
+   ],
+   "solution": "Line d passes through $(-4;3)$ and $(0;0)$, so $m=-3/4$ and $d(x)=-3x/4$.",
+   "diagramType": "image",
+   "image": "tikzpicture/b2595ea9850191dd2fd3ad25d39cf772.png"
+  },
+  {
+   "id": 1360,
+   "text": "Sketch the lines $F:x+2y-5=0$ and $G:3x-y-1=0$ on the same axes using their intercepts. Enter the coordinates of each intercept and the intersection.",
+   "fields": [
+    {
+     "id": "fx",
+     "label": "F: x-intercept",
+     "type": "coordinate",
+     "accepted": [
+      "(5;0)"
+     ]
+    },
+    {
+     "id": "fy",
+     "label": "F: y-intercept",
+     "type": "coordinate",
+     "accepted": [
+      "(0;5/2)"
+     ]
+    },
+    {
+     "id": "gx",
+     "label": "G: x-intercept",
+     "type": "coordinate",
+     "accepted": [
+      "(1/3;0)"
+     ]
+    },
+    {
+     "id": "gy",
+     "label": "G: y-intercept",
+     "type": "coordinate",
+     "accepted": [
+      "(0;-1)"
+     ]
+    },
+    {
+     "id": "intersection",
+     "label": "Intersection",
+     "type": "coordinate",
+     "accepted": [
+      "(1;2)"
+     ]
+    }
+   ],
+   "solution": "For F, set $y=0$ to get $(5;0)$ and $x=0$ to get $(0;5/2)$. For G the intercepts are $(1/3;0)$ and $(0;-1)$. To find the intersection, substitute $y=3x-1$ in $x+2y=5$, obtaining $7x=7$ and $y=2$. Draw both lines through their intercepts; they meet at $(1;2)$.",
+   "review": "Grade the intercept and intersection coordinates; learner sketches the actual graph on paper."
+  },
+  {
+   "id": 1361,
+   "text": "Use the gradient-intercept method to sketch $f(x)=3-3x$ and $g(x)=\\frac{x}{3}+1$ on the same axes. Enter each gradient and y-intercept, then calculate the output at the additional given x-value.",
+   "fields": [
+    {
+     "id": "fm",
+     "label": "Gradient of f",
+     "type": "expression",
+     "accepted": [
+      "-3"
+     ]
+    },
+    {
+     "id": "fc",
+     "label": "Y-intercept of f",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    },
+    {
+     "id": "f1",
+     "label": "$f(1)=$",
+     "type": "expression",
+     "accepted": [
+      "0"
+     ]
+    },
+    {
+     "id": "gm",
+     "label": "Gradient of g",
+     "type": "expression",
+     "accepted": [
+      "1/3"
+     ]
+    },
+    {
+     "id": "gc",
+     "label": "Y-intercept of g",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    },
+    {
+     "id": "g3",
+     "label": "$g(3)=$",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "For f, the gradient is $-3$ and the y-intercept is 3: draw the line through $(0;3)$ and $(1;0)$. For g, the gradient is $1/3$ and the y-intercept is 1: draw the line through $(0;1)$ and $(3;2)$.",
+   "review": "Added specific graph construction points to make the sketch task checkable; learner draws on paper."
   }
  ]
 }
