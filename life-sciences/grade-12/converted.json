@@ -1,0 +1,985 @@
+{
+  "attribution": "Original practice questions, diagrams and solutions by The Dancing Tutor. Curriculum reference: DBE Grade 12 Life Sciences Learner Textbook, Chapter 1 (printed pp. 6–32); DBE 2021 examination guidelines, DNA topic. No textbook exercise or illustration is reproduced.",
+  "referenceUrl": "https://www.education.gov.za/Portals/0/Documents/Manuals/Digital%20Content/Grade%2010-12%20Life%20Science_2020/Grade%2012%20Life%20Sciences_Learner%20Book.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "text": "A cell has lost its ribosomes. Which process will directly be affected?",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Select one",
+          "type": "choice",
+          "options": [
+            "DNA replication",
+            "Protein synthesis",
+            "Water movement through the membrane",
+            "Storage of hereditary information"
+          ],
+          "accepted": [
+            "Protein synthesis"
+          ]
+        }
+      ],
+      "solution": "Ribosomes are the sites where amino acids are assembled into proteins.",
+      "sectionLabel": "Cell structures and nucleic acids"
+    },
+    {
+      "id": 2,
+      "text": "Name the region inside the nucleus where chromosomes are suspended and the structure through which RNA can leave the nucleus.",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Fluid inside the nucleus",
+          "type": "text",
+          "accepted": [
+            "nucleoplasm"
+          ],
+          "placeholder": "Type your answer"
+        },
+        {
+          "id": "part2",
+          "label": "Opening in the nuclear envelope",
+          "type": "text",
+          "accepted": [
+            "nuclear pore",
+            "nuclear pores"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "Chromatin is suspended in nucleoplasm. RNA can move through nuclear pores.",
+      "sectionLabel": "Cell structures and nucleic acids"
+    },
+    {
+      "id": 3,
+      "text": "An onion root cell contains nuclear DNA and DNA in one other organelle. Name that organelle.",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Organelle",
+          "type": "text",
+          "accepted": [
+            "mitochondrion",
+            "mitochondria"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "Mitochondria possess DNA. An underground onion root cell normally lacks functional chloroplasts.",
+      "sectionLabel": "Cell structures and nucleic acids"
+    },
+    {
+      "id": 4,
+      "text": "In a photosynthesising leaf cell, select all three locations that contain DNA.",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Locations",
+          "type": "multi",
+          "options": [
+            "Nucleus",
+            "Ribosome",
+            "Chloroplast",
+            "Mitochondrion",
+            "Golgi apparatus"
+          ],
+          "accepted": [
+            "Nucleus",
+            "Chloroplast",
+            "Mitochondrion"
+          ]
+        }
+      ],
+      "solution": "DNA occurs in the nucleus, mitochondria and chloroplasts of a photosynthesising plant cell.",
+      "sectionLabel": "Cell structures and nucleic acids"
+    },
+    {
+      "id": 5,
+      "text": "Write the full names for DNA and RNA.",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "DNA",
+          "type": "text",
+          "accepted": [
+            "deoxyribonucleic acid"
+          ],
+          "placeholder": "Type your answer"
+        },
+        {
+          "id": "part2",
+          "label": "RNA",
+          "type": "text",
+          "accepted": [
+            "ribonucleic acid"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "DNA is deoxyribonucleic acid; RNA is ribonucleic acid.",
+      "sectionLabel": "Cell structures and nucleic acids"
+    },
+    {
+      "id": 6,
+      "text": "A short piece of a chromosome contains instructions that determine the structure of a protein. Identify the hereditary unit.",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Biological term",
+          "type": "text",
+          "accepted": [
+            "gene"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "A gene is a DNA sequence that carries instructions for a functional product, such as a protein.",
+      "sectionLabel": "Cell structures and nucleic acids"
+    },
+    {
+      "id": 7,
+      "text": "This simplified model represents one DNA nucleotide. Identify the components labelled A, B and C.",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "A",
+          "type": "text",
+          "accepted": [
+            "phosphate",
+            "phosphate group"
+          ],
+          "placeholder": "Type your answer"
+        },
+        {
+          "id": "part2",
+          "label": "B",
+          "type": "text",
+          "accepted": [
+            "deoxyribose",
+            "deoxyribose sugar"
+          ],
+          "placeholder": "Type your answer"
+        },
+        {
+          "id": "part3",
+          "label": "C",
+          "type": "text",
+          "accepted": [
+            "nitrogenous base",
+            "nitrogen base",
+            "base"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "A is the phosphate group, B is deoxyribose, and C is a nitrogenous base.",
+      "diagramType": "svg",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 155\" role=\"img\" aria-label=\"Three connected shapes: A points to a circle, B to a pentagon, C to a rectangle.\"><rect width=\"340\" height=\"155\" rx=\"8\" fill=\"#f8fafc\"/><path d=\"M70 79H107 M151 79H194\" stroke=\"#334155\" stroke-width=\"3\"/><circle cx=\"48\" cy=\"79\" r=\"22\" fill=\"#fde68a\" stroke=\"#334155\" stroke-width=\"2\"/><polygon points=\"129,56 153,73 144,100 114,100 105,73\" fill=\"#a7f3d0\" stroke=\"#334155\" stroke-width=\"2\"/><rect x=\"194\" y=\"60\" width=\"89\" height=\"38\" rx=\"4\" fill=\"#bfdbfe\" stroke=\"#334155\" stroke-width=\"2\"/><g fill=\"#0f172a\" font-size=\"15\" font-family=\"sans-serif\" font-weight=\"bold\"><text x=\"43\" y=\"20\">A</text><text x=\"124\" y=\"20\">B</text><text x=\"232\" y=\"20\">C</text></g><path d=\"M48 25V54 M129 25V53 M239 25V57\" stroke=\"#334155\" stroke-width=\"2\"/></svg>",
+      "sectionLabel": "DNA structure and evidence"
+    },
+    {
+      "id": 8,
+      "text": "Which chemical feature holds complementary DNA bases together?",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Bond type",
+          "type": "text",
+          "accepted": [
+            "hydrogen bond",
+            "hydrogen bonds"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "Hydrogen bonds between complementary bases hold the two DNA strands together.",
+      "sectionLabel": "DNA structure and evidence"
+    },
+    {
+      "id": 9,
+      "text": "Complete this model of a complementary strand in the same left-to-right alignment: original strand C A G T A C.",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Complementary sequence (no spaces)",
+          "type": "text",
+          "accepted": [
+            "GTCATG",
+            "G T C A T G"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "C pairs with G, A with T, G with C and T with A. The complement is GTCATG.",
+      "sectionLabel": "DNA structure and evidence"
+    },
+    {
+      "id": 10,
+      "text": "A double-stranded DNA sample contains 22% guanine. What percentages are adenine and cytosine? Enter numbers without %.",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Adenine (%)",
+          "type": "number",
+          "accepted": [
+            "28"
+          ]
+        },
+        {
+          "id": "part2",
+          "label": "Cytosine (%)",
+          "type": "number",
+          "accepted": [
+            "22"
+          ]
+        }
+      ],
+      "solution": "G = C = 22%; A + T = 56%, and A = T, so A = 28%.",
+      "sectionLabel": "DNA structure and evidence"
+    },
+    {
+      "id": 11,
+      "text": "A double-stranded DNA segment has 150 base pairs. How many nucleotides does the segment contain?",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Number of nucleotides",
+          "type": "number",
+          "accepted": [
+            "300"
+          ]
+        }
+      ],
+      "solution": "There are two nucleotides per base pair, so 150 × 2 = 300.",
+      "sectionLabel": "DNA structure and evidence"
+    },
+    {
+      "id": 12,
+      "text": "A model contains paired bases between two sugar-phosphate strands. What is the name for the three-dimensional shape of the molecule?",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Shape",
+          "type": "text",
+          "accepted": [
+            "double helix",
+            "double-helical structure",
+            "double helical structure"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "The two strands of DNA twist into a double helix.",
+      "sectionLabel": "DNA structure and evidence"
+    },
+    {
+      "id": 13,
+      "text": "Rosalind Franklin and Maurice Wilkins helped scientists investigate DNA. Which type of evidence supported the helical model?",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Select one",
+          "type": "choice",
+          "options": [
+            "X-ray diffraction patterns",
+            "Measurements of blood pressure",
+            "Fossil footprints",
+            "Electron counts from salt crystals"
+          ],
+          "accepted": [
+            "X-ray diffraction patterns"
+          ]
+        }
+      ],
+      "solution": "X-ray diffraction evidence helped reveal the helical organisation of DNA.",
+      "sectionLabel": "DNA structure and evidence"
+    },
+    {
+      "id": 14,
+      "text": "Which pair proposed the double-helix model of DNA in 1953?",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Select one",
+          "type": "choice",
+          "options": [
+            "Darwin and Wallace",
+            "Watson and Crick",
+            "Mendel and Morgan",
+            "Lamarck and Pasteur"
+          ],
+          "accepted": [
+            "Watson and Crick"
+          ]
+        }
+      ],
+      "solution": "Watson and Crick proposed the model, drawing on evidence from other researchers including Franklin and Wilkins.",
+      "sectionLabel": "DNA structure and evidence"
+    },
+    {
+      "id": 15,
+      "text": "A skin cell prepares to divide. During which stage of the cell cycle is its DNA copied?",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Stage",
+          "type": "text",
+          "accepted": [
+            "interphase",
+            "S phase",
+            "S phase of interphase",
+            "synthesis phase"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "DNA replication occurs in the S phase of interphase.",
+      "sectionLabel": "Copying DNA"
+    },
+    {
+      "id": 16,
+      "text": "In an ordinary human skin cell, where does replication of chromosome DNA take place?",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Location",
+          "type": "text",
+          "accepted": [
+            "nucleus",
+            "cell nucleus"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "Chromosomal DNA is replicated inside the nucleus before division.",
+      "sectionLabel": "Copying DNA"
+    },
+    {
+      "id": 17,
+      "text": "The strands of a DNA molecule separate as copying begins. Which bonds between the bases are broken?",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Bonds",
+          "type": "text",
+          "accepted": [
+            "hydrogen bonds",
+            "hydrogen bond"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "Hydrogen bonds break, exposing bases on each strand.",
+      "sectionLabel": "Copying DNA"
+    },
+    {
+      "id": 18,
+      "text": "Choose the correct sequence describing replication.",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Sequence",
+          "type": "choice",
+          "options": [
+            "New nucleotides pair → strands separate → two DNA molecules form",
+            "Strands separate → complementary nucleotides pair → two DNA molecules form",
+            "Two DNA molecules form → nucleotides pair → strands separate",
+            "Strands separate → amino acids pair → DNA forms"
+          ],
+          "accepted": [
+            "Strands separate → complementary nucleotides pair → two DNA molecules form"
+          ]
+        }
+      ],
+      "solution": "Separated strands act as templates. Complementary nucleotides join into new strands, producing two double-stranded DNA molecules.",
+      "sectionLabel": "Copying DNA"
+    },
+    {
+      "id": 19,
+      "text": "One original DNA molecule is copied once without errors. Enter the number of DNA molecules produced and the number of original strands in each.",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Double-stranded molecules",
+          "type": "number",
+          "accepted": [
+            "2"
+          ]
+        },
+        {
+          "id": "part2",
+          "label": "Original strands per molecule",
+          "type": "number",
+          "accepted": [
+            "1"
+          ]
+        }
+      ],
+      "solution": "Each new DNA molecule has one old and one new strand; replication is semi-conservative.",
+      "sectionLabel": "Copying DNA"
+    },
+    {
+      "id": 20,
+      "text": "Why must DNA be replicated before mitosis?",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Select the explanation",
+          "type": "choice",
+          "options": [
+            "So each daughter cell receives a complete copy of the genetic information",
+            "So the DNA can leave the nucleus permanently",
+            "So the daughter cells receive half the normal chromosome number",
+            "So amino acids can become nucleotides"
+          ],
+          "accepted": [
+            "So each daughter cell receives a complete copy of the genetic information"
+          ]
+        }
+      ],
+      "solution": "Replication ensures new cells can inherit a complete set of genetic instructions.",
+      "sectionLabel": "Copying DNA"
+    },
+    {
+      "id": 21,
+      "text": "A nursery compares a leaf sample with three reference plant DNA profiles. Which reference profile matches every band in the sample?",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Reference match",
+          "type": "choice",
+          "options": [
+            "Plant A",
+            "Plant B",
+            "Plant C",
+            "None"
+          ],
+          "accepted": [
+            "Plant B"
+          ]
+        }
+      ],
+      "solution": "Plant B has bands at the same positions as the sample. The other profiles differ.",
+      "diagramType": "svg",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 220\" role=\"img\" aria-label=\"DNA profile lanes. Sample: bands at 30, 90, 130 and 160. Plant A: 30, 70, 130, 160. Plant B: 30, 90, 130, 160. Plant C: 50, 90, 120, 160.\"><rect width=\"380\" height=\"220\" rx=\"8\" fill=\"#f8fafc\"/><g fill=\"#e2e8f0\" stroke=\"#64748b\"><rect x=\"20\" y=\"35\" width=\"70\" height=\"165\"/><rect x=\"110\" y=\"35\" width=\"70\" height=\"165\"/><rect x=\"200\" y=\"35\" width=\"70\" height=\"165\"/><rect x=\"290\" y=\"35\" width=\"70\" height=\"165\"/></g><g fill=\"#0f172a\" font-family=\"sans-serif\" font-size=\"13\" text-anchor=\"middle\"><text x=\"55\" y=\"25\">Sample</text><text x=\"145\" y=\"25\">Plant A</text><text x=\"235\" y=\"25\">Plant B</text><text x=\"325\" y=\"25\">Plant C</text></g><g fill=\"#1e293b\"><rect x=\"27\" y=\"64\" width=\"56\" height=\"4\"/><rect x=\"27\" y=\"124\" width=\"56\" height=\"4\"/><rect x=\"27\" y=\"164\" width=\"56\" height=\"4\"/><rect x=\"27\" y=\"194\" width=\"56\" height=\"4\"/><rect x=\"117\" y=\"64\" width=\"56\" height=\"4\"/><rect x=\"117\" y=\"104\" width=\"56\" height=\"4\"/><rect x=\"117\" y=\"164\" width=\"56\" height=\"4\"/><rect x=\"117\" y=\"194\" width=\"56\" height=\"4\"/><rect x=\"207\" y=\"64\" width=\"56\" height=\"4\"/><rect x=\"207\" y=\"124\" width=\"56\" height=\"4\"/><rect x=\"207\" y=\"164\" width=\"56\" height=\"4\"/><rect x=\"207\" y=\"194\" width=\"56\" height=\"4\"/><rect x=\"297\" y=\"84\" width=\"56\" height=\"4\"/><rect x=\"297\" y=\"124\" width=\"56\" height=\"4\"/><rect x=\"297\" y=\"154\" width=\"56\" height=\"4\"/><rect x=\"297\" y=\"194\" width=\"56\" height=\"4\"/></g></svg>",
+      "sectionLabel": "DNA profiles"
+    },
+    {
+      "id": 22,
+      "text": "A lab receives two identical band patterns, but one sample label may have been switched. Which conclusion is best supported?",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Select one",
+          "type": "choice",
+          "options": [
+            "The profiles match but the sample labels still need verification",
+            "Identical patterns prove every record is accurate",
+            "Matching patterns rule out human error",
+            "The band positions cannot be compared"
+          ],
+          "accepted": [
+            "The profiles match but the sample labels still need verification"
+          ]
+        }
+      ],
+      "solution": "A matching pattern is evidence, but reliable sample handling and interpretation are still necessary.",
+      "sectionLabel": "DNA profiles"
+    },
+    {
+      "id": 23,
+      "text": "Which technology can help investigate biological relatedness by comparing patterns of DNA variation?",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Technology",
+          "type": "text",
+          "accepted": [
+            "DNA profiling",
+            "DNA fingerprinting",
+            "genetic fingerprinting"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "DNA profiling compares selected variable DNA regions.",
+      "sectionLabel": "DNA profiles"
+    },
+    {
+      "id": 24,
+      "text": "Two samples have bands at positions 2, 4, 6 and 9. A third has bands at positions 2, 5, 6 and 9. How many bands of the third sample match either of the identical samples?",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Matching bands",
+          "type": "number",
+          "accepted": [
+            "3"
+          ]
+        }
+      ],
+      "solution": "Positions 2, 6 and 9 match. Position 5 differs.",
+      "sectionLabel": "DNA profiles"
+    },
+    {
+      "id": 25,
+      "text": "Which sugar and nitrogenous base distinguish RNA from DNA?",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Sugar",
+          "type": "text",
+          "accepted": [
+            "ribose",
+            "ribose sugar"
+          ],
+          "placeholder": "Type your answer"
+        },
+        {
+          "id": "part2",
+          "label": "Base replacing thymine",
+          "type": "text",
+          "accepted": [
+            "uracil",
+            "U"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "RNA contains ribose and uracil, whereas DNA contains deoxyribose and thymine.",
+      "sectionLabel": "RNA"
+    },
+    {
+      "id": 26,
+      "text": "A nucleic acid usually consists of a single strand and contains U. Identify it.",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Nucleic acid",
+          "type": "text",
+          "accepted": [
+            "RNA",
+            "ribonucleic acid"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "Uracil and a usually single-stranded structure are characteristic of RNA.",
+      "sectionLabel": "RNA"
+    },
+    {
+      "id": 27,
+      "text": "Match the two RNA types to their jobs in protein production.",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Carries the genetic message to a ribosome",
+          "type": "choice",
+          "options": [
+            "mRNA",
+            "tRNA"
+          ],
+          "accepted": [
+            "mRNA"
+          ]
+        },
+        {
+          "id": "part2",
+          "label": "Delivers a specific amino acid to the ribosome",
+          "type": "choice",
+          "options": [
+            "mRNA",
+            "tRNA"
+          ],
+          "accepted": [
+            "tRNA"
+          ]
+        }
+      ],
+      "solution": "Messenger RNA carries the message; transfer RNA delivers amino acids.",
+      "sectionLabel": "RNA"
+    },
+    {
+      "id": 28,
+      "text": "Name the RNA component of a ribosome.",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "RNA type",
+          "type": "text",
+          "accepted": [
+            "rRNA",
+            "ribosomal RNA",
+            "ribosomal ribonucleic acid"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "Ribosomal RNA is a structural and functional part of ribosomes.",
+      "sectionLabel": "RNA"
+    },
+    {
+      "id": 29,
+      "text": "A DNA template contains the triplet TCG. Give the complementary mRNA codon (write bases in the aligned order).",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "mRNA codon",
+          "type": "text",
+          "accepted": [
+            "AGC",
+            "A G C"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "The complementary RNA bases to T, C and G are A, G and C.",
+      "sectionLabel": "RNA"
+    },
+    {
+      "id": 30,
+      "text": "Name the process that forms mRNA from a DNA template and the organelle where the mRNA is then read.",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Process",
+          "type": "text",
+          "accepted": [
+            "transcription"
+          ],
+          "placeholder": "Type your answer"
+        },
+        {
+          "id": "part2",
+          "label": "Organelle",
+          "type": "text",
+          "accepted": [
+            "ribosome",
+            "ribosomes"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "Transcription forms RNA; ribosomes read mRNA during translation.",
+      "sectionLabel": "Protein synthesis"
+    },
+    {
+      "id": 31,
+      "text": "A template DNA sequence is displayed as 3′-TAC GGT AAA-5′. Supply the mRNA in 5′ to 3′ order, without direction symbols.",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "mRNA sequence",
+          "type": "text",
+          "accepted": [
+            "AUG CCA UUU",
+            "AUGCCAUUU"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "Complementary pairing creates 5′-AUG CCA UUU-3′.",
+      "sectionLabel": "Protein synthesis"
+    },
+    {
+      "id": 32,
+      "text": "An mRNA codon is 5′-GAC-3′. Give the complementary tRNA anticodon aligned in the 3′ to 5′ direction.",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Anticodon",
+          "type": "text",
+          "accepted": [
+            "CUG",
+            "C U G"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "The complementary anticodon is 3′-CUG-5′.",
+      "sectionLabel": "Protein synthesis"
+    },
+    {
+      "id": 33,
+      "text": "The mRNA codon table in this question is: AUG = methionine; GCU = alanine; UGG = tryptophan. For the sequence AUG UGG GCU, enter the amino acids in order.",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "First",
+          "type": "text",
+          "accepted": [
+            "methionine"
+          ],
+          "placeholder": "Type your answer"
+        },
+        {
+          "id": "part2",
+          "label": "Second",
+          "type": "text",
+          "accepted": [
+            "tryptophan"
+          ],
+          "placeholder": "Type your answer"
+        },
+        {
+          "id": "part3",
+          "label": "Third",
+          "type": "text",
+          "accepted": [
+            "alanine"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "The three codons specify methionine, tryptophan and alanine respectively.",
+      "sectionLabel": "Protein synthesis"
+    },
+    {
+      "id": 34,
+      "text": "When a tRNA anticodon pairs with its matching mRNA codon, what molecule does the tRNA deliver?",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Molecule",
+          "type": "text",
+          "accepted": [
+            "amino acid",
+            "an amino acid"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "Each tRNA carries an amino acid for incorporation into a growing protein.",
+      "sectionLabel": "Protein synthesis"
+    },
+    {
+      "id": 35,
+      "text": "Identify the bond that joins amino acids during translation.",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Bond",
+          "type": "text",
+          "accepted": [
+            "peptide bond",
+            "peptide bonds"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "Peptide bonds link amino acids to form a polypeptide.",
+      "sectionLabel": "Protein synthesis"
+    },
+    {
+      "id": 36,
+      "text": "A base change converts mRNA codon GCU to GCC. Both codons specify alanine. What happens to the amino acid at that position?",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Select one",
+          "type": "choice",
+          "options": [
+            "It stays alanine",
+            "It becomes guanine",
+            "It becomes cytosine",
+            "It is deleted"
+          ],
+          "accepted": [
+            "It stays alanine"
+          ]
+        }
+      ],
+      "solution": "Different codons can specify the same amino acid, so this substitution does not change that amino acid.",
+      "sectionLabel": "Protein synthesis"
+    },
+    {
+      "id": 37,
+      "text": "Put these events in order: A = amino acids join; B = mRNA attaches to ribosome; C = mRNA is made using DNA as template.",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "First",
+          "type": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "accepted": [
+            "C"
+          ]
+        },
+        {
+          "id": "part2",
+          "label": "Second",
+          "type": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "accepted": [
+            "B"
+          ]
+        },
+        {
+          "id": "part3",
+          "label": "Third",
+          "type": "choice",
+          "options": [
+            "A",
+            "B",
+            "C"
+          ],
+          "accepted": [
+            "A"
+          ]
+        }
+      ],
+      "solution": "Transcription makes mRNA, which attaches to a ribosome; translation joins amino acids.",
+      "sectionLabel": "Protein synthesis"
+    },
+    {
+      "id": 38,
+      "text": "A learner counts bases in a double-stranded DNA sample: 80 A, 80 T, 120 G and 120 C. Calculate the total nucleotide count and the percentage of guanine (number only).",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Nucleotide count",
+          "type": "number",
+          "accepted": [
+            "400"
+          ]
+        },
+        {
+          "id": "part2",
+          "label": "Guanine (%)",
+          "type": "number",
+          "accepted": [
+            "30"
+          ]
+        }
+      ],
+      "solution": "Total = 80 + 80 + 120 + 120 = 400; 120/400 × 100 = 30%.",
+      "sectionLabel": "Mixed data and investigation"
+    },
+    {
+      "id": 39,
+      "text": "A model of 12 mRNA nucleotides contains no stop codon. How many complete codons does it contain?",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Number of codons",
+          "type": "number",
+          "accepted": [
+            "4"
+          ]
+        }
+      ],
+      "solution": "Each codon has three nucleotides; 12 ÷ 3 = 4.",
+      "sectionLabel": "Mixed data and investigation"
+    },
+    {
+      "id": 40,
+      "text": "A class compares DNA yield from equal masses of three fruits using the same extraction procedure. Identify the independent variable and the dependent variable.",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Independent variable",
+          "type": "choice",
+          "options": [
+            "Type of fruit",
+            "Mass of fruit",
+            "DNA yield",
+            "Extraction procedure"
+          ],
+          "accepted": [
+            "Type of fruit"
+          ]
+        },
+        {
+          "id": "part2",
+          "label": "Dependent variable",
+          "type": "choice",
+          "options": [
+            "Type of fruit",
+            "Mass of fruit",
+            "DNA yield",
+            "Extraction procedure"
+          ],
+          "accepted": [
+            "DNA yield"
+          ]
+        }
+      ],
+      "solution": "The fruit type is deliberately changed and DNA yield is measured; mass and procedure are controlled.",
+      "sectionLabel": "Mixed data and investigation"
+    },
+    {
+      "id": 41,
+      "text": "In a DNA yield experiment the results are 8, 10, 12 and 10 arbitrary units for four repeats of the same treatment. Calculate the mean.",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Mean",
+          "type": "number",
+          "accepted": [
+            "10"
+          ]
+        }
+      ],
+      "solution": "Mean = (8 + 10 + 12 + 10) ÷ 4 = 10.",
+      "sectionLabel": "Mixed data and investigation"
+    },
+    {
+      "id": 42,
+      "text": "A learner argues that adding more repeats to a DNA extraction investigation makes the results more reliable. Which reason best supports that claim?",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "Reason",
+          "type": "choice",
+          "options": [
+            "Repeated measurements reduce the influence of unusual random results",
+            "Repeats guarantee the hypothesis is true",
+            "Repeats remove every possible systematic error",
+            "Repeats make controlling variables unnecessary"
+          ],
+          "accepted": [
+            "Repeated measurements reduce the influence of unusual random results"
+          ]
+        }
+      ],
+      "solution": "Repeating trials and averaging can reduce random variation, but does not remove systematic errors.",
+      "sectionLabel": "Mixed data and investigation"
+    },
+    {
+      "id": 43,
+      "text": "A protein-production model uses the template DNA sequence 3′-TAC GAA-5′. State the mRNA and name the process that makes it.",
+      "fields": [
+        {
+          "id": "part1",
+          "label": "mRNA (5′ to 3′)",
+          "type": "text",
+          "accepted": [
+            "AUG CUU",
+            "AUGCUU"
+          ],
+          "placeholder": "Type your answer"
+        },
+        {
+          "id": "part2",
+          "label": "Process",
+          "type": "text",
+          "accepted": [
+            "transcription"
+          ],
+          "placeholder": "Type your answer"
+        }
+      ],
+      "solution": "The complementary mRNA is 5′-AUG CUU-3′, produced during transcription.",
+      "sectionLabel": "Mixed data and investigation"
+    }
+  ]
+}
