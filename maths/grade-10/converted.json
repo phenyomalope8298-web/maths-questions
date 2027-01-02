@@ -16794,6 +16794,691 @@
     }
    ],
    "solution": "Using ordinary round-half-up rounding, numbers from 4.45 inclusive to 4.55 exclusive round to 4.5. Solution in interval notation: $\\left[\\frac{89}{20}, \\frac{91}{20}\\right)$."
+  },
+  {
+   "id": 707,
+   "text": "Use the displayed triangle pattern. Complete the number of dots, lines and their total for figures 1 to 4 and for figure $n$. Enter simplified expressions in $n$ for the general figure.",
+   "fields": [
+    {
+     "id": "dots1",
+     "label": "Dots: figure 1",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    },
+    {
+     "id": "dots2",
+     "label": "Dots: figure 2",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    },
+    {
+     "id": "dots3",
+     "label": "Dots: figure 3",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    },
+    {
+     "id": "dots4",
+     "label": "Dots: figure 4",
+     "type": "expression",
+     "accepted": [
+      "6"
+     ]
+    },
+    {
+     "id": "dotsn",
+     "label": "Dots: figure $n$",
+     "type": "expression",
+     "accepted": [
+      "1*n+2"
+     ]
+    },
+    {
+     "id": "lines1",
+     "label": "Lines: figure 1",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    },
+    {
+     "id": "lines2",
+     "label": "Lines: figure 2",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    },
+    {
+     "id": "lines3",
+     "label": "Lines: figure 3",
+     "type": "expression",
+     "accepted": [
+      "7"
+     ]
+    },
+    {
+     "id": "lines4",
+     "label": "Lines: figure 4",
+     "type": "expression",
+     "accepted": [
+      "9"
+     ]
+    },
+    {
+     "id": "linesn",
+     "label": "Lines: figure $n$",
+     "type": "expression",
+     "accepted": [
+      "2*n+1"
+     ]
+    },
+    {
+     "id": "total1",
+     "label": "Total: figure 1",
+     "type": "expression",
+     "accepted": [
+      "6"
+     ]
+    },
+    {
+     "id": "total2",
+     "label": "Total: figure 2",
+     "type": "expression",
+     "accepted": [
+      "9"
+     ]
+    },
+    {
+     "id": "total3",
+     "label": "Total: figure 3",
+     "type": "expression",
+     "accepted": [
+      "12"
+     ]
+    },
+    {
+     "id": "total4",
+     "label": "Total: figure 4",
+     "type": "expression",
+     "accepted": [
+      "15"
+     ]
+    },
+    {
+     "id": "totaln",
+     "label": "Total: figure $n$",
+     "type": "expression",
+     "accepted": [
+      "3*n+3"
+     ]
+    }
+   ],
+   "solution": "Figure 1 has 3 dots and 3 lines. Each new triangle adds one dot and two lines. Thus dots = $n+2$, lines = $2n+1$ and the total is $3n+3$. Substitution for figures 1–4 gives dots 3, 4, 5, 6; lines 3, 5, 7, 9; totals 6, 9, 12, 15.",
+   "diagramType": "image",
+   "image": "tikzpicture/621b1ca3c15f36af9e87913bb178007b.png"
+  },
+  {
+   "id": 708,
+   "text": "Consider $-4;-1;2;5;8;11;14;17;\\ldots$. If $T_n=2$, find $T_{n-1}$.",
+   "fields": [
+    {
+     "id": "previous",
+     "label": "$T_{n-1}$",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    }
+   ],
+   "solution": "The term 2 is $T_3$, so the preceding term is $T_2=-1$."
+  },
+  {
+   "id": 709,
+   "text": "Consider the sequence C; D; E; F; G; H; I; J; … . If $T_n$ is G, find $T_{n-4}$.",
+   "fields": [
+    {
+     "id": "letter",
+     "label": "$T_{n-4}$",
+     "type": "text",
+     "accepted": [
+      "C",
+      "c"
+     ]
+    }
+   ],
+   "solution": "G is the fifth term, so $n=5$ and $T_{n-4}=T_1$, which is C."
+  },
+  {
+   "id": 710,
+   "text": "Determine the common difference, if the sequence is linear.\n\n$9;\\ -7;\\ -8;\\ -25;\\ -34;\\ \\ldots$",
+   "fields": [
+    {
+     "id": "difference",
+     "label": "Does a common difference exist?",
+     "type": "choice",
+     "accepted": [
+      "No common difference"
+     ],
+     "options": [
+      "No common difference",
+      "A common difference exists"
+     ]
+    }
+   ],
+   "solution": "Subtract each term from the following term. The consecutive differences are $-16;\\ -1;\\ -17;\\ -9$. They are not equal, so there is no common difference."
+  },
+  {
+   "id": 711,
+   "text": "Determine the common difference, if the sequence is linear.\n\n$5;\\ 12;\\ 19;\\ 26;\\ 33;\\ \\ldots$",
+   "fields": [
+    {
+     "id": "difference",
+     "label": "Common difference",
+     "type": "expression",
+     "accepted": [
+      "7"
+     ]
+    }
+   ],
+   "solution": "Subtract each term from the following term. The consecutive differences are $7;\\ 7;\\ 7;\\ 7$. They are equal, so the common difference is $7$."
+  },
+  {
+   "id": 712,
+   "text": "Determine the common difference, if the sequence is linear.\n\n$\\frac{293}{100};\\ \\frac{199}{100};\\ \\frac{57}{50};\\ \\frac{7}{20};\\ \\ldots$",
+   "fields": [
+    {
+     "id": "difference",
+     "label": "Does a common difference exist?",
+     "type": "choice",
+     "accepted": [
+      "No common difference"
+     ],
+     "options": [
+      "No common difference",
+      "A common difference exists"
+     ]
+    }
+   ],
+   "solution": "Subtract each term from the following term. The consecutive differences are $- \\frac{47}{50};\\ - \\frac{17}{20};\\ - \\frac{79}{100}$. They are not equal, so there is no common difference."
+  },
+  {
+   "id": 713,
+   "text": "Determine the common difference, if the sequence is linear.\n\n$\\frac{253}{100};\\ \\frac{47}{25};\\ \\frac{123}{100};\\ \\frac{29}{50};\\ \\ldots$",
+   "fields": [
+    {
+     "id": "difference",
+     "label": "Common difference",
+     "type": "expression",
+     "accepted": [
+      "-13/20"
+     ]
+    }
+   ],
+   "solution": "Subtract each term from the following term. The consecutive differences are $- \\frac{13}{20};\\ - \\frac{13}{20};\\ - \\frac{13}{20}$. They are equal, so the common difference is $- \\frac{13}{20}$."
+  },
+  {
+   "id": 714,
+   "text": "Determine $T_{4}$, $T_{5}$, $T_{6}$ of the arithmetic sequence:\n\n$5;\\ 15;\\ 25;\\ \\ldots$",
+   "fields": [
+    {
+     "id": "term_4",
+     "label": "$T_{4}$",
+     "type": "expression",
+     "accepted": [
+      "35"
+     ]
+    },
+    {
+     "id": "term_5",
+     "label": "$T_{5}$",
+     "type": "expression",
+     "accepted": [
+      "45"
+     ]
+    },
+    {
+     "id": "term_6",
+     "label": "$T_{6}$",
+     "type": "expression",
+     "accepted": [
+      "55"
+     ]
+    }
+   ],
+   "solution": "The common difference is $d=10$. Use $T_n=T_1+(n-1)d$: $T_n=10 n - 5$. $T_{4}=35$, $T_{5}=45$, $T_{6}=55$."
+  },
+  {
+   "id": 715,
+   "text": "Determine $T_{4}$, $T_{5}$, $T_{6}$ of the arithmetic sequence:\n\n$-8;\\ -3;\\ 2;\\ \\ldots$",
+   "fields": [
+    {
+     "id": "term_4",
+     "label": "$T_{4}$",
+     "type": "expression",
+     "accepted": [
+      "7"
+     ]
+    },
+    {
+     "id": "term_5",
+     "label": "$T_{5}$",
+     "type": "expression",
+     "accepted": [
+      "12"
+     ]
+    },
+    {
+     "id": "term_6",
+     "label": "$T_{6}$",
+     "type": "expression",
+     "accepted": [
+      "17"
+     ]
+    }
+   ],
+   "solution": "The common difference is $d=5$. Use $T_n=T_1+(n-1)d$: $T_n=5 n - 13$. $T_{4}=7$, $T_{5}=12$, $T_{6}=17$."
+  },
+  {
+   "id": 716,
+   "text": "Determine $T_{4}$, $T_{5}$, $T_{6}$ of the arithmetic sequence:\n\n$30;\\ 27;\\ 24;\\ \\ldots$",
+   "fields": [
+    {
+     "id": "term_4",
+     "label": "$T_{4}$",
+     "type": "expression",
+     "accepted": [
+      "21"
+     ]
+    },
+    {
+     "id": "term_5",
+     "label": "$T_{5}$",
+     "type": "expression",
+     "accepted": [
+      "18"
+     ]
+    },
+    {
+     "id": "term_6",
+     "label": "$T_{6}$",
+     "type": "expression",
+     "accepted": [
+      "15"
+     ]
+    }
+   ],
+   "solution": "The common difference is $d=-3$. Use $T_n=T_1+(n-1)d$: $T_n=33 - 3 n$. $T_{4}=21$, $T_{5}=18$, $T_{6}=15$."
+  },
+  {
+   "id": 717,
+   "text": "Determine $T_{4}$, $T_{5}$, $T_{6}$ of the arithmetic sequence:\n\n$- \\frac{131}{10};\\ - \\frac{181}{10};\\ - \\frac{231}{10};\\ \\ldots$",
+   "fields": [
+    {
+     "id": "term_4",
+     "label": "$T_{4}$",
+     "type": "expression",
+     "accepted": [
+      "-281/10"
+     ]
+    },
+    {
+     "id": "term_5",
+     "label": "$T_{5}$",
+     "type": "expression",
+     "accepted": [
+      "-331/10"
+     ]
+    },
+    {
+     "id": "term_6",
+     "label": "$T_{6}$",
+     "type": "expression",
+     "accepted": [
+      "-381/10"
+     ]
+    }
+   ],
+   "solution": "The common difference is $d=-5$. Use $T_n=T_1+(n-1)d$: $T_n=- 5 n - \\frac{81}{10}$. $T_{4}=- \\frac{281}{10}$, $T_{5}=- \\frac{331}{10}$, $T_{6}=- \\frac{381}{10}$."
+  },
+  {
+   "id": 718,
+   "text": "Determine $T_{4}$, $T_{5}$, $T_{6}$ of the arithmetic sequence:\n\n$- 9 x;\\ - 19 x;\\ - 29 x;\\ \\ldots$",
+   "fields": [
+    {
+     "id": "term_4",
+     "label": "$T_{4}$",
+     "type": "expression",
+     "accepted": [
+      "-39*x"
+     ]
+    },
+    {
+     "id": "term_5",
+     "label": "$T_{5}$",
+     "type": "expression",
+     "accepted": [
+      "-49*x"
+     ]
+    },
+    {
+     "id": "term_6",
+     "label": "$T_{6}$",
+     "type": "expression",
+     "accepted": [
+      "-59*x"
+     ]
+    }
+   ],
+   "solution": "The common difference is $d=- 10 x$. Use $T_n=T_1+(n-1)d$: $T_n=- 10 n x + x$. $T_{4}=- 39 x$, $T_{5}=- 49 x$, $T_{6}=- 59 x$."
+  },
+  {
+   "id": 719,
+   "text": "Determine $T_{4}$, $T_{5}$, $T_{6}$ of the arithmetic sequence:\n\n$- \\frac{79}{5};\\ \\frac{21}{5};\\ \\frac{121}{5};\\ \\ldots$",
+   "fields": [
+    {
+     "id": "term_4",
+     "label": "$T_{4}$",
+     "type": "expression",
+     "accepted": [
+      "221/5"
+     ]
+    },
+    {
+     "id": "term_5",
+     "label": "$T_{5}$",
+     "type": "expression",
+     "accepted": [
+      "321/5"
+     ]
+    },
+    {
+     "id": "term_6",
+     "label": "$T_{6}$",
+     "type": "expression",
+     "accepted": [
+      "421/5"
+     ]
+    }
+   ],
+   "solution": "The common difference is $d=20$. Use $T_n=T_1+(n-1)d$: $T_n=20 n - \\frac{179}{5}$. $T_{4}=\\frac{221}{5}$, $T_{5}=\\frac{321}{5}$, $T_{6}=\\frac{421}{5}$."
+  },
+  {
+   "id": 720,
+   "text": "Determine $T_{4}$, $T_{5}$, $T_{6}$ of the arithmetic sequence:\n\n$30 b;\\ 34 b;\\ 38 b;\\ \\ldots$",
+   "fields": [
+    {
+     "id": "term_4",
+     "label": "$T_{4}$",
+     "type": "expression",
+     "accepted": [
+      "42*b"
+     ]
+    },
+    {
+     "id": "term_5",
+     "label": "$T_{5}$",
+     "type": "expression",
+     "accepted": [
+      "46*b"
+     ]
+    },
+    {
+     "id": "term_6",
+     "label": "$T_{6}$",
+     "type": "expression",
+     "accepted": [
+      "50*b"
+     ]
+    }
+   ],
+   "solution": "The common difference is $d=4 b$. Use $T_n=T_1+(n-1)d$: $T_n=4 b n + 26 b$. $T_{4}=42 b$, $T_{5}=46 b$, $T_{6}=50 b$."
+  },
+  {
+   "id": 721,
+   "text": "Determine $T_{6}$, $T_{9}$ of the arithmetic sequence:\n\n$3;\\ 8;\\ 13;\\ 18;\\ \\ldots$",
+   "fields": [
+    {
+     "id": "term_6",
+     "label": "$T_{6}$",
+     "type": "expression",
+     "accepted": [
+      "28"
+     ]
+    },
+    {
+     "id": "term_9",
+     "label": "$T_{9}$",
+     "type": "expression",
+     "accepted": [
+      "43"
+     ]
+    }
+   ],
+   "solution": "The common difference is $d=5$. Use $T_n=T_1+(n-1)d$: $T_n=5 n - 2$. $T_{6}=28$, $T_{9}=43$."
+  },
+  {
+   "id": 722,
+   "text": "The sequence begins C; D; E; F; … . Determine the fifth and eighth terms.",
+   "fields": [
+    {
+     "id": "term_5",
+     "label": "$T_5$",
+     "type": "text",
+     "accepted": [
+      "G",
+      "g"
+     ]
+    },
+    {
+     "id": "term_8",
+     "label": "$T_8$",
+     "type": "text",
+     "accepted": [
+      "J",
+      "j"
+     ]
+    }
+   ],
+   "solution": "Continue the alphabetical sequence C, D, E, F, G, H, I, J. The fifth term is G and the eighth term is J."
+  },
+  {
+   "id": 723,
+   "text": "Determine $T_{5}$, $T_{8}$ of the arithmetic sequence:\n\n$7;\\ 11;\\ 15;\\ 19;\\ \\ldots$",
+   "fields": [
+    {
+     "id": "term_5",
+     "label": "$T_{5}$",
+     "type": "expression",
+     "accepted": [
+      "23"
+     ]
+    },
+    {
+     "id": "term_8",
+     "label": "$T_{8}$",
+     "type": "expression",
+     "accepted": [
+      "35"
+     ]
+    }
+   ],
+   "solution": "The common difference is $d=4$. Use $T_n=T_1+(n-1)d$: $T_n=4 n + 3$. $T_{5}=23$, $T_{8}=35$."
+  },
+  {
+   "id": 724,
+   "text": "Calculate the missing terms using $T_n=n^{2} - 1$.\n\n$0;\\ 3;\\ \\ldots;\\ 15;\\ 24$",
+   "fields": [
+    {
+     "id": "term_3",
+     "label": "$T_{3}$",
+     "type": "expression",
+     "accepted": [
+      "8"
+     ]
+    }
+   ],
+   "solution": "Substitute the missing position numbers into the given formula: $T_{3}=8$."
+  },
+  {
+   "id": 725,
+   "text": "Calculate the missing terms using $T_n=4 - n$.\n\n$3;\\ 2;\\ 1;\\ 0;\\ \\ldots;\\ -2$",
+   "fields": [
+    {
+     "id": "term_5",
+     "label": "$T_{5}$",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    }
+   ],
+   "solution": "Substitute the missing position numbers into the given formula: $T_{5}=-1$."
+  },
+  {
+   "id": 726,
+   "text": "Calculate the missing terms using $T_n=2 n - 13$.\n\n$-11;\\ \\ldots;\\ -7;\\ \\ldots;\\ -3$",
+   "fields": [
+    {
+     "id": "term_2",
+     "label": "$T_{2}$",
+     "type": "expression",
+     "accepted": [
+      "-9"
+     ]
+    },
+    {
+     "id": "term_4",
+     "label": "$T_{4}$",
+     "type": "expression",
+     "accepted": [
+      "-5"
+     ]
+    }
+   ],
+   "solution": "Substitute the missing position numbers into the given formula: $T_{2}=-9$, $T_{4}=-5$."
+  },
+  {
+   "id": 727,
+   "text": "Calculate the missing terms using $T_n=9 n - 8$.\n\n$1;\\ 10;\\ 19;\\ \\ldots;\\ 37$",
+   "fields": [
+    {
+     "id": "term_4",
+     "label": "$T_{4}$",
+     "type": "expression",
+     "accepted": [
+      "28"
+     ]
+    }
+   ],
+   "solution": "Substitute the missing position numbers into the given formula: $T_{4}=28$."
+  },
+  {
+   "id": 728,
+   "text": "Calculate the missing terms using $T_n=6 n + 3$.\n\n$9;\\ \\ldots;\\ 21;\\ \\ldots;\\ 33$",
+   "fields": [
+    {
+     "id": "term_2",
+     "label": "$T_{2}$",
+     "type": "expression",
+     "accepted": [
+      "15"
+     ]
+    },
+    {
+     "id": "term_4",
+     "label": "$T_{4}$",
+     "type": "expression",
+     "accepted": [
+      "27"
+     ]
+    }
+   ],
+   "solution": "Substitute the missing position numbers into the given formula: $T_{2}=15$, $T_{4}=27$."
+  },
+  {
+   "id": 729,
+   "text": "Find the general term (enter an expression in $n$), then determine $T_{10}$, $T_{50}$, $T_{100}$ of the arithmetic sequence:\n\n$2;\\ 5;\\ 8;\\ 11;\\ 14;\\ \\ldots$",
+   "fields": [
+    {
+     "id": "general",
+     "label": "General term $T_n$",
+     "type": "expression",
+     "accepted": [
+      "3*n - 1"
+     ]
+    },
+    {
+     "id": "term_10",
+     "label": "$T_{10}$",
+     "type": "expression",
+     "accepted": [
+      "29"
+     ]
+    },
+    {
+     "id": "term_50",
+     "label": "$T_{50}$",
+     "type": "expression",
+     "accepted": [
+      "149"
+     ]
+    },
+    {
+     "id": "term_100",
+     "label": "$T_{100}$",
+     "type": "expression",
+     "accepted": [
+      "299"
+     ]
+    }
+   ],
+   "solution": "The common difference is $d=3$. Use $T_n=T_1+(n-1)d$: $T_n=3 n - 1$. $T_{10}=29$, $T_{50}=149$, $T_{100}=299$."
+  },
+  {
+   "id": 730,
+   "text": "Find the general term (enter an expression in $n$), then determine $T_{10}$, $T_{50}$, $T_{100}$ of the arithmetic sequence:\n\n$0;\\ 4;\\ 8;\\ 12;\\ 16;\\ \\ldots$",
+   "fields": [
+    {
+     "id": "general",
+     "label": "General term $T_n$",
+     "type": "expression",
+     "accepted": [
+      "4*n - 4"
+     ]
+    },
+    {
+     "id": "term_10",
+     "label": "$T_{10}$",
+     "type": "expression",
+     "accepted": [
+      "36"
+     ]
+    },
+    {
+     "id": "term_50",
+     "label": "$T_{50}$",
+     "type": "expression",
+     "accepted": [
+      "196"
+     ]
+    },
+    {
+     "id": "term_100",
+     "label": "$T_{100}$",
+     "type": "expression",
+     "accepted": [
+      "396"
+     ]
+    }
+   ],
+   "solution": "The common difference is $d=4$. Use $T_n=T_1+(n-1)d$: $T_n=4 n - 4$. $T_{10}=36$, $T_{50}=196$, $T_{100}=396$."
   }
  ]
 }
