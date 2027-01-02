@@ -1,0 +1,393 @@
+{
+  "attribution": "Original practice questions, diagrams and solutions by The Dancing Tutor. Curriculum reference: DBE Grade 12 Life Sciences Learner Textbook, Chapter 1 (printed pp. 6–32); DBE 2021 examination guidelines, DNA topic. No textbook exercise or illustration is reproduced.",
+  "referenceUrl": "https://www.education.gov.za/Portals/0/Documents/Manuals/Digital%20Content/Grade%2010-12%20Life%20Science_2020/Grade%2012%20Life%20Sciences_Learner%20Book.pdf",
+  "questions": [
+    {
+      "id": 1,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.1 — Cell structures and nucleic acids",
+      "intro": "",
+      "question": "<p>A cell has lost its ribosomes. Which process will directly be affected?</p>",
+      "answer": "<p>Ribosomes are the sites where amino acids are assembled into proteins.</p>"
+    },
+    {
+      "id": 2,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.1 — Cell structures and nucleic acids",
+      "intro": "",
+      "question": "<p>Name the region inside the nucleus where chromosomes are suspended and the structure through which RNA can leave the nucleus.</p>",
+      "answer": "<p>Chromatin is suspended in nucleoplasm. RNA can move through nuclear pores.</p>"
+    },
+    {
+      "id": 3,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.1 — Cell structures and nucleic acids",
+      "intro": "",
+      "question": "<p>An onion root cell contains nuclear DNA and DNA in one other organelle. Name that organelle.</p>",
+      "answer": "<p>Mitochondria possess DNA. An underground onion root cell normally lacks functional chloroplasts.</p>"
+    },
+    {
+      "id": 4,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.1 — Cell structures and nucleic acids",
+      "intro": "",
+      "question": "<p>In a photosynthesising leaf cell, select all three locations that contain DNA.</p>",
+      "answer": "<p>DNA occurs in the nucleus, mitochondria and chloroplasts of a photosynthesising plant cell.</p>"
+    },
+    {
+      "id": 5,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.1 — Cell structures and nucleic acids",
+      "intro": "",
+      "question": "<p>Write the full names for DNA and RNA.</p>",
+      "answer": "<p>DNA is deoxyribonucleic acid; RNA is ribonucleic acid.</p>"
+    },
+    {
+      "id": 6,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.1 — Cell structures and nucleic acids",
+      "intro": "",
+      "question": "<p>A short piece of a chromosome contains instructions that determine the structure of a protein. Identify the hereditary unit.</p>",
+      "answer": "<p>A gene is a DNA sequence that carries instructions for a functional product, such as a protein.</p>"
+    },
+    {
+      "id": 7,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.2 — DNA structure and evidence",
+      "intro": "<p>Diagram description: Three connected shapes: A points to a circle, B to a pentagon, C to a rectangle.</p>",
+      "question": "<p>This simplified model represents one DNA nucleotide. Identify the components labelled A, B and C.</p>",
+      "answer": "<p>A is the phosphate group, B is deoxyribose, and C is a nitrogenous base.</p>"
+    },
+    {
+      "id": 8,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.2 — DNA structure and evidence",
+      "intro": "",
+      "question": "<p>Which chemical feature holds complementary DNA bases together?</p>",
+      "answer": "<p>Hydrogen bonds between complementary bases hold the two DNA strands together.</p>"
+    },
+    {
+      "id": 9,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.2 — DNA structure and evidence",
+      "intro": "",
+      "question": "<p>Complete this model of a complementary strand in the same left-to-right alignment: original strand C A G T A C.</p>",
+      "answer": "<p>C pairs with G, A with T, G with C and T with A. The complement is GTCATG.</p>"
+    },
+    {
+      "id": 10,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.2 — DNA structure and evidence",
+      "intro": "",
+      "question": "<p>A double-stranded DNA sample contains 22% guanine. What percentages are adenine and cytosine? Enter numbers without %.</p>",
+      "answer": "<p>G = C = 22%; A + T = 56%, and A = T, so A = 28%.</p>"
+    },
+    {
+      "id": 11,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.2 — DNA structure and evidence",
+      "intro": "",
+      "question": "<p>A double-stranded DNA segment has 150 base pairs. How many nucleotides does the segment contain?</p>",
+      "answer": "<p>There are two nucleotides per base pair, so 150 × 2 = 300.</p>"
+    },
+    {
+      "id": 12,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.2 — DNA structure and evidence",
+      "intro": "",
+      "question": "<p>A model contains paired bases between two sugar-phosphate strands. What is the name for the three-dimensional shape of the molecule?</p>",
+      "answer": "<p>The two strands of DNA twist into a double helix.</p>"
+    },
+    {
+      "id": 13,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.2 — DNA structure and evidence",
+      "intro": "",
+      "question": "<p>Rosalind Franklin and Maurice Wilkins helped scientists investigate DNA. Which type of evidence supported the helical model?</p>",
+      "answer": "<p>X-ray diffraction evidence helped reveal the helical organisation of DNA.</p>"
+    },
+    {
+      "id": 14,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.2 — DNA structure and evidence",
+      "intro": "",
+      "question": "<p>Which pair proposed the double-helix model of DNA in 1953?</p>",
+      "answer": "<p>Watson and Crick proposed the model, drawing on evidence from other researchers including Franklin and Wilkins.</p>"
+    },
+    {
+      "id": 15,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.3 — Copying DNA",
+      "intro": "",
+      "question": "<p>A skin cell prepares to divide. During which stage of the cell cycle is its DNA copied?</p>",
+      "answer": "<p>DNA replication occurs in the S phase of interphase.</p>"
+    },
+    {
+      "id": 16,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.3 — Copying DNA",
+      "intro": "",
+      "question": "<p>In an ordinary human skin cell, where does replication of chromosome DNA take place?</p>",
+      "answer": "<p>Chromosomal DNA is replicated inside the nucleus before division.</p>"
+    },
+    {
+      "id": 17,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.3 — Copying DNA",
+      "intro": "",
+      "question": "<p>The strands of a DNA molecule separate as copying begins. Which bonds between the bases are broken?</p>",
+      "answer": "<p>Hydrogen bonds break, exposing bases on each strand.</p>"
+    },
+    {
+      "id": 18,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.3 — Copying DNA",
+      "intro": "",
+      "question": "<p>Choose the correct sequence describing replication.</p>",
+      "answer": "<p>Separated strands act as templates. Complementary nucleotides join into new strands, producing two double-stranded DNA molecules.</p>"
+    },
+    {
+      "id": 19,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.3 — Copying DNA",
+      "intro": "",
+      "question": "<p>One original DNA molecule is copied once without errors. Enter the number of DNA molecules produced and the number of original strands in each.</p>",
+      "answer": "<p>Each new DNA molecule has one old and one new strand; replication is semi-conservative.</p>"
+    },
+    {
+      "id": 20,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.3 — Copying DNA",
+      "intro": "",
+      "question": "<p>Why must DNA be replicated before mitosis?</p>",
+      "answer": "<p>Replication ensures new cells can inherit a complete set of genetic instructions.</p>"
+    },
+    {
+      "id": 21,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.4 — DNA profiles",
+      "intro": "<p>Diagram description: DNA profile lanes. Sample: bands at 30, 90, 130 and 160. Plant A: 30, 70, 130, 160. Plant B: 30, 90, 130, 160. Plant C: 50, 90, 120, 160.</p>",
+      "question": "<p>A nursery compares a leaf sample with three reference plant DNA profiles. Which reference profile matches every band in the sample?</p>",
+      "answer": "<p>Plant B has bands at the same positions as the sample. The other profiles differ.</p>"
+    },
+    {
+      "id": 22,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.4 — DNA profiles",
+      "intro": "",
+      "question": "<p>A lab receives two identical band patterns, but one sample label may have been switched. Which conclusion is best supported?</p>",
+      "answer": "<p>A matching pattern is evidence, but reliable sample handling and interpretation are still necessary.</p>"
+    },
+    {
+      "id": 23,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.4 — DNA profiles",
+      "intro": "",
+      "question": "<p>Which technology can help investigate biological relatedness by comparing patterns of DNA variation?</p>",
+      "answer": "<p>DNA profiling compares selected variable DNA regions.</p>"
+    },
+    {
+      "id": 24,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.4 — DNA profiles",
+      "intro": "",
+      "question": "<p>Two samples have bands at positions 2, 4, 6 and 9. A third has bands at positions 2, 5, 6 and 9. How many bands of the third sample match either of the identical samples?</p>",
+      "answer": "<p>Positions 2, 6 and 9 match. Position 5 differs.</p>"
+    },
+    {
+      "id": 25,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.5 — RNA",
+      "intro": "",
+      "question": "<p>Which sugar and nitrogenous base distinguish RNA from DNA?</p>",
+      "answer": "<p>RNA contains ribose and uracil, whereas DNA contains deoxyribose and thymine.</p>"
+    },
+    {
+      "id": 26,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.5 — RNA",
+      "intro": "",
+      "question": "<p>A nucleic acid usually consists of a single strand and contains U. Identify it.</p>",
+      "answer": "<p>Uracil and a usually single-stranded structure are characteristic of RNA.</p>"
+    },
+    {
+      "id": 27,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.5 — RNA",
+      "intro": "",
+      "question": "<p>Match the two RNA types to their jobs in protein production.</p>",
+      "answer": "<p>Messenger RNA carries the message; transfer RNA delivers amino acids.</p>"
+    },
+    {
+      "id": 28,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.5 — RNA",
+      "intro": "",
+      "question": "<p>Name the RNA component of a ribosome.</p>",
+      "answer": "<p>Ribosomal RNA is a structural and functional part of ribosomes.</p>"
+    },
+    {
+      "id": 29,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.5 — RNA",
+      "intro": "",
+      "question": "<p>A DNA template contains the triplet TCG. Give the complementary mRNA codon (write bases in the aligned order).</p>",
+      "answer": "<p>The complementary RNA bases to T, C and G are A, G and C.</p>"
+    },
+    {
+      "id": 30,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.6 — Protein synthesis",
+      "intro": "",
+      "question": "<p>Name the process that forms mRNA from a DNA template and the organelle where the mRNA is then read.</p>",
+      "answer": "<p>Transcription forms RNA; ribosomes read mRNA during translation.</p>"
+    },
+    {
+      "id": 31,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.6 — Protein synthesis",
+      "intro": "",
+      "question": "<p>A template DNA sequence is displayed as 3′-TAC GGT AAA-5′. Supply the mRNA in 5′ to 3′ order, without direction symbols.</p>",
+      "answer": "<p>Complementary pairing creates 5′-AUG CCA UUU-3′.</p>"
+    },
+    {
+      "id": 32,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.6 — Protein synthesis",
+      "intro": "",
+      "question": "<p>An mRNA codon is 5′-GAC-3′. Give the complementary tRNA anticodon aligned in the 3′ to 5′ direction.</p>",
+      "answer": "<p>The complementary anticodon is 3′-CUG-5′.</p>"
+    },
+    {
+      "id": 33,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.6 — Protein synthesis",
+      "intro": "",
+      "question": "<p>The mRNA codon table in this question is: AUG = methionine; GCU = alanine; UGG = tryptophan. For the sequence AUG UGG GCU, enter the amino acids in order.</p>",
+      "answer": "<p>The three codons specify methionine, tryptophan and alanine respectively.</p>"
+    },
+    {
+      "id": 34,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.6 — Protein synthesis",
+      "intro": "",
+      "question": "<p>When a tRNA anticodon pairs with its matching mRNA codon, what molecule does the tRNA deliver?</p>",
+      "answer": "<p>Each tRNA carries an amino acid for incorporation into a growing protein.</p>"
+    },
+    {
+      "id": 35,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.6 — Protein synthesis",
+      "intro": "",
+      "question": "<p>Identify the bond that joins amino acids during translation.</p>",
+      "answer": "<p>Peptide bonds link amino acids to form a polypeptide.</p>"
+    },
+    {
+      "id": 36,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.6 — Protein synthesis",
+      "intro": "",
+      "question": "<p>A base change converts mRNA codon GCU to GCC. Both codons specify alanine. What happens to the amino acid at that position?</p>",
+      "answer": "<p>Different codons can specify the same amino acid, so this substitution does not change that amino acid.</p>"
+    },
+    {
+      "id": 37,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.6 — Protein synthesis",
+      "intro": "",
+      "question": "<p>Put these events in order: A = amino acids join; B = mRNA attaches to ribosome; C = mRNA is made using DNA as template.</p>",
+      "answer": "<p>Transcription makes mRNA, which attaches to a ribosome; translation joins amino acids.</p>"
+    },
+    {
+      "id": 38,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.7 — Mixed data and investigation",
+      "intro": "",
+      "question": "<p>A learner counts bases in a double-stranded DNA sample: 80 A, 80 T, 120 G and 120 C. Calculate the total nucleotide count and the percentage of guanine (number only).</p>",
+      "answer": "<p>Total = 80 + 80 + 120 + 120 = 400; 120/400 × 100 = 30%.</p>"
+    },
+    {
+      "id": 39,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.7 — Mixed data and investigation",
+      "intro": "",
+      "question": "<p>A model of 12 mRNA nucleotides contains no stop codon. How many complete codons does it contain?</p>",
+      "answer": "<p>Each codon has three nucleotides; 12 ÷ 3 = 4.</p>"
+    },
+    {
+      "id": 40,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.7 — Mixed data and investigation",
+      "intro": "",
+      "question": "<p>A class compares DNA yield from equal masses of three fruits using the same extraction procedure. Identify the independent variable and the dependent variable.</p>",
+      "answer": "<p>The fruit type is deliberately changed and DNA yield is measured; mass and procedure are controlled.</p>"
+    },
+    {
+      "id": 41,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.7 — Mixed data and investigation",
+      "intro": "",
+      "question": "<p>In a DNA yield experiment the results are 8, 10, 12 and 10 arbitrary units for four repeats of the same treatment. Calculate the mean.</p>",
+      "answer": "<p>Mean = (8 + 10 + 12 + 10) ÷ 4 = 10.</p>"
+    },
+    {
+      "id": 42,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.7 — Mixed data and investigation",
+      "intro": "",
+      "question": "<p>A learner argues that adding more repeats to a DNA extraction investigation makes the results more reliable. Which reason best supports that claim?</p>",
+      "answer": "<p>Repeating trials and averaging can reduce random variation, but does not remove systematic errors.</p>"
+    },
+    {
+      "id": 43,
+      "chapter": 1,
+      "chapterName": "DNA: The Code of Life",
+      "exercise": "Exercise 1.7 — Mixed data and investigation",
+      "intro": "",
+      "question": "<p>A protein-production model uses the template DNA sequence 3′-TAC GAA-5′. State the mRNA and name the process that makes it.</p>",
+      "answer": "<p>The complementary mRNA is 5′-AUG CUU-3′, produced during transcription.</p>"
+    }
+  ]
+}
