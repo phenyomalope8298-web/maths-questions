@@ -1,0 +1,1864 @@
+{
+ "attribution": "Source: Siyavula Education, Everything Maths, Grade 12 Physical Sciences (CC BY 4.0), free at www.siyavula.com. Extracted and reformatted.",
+ "questions": [
+  {
+   "id": 1,
+   "text": "Shoaib Akhtar bowled a cricket ball at 161,3 km·h⁻¹. The ball has a mass of 160 g. Calculate the magnitude of its momentum.",
+   "fields": [
+    {
+     "id": "momentum_kg_m_s_¹_2_decimals",
+     "label": "Momentum (kg·m·s⁻¹), 2 decimals",
+     "type": "decimal",
+     "accepted": [
+      "7.17"
+     ]
+    }
+   ],
+   "solution": "$p=mv=(0{,}16)(44{,}81)=7{,}17$ kg·m·s⁻¹"
+  },
+  {
+   "id": 2,
+   "text": "Andy Roddick served a tennis ball at 246,2 km·h⁻¹. The ball has a mass of 58 g. Calculate the magnitude of its momentum.",
+   "fields": [
+    {
+     "id": "momentum_kg_m_s_¹_2_decimals",
+     "label": "Momentum (kg·m·s⁻¹), 2 decimals",
+     "type": "decimal",
+     "accepted": [
+      "3.97"
+     ]
+    }
+   ],
+   "solution": "$p=(0{,}058)(68{,}39)=3{,}97$ kg·m·s⁻¹",
+   "review": "The book used 160 g instead of 58 g (gives 10,94); corrected."
+  },
+  {
+   "id": 3,
+   "text": "Venus Williams served a tennis ball at 205 km·h⁻¹. The ball has a mass of 58 g. Calculate the magnitude of its momentum.",
+   "fields": [
+    {
+     "id": "momentum_kg_m_s_¹_2_decimals",
+     "label": "Momentum (kg·m·s⁻¹), 2 decimals",
+     "type": "decimal",
+     "accepted": [
+      "3.30",
+      "3.3"
+     ]
+    }
+   ],
+   "solution": "$p=(0{,}058)(56{,}94)=3{,}30$ kg·m·s⁻¹"
+  },
+  {
+   "id": 4,
+   "text": "Momentum of three balls: Shoaib's cricket ball 7,17; Andy's serve 3,97; Venus's serve 3,30 (all in kg·m·s⁻¹). To avoid getting hurt, whom would you rather face?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Player",
+     "type": "choice",
+     "accepted": [
+      "Venus"
+     ],
+     "options": [
+      "Andy",
+      "Venus",
+      "Shoaib"
+     ]
+    }
+   ],
+   "solution": "The smallest momentum is the least likely to hurt: Venus."
+  },
+  {
+   "id": 5,
+   "text": "Which expression correctly describes the change in momentum of an object?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Expression",
+     "type": "choice",
+     "accepted": [
+      "F·Δt"
+     ],
+     "options": [
+      "F/m",
+      "F·m",
+      "F/Δt",
+      "F·Δt"
+     ]
+    }
+   ],
+   "solution": "$\\Delta p=F\\Delta t$"
+  },
+  {
+   "id": 6,
+   "text": "A child drops a 100 g ball. It strikes the ground at 5 m·s⁻¹ and rebounds at 4 m·s⁻¹. Calculate the change in momentum of the ball.",
+   "fields": [
+    {
+     "id": "magnitude_kg_m_s_¹",
+     "label": "Magnitude (kg·m·s⁻¹)",
+     "type": "decimal",
+     "accepted": [
+      "0.9"
+     ]
+    },
+    {
+     "id": "direction",
+     "label": "Direction",
+     "type": "choice",
+     "accepted": [
+      "upwards"
+     ],
+     "options": [
+      "upwards",
+      "downwards"
+     ]
+    }
+   ],
+   "solution": "Down positive: $\\Delta p=(0{,}1)(-4)-(0{,}1)(5)=-0{,}9$, so 0,9 upwards."
+  },
+  {
+   "id": 7,
+   "text": "Two 100 g golf balls roll towards each other: ball 1 at 2,4 m·s⁻¹ to the right and ball 2 at 3 m·s⁻¹ to the left. Find the total momentum of the system.",
+   "fields": [
+    {
+     "id": "magnitude_kg_m_s_¹",
+     "label": "Magnitude (kg·m·s⁻¹)",
+     "type": "decimal",
+     "accepted": [
+      "0.06"
+     ]
+    },
+    {
+     "id": "direction",
+     "label": "Direction",
+     "type": "choice",
+     "accepted": [
+      "left"
+     ],
+     "options": [
+      "left",
+      "right"
+     ]
+    }
+   ],
+   "solution": "$p=(0{,}1)(2{,}4)+(0{,}1)(-3)=-0{,}06$"
+  },
+  {
+   "id": 8,
+   "text": "Motorcycle A (200 kg) travels south at 120 km·h⁻¹. Motorcycle B (250 kg) travels north at 100 km·h⁻¹. Find the total momentum just before they collide head-on.",
+   "fields": [
+    {
+     "id": "magnitude_kg_m_s_¹_nearest_whole_number",
+     "label": "Magnitude (kg·m·s⁻¹), nearest whole number",
+     "type": "decimal",
+     "accepted": [
+      "278",
+      "279"
+     ]
+    },
+    {
+     "id": "direction",
+     "label": "Direction",
+     "type": "choice",
+     "accepted": [
+      "north"
+     ],
+     "options": [
+      "north",
+      "south"
+     ]
+    }
+   ],
+   "solution": "South positive: $(200)(33{,}33)+(250)(-27{,}78)=-278$, so 278 north.",
+   "review": "The book rounds early to -279 and leaves the direction as a sign; 278 and 279 accepted."
+  },
+  {
+   "id": 9,
+   "text": "A 700 kg truck travels north at 40 km·h⁻¹ and a 500 kg car travels south at 100 km·h⁻¹. Calculate the total momentum of the system.",
+   "fields": [
+    {
+     "id": "magnitude_kg_m_s_¹_nearest_whole_number",
+     "label": "Magnitude (kg·m·s⁻¹), nearest whole number",
+     "type": "decimal",
+     "accepted": [
+      "6111",
+      "6113"
+     ]
+    },
+    {
+     "id": "direction",
+     "label": "Direction",
+     "type": "choice",
+     "accepted": [
+      "south"
+     ],
+     "options": [
+      "north",
+      "south"
+     ]
+    }
+   ],
+   "solution": "North positive: $(700)(11{,}11)+(500)(-27{,}78)=-6111$, so 6111 south."
+  },
+  {
+   "id": 10,
+   "text": "A 4500 kg truck travelling at 20 m·s⁻¹ hits a 1000 kg car from behind. The car was travelling at 15 m·s⁻¹. They join and move on in the same direction. Calculate their final velocity.",
+   "fields": [
+    {
+     "id": "speed_m_s_¹_2_decimals",
+     "label": "Speed (m·s⁻¹), 2 decimals",
+     "type": "decimal",
+     "accepted": [
+      "19.09"
+     ]
+    }
+   ],
+   "solution": "$v=\\frac{(4500)(20)+(1000)(15)}{5500}=19{,}09$"
+  },
+  {
+   "id": 11,
+   "text": "A 4500 kg truck travelling at 20 m·s⁻¹ hits a 1000 kg car from behind. The car was travelling at 15 m·s⁻¹. They join and move on in the same direction. Determine the total kinetic energy before and after the collision.",
+   "fields": [
+    {
+     "id": "before_j",
+     "label": "Before (J)",
+     "type": "decimal",
+     "accepted": [
+      "1012500"
+     ]
+    },
+    {
+     "id": "after_j_nearest_whole_number",
+     "label": "After (J), nearest whole number",
+     "type": "decimal",
+     "accepted": [
+      "1002273",
+      "1002177"
+     ]
+    }
+   ],
+   "solution": "$E_{k}$ before $=1\\,012\\,500$ J; after $\\approx1\\,002\\,273$ J.",
+   "review": "The book gets 1 002 177 J from the rounded velocity; both accepted."
+  },
+  {
+   "id": 12,
+   "text": "A 4500 kg truck travelling at 20 m·s⁻¹ hits a 1000 kg car from behind. The car was travelling at 15 m·s⁻¹. They join and move on in the same direction. Why is the total kinetic energy smaller after the collision?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Reason",
+     "type": "choice",
+     "accepted": [
+      "Some energy goes into permanently deforming the vehicles"
+     ],
+     "options": [
+      "Some energy goes into permanently deforming the vehicles",
+      "Momentum is lost during the collision",
+      "Mass is lost during the collision"
+     ]
+    }
+   ],
+   "solution": "Energy is transferred into non-elastic deformation."
+  },
+  {
+   "id": 13,
+   "text": "A 4500 kg truck travelling at 20 m·s⁻¹ hits a 1000 kg car from behind. The car was travelling at 15 m·s⁻¹. They join and move on in the same direction. Is this collision elastic or inelastic, and why?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "Inelastic, because kinetic energy is not conserved"
+     ],
+     "options": [
+      "Inelastic, because kinetic energy is not conserved",
+      "Elastic, because kinetic energy is conserved",
+      "Inelastic, because momentum is not conserved",
+      "Elastic, because momentum is conserved"
+     ]
+    }
+   ],
+   "solution": "Kinetic energy is not conserved."
+  },
+  {
+   "id": 14,
+   "text": "Two 900 kg cars collide head-on and stick together. Car 1 was travelling at 15 m·s⁻¹ and car 2 at 20 m·s⁻¹. Find their final velocity.",
+   "fields": [
+    {
+     "id": "speed_m_s_¹",
+     "label": "Speed (m·s⁻¹)",
+     "type": "decimal",
+     "accepted": [
+      "2.5"
+     ]
+    },
+    {
+     "id": "direction",
+     "label": "Direction",
+     "type": "choice",
+     "accepted": [
+      "the original direction of car 2"
+     ],
+     "options": [
+      "the original direction of car 1",
+      "the original direction of car 2"
+     ]
+    }
+   ],
+   "solution": "$v=\\frac{(900)(15)-(900)(20)}{1800}=-2{,}5$"
+  },
+  {
+   "id": 15,
+   "text": "Which one of the following is NOT a unit of impulse?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Unit",
+     "type": "choice",
+     "accepted": [
+      "J·m·s⁻¹"
+     ],
+     "options": [
+      "J·m·s⁻¹",
+      "J·m⁻¹·s",
+      "kg·m·s⁻¹",
+      "N·s"
+     ]
+    }
+   ],
+   "solution": "J·m⁻¹ is a newton, so J·m⁻¹·s = N·s, but J·m·s⁻¹ is not a unit of impulse."
+  },
+  {
+   "id": 16,
+   "text": "A 1 kg toy car moving east at 2 m·s⁻¹ collides head-on with a 2 kg toy train moving west at 1,5 m·s⁻¹. The car rebounds at 3,4 m·s⁻¹ and the train at 1,2 m·s⁻¹. Calculate the change in momentum of each toy.",
+   "fields": [
+    {
+     "id": "car",
+     "label": "Car: magnitude (kg·m·s⁻¹)",
+     "type": "decimal",
+     "accepted": [
+      "5.4"
+     ]
+    },
+    {
+     "id": "car_dir",
+     "label": "Car: direction",
+     "type": "choice",
+     "accepted": [
+      "west"
+     ],
+     "options": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "id": "train",
+     "label": "Train: magnitude (kg·m·s⁻¹)",
+     "type": "decimal",
+     "accepted": [
+      "5.4"
+     ]
+    },
+    {
+     "id": "train_dir",
+     "label": "Train: direction",
+     "type": "choice",
+     "accepted": [
+      "east"
+     ],
+     "options": [
+      "east",
+      "west"
+     ]
+    }
+   ],
+   "solution": "Car: 5,4 west. Train: 5,4 east.",
+   "review": "The book drops the negative sign for the car."
+  },
+  {
+   "id": 17,
+   "text": "A 1 kg toy car moving east at 2 m·s⁻¹ collides head-on with a 2 kg toy train moving west at 1,5 m·s⁻¹. The car rebounds at 3,4 m·s⁻¹ and the train at 1,2 m·s⁻¹. Determine the impulse on each toy.",
+   "fields": [
+    {
+     "id": "car",
+     "label": "Car: magnitude (N·s)",
+     "type": "decimal",
+     "accepted": [
+      "5.4"
+     ]
+    },
+    {
+     "id": "car_dir",
+     "label": "Car: direction",
+     "type": "choice",
+     "accepted": [
+      "west"
+     ],
+     "options": [
+      "east",
+      "west"
+     ]
+    },
+    {
+     "id": "train",
+     "label": "Train: magnitude (N·s)",
+     "type": "decimal",
+     "accepted": [
+      "5.4"
+     ]
+    },
+    {
+     "id": "train_dir",
+     "label": "Train: direction",
+     "type": "choice",
+     "accepted": [
+      "east"
+     ],
+     "options": [
+      "east",
+      "west"
+     ]
+    }
+   ],
+   "solution": "Car: 5,4 west. Train: 5,4 east.",
+   "review": "The book drops the negative sign for the car."
+  },
+  {
+   "id": 18,
+   "text": "A 1 kg toy car moving east at 2 m·s⁻¹ collides head-on with a 2 kg toy train moving west at 1,5 m·s⁻¹. The car rebounds at 3,4 m·s⁻¹ and the train at 1,2 m·s⁻¹. Each toy exerts an 8 N force on the other. How long does the collision last?",
+   "fields": [
+    {
+     "id": "time_s_3_decimals",
+     "label": "Time (s), 3 decimals",
+     "type": "decimal",
+     "accepted": [
+      "0.675"
+     ]
+    }
+   ],
+   "solution": "$\\Delta t=\\frac{5{,}4}{8}=0{,}675$ s"
+  },
+  {
+   "id": 19,
+   "text": "A 20 g bullet strikes a target at 300 m·s⁻¹ and exits at 200 m·s⁻¹. Its tip takes 0,0001 s to pass through. Take the original direction as positive. Determine the change in momentum of the bullet.",
+   "fields": [
+    {
+     "id": "dp",
+     "label": "Δp (kg·m·s⁻¹), include the sign",
+     "type": "decimal",
+     "accepted": [
+      "-2"
+     ]
+    }
+   ],
+   "solution": "$\\Delta p=(0{,}02)(200-300)=-2$"
+  },
+  {
+   "id": 20,
+   "text": "A 20 g bullet strikes a target at 300 m·s⁻¹ and exits at 200 m·s⁻¹. Its tip takes 0,0001 s to pass through. Take the original direction as positive. Determine the impulse on the bullet.",
+   "fields": [
+    {
+     "id": "impulse",
+     "label": "Impulse (N·s), include the sign",
+     "type": "decimal",
+     "accepted": [
+      "-2"
+     ]
+    }
+   ],
+   "solution": "Impulse $=\\Delta p=-2$ N·s"
+  },
+  {
+   "id": 21,
+   "text": "A 20 g bullet strikes a target at 300 m·s⁻¹ and exits at 200 m·s⁻¹. Its tip takes 0,0001 s to pass through. Take the original direction as positive. Determine the magnitude of the force on the bullet.",
+   "fields": [
+    {
+     "id": "force",
+     "label": "Force (N)",
+     "type": "decimal",
+     "accepted": [
+      "20000"
+     ]
+    }
+   ],
+   "solution": "$F=\\frac{2}{0{,}0001}=20\\,000$ N"
+  },
+  {
+   "id": 22,
+   "text": "A 20 g bullet strikes a target at 300 m·s⁻¹ (original direction positive). Find its change in momentum if it exits the target at 200 m·s⁻¹.",
+   "fields": [
+    {
+     "id": "dp",
+     "label": "Δp (kg·m·s⁻¹), include the sign",
+     "type": "decimal",
+     "accepted": [
+      "-2"
+     ]
+    }
+   ],
+   "solution": "$\\Delta p=(0{,}02)(200-300)=-2$"
+  },
+  {
+   "id": 23,
+   "text": "A 20 g bullet strikes a target at 300 m·s⁻¹ (original direction positive). Find its change in momentum if it stops in the target.",
+   "fields": [
+    {
+     "id": "dp",
+     "label": "Δp (kg·m·s⁻¹), include the sign",
+     "type": "decimal",
+     "accepted": [
+      "-6"
+     ]
+    }
+   ],
+   "solution": "$\\Delta p=(0{,}02)(0-300)=-6$"
+  },
+  {
+   "id": 24,
+   "text": "A 20 g bullet strikes a target at 300 m·s⁻¹ (original direction positive). Find its change in momentum if it rebounds at 200 m·s⁻¹.",
+   "fields": [
+    {
+     "id": "dp",
+     "label": "Δp (kg·m·s⁻¹), include the sign",
+     "type": "decimal",
+     "accepted": [
+      "-10"
+     ]
+    }
+   ],
+   "solution": "$\\Delta p=(0{,}02)(-200-300)=-10$"
+  },
+  {
+   "id": 25,
+   "text": "A 200 g ball strikes a wall at right angles at 12 m·s⁻¹ and rebounds at 9 m·s⁻¹. Take towards the wall as positive. Calculate the change in momentum of the ball.",
+   "fields": [
+    {
+     "id": "dp",
+     "label": "Δp (kg·m·s⁻¹), include the sign",
+     "type": "decimal",
+     "accepted": [
+      "-4.2"
+     ]
+    }
+   ],
+   "solution": "$(0{,}2)(-9-12)=-4{,}2$",
+   "review": "The book's working uses grams and swaps the order; final value unchanged."
+  },
+  {
+   "id": 26,
+   "text": "A 200 g ball strikes a wall at right angles at 12 m·s⁻¹ and rebounds at 9 m·s⁻¹. Take towards the wall as positive. What is the impulse of the wall on the ball?",
+   "fields": [
+    {
+     "id": "impulse",
+     "label": "Impulse (N·s), include the sign",
+     "type": "decimal",
+     "accepted": [
+      "-4.2"
+     ]
+    }
+   ],
+   "solution": "$-4{,}2$ N·s"
+  },
+  {
+   "id": 27,
+   "text": "A 200 g ball strikes a wall at right angles at 12 m·s⁻¹ and rebounds at 9 m·s⁻¹. Take towards the wall as positive. Calculate the magnitude of the force of the wall on the ball if the collision takes 0,02 s.",
+   "fields": [
+    {
+     "id": "force",
+     "label": "Force (N)",
+     "type": "decimal",
+     "accepted": [
+      "210"
+     ]
+    }
+   ],
+   "solution": "$\\frac{4{,}2}{0{,}02}=210$ N"
+  },
+  {
+   "id": 28,
+   "text": "A 200 g piece of clay is thrown at a wall at 12 m·s⁻¹ and sticks to it. Find the impulse of the clay on the wall.",
+   "fields": [
+    {
+     "id": "magnitude_n_s",
+     "label": "Magnitude (N·s)",
+     "type": "decimal",
+     "accepted": [
+      "2.4"
+     ]
+    },
+    {
+     "id": "direction",
+     "label": "Direction",
+     "type": "choice",
+     "accepted": [
+      "into the wall"
+     ],
+     "options": [
+      "away from the wall",
+      "into the wall"
+     ]
+    }
+   ],
+   "solution": "2,4 N·s into the wall"
+  },
+  {
+   "id": 29,
+   "text": "A 200 g piece of clay is thrown at a wall at 12 m·s⁻¹ and sticks to it. It comes to rest in 0,5 s. Find the force exerted by the clay on the wall.",
+   "fields": [
+    {
+     "id": "magnitude_n",
+     "label": "Magnitude (N)",
+     "type": "decimal",
+     "accepted": [
+      "4.8"
+     ]
+    },
+    {
+     "id": "direction",
+     "label": "Direction",
+     "type": "choice",
+     "accepted": [
+      "into the wall"
+     ],
+     "options": [
+      "away from the wall",
+      "into the wall"
+     ]
+    }
+   ],
+   "solution": "$\\frac{2{,}4}{0{,}5}=4{,}8$ N into the wall"
+  },
+  {
+   "id": 30,
+   "text": "A 500 kg cannon fires a 1 kg shell horizontally to the right at 500 m·s⁻¹. Find the initial recoil velocity of the cannon.",
+   "fields": [
+    {
+     "id": "speed_m_s_¹",
+     "label": "Speed (m·s⁻¹)",
+     "type": "decimal",
+     "accepted": [
+      "1"
+     ]
+    },
+    {
+     "id": "direction",
+     "label": "Direction",
+     "type": "choice",
+     "accepted": [
+      "left"
+     ],
+     "options": [
+      "left",
+      "right"
+     ]
+    }
+   ],
+   "solution": "$0=500v+(1)(500)$, so $v=-1$"
+  },
+  {
+   "id": 31,
+   "text": "A 1 kg trolley moves at 3 m·s⁻¹. A 0,5 kg block is dropped vertically into it and they move at 2 m·s⁻¹. Show whether momentum is conserved.",
+   "fields": [
+    {
+     "id": "before",
+     "label": "Momentum before (kg·m·s⁻¹)",
+     "type": "decimal",
+     "accepted": [
+      "3"
+     ]
+    },
+    {
+     "id": "after",
+     "label": "Momentum after (kg·m·s⁻¹)",
+     "type": "decimal",
+     "accepted": [
+      "3"
+     ]
+    },
+    {
+     "id": "conserved",
+     "label": "Is momentum conserved?",
+     "type": "choice",
+     "accepted": [
+      "Yes"
+     ],
+     "options": [
+      "No",
+      "Yes"
+     ]
+    }
+   ],
+   "solution": "3 before and 3 after, so it is conserved."
+  },
+  {
+   "id": 32,
+   "text": "A 7200 kg empty railway truck is stationary and is loaded with 10 800 kg of fertiliser. An identical empty truck moving at 10 m·s⁻¹ collides with the loaded truck and stops. Find the velocity of the loaded truck immediately after the collision (magnitude).",
+   "fields": [
+    {
+     "id": "speed_m_s_¹",
+     "label": "Speed (m·s⁻¹)",
+     "type": "decimal",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "$7200\\times10=18000v$, so $v=4$"
+  },
+  {
+   "id": 33,
+   "text": "A 7200 kg empty railway truck is stationary and is loaded with 10 800 kg of fertiliser. An identical empty truck moving at 10 m·s⁻¹ collides with the loaded truck and stops. A constant frictional force of 24 kN acts on the loaded truck. How far does it move before stopping?",
+   "fields": [
+    {
+     "id": "distance_m",
+     "label": "Distance (m)",
+     "type": "decimal",
+     "accepted": [
+      "6",
+      "6.02"
+     ]
+    }
+   ],
+   "solution": "$a=1{,}33$ m·s⁻², $0=16-2a\\Delta x$, so $\\Delta x=6$ m.",
+   "review": "The book gets 6,02 m from rounding a; both accepted."
+  },
+  {
+   "id": 34,
+   "text": "A 0,05 kg squash ball hits the ground at 4 m·s⁻¹ and rebounds at 3 m·s⁻¹. Considering only the ball, does conservation of linear momentum apply?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "No, because the ground exerts an external force on the ball"
+     ],
+     "options": [
+      "Yes, because momentum is always conserved for one object",
+      "Yes, because no forces act during the bounce",
+      "No, because the ground exerts an external force on the ball",
+      "No, because momentum only applies to two moving objects"
+     ]
+    }
+   ],
+   "solution": "The ball alone is not an isolated system.",
+   "review": "The stem intro about railway trucks does not belong to this question."
+  },
+  {
+   "id": 35,
+   "text": "A 50 g bullet travelling horizontally at 600 m·s⁻¹ strikes a stationary 2 kg block on a smooth surface and sticks in it. Which principle is used to find the speed of the block and bullet?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Principle",
+     "type": "choice",
+     "accepted": [
+      "Conservation of linear momentum"
+     ],
+     "options": [
+      "Conservation of kinetic energy",
+      "Conservation of linear momentum",
+      "Work-energy theorem only",
+      "Newton's first law"
+     ]
+    }
+   ],
+   "solution": "Conservation of linear momentum."
+  },
+  {
+   "id": 36,
+   "text": "A 50 g bullet travelling horizontally at 600 m·s⁻¹ strikes a stationary 2 kg block on a smooth surface and sticks in it. Calculate the speed of the block and bullet just after impact.",
+   "fields": [
+    {
+     "id": "speed_m_s_¹_2_decimals",
+     "label": "Speed (m·s⁻¹), 2 decimals",
+     "type": "decimal",
+     "accepted": [
+      "14.63"
+     ]
+    }
+   ],
+   "solution": "$v=\\frac{30}{2{,}05}=14{,}63$"
+  },
+  {
+   "id": 37,
+   "text": "A 50 g bullet travelling horizontally at 600 m·s⁻¹ strikes a stationary 2 kg block on a smooth surface and sticks in it. The impact lasts $5\\times10^{-4}$ s. Calculate the magnitude of the force the bullet exerts on the block.",
+   "fields": [
+    {
+     "id": "force_n_nearest_ten",
+     "label": "Force (N), nearest ten",
+     "type": "decimal",
+     "accepted": [
+      "58540",
+      "58537"
+     ]
+    }
+   ],
+   "solution": "$F=\\frac{29{,}27}{5\\times10^{-4}}\\approx58\\,540$ N"
+  },
+  {
+   "id": 38,
+   "text": "A projectile fired vertically upwards explodes at its highest point into two equal pieces. One piece is projected vertically upwards. The second piece will ...",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "be projected downwards at the same initial speed as the first piece"
+     ],
+     "options": [
+      "be projected upwards at the same initial speed as the first piece",
+      "be projected downwards at the same initial speed as the first piece",
+      "be projected downwards at twice the initial speed of the first piece",
+      "drop to the ground at zero initial speed"
+     ]
+    }
+   ],
+   "solution": "Total momentum at the top is zero."
+  },
+  {
+   "id": 39,
+   "text": "A ball hits a wall horizontally at 15 m·s⁻¹ and rebounds at 8 m·s⁻¹. Which statement about the ball-wall system is true?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Statement",
+     "type": "choice",
+     "accepted": [
+      "The magnitudes of the changes in momentum of the wall and ball are equal"
+     ],
+     "options": [
+      "The total linear momentum of the system is not conserved",
+      "Energy is transferred from the ball to the wall only as momentum",
+      "The magnitudes of the changes in momentum of the wall and ball are equal",
+      "The law of conservation of energy does not apply"
+     ]
+    }
+   ],
+   "solution": "The changes are equal in size and opposite in direction."
+  },
+  {
+   "id": 40,
+   "text": "A block of mass M collides with a stationary block of mass 2M. They move off together with velocity v. What was the velocity of M just before the collision?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Velocity",
+     "type": "choice",
+     "accepted": [
+      "3v"
+     ],
+     "options": [
+      "v",
+      "2v",
+      "3v",
+      "4v"
+     ]
+    }
+   ],
+   "solution": "$Mv_i=3Mv$"
+  },
+  {
+   "id": 41,
+   "text": "A cricket ball and a tennis ball (the cricket ball has more mass) move towards you with the same momentum. You stop each with the same force. How do the stopping times compare?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "Both take the same time"
+     ],
+     "options": [
+      "It depends on the type of collision",
+      "The tennis ball takes longer",
+      "The cricket ball takes longer",
+      "Both take the same time"
+     ]
+    }
+   ],
+   "solution": "$F\\Delta t=\\Delta p$ is the same."
+  },
+  {
+   "id": 42,
+   "text": "Two identical billiard balls collide head-on. Ball 1 moves at speed V and ball 2 at 2V. After the collision ball 1 moves in the opposite direction at 2V. What is the speed of ball 2?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Speed",
+     "type": "choice",
+     "accepted": [
+      "V"
+     ],
+     "options": [
+      "V",
+      "2V",
+      "3V",
+      "4V"
+     ]
+    }
+   ],
+   "solution": "$V-2V=-2V+v_2$, so $v_2=V$"
+  },
+  {
+   "id": 43,
+   "text": "Which quantity is the same as the rate of change of momentum?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Quantity",
+     "type": "choice",
+     "accepted": [
+      "resultant force"
+     ],
+     "options": [
+      "impulse",
+      "resultant force",
+      "work",
+      "power"
+     ]
+    }
+   ],
+   "solution": "$F_{net}=\\frac{\\Delta p}{\\Delta t}$"
+  },
+  {
+   "id": 44,
+   "text": "Cart X has momentum p; a resultant force F stops it in time t. Cart Y has half the mass of X but the same momentum p. How long does F take to stop Y?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Time",
+     "type": "choice",
+     "accepted": [
+      "t"
+     ],
+     "options": [
+      "t",
+      "2t",
+      "4t",
+      "½t"
+     ]
+    }
+   ],
+   "solution": "Same $\\Delta p$ and F, so same time.",
+   "diagramType": "image",
+   "image": "pspicture/feb8cb9147be71cac58ba1cff2358462.png"
+  },
+  {
+   "id": 45,
+   "text": "A ball of mass m strikes a wall at right angles with speed v and rebounds with the same speed. The magnitude of its change in momentum is ...",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "2mv"
+     ],
+     "options": [
+      "0",
+      "mv",
+      "2mv",
+      "½mv"
+     ]
+    }
+   ],
+   "solution": "$|-mv-mv|=2mv$"
+  },
+  {
+   "id": 46,
+   "text": "Impulse is measured in N·s. Given 1 N = 1 kg·m·s⁻², which unit does N·s reduce to?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Unit",
+     "type": "choice",
+     "accepted": [
+      "kg·m·s⁻¹"
+     ],
+     "options": [
+      "kg·m·s⁻²",
+      "kg·m·s⁻¹",
+      "kg·s·m⁻¹",
+      "kg·m²·s⁻¹"
+     ]
+    }
+   ],
+   "solution": "N·s = kg·m·s⁻¹, the unit of momentum.",
+   "review": "The book asks to show the units are the same."
+  },
+  {
+   "id": 47,
+   "text": "A golf club exerts an average force of 3 kN on a 0,06 kg ball for $5\\times10^{-4}$ s. Calculate the change in momentum of the ball.",
+   "fields": [
+    {
+     "id": "dp",
+     "label": "Δp (kg·m·s⁻¹)",
+     "type": "decimal",
+     "accepted": [
+      "1.5"
+     ]
+    }
+   ],
+   "solution": "$\\Delta p=(3000)(5\\times10^{-4})=1{,}5$"
+  },
+  {
+   "id": 48,
+   "text": "A golf club exerts an average force of 3 kN on a 0,06 kg ball for $5\\times10^{-4}$ s. Calculate the speed of the ball as it leaves the club.",
+   "fields": [
+    {
+     "id": "speed_m_s_¹",
+     "label": "Speed (m·s⁻¹)",
+     "type": "decimal",
+     "accepted": [
+      "25"
+     ]
+    }
+   ],
+   "solution": "$v=\\frac{1{,}5}{0{,}06}=25$"
+  },
+  {
+   "id": 49,
+   "text": "A hockey player strikes a stationary 150 g ball. The graph shows how the force varies with time. What does the area under the graph represent?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Quantity",
+     "type": "choice",
+     "accepted": [
+      "impulse"
+     ],
+     "options": [
+      "impulse",
+      "momentum before the hit",
+      "work",
+      "power"
+     ]
+    }
+   ],
+   "solution": "Area under F-t is impulse.",
+   "diagramType": "image",
+   "image": "pspicture/abddaa81cb2e00a52b744b9af47e2999.png"
+  },
+  {
+   "id": 50,
+   "text": "A hockey player strikes a stationary 150 g ball. The graph shows how the force varies with time. Calculate the speed at which the ball leaves the stick.",
+   "fields": [
+    {
+     "id": "speed_m_s_¹",
+     "label": "Speed (m·s⁻¹)",
+     "type": "decimal",
+     "accepted": [
+      "250"
+     ]
+    }
+   ],
+   "solution": "Impulse $=\\frac12(0{,}5)(150)=37{,}5$ N·s, $v=\\frac{37{,}5}{0{,}15}=250$",
+   "diagramType": "image",
+   "image": "pspicture/abddaa81cb2e00a52b744b9af47e2999.png"
+  },
+  {
+   "id": 51,
+   "text": "A hockey player strikes a stationary 150 g ball. The graph shows how the force varies with time. A softer practice ball of the same mass leaves at the same speed. How does the force-time triangle change?",
+   "fields": [
+    {
+     "id": "area",
+     "label": "Area",
+     "type": "choice",
+     "accepted": [
+      "stays the same"
+     ],
+     "options": [
+      "stays the same",
+      "decreases",
+      "increases"
+     ]
+    },
+    {
+     "id": "height",
+     "label": "Height",
+     "type": "choice",
+     "accepted": [
+      "decreases"
+     ],
+     "options": [
+      "stays the same",
+      "decreases",
+      "increases"
+     ]
+    },
+    {
+     "id": "base",
+     "label": "Base",
+     "type": "choice",
+     "accepted": [
+      "increases"
+     ],
+     "options": [
+      "stays the same",
+      "decreases",
+      "increases"
+     ]
+    }
+   ],
+   "solution": "Same impulse; longer contact, smaller force.",
+   "diagramType": "image",
+   "image": "pspicture/abddaa81cb2e00a52b744b9af47e2999.png"
+  },
+  {
+   "id": 52,
+   "text": "Why is it desirable for the front of a car to crumple in a head-on collision?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "It lengthens the collision time, so the force on passengers is smaller"
+     ],
+     "options": [
+      "It lengthens the collision time, so the force on passengers is smaller",
+      "It increases the force so the other car stops",
+      "It reduces the total change in momentum to zero",
+      "It shortens the collision time, so the car stops sooner"
+     ]
+    }
+   ],
+   "solution": "A longer $\\Delta t$ gives a smaller force for the same $\\Delta p$."
+  },
+  {
+   "id": 53,
+   "text": "A 4000 kg locomotive moving east at 1,5 m·s⁻¹ collides with a stationary 3000 kg wagon. The wagon moves east at 2,8 m·s⁻¹. Find the velocity of the locomotive just after the collision.",
+   "fields": [
+    {
+     "id": "speed_m_s_¹",
+     "label": "Speed (m·s⁻¹)",
+     "type": "decimal",
+     "accepted": [
+      "0.6"
+     ]
+    },
+    {
+     "id": "direction",
+     "label": "Direction",
+     "type": "choice",
+     "accepted": [
+      "west"
+     ],
+     "options": [
+      "east",
+      "west"
+     ]
+    }
+   ],
+   "solution": "$6000=8400+4000v$, so $v=-0{,}6$"
+  },
+  {
+   "id": 54,
+   "text": "A 4000 kg locomotive moving east at 1,5 m·s⁻¹ collides with a stationary 3000 kg wagon. The wagon moves east at 2,8 m·s⁻¹. Which statement gives the law used to find the locomotive's velocity?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Law",
+     "type": "choice",
+     "accepted": [
+      "The total linear momentum of an isolated system is constant"
+     ],
+     "options": [
+      "Every object keeps the same momentum in a collision",
+      "The resultant force on a system equals its momentum",
+      "The total kinetic energy of an isolated system is constant",
+      "The total linear momentum of an isolated system is constant"
+     ]
+    }
+   ],
+   "solution": "Conservation of linear momentum."
+  },
+  {
+   "id": 55,
+   "text": "Trolleys A (1 kg) and B (2 kg) move together to the right at 3 m·s⁻¹ with a compressed spring between them. The spring is released and B then moves right at 4,7 m·s⁻¹. Which statement is the principle of conservation of linear momentum?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Law",
+     "type": "choice",
+     "accepted": [
+      "The total linear momentum of an isolated system is constant"
+     ],
+     "options": [
+      "Every object keeps the same momentum in a collision",
+      "The resultant force on a system equals its momentum",
+      "The total kinetic energy of an isolated system is constant",
+      "The total linear momentum of an isolated system is constant"
+     ]
+    }
+   ],
+   "solution": "The total linear momentum of an isolated system is constant.",
+   "diagramType": "image",
+   "image": "pspicture/b0d2bfc67921c2c3928e06666edf5da6.png",
+   "extraImages": [
+    "pspicture/4ad783048d24db59454977467e7f72ef.png"
+   ]
+  },
+  {
+   "id": 56,
+   "text": "Trolleys A (1 kg) and B (2 kg) move together to the right at 3 m·s⁻¹ with a compressed spring between them. The spring is released and B then moves right at 4,7 m·s⁻¹. Find the velocity of trolley A after the spring has expanded.",
+   "fields": [
+    {
+     "id": "speed_m_s_¹",
+     "label": "Speed (m·s⁻¹)",
+     "type": "decimal",
+     "accepted": [
+      "0.4"
+     ]
+    },
+    {
+     "id": "direction",
+     "label": "Direction",
+     "type": "choice",
+     "accepted": [
+      "left"
+     ],
+     "options": [
+      "left",
+      "right"
+     ]
+    }
+   ],
+   "solution": "$9=9{,}4+v_A$, so $v_A=-0{,}4$",
+   "diagramType": "image",
+   "image": "pspicture/b0d2bfc67921c2c3928e06666edf5da6.png",
+   "extraImages": [
+    "pspicture/4ad783048d24db59454977467e7f72ef.png"
+   ]
+  },
+  {
+   "id": 57,
+   "text": "A ball bounces off the ground. Which statement is true?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Statement",
+     "type": "choice",
+     "accepted": [
+      "The ball and the Earth have changes in momentum of equal magnitude"
+     ],
+     "options": [
+      "The impulse on the ball is greater than the impulse on the Earth",
+      "The ball and the Earth have changes in momentum of equal magnitude",
+      "Only the ball experiences a change in momentum",
+      "The speed before the collision always equals the speed after"
+     ]
+    }
+   ],
+   "solution": "Newton's third law: equal and opposite impulses."
+  },
+  {
+   "id": 58,
+   "text": "A boy in a stationary boat throws a 2 kg schoolbag horizontally towards the jetty at 5 m·s⁻¹. The boy and boat have a combined mass of 50 kg. Calculate the magnitude of the momentum of the bag.",
+   "fields": [
+    {
+     "id": "momentum_kg_m_s_¹",
+     "label": "Momentum (kg·m·s⁻¹)",
+     "type": "decimal",
+     "accepted": [
+      "10"
+     ]
+    }
+   ],
+   "solution": "$p=(2)(5)=10$"
+  },
+  {
+   "id": 59,
+   "text": "A boy in a stationary boat throws a 2 kg schoolbag horizontally towards the jetty at 5 m·s⁻¹. The boy and boat have a combined mass of 50 kg. Find the velocity of the boy and boat just after the throw.",
+   "fields": [
+    {
+     "id": "speed_m_s_¹",
+     "label": "Speed (m·s⁻¹)",
+     "type": "decimal",
+     "accepted": [
+      "0.2"
+     ]
+    },
+    {
+     "id": "direction",
+     "label": "Direction",
+     "type": "choice",
+     "accepted": [
+      "away from the jetty"
+     ],
+     "options": [
+      "towards the jetty",
+      "away from the jetty"
+     ]
+    }
+   ],
+   "solution": "$0=10+50v$, so $v=-0{,}2$"
+  },
+  {
+   "id": 60,
+   "text": "A cricket ball is hit straight up at 20 m·s⁻¹. How high does it go, and how long does it take to get there? (g = 9,8 m·s⁻²)",
+   "fields": [
+    {
+     "id": "height",
+     "label": "Height (m)",
+     "type": "decimal",
+     "accepted": [
+      "20.41"
+     ]
+    },
+    {
+     "id": "time",
+     "label": "Time to the top (s)",
+     "type": "decimal",
+     "accepted": [
+      "2.04"
+     ]
+    }
+   ],
+   "solution": "$h=\\frac{20^2}{2(9{,}8)}=20{,}41$ m, $t=\\frac{20}{9{,}8}=2{,}04$ s",
+   "review": "The original asks how long the ball 'has been in the air'; reworded to time to the top, which matches the book's answer."
+  },
+  {
+   "id": 61,
+   "text": "A tennis ball thrown straight up reaches a height of 80 cm. Find its initial speed and the time to reach maximum height. (g = 9,8 m·s⁻²)",
+   "fields": [
+    {
+     "id": "speed",
+     "label": "Initial speed (m·s⁻¹)",
+     "type": "decimal",
+     "accepted": [
+      "3.96"
+     ]
+    },
+    {
+     "id": "time",
+     "label": "Time (s)",
+     "type": "decimal",
+     "accepted": [
+      "0.40",
+      "0.4"
+     ]
+    }
+   ],
+   "solution": "$v=\\sqrt{2(9{,}8)(0{,}8)}=3{,}96$, $t=\\frac{3{,}96}{9{,}8}=0{,}40$"
+  },
+  {
+   "id": 62,
+   "text": "A hot air balloon rises at 4 m·s⁻¹. At 20 m above the ground a camera is dropped from it. At what speed does the camera hit the ground? (g = 9,8 m·s⁻²)",
+   "fields": [
+    {
+     "id": "speed_m_s_¹_1_decimal",
+     "label": "Speed (m·s⁻¹), 1 decimal",
+     "type": "decimal",
+     "accepted": [
+      "20.2"
+     ]
+    }
+   ],
+   "solution": "$v^2=4^2+2(9{,}8)(20)=408$, $v=20{,}2$"
+  },
+  {
+   "id": 63,
+   "text": "A ball is dropped from a tower. The distance it falls in its last second equals the distance it falls in the first 3 seconds. Find the height of the tower. Use g = 10 m·s⁻².",
+   "fields": [
+    {
+     "id": "height_m",
+     "label": "Height (m)",
+     "type": "decimal",
+     "accepted": [
+      "125"
+     ]
+    }
+   ],
+   "solution": "$10n-5=45$, so $n=5$ s and $h=125$ m.",
+   "review": "The book uses g = 10; stated in the question."
+  },
+  {
+   "id": 64,
+   "text": "A ball is thrown straight up at 2 m·s⁻¹ from 1,5 m above the ground and falls to the ground. (g = 9,8 m·s⁻²) Find the maximum height above the ground, the total time of flight and the speed on landing. These are the key values for your sketch graphs.",
+   "fields": [
+    {
+     "id": "height",
+     "label": "Maximum height (m)",
+     "type": "decimal",
+     "accepted": [
+      "1.70",
+      "1.7"
+     ]
+    },
+    {
+     "id": "time",
+     "label": "Total time (s)",
+     "type": "decimal",
+     "accepted": [
+      "0.79"
+     ]
+    },
+    {
+     "id": "speed",
+     "label": "Landing speed (m·s⁻¹)",
+     "type": "decimal",
+     "accepted": [
+      "5.78"
+     ]
+    }
+   ],
+   "solution": "Maximum height 1,70 m, time 0,79 s, landing speed 5,78 m·s⁻¹.",
+   "review": "Graph sketch turned into key values. The book's graph shows 1,75 m and 5,74 m·s⁻¹, which are inaccurate."
+  },
+  {
+   "id": 65,
+   "text": "A bullet is fired straight up. The velocity-time graph (downwards positive) runs from −200 m·s⁻¹ through zero at 20,4 s to +200 m·s⁻¹. Describe the motion and find the maximum height.",
+   "fields": [
+    {
+     "id": "motion",
+     "label": "Motion",
+     "type": "choice",
+     "accepted": [
+      "It slows while rising, stops at 20,4 s, then speeds up while falling"
+     ],
+     "options": [
+      "It moves upwards for the whole time",
+      "It speeds up while rising, then slows while falling",
+      "It slows while rising, stops at 20,4 s, then speeds up while falling"
+     ]
+    },
+    {
+     "id": "height",
+     "label": "Maximum height (m), nearest whole number",
+     "type": "decimal",
+     "accepted": [
+      "2040",
+      "2041"
+     ]
+    },
+    {
+     "id": "acc",
+     "label": "Acceleration graph",
+     "type": "choice",
+     "accepted": [
+      "A constant positive value"
+     ],
+     "options": [
+      "A straight line through zero",
+      "A constant negative value",
+      "A constant positive value"
+     ]
+    }
+   ],
+   "solution": "Height = area under the graph $=\\frac12(200)(20{,}4)=2040$ m. Downwards is positive, so $a=+9{,}8$.",
+   "diagramType": "image",
+   "image": "pspicture/78c8c3f69c7d4e8c4608c373403197e6.png"
+  },
+  {
+   "id": 66,
+   "text": "The velocity-time graph shows a bouncing object starting at height 0 m, with upward bounce speeds of 9,8; 19,6 and 29,4 m·s⁻¹. Find the three maximum heights.",
+   "fields": [
+    {
+     "id": "h1",
+     "label": "First height (m)",
+     "type": "decimal",
+     "accepted": [
+      "4.9"
+     ]
+    },
+    {
+     "id": "h2",
+     "label": "Second height (m)",
+     "type": "decimal",
+     "accepted": [
+      "19.6"
+     ]
+    },
+    {
+     "id": "h3",
+     "label": "Third height (m)",
+     "type": "decimal",
+     "accepted": [
+      "44.1"
+     ]
+    }
+   ],
+   "solution": "Heights 4,9 m, 19,6 m and 44,1 m.",
+   "diagramType": "image",
+   "image": "pspicture/02402f112e69c380c60f142dc7b20694.png",
+   "review": "Graph sketch turned into heights."
+  },
+  {
+   "id": 67,
+   "text": "The displacement-time graph shows a maximum height of 81,63 m first reached at 2,04 s. What is the initial height?",
+   "fields": [
+    {
+     "id": "initial_height_m",
+     "label": "Initial height (m)",
+     "type": "decimal",
+     "accepted": [
+      "61.24",
+      "61.2",
+      "61.22"
+     ]
+    }
+   ],
+   "solution": "$81{,}63-\\frac12(9{,}8)(2{,}04)^2=61{,}24$ m",
+   "diagramType": "image",
+   "image": "pspicture/5514b8d738148c5e00de89e1bb78dfe9.png"
+  },
+  {
+   "id": 68,
+   "text": "A perfectly bouncing ball is dropped from 3 m above a stack of four 30 cm crates. After each bounce one crate is removed. How long does each fall take: 3 m; 3,3 m; 3,6 m; 3,9 m? (g = 9,8 m·s⁻²)",
+   "fields": [
+    {
+     "id": "t1",
+     "label": "Time for 3 m (s)",
+     "type": "decimal",
+     "accepted": [
+      "0.78"
+     ]
+    },
+    {
+     "id": "t2",
+     "label": "Time for 3,3 m (s)",
+     "type": "decimal",
+     "accepted": [
+      "0.82"
+     ]
+    },
+    {
+     "id": "t3",
+     "label": "Time for 3,6 m (s)",
+     "type": "decimal",
+     "accepted": [
+      "0.86"
+     ]
+    },
+    {
+     "id": "t4",
+     "label": "Time for 3,9 m (s)",
+     "type": "decimal",
+     "accepted": [
+      "0.89"
+     ]
+    }
+   ],
+   "solution": "$t=\\sqrt{2s/g}$: 0,78; 0,82; 0,86; 0,89 s",
+   "review": "Graph sketches turned into fall times."
+  },
+  {
+   "id": 69,
+   "text": "A ball is dropped from 4 m onto a cushioned mat. After each bounce its speed is half the speed at which it hit. Find the first impact speed and the heights of the first two bounces. (g = 9,8 m·s⁻²)",
+   "fields": [
+    {
+     "id": "speed",
+     "label": "Impact speed (m·s⁻¹)",
+     "type": "decimal",
+     "accepted": [
+      "8.85"
+     ]
+    },
+    {
+     "id": "h1",
+     "label": "First bounce height (m)",
+     "type": "decimal",
+     "accepted": [
+      "1.00",
+      "1"
+     ]
+    },
+    {
+     "id": "h2",
+     "label": "Second bounce height (m)",
+     "type": "decimal",
+     "accepted": [
+      "0.25"
+     ]
+    }
+   ],
+   "solution": "8,85 m·s⁻¹; 1,00 m; 0,25 m",
+   "review": "Graph sketches turned into key values."
+  },
+  {
+   "id": 70,
+   "text": "A bullet is fired vertically upwards and falls back. Ignoring air resistance, its acceleration ...",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "is always downwards"
+     ],
+     "options": [
+      "is first downwards, then upwards",
+      "is first upwards, then downwards",
+      "is always downwards",
+      "decreases first and then increases"
+     ]
+    }
+   ],
+   "solution": "Gravity always acts downwards."
+  },
+  {
+   "id": 71,
+   "text": "Balls P and Q are thrown from the same height with the same initial speed, P upwards and Q downwards. Just before they hit the ground, which is true? (downwards positive, no air resistance)",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "Same velocity and same acceleration"
+     ],
+     "options": [
+      "Same velocity and same acceleration",
+      "P has a greater velocity; same acceleration",
+      "Same velocity; P's acceleration is negative, Q's positive",
+      "P has a greater velocity; P's acceleration is negative, Q's positive"
+     ]
+    }
+   ],
+   "solution": "Same final velocity and both have acceleration g."
+  },
+  {
+   "id": 72,
+   "text": "From a 20 m bridge, ball X (mass m) is thrown up at speed uX and ball Y (mass 2m) is thrown down at speed uY. They reach the water at the same speed. Ignoring air friction, which is true?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Relationship",
+     "type": "choice",
+     "accepted": [
+      "uX = uY"
+     ],
+     "options": [
+      "uX = uY",
+      "uX = 2uY",
+      "uX = 4uY",
+      "uX = ½uY"
+     ]
+    }
+   ],
+   "solution": "Mass does not matter: equal final speeds need equal launch speeds."
+  },
+  {
+   "id": 73,
+   "text": "A stone falls freely from rest. Which quantity could be on the y-axis of the graph against time?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Quantity",
+     "type": "choice",
+     "accepted": [
+      "displacement"
+     ],
+     "options": [
+      "momentum",
+      "velocity",
+      "acceleration",
+      "displacement"
+     ]
+    }
+   ],
+   "solution": "The curve is a parabola: displacement.",
+   "diagramType": "image",
+   "image": "pspicture/72f0b828e16d7aa73df3c17530a592d1.png"
+  },
+  {
+   "id": 74,
+   "text": "A stone thrown upwards returns to the ground. Ignoring friction, its acceleration at the highest point is ...",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "the same as when it left the thrower's hand"
+     ],
+     "options": [
+      "the same as when it left the thrower's hand",
+      "greater than just after it left the hand",
+      "less than it will be when it strikes the ground",
+      "less than just before it hits the ground"
+     ]
+    }
+   ],
+   "solution": "Acceleration is g throughout."
+  },
+  {
+   "id": 75,
+   "text": "A stone is thrown vertically upwards. Which graph best shows the resultant force on it against time while in the air? (No air resistance.)",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Graph",
+     "type": "choice",
+     "accepted": [
+      "C"
+     ],
+     "options": [
+      "A",
+      "B",
+      "C"
+     ]
+    }
+   ],
+   "solution": "The force is constant.",
+   "diagramType": "image",
+   "image": "pspicture/1f147b9e7468507629eafcb59a5aeafb.png"
+  },
+  {
+   "id": 76,
+   "text": "A stone is thrown upwards at 10 m·s⁻¹ from 5 m above the ground. At what speed does it hit the ground? (g = 9,8 m·s⁻²)",
+   "fields": [
+    {
+     "id": "speed_m_s_¹",
+     "label": "Speed (m·s⁻¹)",
+     "type": "decimal",
+     "accepted": [
+      "14.07"
+     ]
+    }
+   ],
+   "solution": "$v^2=10^2+2(9{,}8)(5)=198$, $v=14{,}07$"
+  },
+  {
+   "id": 77,
+   "text": "A boy on a ledge throws a ball upwards; the velocity-time graph shows its motion until the top of its first bounce. Use the graph values (acceleration 10 m·s⁻²) to answer.",
+   "fields": [
+    {
+     "id": "throw",
+     "label": "Throwing speed (m·s⁻¹)",
+     "type": "decimal",
+     "accepted": [
+      "5"
+     ]
+    },
+    {
+     "id": "meaning",
+     "label": "The gradient for the first 2 s gives",
+     "type": "choice",
+     "accepted": [
+      "acceleration"
+     ],
+     "options": [
+      "momentum",
+      "acceleration",
+      "displacement"
+     ]
+    },
+    {
+     "id": "gradient",
+     "label": "Gradient (m·s⁻²), magnitude",
+     "type": "decimal",
+     "accepted": [
+      "10"
+     ]
+    },
+    {
+     "id": "below",
+     "label": "Ground below the hand (m)",
+     "type": "decimal",
+     "accepted": [
+      "10"
+     ]
+    },
+    {
+     "id": "time",
+     "label": "Time from throw to top of bounce (s)",
+     "type": "decimal",
+     "accepted": [
+      "3"
+     ]
+    },
+    {
+     "id": "position",
+     "label": "Position at top of bounce: metres below the hand",
+     "type": "decimal",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "5 m·s⁻¹; acceleration 10 m·s⁻²; 10 m; 3 s; 5 m below the hand.",
+   "diagramType": "image",
+   "image": "pspicture/167690bde73afa994683dc34be9633c2.png"
+  },
+  {
+   "id": 78,
+   "text": "A parachutist's velocity (graph A) and the air resistance on her parachute (graph B) are shown. Ignore the parachute's mass. Use g = 9,8 m·s⁻².",
+   "fields": [
+    {
+     "id": "height",
+     "label": "Height she stepped out (m), nearest 10",
+     "type": "decimal",
+     "accepted": [
+      "300",
+      "295",
+      "290"
+     ]
+    },
+    {
+     "id": "speed",
+     "label": "Speed with parachute open (m·s⁻¹)",
+     "type": "decimal",
+     "accepted": [
+      "5"
+     ]
+    },
+    {
+     "id": "force",
+     "label": "Air resistance at that speed (N)",
+     "type": "decimal",
+     "accepted": [
+      "600"
+     ]
+    },
+    {
+     "id": "mass",
+     "label": "Her mass (kg), 1 decimal",
+     "type": "decimal",
+     "accepted": [
+      "61.2",
+      "61"
+     ]
+    }
+   ],
+   "solution": "Area under graph A ≈ 295 m ≈ 300 m; 5 m·s⁻¹; 600 N; $m=\\frac{600}{9{,}8}=61{,}2$ kg",
+   "diagramType": "image",
+   "image": "pspicture/dc413a69b3459cd1d6a7840d87d8a3db.png",
+   "review": "Values are read from graphs; teacher should confirm. Graph B is the second image in the original.",
+   "extraImages": [
+    "pspicture/14b7d07c84c2d4a8ca8dbb3a88f278b4.png"
+   ]
+  },
+  {
+   "id": 79,
+   "text": "Niko is in a stationary balloon 10 m above the point where Bongi throws a ball up at 13 m·s⁻¹. Niko starts descending as the ball is thrown, to catch it at its maximum height. (g = 9,8 m·s⁻²)",
+   "fields": [
+    {
+     "id": "height",
+     "label": "Maximum height of the ball (m)",
+     "type": "decimal",
+     "accepted": [
+      "8.62"
+     ]
+    },
+    {
+     "id": "acc",
+     "label": "Minimum average acceleration of the balloon (m·s⁻²)",
+     "type": "decimal",
+     "accepted": [
+      "1.57"
+     ]
+    }
+   ],
+   "solution": "Height 8,62 m; Niko drops 1,38 m in 1,33 s, so $a=\\frac{2(1{,}38)}{1{,}33^2}=1{,}57$",
+   "diagramType": "image",
+   "image": "pspicture/d0ff6921b62d078b1f07465f007b3261.png",
+   "review": "The book gives 1,63; the correct value is 1,57."
+  }
+ ]
+}
