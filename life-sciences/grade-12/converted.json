@@ -1,5 +1,5 @@
 {
-  "attribution": "Original practice questions, diagrams and solutions by The Dancing Tutor. Curriculum reference: DBE Grade 12 Life Sciences Learner Textbook, Chapter 1 (printed pp. 6–32); DBE 2021 examination guidelines, DNA topic. No textbook exercise or illustration is reproduced.",
+  "attribution": "Original practice questions, diagrams and solutions by The Dancing Tutor. Curriculum reference: DBE Grade 12 Life Sciences Learner Textbook, Chapters 1–2 (printed pp. 6–60); DBE 2021 examination guidelines, DNA and meiosis topics. No textbook exercise or illustration is reproduced.",
   "referenceUrl": "https://www.education.gov.za/Portals/0/Documents/Manuals/Digital%20Content/Grade%2010-12%20Life%20Science_2020/Grade%2012%20Life%20Sciences_Learner%20Book.pdf",
   "questions": [
     {
@@ -979,6 +979,1263 @@
         }
       ],
       "solution": "The complementary mRNA is 5′-AUG CUU-3′, produced during transcription.",
+      "sectionLabel": "Mixed data and investigation"
+    },
+    {
+      "id": 44,
+      "text": "Study the replicated chromosome. Identify the structure indicated by A and the type of strand indicated by B.",
+      "fields": [
+        {
+          "label": "A",
+          "type": "text",
+          "accepted": [
+            "centromere"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        },
+        {
+          "label": "B",
+          "type": "text",
+          "accepted": [
+            "chromatid",
+            "sister chromatid"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part2"
+        }
+      ],
+      "solution": "A is the centromere where the sister chromatids remain joined. B is a chromatid, one of the two replicated copies of the chromosome.",
+      "diagramType": "svg",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 195\" role=\"img\" aria-label=\"An X-shaped replicated chromosome. A points to the central constriction where the two copies join. B points to one of the chromosome's arms near its end.\"><rect width=\"340\" height=\"195\" rx=\"10\" fill=\"#f8fafc\"/><g stroke=\"#2563eb\" stroke-width=\"24.150000000000002\" stroke-linecap=\"round\"><path d=\"M108 45.24999999999999 L192 160.75 M192 45.24999999999999 L108 160.75\"/></g><circle cx=\"150\" cy=\"103\" r=\"12.6\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><path d=\"M151 103 L237 103 L254 72\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.6\"/><text x=\"267\" y=\"67\" fill=\"#0f172a\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\">A</text><path d=\"M116 51 L82 30 L61 30\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.6\"/><text x=\"47\" y=\"35\" fill=\"#0f172a\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\">B</text></svg>",
+      "sectionLabel": "Chromosomes and chromosome numbers"
+    },
+    {
+      "id": 45,
+      "text": "Which pair of substances makes up a chromosome?",
+      "fields": [
+        {
+          "label": "Select one",
+          "type": "choice",
+          "options": [
+            "DNA and protein",
+            "RNA and starch",
+            "Lipids and glucose",
+            "Water and cellulose"
+          ],
+          "accepted": [
+            "DNA and protein"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Chromosomes consist of DNA associated with proteins.",
+      "sectionLabel": "Chromosomes and chromosome numbers"
+    },
+    {
+      "id": 46,
+      "text": "A species of beetle has 18 chromosomes in each ordinary body cell. Enter the diploid number and the expected haploid number.",
+      "fields": [
+        {
+          "label": "Diploid (2n)",
+          "type": "number",
+          "accepted": [
+            "18"
+          ],
+          "id": "part1"
+        },
+        {
+          "label": "Haploid (n)",
+          "type": "number",
+          "accepted": [
+            "9"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "Diploid cells have two chromosome sets; a normal haploid cell has half as many, so n = 9.",
+      "sectionLabel": "Chromosomes and chromosome numbers"
+    },
+    {
+      "id": 47,
+      "text": "A gamete of a fictional fish contains 14 chromosomes. What is the expected chromosome number in a body cell of the fish?",
+      "fields": [
+        {
+          "label": "Body-cell chromosomes",
+          "type": "number",
+          "accepted": [
+            "28"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "The body cell is diploid and the gamete is haploid, so 2 × 14 = 28.",
+      "sectionLabel": "Chromosomes and chromosome numbers"
+    },
+    {
+      "id": 48,
+      "text": "Name the paired chromosomes that carry genes at corresponding positions, though they may carry different alleles.",
+      "fields": [
+        {
+          "label": "Biological term",
+          "type": "text",
+          "accepted": [
+            "homologous chromosomes",
+            "homologous chromosome pair",
+            "homologous pair"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        }
+      ],
+      "solution": "Homologous chromosomes contain genes at corresponding loci but may carry different alleles.",
+      "sectionLabel": "Chromosomes and chromosome numbers"
+    },
+    {
+      "id": 49,
+      "text": "A normal human body cell contains 46 chromosomes. Enter the number of autosomes and the number of sex chromosomes.",
+      "fields": [
+        {
+          "label": "Autosomes",
+          "type": "number",
+          "accepted": [
+            "44"
+          ],
+          "id": "part1"
+        },
+        {
+          "label": "Sex chromosomes",
+          "type": "number",
+          "accepted": [
+            "2"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "There are 22 pairs of autosomes (44 chromosomes) and two sex chromosomes.",
+      "sectionLabel": "Chromosomes and chromosome numbers"
+    },
+    {
+      "id": 50,
+      "text": "Name the type of cell that normally has one set of chromosomes and participates in fertilisation.",
+      "fields": [
+        {
+          "label": "Cell type",
+          "type": "text",
+          "accepted": [
+            "gamete",
+            "sex cell",
+            "reproductive cell"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        }
+      ],
+      "solution": "Gametes carry one chromosome set and fuse during fertilisation.",
+      "sectionLabel": "Chromosomes and chromosome numbers"
+    },
+    {
+      "id": 51,
+      "text": "A cell initially has 8 chromosomes. Immediately after DNA replication, count chromosomes by centromeres. How many chromosomes and chromatids are present?",
+      "fields": [
+        {
+          "label": "Chromosomes",
+          "type": "number",
+          "accepted": [
+            "8"
+          ],
+          "id": "part1"
+        },
+        {
+          "label": "Chromatids",
+          "type": "number",
+          "accepted": [
+            "16"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "DNA replication doubles the chromatid count but not the chromosome count. There are eight chromosomes, each with two chromatids.",
+      "sectionLabel": "Chromosomes and chromosome numbers"
+    },
+    {
+      "id": 52,
+      "text": "Before meiosis begins, during which part of interphase does the genetic material replicate?",
+      "fields": [
+        {
+          "label": "Phase",
+          "type": "text",
+          "accepted": [
+            "S phase",
+            "synthesis phase",
+            "S phase of interphase",
+            "interphase"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        }
+      ],
+      "solution": "DNA replication occurs in the S (synthesis) phase of interphase, before meiosis I.",
+      "sectionLabel": "Interphase and meiosis I"
+    },
+    {
+      "id": 53,
+      "text": "What structure associated with the division apparatus attaches to chromosomes and helps move them apart?",
+      "fields": [
+        {
+          "label": "Structure",
+          "type": "text",
+          "accepted": [
+            "spindle fibre",
+            "spindle fibres",
+            "spindle fiber",
+            "spindle fibers",
+            "spindle microtubule",
+            "spindle microtubules"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        }
+      ],
+      "solution": "Spindle fibres interact with chromosomes and help separate them during division.",
+      "sectionLabel": "Interphase and meiosis I"
+    },
+    {
+      "id": 54,
+      "text": "At the beginning of meiosis, homologous chromosomes pair. What is the term for the paired unit made up of four chromatids?",
+      "fields": [
+        {
+          "label": "Term",
+          "type": "text",
+          "accepted": [
+            "bivalent",
+            "tetrad"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        }
+      ],
+      "solution": "A bivalent or tetrad is a pair of replicated homologous chromosomes with four chromatids.",
+      "sectionLabel": "Interphase and meiosis I"
+    },
+    {
+      "id": 55,
+      "text": "Identify the stage shown, and say whether chromosomes are lined up in pairs or individually.",
+      "fields": [
+        {
+          "label": "Stage",
+          "type": "text",
+          "accepted": [
+            "metaphase I",
+            "metaphase 1",
+            "metaphase one"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        },
+        {
+          "label": "Arrangement",
+          "type": "choice",
+          "options": [
+            "Homologous pairs",
+            "Individually",
+            "Already separated into daughter nuclei"
+          ],
+          "accepted": [
+            "Homologous pairs"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "In metaphase I, homologues align as pairs at the equator. Spindle attachments are oriented toward opposite poles.",
+      "diagramType": "svg",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"One cell contains two pairs of replicated homologous chromosomes aligned together along a central dashed or drawn equator; spindle fibres run from opposite poles.\"><rect width=\"360\" height=\"220\" rx=\"10\" fill=\"#f8fafc\"/><ellipse cx=\"180\" cy=\"110\" rx=\"145\" ry=\"94\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"2\"/><path d=\"M180 24 V196\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.6\"/><g stroke=\"#2563eb\" stroke-width=\"6.44\" stroke-linecap=\"round\"><path d=\"M139.8 53.599999999999994 L162.2 84.4 M162.2 53.599999999999994 L139.8 84.4\"/></g><circle cx=\"151\" cy=\"69\" r=\"3.36\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><g stroke=\"#c2410c\" stroke-width=\"6.44\" stroke-linecap=\"round\"><path d=\"M197.8 53.599999999999994 L220.2 84.4 M220.2 53.599999999999994 L197.8 84.4\"/></g><circle cx=\"209\" cy=\"69\" r=\"3.36\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><g stroke=\"#087e6e\" stroke-width=\"9.89\" stroke-linecap=\"round\"><path d=\"M133.8 116.35 L168.2 163.65 M168.2 116.35 L133.8 163.65\"/></g><circle cx=\"151\" cy=\"140\" r=\"5.16\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><g stroke=\"#7c3aed\" stroke-width=\"9.89\" stroke-linecap=\"round\"><path d=\"M191.8 116.35 L226.2 163.65 M226.2 116.35 L191.8 163.65\"/></g><circle cx=\"209\" cy=\"140\" r=\"5.16\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><g stroke=\"#94a3b8\" stroke-width=\"1.5\"><path d=\"M50 110 L151 69 M50 110 L151 140 M310 110 L209 69 M310 110 L209 140\"/></g><circle cx=\"50\" cy=\"110\" r=\"4\" fill=\"#334155\"/><circle cx=\"310\" cy=\"110\" r=\"4\" fill=\"#334155\"/></svg>",
+      "sectionLabel": "Interphase and meiosis I"
+    },
+    {
+      "id": 56,
+      "text": "Name the stage shown and identify what moves towards opposite poles.",
+      "fields": [
+        {
+          "label": "Stage",
+          "type": "text",
+          "accepted": [
+            "anaphase I",
+            "anaphase 1",
+            "anaphase one"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        },
+        {
+          "label": "What separates?",
+          "type": "choice",
+          "options": [
+            "Homologous chromosomes",
+            "Sister chromatids",
+            "Individual DNA bases",
+            "Nuclear pores"
+          ],
+          "accepted": [
+            "Homologous chromosomes"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "During anaphase I, homologous chromosomes separate. Their sister chromatids remain attached.",
+      "diagramType": "svg",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"A single cell contains four X-shaped chromosomes. Two X-shaped chromosomes of different lengths are moving left, and their homologues are moving right. Sister chromatids remain joined.\"><rect width=\"360\" height=\"220\" rx=\"10\" fill=\"#f8fafc\"/><ellipse cx=\"180\" cy=\"110\" rx=\"145\" ry=\"93\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"2\"/><g stroke=\"#94a3b8\" stroke-width=\"1.5\"><path d=\"M43 110 L93 65 M43 110 L93 145 M317 110 L267 65 M317 110 L267 145\"/></g><g stroke=\"#2563eb\" stroke-width=\"6.21\" stroke-linecap=\"round\"><path d=\"M82.2 50.15 L103.8 79.85 M103.8 50.15 L82.2 79.85\"/></g><circle cx=\"93\" cy=\"65\" r=\"3.2399999999999998\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><g stroke=\"#087e6e\" stroke-width=\"9.89\" stroke-linecap=\"round\"><path d=\"M75.8 121.35 L110.2 168.65 M110.2 121.35 L75.8 168.65\"/></g><circle cx=\"93\" cy=\"145\" r=\"5.16\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><g stroke=\"#c2410c\" stroke-width=\"6.21\" stroke-linecap=\"round\"><path d=\"M256.2 50.15 L277.8 79.85 M277.8 50.15 L256.2 79.85\"/></g><circle cx=\"267\" cy=\"65\" r=\"3.2399999999999998\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><g stroke=\"#7c3aed\" stroke-width=\"9.89\" stroke-linecap=\"round\"><path d=\"M249.8 121.35 L284.2 168.65 M284.2 121.35 L249.8 168.65\"/></g><circle cx=\"267\" cy=\"145\" r=\"5.16\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><circle cx=\"43\" cy=\"110\" r=\"4\" fill=\"#334155\"/><circle cx=\"317\" cy=\"110\" r=\"4\" fill=\"#334155\"/></svg>",
+      "sectionLabel": "Interphase and meiosis I"
+    },
+    {
+      "id": 57,
+      "text": "Which event explains why a daughter nucleus has only one member of each homologous pair after meiosis I?",
+      "fields": [
+        {
+          "label": "Select one",
+          "type": "choice",
+          "options": [
+            "DNA is destroyed at the equator",
+            "Homologous chromosomes separate to opposite poles",
+            "Each chromatid splits into two genes",
+            "A second round of DNA replication occurs"
+          ],
+          "accepted": [
+            "Homologous chromosomes separate to opposite poles"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "The first meiotic division separates homologues so each resulting nucleus normally receives one chromosome set.",
+      "sectionLabel": "Interphase and meiosis I"
+    },
+    {
+      "id": 58,
+      "text": "A diploid cell with 2n = 10 completes meiosis I normally. Enter the chromosome number and chromatid number in one resulting nucleus.",
+      "fields": [
+        {
+          "label": "Chromosomes",
+          "type": "number",
+          "accepted": [
+            "5"
+          ],
+          "id": "part1"
+        },
+        {
+          "label": "Chromatids",
+          "type": "number",
+          "accepted": [
+            "10"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "Each nucleus has one set of five replicated chromosomes, or ten chromatids.",
+      "sectionLabel": "Interphase and meiosis I"
+    },
+    {
+      "id": 59,
+      "text": "Choose the correct order of meiosis I stages.",
+      "fields": [
+        {
+          "label": "Sequence",
+          "type": "choice",
+          "options": [
+            "Prophase I → Metaphase I → Anaphase I → Telophase I",
+            "Metaphase I → Prophase I → Telophase I → Anaphase I",
+            "Prophase I → Anaphase I → Metaphase I → Telophase I",
+            "Telophase I → Prophase I → Anaphase I → Metaphase I"
+          ],
+          "accepted": [
+            "Prophase I → Metaphase I → Anaphase I → Telophase I"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Chromosomes pair and condense, align at the equator, separate, and are enclosed in new nuclei in that order.",
+      "sectionLabel": "Interphase and meiosis I"
+    },
+    {
+      "id": 60,
+      "text": "Immediately before meiosis II, does a normal cell undergo another round of DNA replication?",
+      "fields": [
+        {
+          "label": "Select one",
+          "type": "choice",
+          "options": [
+            "No",
+            "Yes, the DNA doubles again"
+          ],
+          "accepted": [
+            "No"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "No new round of DNA replication occurs between meiosis I and meiosis II.",
+      "sectionLabel": "Meiosis II and daughter cells"
+    },
+    {
+      "id": 61,
+      "text": "Identify the stage and the arrangement of chromosomes in each cell.",
+      "fields": [
+        {
+          "label": "Stage",
+          "type": "text",
+          "accepted": [
+            "metaphase II",
+            "metaphase 2",
+            "metaphase two"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        },
+        {
+          "label": "Arrangement",
+          "type": "choice",
+          "options": [
+            "Individually at each equator",
+            "Homologous pairs at each equator",
+            "Inside four completed nuclei"
+          ],
+          "accepted": [
+            "Individually at each equator"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "Metaphase II has individual replicated chromosomes aligned at the equator in each haploid cell.",
+      "diagramType": "svg",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"Two daughter cells each contain two replicated chromosomes, one short and one long, lined up individually along a horizontal central equator. Spindle fibres connect each chromosome to the top and bottom poles.\"><rect width=\"360\" height=\"220\" rx=\"10\" fill=\"#f8fafc\"/><ellipse cx=\"90\" cy=\"110\" rx=\"77\" ry=\"91\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"2\"/><ellipse cx=\"270\" cy=\"110\" rx=\"77\" ry=\"91\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"2\"/><g stroke=\"#94a3b8\" stroke-width=\"1.3\"><path d=\"M90 29 L62 110 M90 29 L118 110 M90 191 L62 110 M90 191 L118 110 M270 29 L242 110 M270 29 L298 110 M270 191 L242 110 M270 191 L298 110\"/></g><g stroke=\"#2563eb\" stroke-width=\"5.75\" stroke-linecap=\"round\"><path d=\"M52 96.25 L72 123.75 M72 96.25 L52 123.75\"/></g><circle cx=\"62\" cy=\"110\" r=\"3\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><g stroke=\"#087e6e\" stroke-width=\"8.74\" stroke-linecap=\"round\"><path d=\"M102.8 89.1 L133.2 130.9 M133.2 89.1 L102.8 130.9\"/></g><circle cx=\"118\" cy=\"110\" r=\"4.56\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><g stroke=\"#c2410c\" stroke-width=\"5.75\" stroke-linecap=\"round\"><path d=\"M232 96.25 L252 123.75 M252 96.25 L232 123.75\"/></g><circle cx=\"242\" cy=\"110\" r=\"3\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><g stroke=\"#7c3aed\" stroke-width=\"8.74\" stroke-linecap=\"round\"><path d=\"M282.8 89.1 L313.2 130.9 M313.2 89.1 L282.8 130.9\"/></g><circle cx=\"298\" cy=\"110\" r=\"4.56\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><g fill=\"#334155\"><circle cx=\"90\" cy=\"29\" r=\"3\"/><circle cx=\"90\" cy=\"191\" r=\"3\"/><circle cx=\"270\" cy=\"29\" r=\"3\"/><circle cx=\"270\" cy=\"191\" r=\"3\"/></g></svg>",
+      "sectionLabel": "Meiosis II and daughter cells"
+    },
+    {
+      "id": 62,
+      "text": "Study the two cells. Name the stage and the structures that have separated at their centromeres.",
+      "fields": [
+        {
+          "label": "Stage",
+          "type": "text",
+          "accepted": [
+            "anaphase II",
+            "anaphase 2",
+            "anaphase two"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        },
+        {
+          "label": "Separated structures",
+          "type": "text",
+          "accepted": [
+            "sister chromatids",
+            "chromatids"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part2"
+        }
+      ],
+      "solution": "Sister chromatids separate during anaphase II; once separated, they are individual daughter chromosomes.",
+      "diagramType": "svg",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"Two dividing cells. In each, individual single-chromatid chromosomes are moving in two groups toward opposite poles.\"><rect width=\"360\" height=\"220\" rx=\"10\" fill=\"#f8fafc\"/><ellipse cx=\"90\" cy=\"110\" rx=\"77\" ry=\"91\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"2\"/><ellipse cx=\"270\" cy=\"110\" rx=\"77\" ry=\"91\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"2\"/><g stroke=\"#94a3b8\" stroke-width=\"1.4\"><path d=\"M90 29 L63 64 M90 29 L117 64 M90 191 L63 156 M90 191 L117 156 M270 29 L243 64 M270 29 L297 64 M270 191 L243 156 M270 191 L297 156\"/></g><path d=\"M63 52 L63 76\" stroke=\"#2563eb\" stroke-width=\"4.75\" stroke-linecap=\"round\"/><circle cx=\"63\" cy=\"64\" r=\"2.5\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><path d=\"M117 45.760000000000005 L117 82.24\" stroke=\"#087e6e\" stroke-width=\"7.22\" stroke-linecap=\"round\"/><circle cx=\"117\" cy=\"64\" r=\"3.8000000000000003\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><path d=\"M63 144 L63 168\" stroke=\"#2563eb\" stroke-width=\"4.75\" stroke-linecap=\"round\"/><circle cx=\"63\" cy=\"156\" r=\"2.5\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><path d=\"M117 137.76 L117 174.24\" stroke=\"#087e6e\" stroke-width=\"7.22\" stroke-linecap=\"round\"/><circle cx=\"117\" cy=\"156\" r=\"3.8000000000000003\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><path d=\"M243 52 L243 76\" stroke=\"#c2410c\" stroke-width=\"4.75\" stroke-linecap=\"round\"/><circle cx=\"243\" cy=\"64\" r=\"2.5\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><path d=\"M297 45.760000000000005 L297 82.24\" stroke=\"#7c3aed\" stroke-width=\"7.22\" stroke-linecap=\"round\"/><circle cx=\"297\" cy=\"64\" r=\"3.8000000000000003\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><path d=\"M243 144 L243 168\" stroke=\"#c2410c\" stroke-width=\"4.75\" stroke-linecap=\"round\"/><circle cx=\"243\" cy=\"156\" r=\"2.5\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><path d=\"M297 137.76 L297 174.24\" stroke=\"#7c3aed\" stroke-width=\"7.22\" stroke-linecap=\"round\"/><circle cx=\"297\" cy=\"156\" r=\"3.8000000000000003\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><g fill=\"#334155\"><circle cx=\"90\" cy=\"29\" r=\"3\"/><circle cx=\"90\" cy=\"191\" r=\"3\"/><circle cx=\"270\" cy=\"29\" r=\"3\"/><circle cx=\"270\" cy=\"191\" r=\"3\"/></g></svg>",
+      "sectionLabel": "Meiosis II and daughter cells"
+    },
+    {
+      "id": 63,
+      "text": "At which named stage do four haploid nuclei normally form by the end of meiosis?",
+      "fields": [
+        {
+          "label": "Stage",
+          "type": "text",
+          "accepted": [
+            "telophase II",
+            "telophase 2",
+            "telophase two"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        }
+      ],
+      "solution": "New nuclei form during telophase II. Cytokinesis typically separates the four meiotic products.",
+      "sectionLabel": "Meiosis II and daughter cells"
+    },
+    {
+      "id": 64,
+      "text": "A diploid cell with 12 chromosomes completes both meiotic divisions normally. Enter the number of resulting nuclei and the number of chromosomes in each nucleus.",
+      "fields": [
+        {
+          "label": "Nuclei",
+          "type": "number",
+          "accepted": [
+            "4"
+          ],
+          "id": "part1"
+        },
+        {
+          "label": "Chromosomes per nucleus",
+          "type": "number",
+          "accepted": [
+            "6"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "Meiosis produces four haploid nuclei, each with half the starting chromosome number.",
+      "sectionLabel": "Meiosis II and daughter cells"
+    },
+    {
+      "id": 65,
+      "text": "In a species with 2n = 16, determine how many chromatids are present in one metaphase II cell and how many chromosomes are present in one completed daughter nucleus.",
+      "fields": [
+        {
+          "label": "Chromatids at metaphase II",
+          "type": "number",
+          "accepted": [
+            "16"
+          ],
+          "id": "part1"
+        },
+        {
+          "label": "Chromosomes in one final nucleus",
+          "type": "number",
+          "accepted": [
+            "8"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "At metaphase II, 8 replicated chromosomes have 16 chromatids. Each final nucleus has 8 single-chromatid chromosomes.",
+      "sectionLabel": "Meiosis II and daughter cells"
+    },
+    {
+      "id": 66,
+      "text": "Which statement best distinguishes meiosis II from meiosis I?",
+      "fields": [
+        {
+          "label": "Select one",
+          "type": "choice",
+          "options": [
+            "Meiosis II separates sister chromatids; meiosis I separates homologues",
+            "Meiosis II pairs homologues; meiosis I separates sister chromatids",
+            "Both divisions begin with DNA replication",
+            "Meiosis II restores a diploid chromosome number"
+          ],
+          "accepted": [
+            "Meiosis II separates sister chromatids; meiosis I separates homologues"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Meiosis I is the reduction division and meiosis II separates chromatids.",
+      "sectionLabel": "Meiosis II and daughter cells"
+    },
+    {
+      "id": 67,
+      "text": "The simplified sketch shows paired homologues during prophase I. Identify the point marked P and the process in which genetic material is exchanged.",
+      "fields": [
+        {
+          "label": "P",
+          "type": "text",
+          "accepted": [
+            "chiasma",
+            "chiasmata"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        },
+        {
+          "label": "Process",
+          "type": "text",
+          "accepted": [
+            "crossing over",
+            "crossing-over",
+            "cross over"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part2"
+        }
+      ],
+      "solution": "P represents a chiasma, where overlapping non-sister chromatids exchange corresponding DNA segments by crossing over.",
+      "diagramType": "svg",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"Four simplified chromatids in two homologous sets. The two inner chromatids cross at the region circled and labelled P, while the outer chromatids do not cross.\"><rect width=\"360\" height=\"220\" rx=\"10\" fill=\"#f8fafc\"/><text x=\"180\" y=\"20\" fill=\"#0f172a\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\">Paired chromatids</text><g fill=\"none\" stroke-linecap=\"round\" stroke-width=\"6\"><path d=\"M65 65 L65 165\" stroke=\"#2563eb\"/><path d=\"M110 65 L110 100 Q110 110 151 117 L151 165\" stroke=\"#2563eb\"/><path d=\"M151 65 L151 100 Q151 110 110 117 L110 165\" stroke=\"#c2410c\"/><path d=\"M196 65 L196 165\" stroke=\"#c2410c\"/></g><circle cx=\"131\" cy=\"109\" r=\"11\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.8\"/><path d=\"M141 109 L250 109 L273 79\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.6\"/><text x=\"284\" y=\"75\" fill=\"#0f172a\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\">P</text><text x=\"59\" y=\"188\" fill=\"#0f172a\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\">1</text><text x=\"110\" y=\"188\" fill=\"#0f172a\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\">2</text><text x=\"151\" y=\"188\" fill=\"#0f172a\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\">3</text><text x=\"195\" y=\"188\" fill=\"#0f172a\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\">4</text></svg>",
+      "sectionLabel": "Genetic variation and significance"
+    },
+    {
+      "id": 68,
+      "text": "During crossing over, which chromatids exchange corresponding segments?",
+      "fields": [
+        {
+          "label": "Select one",
+          "type": "choice",
+          "options": [
+            "Non-sister chromatids of homologous chromosomes",
+            "Two sister chromatids of the same chromosome only",
+            "Chromatids from unrelated non-homologous pairs",
+            "Chromatids from two separate daughter cells"
+          ],
+          "accepted": [
+            "Non-sister chromatids of homologous chromosomes"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Crossing over normally involves non-sister chromatids in a homologous pair during prophase I.",
+      "sectionLabel": "Genetic variation and significance"
+    },
+    {
+      "id": 69,
+      "text": "Name the phase in which crossing over takes place and its main genetic effect.",
+      "fields": [
+        {
+          "label": "Phase",
+          "type": "text",
+          "accepted": [
+            "prophase I",
+            "prophase 1",
+            "prophase one"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        },
+        {
+          "label": "Effect",
+          "type": "choice",
+          "options": [
+            "New combinations of alleles",
+            "Loss of every chromosome",
+            "Identical copies of all gametes",
+            "Redoubling of chromosome sets"
+          ],
+          "accepted": [
+            "New combinations of alleles"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "Crossing over in prophase I can generate new combinations of alleles on a chromosome.",
+      "sectionLabel": "Genetic variation and significance"
+    },
+    {
+      "id": 70,
+      "text": "Two pairs of homologous chromosomes can orient independently at the equator. Which process creates different combinations of maternal and paternal chromosomes in gametes?",
+      "fields": [
+        {
+          "label": "Process",
+          "type": "text",
+          "accepted": [
+            "independent assortment",
+            "random arrangement",
+            "random assortment",
+            "random orientation",
+            "random arrangement of chromosomes",
+            "independent assortment of chromosomes"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        }
+      ],
+      "solution": "Independent assortment of homologous chromosomes during metaphase I creates different combinations.",
+      "sectionLabel": "Genetic variation and significance"
+    },
+    {
+      "id": 71,
+      "text": "Ignoring crossing over, a species has three homologous chromosome pairs. Each pair can orient in two ways. How many possible chromosome-set combinations can independent assortment produce across many meiotic events?",
+      "fields": [
+        {
+          "label": "Possible combinations",
+          "type": "number",
+          "accepted": [
+            "8"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Three independently oriented pairs give 2 × 2 × 2 = 8 possible combinations.",
+      "sectionLabel": "Genetic variation and significance"
+    },
+    {
+      "id": 72,
+      "text": "A species normally has a chromosome number of 20 in body cells. If two normal gametes fuse, enter the chromosome number of each gamete and of the new diploid cell.",
+      "fields": [
+        {
+          "label": "Each gamete",
+          "type": "number",
+          "accepted": [
+            "10"
+          ],
+          "id": "part1"
+        },
+        {
+          "label": "Zygote",
+          "type": "number",
+          "accepted": [
+            "20"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "Meiosis halves the number to 10; fertilisation combines two gametes to restore 20.",
+      "sectionLabel": "Genetic variation and significance"
+    },
+    {
+      "id": 73,
+      "text": "Select the two meiotic processes that create new genetic combinations in gametes.",
+      "fields": [
+        {
+          "label": "Select two",
+          "type": "multi",
+          "options": [
+            "Crossing over",
+            "Independent assortment",
+            "DNA replication alone",
+            "Cytokinesis alone"
+          ],
+          "accepted": [
+            "Crossing over",
+            "Independent assortment"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Crossing over recombines genetic material; independent assortment changes the combinations of chromosomes inherited.",
+      "sectionLabel": "Genetic variation and significance"
+    },
+    {
+      "id": 74,
+      "text": "Name the error in which chromosomes or chromatids fail to separate normally during cell division.",
+      "fields": [
+        {
+          "label": "Biological term",
+          "type": "text",
+          "accepted": [
+            "nondisjunction",
+            "non-disjunction",
+            "non disjunction"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        }
+      ],
+      "solution": "Non-disjunction can cause an unequal distribution of chromosomes to daughter cells.",
+      "sectionLabel": "Non-disjunction and chromosome abnormalities"
+    },
+    {
+      "id": 75,
+      "text": "Both members of a homologous pair travel to the same pole during division I. Identify the stage in which that separation error occurred.",
+      "fields": [
+        {
+          "label": "Stage",
+          "type": "text",
+          "accepted": [
+            "anaphase I",
+            "anaphase 1",
+            "anaphase one"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        }
+      ],
+      "solution": "Anaphase I normally separates homologous chromosomes; both going to one pole is non-disjunction.",
+      "sectionLabel": "Non-disjunction and chromosome abnormalities"
+    },
+    {
+      "id": 76,
+      "text": "A diploid organism normally produces gametes with 6 chromosomes. Non-disjunction of one homologous pair in meiosis I occurs, followed by normal meiosis II. Enter the chromosome counts of the resulting gametes with an excess and a deficiency.",
+      "fields": [
+        {
+          "label": "Gamete with extra chromosome",
+          "type": "number",
+          "accepted": [
+            "7"
+          ],
+          "id": "part1"
+        },
+        {
+          "label": "Gamete missing chromosome",
+          "type": "number",
+          "accepted": [
+            "5"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "Meiosis I non-disjunction of one pair can produce gametes with n+1 = 7 or n−1 = 5 chromosomes.",
+      "sectionLabel": "Non-disjunction and chromosome abnormalities"
+    },
+    {
+      "id": 77,
+      "text": "A cell undergoes normal meiosis I. During meiosis II, the sister chromatids of one chromosome fail to separate in one of the two cells. What proportion of the four final nuclei have the normal chromosome number? Enter a percentage as a number.",
+      "fields": [
+        {
+          "label": "Normal nuclei (%)",
+          "type": "number",
+          "accepted": [
+            "50"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "The unaffected cell produces two normal nuclei. The affected cell makes one n+1 and one n−1 nucleus; 2/4 × 100 = 50%.",
+      "sectionLabel": "Non-disjunction and chromosome abnormalities"
+    },
+    {
+      "id": 78,
+      "text": "The diagram tracks one chromosome type through the second division only. Which cell experienced non-disjunction? If other chromosomes separated normally, which product lacks that chromosome type?",
+      "fields": [
+        {
+          "label": "Cell",
+          "type": "choice",
+          "options": [
+            "Cell A",
+            "Cell B"
+          ],
+          "accepted": [
+            "Cell B"
+          ],
+          "id": "part1"
+        },
+        {
+          "label": "Product",
+          "type": "choice",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "accepted": [
+            "4"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "Cell B's sister chromatids both reached product 3, leaving product 4 without this chromosome.",
+      "diagramType": "svg",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 225\" role=\"img\" aria-label=\"A schematic tracks one chromosome type only. After meiosis I, cells A and B each have a replicated chromosome. A's two chromatids separate, reaching products 1 and 2. B's two chromatids reach product 3 and none reaches product 4.\"><rect width=\"360\" height=\"225\" rx=\"10\" fill=\"#f8fafc\"/><text x=\"80\" y=\"27\" fill=\"#0f172a\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\">Cell A</text><text x=\"280\" y=\"27\" fill=\"#0f172a\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\">Cell B</text><ellipse cx=\"80\" cy=\"76\" rx=\"62\" ry=\"40\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"2\"/><ellipse cx=\"280\" cy=\"76\" rx=\"62\" ry=\"40\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"2\"/><g stroke=\"#2563eb\" stroke-width=\"6.67\" stroke-linecap=\"round\"><path d=\"M68.4 60.05 L91.6 91.95 M91.6 60.05 L68.4 91.95\"/></g><circle cx=\"80\" cy=\"76\" r=\"3.48\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><g stroke=\"#c2410c\" stroke-width=\"6.67\" stroke-linecap=\"round\"><path d=\"M268.4 60.05 L291.6 91.95 M291.6 60.05 L268.4 91.95\"/></g><circle cx=\"280\" cy=\"76\" r=\"3.48\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><path d=\"M80 116 L44 147 M80 116 L116 147 M280 116 L244 147 M280 116 L316 147\" fill=\"none\" stroke=\"#334155\" stroke-width=\"1.6\"/><ellipse cx=\"44\" cy=\"177\" rx=\"28\" ry=\"28\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"2\"/><ellipse cx=\"116\" cy=\"177\" rx=\"28\" ry=\"28\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"2\"/><ellipse cx=\"244\" cy=\"177\" rx=\"28\" ry=\"28\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"2\"/><ellipse cx=\"316\" cy=\"177\" rx=\"28\" ry=\"28\" fill=\"#fff\" stroke=\"#64748b\" stroke-width=\"2\"/><path d=\"M44 166.44 L44 187.56\" stroke=\"#2563eb\" stroke-width=\"4.18\" stroke-linecap=\"round\"/><circle cx=\"44\" cy=\"177\" r=\"2.2\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><path d=\"M116 166.44 L116 187.56\" stroke=\"#2563eb\" stroke-width=\"4.18\" stroke-linecap=\"round\"/><circle cx=\"116\" cy=\"177\" r=\"2.2\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><path d=\"M237 166.44 L237 187.56\" stroke=\"#c2410c\" stroke-width=\"4.18\" stroke-linecap=\"round\"/><circle cx=\"237\" cy=\"177\" r=\"2.2\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><path d=\"M251 166.44 L251 187.56\" stroke=\"#c2410c\" stroke-width=\"4.18\" stroke-linecap=\"round\"/><circle cx=\"251\" cy=\"177\" r=\"2.2\" fill=\"#fef3c7\" stroke=\"#334155\" stroke-width=\"1\"/><text x=\"44\" y=\"215\" fill=\"#0f172a\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\">1</text><text x=\"116\" y=\"215\" fill=\"#0f172a\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\">2</text><text x=\"244\" y=\"215\" fill=\"#0f172a\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\">3</text><text x=\"316\" y=\"215\" fill=\"#0f172a\" font-size=\"14\" font-family=\"sans-serif\" font-weight=\"bold\" text-anchor=\"middle\">4</text></svg>",
+      "sectionLabel": "Non-disjunction and chromosome abnormalities"
+    },
+    {
+      "id": 79,
+      "text": "A human gamete with 24 chromosomes contains an extra chromosome 21. It fuses with a normal gamete. Enter the chromosome number of the zygote and the name of the resulting trisomy.",
+      "fields": [
+        {
+          "label": "Zygote chromosomes",
+          "type": "number",
+          "accepted": [
+            "47"
+          ],
+          "id": "part1"
+        },
+        {
+          "label": "Condition",
+          "type": "text",
+          "accepted": [
+            "Down syndrome",
+            "Down's syndrome",
+            "trisomy 21",
+            "down syndrome trisomy 21"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part2"
+        }
+      ],
+      "solution": "A 24-chromosome gamete and a 23-chromosome gamete form a 47-chromosome zygote. An extra chromosome 21 causes trisomy 21, also called Down syndrome.",
+      "sectionLabel": "Non-disjunction and chromosome abnormalities"
+    },
+    {
+      "id": 80,
+      "text": "What is the term used when three copies of one chromosome are present rather than the usual two?",
+      "fields": [
+        {
+          "label": "Term",
+          "type": "text",
+          "accepted": [
+            "trisomy"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        }
+      ],
+      "solution": "Trisomy describes three copies of a particular chromosome.",
+      "sectionLabel": "Non-disjunction and chromosome abnormalities"
+    },
+    {
+      "id": 81,
+      "text": "Which chromosome is present in an extra copy in the most common form of Down syndrome?",
+      "fields": [
+        {
+          "label": "Chromosome",
+          "type": "choice",
+          "options": [
+            "13",
+            "18",
+            "21",
+            "23"
+          ],
+          "accepted": [
+            "21"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Trisomy 21 is the most common chromosomal cause of Down syndrome.",
+      "sectionLabel": "Non-disjunction and chromosome abnormalities"
+    },
+    {
+      "id": 82,
+      "text": "Which division usually replaces worn-out body cells: mitosis or meiosis?",
+      "fields": [
+        {
+          "label": "Division",
+          "type": "text",
+          "accepted": [
+            "mitosis"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        }
+      ],
+      "solution": "Mitosis produces genetically similar body cells for growth and repair.",
+      "sectionLabel": "Mitosis, meiosis and sites of division"
+    },
+    {
+      "id": 83,
+      "text": "A diploid cell with 14 chromosomes divides normally by mitosis. Enter the number of resulting nuclei and the chromosome number per nucleus.",
+      "fields": [
+        {
+          "label": "Resulting nuclei",
+          "type": "number",
+          "accepted": [
+            "2"
+          ],
+          "id": "part1"
+        },
+        {
+          "label": "Chromosomes per nucleus",
+          "type": "number",
+          "accepted": [
+            "14"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "Mitosis normally produces two diploid nuclei of the same chromosome number.",
+      "sectionLabel": "Mitosis, meiosis and sites of division"
+    },
+    {
+      "id": 84,
+      "text": "A diploid cell with 14 chromosomes undergoes normal meiosis. Enter the number of resulting nuclei and the chromosome number per nucleus.",
+      "fields": [
+        {
+          "label": "Resulting nuclei",
+          "type": "number",
+          "accepted": [
+            "4"
+          ],
+          "id": "part1"
+        },
+        {
+          "label": "Chromosomes per nucleus",
+          "type": "number",
+          "accepted": [
+            "7"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "Meiosis normally produces four haploid nuclei containing half the original chromosome number.",
+      "sectionLabel": "Mitosis, meiosis and sites of division"
+    },
+    {
+      "id": 85,
+      "text": "Name the process that features the pairing of homologous chromosomes before the first division.",
+      "fields": [
+        {
+          "label": "Division",
+          "type": "choice",
+          "options": [
+            "Mitosis",
+            "Meiosis"
+          ],
+          "accepted": [
+            "Meiosis"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Homologous chromosome pairing is a feature of prophase I of meiosis.",
+      "sectionLabel": "Mitosis, meiosis and sites of division"
+    },
+    {
+      "id": 86,
+      "text": "Select all features common to normal mitosis and normal meiosis.",
+      "fields": [
+        {
+          "label": "Features",
+          "type": "multi",
+          "options": [
+            "DNA replication before division begins",
+            "Formation of spindle fibres",
+            "Movement of chromosomes during division",
+            "Two successive nuclear divisions in every case",
+            "Pairing of homologues in every case"
+          ],
+          "accepted": [
+            "DNA replication before division begins",
+            "Formation of spindle fibres",
+            "Movement of chromosomes during division"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Each uses previously replicated chromosomes and spindle fibres to distribute genetic material. Two divisions and homologous pairing are features of meiosis.",
+      "sectionLabel": "Mitosis, meiosis and sites of division"
+    },
+    {
+      "id": 87,
+      "text": "Identify the organ in which meiosis occurs to produce the haploid precursor cells of sperm, and the organ in which meiosis occurs during egg formation in humans.",
+      "fields": [
+        {
+          "label": "Sperm formation",
+          "type": "text",
+          "accepted": [
+            "testis",
+            "testes"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        },
+        {
+          "label": "Egg formation",
+          "type": "text",
+          "accepted": [
+            "ovary",
+            "ovaries"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part2"
+        }
+      ],
+      "solution": "Meiosis occurs in the testes during sperm formation and in the ovaries during egg formation.",
+      "sectionLabel": "Mitosis, meiosis and sites of division"
+    },
+    {
+      "id": 88,
+      "text": "In flowering plants, meiosis produces haploid spores. Select the two flower structures associated with these meiotic processes.",
+      "fields": [
+        {
+          "label": "Structures",
+          "type": "multi",
+          "options": [
+            "Anther",
+            "Ovule",
+            "Petal",
+            "Stigma"
+          ],
+          "accepted": [
+            "Anther",
+            "Ovule"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Microspores form through meiosis in anthers and megaspores in ovules. Gametes develop later via mitosis.",
+      "sectionLabel": "Mitosis, meiosis and sites of division"
+    },
+    {
+      "id": 89,
+      "text": "A researcher observes 60 dividing cells. Of these, 12 are in prophase, 18 in metaphase, 15 in anaphase and 15 in telophase. Calculate the percentage in metaphase (enter the number without %).",
+      "fields": [
+        {
+          "label": "Metaphase (%)",
+          "type": "number",
+          "accepted": [
+            "30"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "18 ÷ 60 × 100 = 30%.",
+      "sectionLabel": "Mixed data and investigation"
+    },
+    {
+      "id": 90,
+      "text": "A diploid meiotic cell has the following counts per nucleus: before replication 10 chromosomes and 10 chromatids; after replication 10 chromosomes and 20 chromatids. What changes during replication and what stays constant?",
+      "fields": [
+        {
+          "label": "Changes",
+          "type": "choice",
+          "options": [
+            "Chromatid number",
+            "Chromosome number"
+          ],
+          "accepted": [
+            "Chromatid number"
+          ],
+          "id": "part1"
+        },
+        {
+          "label": "Stays constant",
+          "type": "choice",
+          "options": [
+            "Chromatid number",
+            "Chromosome number"
+          ],
+          "accepted": [
+            "Chromosome number"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "DNA replication changes the number of chromatids but does not change the number of centromeres used to count chromosomes.",
+      "sectionLabel": "Mixed data and investigation"
+    },
+    {
+      "id": 91,
+      "text": "A laboratory records the proportion of abnormal meiotic cells at three temperatures: 18°C = 2%, 22°C = 4%, 26°C = 10%. Identify the independent and dependent variables.",
+      "fields": [
+        {
+          "label": "Independent variable",
+          "type": "choice",
+          "options": [
+            "Temperature",
+            "Percentage of abnormal cells",
+            "Number of cell groups"
+          ],
+          "accepted": [
+            "Temperature"
+          ],
+          "id": "part1"
+        },
+        {
+          "label": "Dependent variable",
+          "type": "choice",
+          "options": [
+            "Temperature",
+            "Percentage of abnormal cells",
+            "Number of cell groups"
+          ],
+          "accepted": [
+            "Percentage of abnormal cells"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "Temperature is changed; the percentage of abnormal cells is measured. These are invented practice data, not a claim about real organisms.",
+      "sectionLabel": "Mixed data and investigation"
+    },
+    {
+      "id": 92,
+      "text": "In the invented data above, the abnormal-cell percentages at 18°C and 26°C are 2% and 10%. What is the difference in percentage points?",
+      "fields": [
+        {
+          "label": "Difference in percentage points",
+          "type": "number",
+          "accepted": [
+            "8"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "10 − 2 = 8 percentage points.",
+      "sectionLabel": "Mixed data and investigation"
+    },
+    {
+      "id": 93,
+      "text": "In a study, a learner counts three microscope fields at every treatment and reports their mean percentage. Which change most directly improves reliability?",
+      "fields": [
+        {
+          "label": "Select one",
+          "type": "choice",
+          "options": [
+            "Count more independent fields per treatment",
+            "Only record fields with the desired result",
+            "Change the treatment while counting each field",
+            "Discard all observations below the mean"
+          ],
+          "accepted": [
+            "Count more independent fields per treatment"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "More independent repeat observations reduce the influence of unusual random results.",
+      "sectionLabel": "Mixed data and investigation"
+    },
+    {
+      "id": 94,
+      "text": "A cell in meiosis is haploid and has four duplicated chromosomes lined up individually at its equator. Name the stage and give the number of chromatids in the cell.",
+      "fields": [
+        {
+          "label": "Stage",
+          "type": "text",
+          "accepted": [
+            "metaphase II",
+            "metaphase 2",
+            "metaphase two"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        },
+        {
+          "label": "Chromatids",
+          "type": "number",
+          "accepted": [
+            "8"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "Individual replicated chromosomes in a haploid meiotic cell align at metaphase II; four chromosomes contain eight chromatids.",
+      "sectionLabel": "Mixed data and investigation"
+    },
+    {
+      "id": 95,
+      "text": "A normal diploid organism has 2n = 8. After meiosis I a single daughter nucleus has five chromosomes and the other has three. Identify the likely separation error and the usual number per nucleus.",
+      "fields": [
+        {
+          "label": "Error",
+          "type": "text",
+          "accepted": [
+            "non-disjunction",
+            "nondisjunction",
+            "non disjunction"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        },
+        {
+          "label": "Usual number",
+          "type": "number",
+          "accepted": [
+            "4"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "Non-disjunction during meiosis I can send both homologues to one pole; the normal haploid number is four.",
+      "sectionLabel": "Mixed data and investigation"
+    },
+    {
+      "id": 96,
+      "text": "A micrograph shows two cell nuclei, each with three duplicated chromosomes. The original diploid cell had six chromosomes. Select the best interpretation.",
+      "fields": [
+        {
+          "label": "Select one",
+          "type": "choice",
+          "options": [
+            "The first meiotic division has finished normally",
+            "The second meiotic division has finished normally",
+            "DNA replication has not occurred",
+            "Mitosis has produced two nuclei each with six chromosomes"
+          ],
+          "accepted": [
+            "The first meiotic division has finished normally"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "After meiosis I, the two nuclei are haploid but still contain replicated chromosomes.",
       "sectionLabel": "Mixed data and investigation"
     }
   ]

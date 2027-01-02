@@ -1,5 +1,5 @@
 {
-  "attribution": "Original practice questions, diagrams and solutions by The Dancing Tutor. Curriculum reference: DBE Grade 12 Life Sciences Learner Textbook, Chapter 1 (printed pp. 6–32); DBE 2021 examination guidelines, DNA topic. No textbook exercise or illustration is reproduced.",
+  "attribution": "Original practice questions, diagrams and solutions by The Dancing Tutor. Curriculum reference: DBE Grade 12 Life Sciences Learner Textbook, Chapters 1–2 (printed pp. 6–60); DBE 2021 examination guidelines, DNA and meiosis topics. No textbook exercise or illustration is reproduced.",
   "referenceUrl": "https://www.education.gov.za/Portals/0/Documents/Manuals/Digital%20Content/Grade%2010-12%20Life%20Science_2020/Grade%2012%20Life%20Sciences_Learner%20Book.pdf",
   "questions": [
     {
@@ -388,6 +388,483 @@
       "intro": "",
       "question": "<p>A protein-production model uses the template DNA sequence 3′-TAC GAA-5′. State the mRNA and name the process that makes it.</p>",
       "answer": "<p>The complementary mRNA is 5′-AUG CUU-3′, produced during transcription.</p>"
+    },
+    {
+      "id": 44,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.1 — Chromosomes and chromosome numbers",
+      "intro": "<p>Diagram description: An X-shaped replicated chromosome. A points to the central constriction where the two copies join. B points to one of the chromosome's arms near its end.</p>",
+      "question": "<p>Study the replicated chromosome. Identify the structure indicated by A and the type of strand indicated by B.</p>",
+      "answer": "<p>A is the centromere where the sister chromatids remain joined. B is a chromatid, one of the two replicated copies of the chromosome.</p>"
+    },
+    {
+      "id": 45,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.1 — Chromosomes and chromosome numbers",
+      "intro": "",
+      "question": "<p>Which pair of substances makes up a chromosome?</p>",
+      "answer": "<p>Chromosomes consist of DNA associated with proteins.</p>"
+    },
+    {
+      "id": 46,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.1 — Chromosomes and chromosome numbers",
+      "intro": "",
+      "question": "<p>A species of beetle has 18 chromosomes in each ordinary body cell. Enter the diploid number and the expected haploid number.</p>",
+      "answer": "<p>Diploid cells have two chromosome sets; a normal haploid cell has half as many, so n = 9.</p>"
+    },
+    {
+      "id": 47,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.1 — Chromosomes and chromosome numbers",
+      "intro": "",
+      "question": "<p>A gamete of a fictional fish contains 14 chromosomes. What is the expected chromosome number in a body cell of the fish?</p>",
+      "answer": "<p>The body cell is diploid and the gamete is haploid, so 2 × 14 = 28.</p>"
+    },
+    {
+      "id": 48,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.1 — Chromosomes and chromosome numbers",
+      "intro": "",
+      "question": "<p>Name the paired chromosomes that carry genes at corresponding positions, though they may carry different alleles.</p>",
+      "answer": "<p>Homologous chromosomes contain genes at corresponding loci but may carry different alleles.</p>"
+    },
+    {
+      "id": 49,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.1 — Chromosomes and chromosome numbers",
+      "intro": "",
+      "question": "<p>A normal human body cell contains 46 chromosomes. Enter the number of autosomes and the number of sex chromosomes.</p>",
+      "answer": "<p>There are 22 pairs of autosomes (44 chromosomes) and two sex chromosomes.</p>"
+    },
+    {
+      "id": 50,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.1 — Chromosomes and chromosome numbers",
+      "intro": "",
+      "question": "<p>Name the type of cell that normally has one set of chromosomes and participates in fertilisation.</p>",
+      "answer": "<p>Gametes carry one chromosome set and fuse during fertilisation.</p>"
+    },
+    {
+      "id": 51,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.1 — Chromosomes and chromosome numbers",
+      "intro": "",
+      "question": "<p>A cell initially has 8 chromosomes. Immediately after DNA replication, count chromosomes by centromeres. How many chromosomes and chromatids are present?</p>",
+      "answer": "<p>DNA replication doubles the chromatid count but not the chromosome count. There are eight chromosomes, each with two chromatids.</p>"
+    },
+    {
+      "id": 52,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.2 — Interphase and meiosis I",
+      "intro": "",
+      "question": "<p>Before meiosis begins, during which part of interphase does the genetic material replicate?</p>",
+      "answer": "<p>DNA replication occurs in the S (synthesis) phase of interphase, before meiosis I.</p>"
+    },
+    {
+      "id": 53,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.2 — Interphase and meiosis I",
+      "intro": "",
+      "question": "<p>What structure associated with the division apparatus attaches to chromosomes and helps move them apart?</p>",
+      "answer": "<p>Spindle fibres interact with chromosomes and help separate them during division.</p>"
+    },
+    {
+      "id": 54,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.2 — Interphase and meiosis I",
+      "intro": "",
+      "question": "<p>At the beginning of meiosis, homologous chromosomes pair. What is the term for the paired unit made up of four chromatids?</p>",
+      "answer": "<p>A bivalent or tetrad is a pair of replicated homologous chromosomes with four chromatids.</p>"
+    },
+    {
+      "id": 55,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.2 — Interphase and meiosis I",
+      "intro": "<p>Diagram description: One cell contains two pairs of replicated homologous chromosomes aligned together along a central dashed or drawn equator; spindle fibres run from opposite poles.</p>",
+      "question": "<p>Identify the stage shown, and say whether chromosomes are lined up in pairs or individually.</p>",
+      "answer": "<p>In metaphase I, homologues align as pairs at the equator. Spindle attachments are oriented toward opposite poles.</p>"
+    },
+    {
+      "id": 56,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.2 — Interphase and meiosis I",
+      "intro": "<p>Diagram description: A single cell contains four X-shaped chromosomes. Two X-shaped chromosomes of different lengths are moving left, and their homologues are moving right. Sister chromatids remain joined.</p>",
+      "question": "<p>Name the stage shown and identify what moves towards opposite poles.</p>",
+      "answer": "<p>During anaphase I, homologous chromosomes separate. Their sister chromatids remain attached.</p>"
+    },
+    {
+      "id": 57,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.2 — Interphase and meiosis I",
+      "intro": "",
+      "question": "<p>Which event explains why a daughter nucleus has only one member of each homologous pair after meiosis I?</p>",
+      "answer": "<p>The first meiotic division separates homologues so each resulting nucleus normally receives one chromosome set.</p>"
+    },
+    {
+      "id": 58,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.2 — Interphase and meiosis I",
+      "intro": "",
+      "question": "<p>A diploid cell with 2n = 10 completes meiosis I normally. Enter the chromosome number and chromatid number in one resulting nucleus.</p>",
+      "answer": "<p>Each nucleus has one set of five replicated chromosomes, or ten chromatids.</p>"
+    },
+    {
+      "id": 59,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.2 — Interphase and meiosis I",
+      "intro": "",
+      "question": "<p>Choose the correct order of meiosis I stages.</p>",
+      "answer": "<p>Chromosomes pair and condense, align at the equator, separate, and are enclosed in new nuclei in that order.</p>"
+    },
+    {
+      "id": 60,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.3 — Meiosis II and daughter cells",
+      "intro": "",
+      "question": "<p>Immediately before meiosis II, does a normal cell undergo another round of DNA replication?</p>",
+      "answer": "<p>No new round of DNA replication occurs between meiosis I and meiosis II.</p>"
+    },
+    {
+      "id": 61,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.3 — Meiosis II and daughter cells",
+      "intro": "<p>Diagram description: Two daughter cells each contain two replicated chromosomes, one short and one long, lined up individually along a horizontal central equator. Spindle fibres connect each chromosome to the top and bottom poles.</p>",
+      "question": "<p>Identify the stage and the arrangement of chromosomes in each cell.</p>",
+      "answer": "<p>Metaphase II has individual replicated chromosomes aligned at the equator in each haploid cell.</p>"
+    },
+    {
+      "id": 62,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.3 — Meiosis II and daughter cells",
+      "intro": "<p>Diagram description: Two dividing cells. In each, individual single-chromatid chromosomes are moving in two groups toward opposite poles.</p>",
+      "question": "<p>Study the two cells. Name the stage and the structures that have separated at their centromeres.</p>",
+      "answer": "<p>Sister chromatids separate during anaphase II; once separated, they are individual daughter chromosomes.</p>"
+    },
+    {
+      "id": 63,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.3 — Meiosis II and daughter cells",
+      "intro": "",
+      "question": "<p>At which named stage do four haploid nuclei normally form by the end of meiosis?</p>",
+      "answer": "<p>New nuclei form during telophase II. Cytokinesis typically separates the four meiotic products.</p>"
+    },
+    {
+      "id": 64,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.3 — Meiosis II and daughter cells",
+      "intro": "",
+      "question": "<p>A diploid cell with 12 chromosomes completes both meiotic divisions normally. Enter the number of resulting nuclei and the number of chromosomes in each nucleus.</p>",
+      "answer": "<p>Meiosis produces four haploid nuclei, each with half the starting chromosome number.</p>"
+    },
+    {
+      "id": 65,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.3 — Meiosis II and daughter cells",
+      "intro": "",
+      "question": "<p>In a species with 2n = 16, determine how many chromatids are present in one metaphase II cell and how many chromosomes are present in one completed daughter nucleus.</p>",
+      "answer": "<p>At metaphase II, 8 replicated chromosomes have 16 chromatids. Each final nucleus has 8 single-chromatid chromosomes.</p>"
+    },
+    {
+      "id": 66,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.3 — Meiosis II and daughter cells",
+      "intro": "",
+      "question": "<p>Which statement best distinguishes meiosis II from meiosis I?</p>",
+      "answer": "<p>Meiosis I is the reduction division and meiosis II separates chromatids.</p>"
+    },
+    {
+      "id": 67,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.4 — Genetic variation and significance",
+      "intro": "<p>Diagram description: Four simplified chromatids in two homologous sets. The two inner chromatids cross at the region circled and labelled P, while the outer chromatids do not cross.</p>",
+      "question": "<p>The simplified sketch shows paired homologues during prophase I. Identify the point marked P and the process in which genetic material is exchanged.</p>",
+      "answer": "<p>P represents a chiasma, where overlapping non-sister chromatids exchange corresponding DNA segments by crossing over.</p>"
+    },
+    {
+      "id": 68,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.4 — Genetic variation and significance",
+      "intro": "",
+      "question": "<p>During crossing over, which chromatids exchange corresponding segments?</p>",
+      "answer": "<p>Crossing over normally involves non-sister chromatids in a homologous pair during prophase I.</p>"
+    },
+    {
+      "id": 69,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.4 — Genetic variation and significance",
+      "intro": "",
+      "question": "<p>Name the phase in which crossing over takes place and its main genetic effect.</p>",
+      "answer": "<p>Crossing over in prophase I can generate new combinations of alleles on a chromosome.</p>"
+    },
+    {
+      "id": 70,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.4 — Genetic variation and significance",
+      "intro": "",
+      "question": "<p>Two pairs of homologous chromosomes can orient independently at the equator. Which process creates different combinations of maternal and paternal chromosomes in gametes?</p>",
+      "answer": "<p>Independent assortment of homologous chromosomes during metaphase I creates different combinations.</p>"
+    },
+    {
+      "id": 71,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.4 — Genetic variation and significance",
+      "intro": "",
+      "question": "<p>Ignoring crossing over, a species has three homologous chromosome pairs. Each pair can orient in two ways. How many possible chromosome-set combinations can independent assortment produce across many meiotic events?</p>",
+      "answer": "<p>Three independently oriented pairs give 2 × 2 × 2 = 8 possible combinations.</p>"
+    },
+    {
+      "id": 72,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.4 — Genetic variation and significance",
+      "intro": "",
+      "question": "<p>A species normally has a chromosome number of 20 in body cells. If two normal gametes fuse, enter the chromosome number of each gamete and of the new diploid cell.</p>",
+      "answer": "<p>Meiosis halves the number to 10; fertilisation combines two gametes to restore 20.</p>"
+    },
+    {
+      "id": 73,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.4 — Genetic variation and significance",
+      "intro": "",
+      "question": "<p>Select the two meiotic processes that create new genetic combinations in gametes.</p>",
+      "answer": "<p>Crossing over recombines genetic material; independent assortment changes the combinations of chromosomes inherited.</p>"
+    },
+    {
+      "id": 74,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.5 — Non-disjunction and chromosome abnormalities",
+      "intro": "",
+      "question": "<p>Name the error in which chromosomes or chromatids fail to separate normally during cell division.</p>",
+      "answer": "<p>Non-disjunction can cause an unequal distribution of chromosomes to daughter cells.</p>"
+    },
+    {
+      "id": 75,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.5 — Non-disjunction and chromosome abnormalities",
+      "intro": "",
+      "question": "<p>Both members of a homologous pair travel to the same pole during division I. Identify the stage in which that separation error occurred.</p>",
+      "answer": "<p>Anaphase I normally separates homologous chromosomes; both going to one pole is non-disjunction.</p>"
+    },
+    {
+      "id": 76,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.5 — Non-disjunction and chromosome abnormalities",
+      "intro": "",
+      "question": "<p>A diploid organism normally produces gametes with 6 chromosomes. Non-disjunction of one homologous pair in meiosis I occurs, followed by normal meiosis II. Enter the chromosome counts of the resulting gametes with an excess and a deficiency.</p>",
+      "answer": "<p>Meiosis I non-disjunction of one pair can produce gametes with n+1 = 7 or n−1 = 5 chromosomes.</p>"
+    },
+    {
+      "id": 77,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.5 — Non-disjunction and chromosome abnormalities",
+      "intro": "",
+      "question": "<p>A cell undergoes normal meiosis I. During meiosis II, the sister chromatids of one chromosome fail to separate in one of the two cells. What proportion of the four final nuclei have the normal chromosome number? Enter a percentage as a number.</p>",
+      "answer": "<p>The unaffected cell produces two normal nuclei. The affected cell makes one n+1 and one n−1 nucleus; 2/4 × 100 = 50%.</p>"
+    },
+    {
+      "id": 78,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.5 — Non-disjunction and chromosome abnormalities",
+      "intro": "<p>Diagram description: A schematic tracks one chromosome type only. After meiosis I, cells A and B each have a replicated chromosome. A's two chromatids separate, reaching products 1 and 2. B's two chromatids reach product 3 and none reaches product 4.</p>",
+      "question": "<p>The diagram tracks one chromosome type through the second division only. Which cell experienced non-disjunction? If other chromosomes separated normally, which product lacks that chromosome type?</p>",
+      "answer": "<p>Cell B's sister chromatids both reached product 3, leaving product 4 without this chromosome.</p>"
+    },
+    {
+      "id": 79,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.5 — Non-disjunction and chromosome abnormalities",
+      "intro": "",
+      "question": "<p>A human gamete with 24 chromosomes contains an extra chromosome 21. It fuses with a normal gamete. Enter the chromosome number of the zygote and the name of the resulting trisomy.</p>",
+      "answer": "<p>A 24-chromosome gamete and a 23-chromosome gamete form a 47-chromosome zygote. An extra chromosome 21 causes trisomy 21, also called Down syndrome.</p>"
+    },
+    {
+      "id": 80,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.5 — Non-disjunction and chromosome abnormalities",
+      "intro": "",
+      "question": "<p>What is the term used when three copies of one chromosome are present rather than the usual two?</p>",
+      "answer": "<p>Trisomy describes three copies of a particular chromosome.</p>"
+    },
+    {
+      "id": 81,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.5 — Non-disjunction and chromosome abnormalities",
+      "intro": "",
+      "question": "<p>Which chromosome is present in an extra copy in the most common form of Down syndrome?</p>",
+      "answer": "<p>Trisomy 21 is the most common chromosomal cause of Down syndrome.</p>"
+    },
+    {
+      "id": 82,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.6 — Mitosis, meiosis and sites of division",
+      "intro": "",
+      "question": "<p>Which division usually replaces worn-out body cells: mitosis or meiosis?</p>",
+      "answer": "<p>Mitosis produces genetically similar body cells for growth and repair.</p>"
+    },
+    {
+      "id": 83,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.6 — Mitosis, meiosis and sites of division",
+      "intro": "",
+      "question": "<p>A diploid cell with 14 chromosomes divides normally by mitosis. Enter the number of resulting nuclei and the chromosome number per nucleus.</p>",
+      "answer": "<p>Mitosis normally produces two diploid nuclei of the same chromosome number.</p>"
+    },
+    {
+      "id": 84,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.6 — Mitosis, meiosis and sites of division",
+      "intro": "",
+      "question": "<p>A diploid cell with 14 chromosomes undergoes normal meiosis. Enter the number of resulting nuclei and the chromosome number per nucleus.</p>",
+      "answer": "<p>Meiosis normally produces four haploid nuclei containing half the original chromosome number.</p>"
+    },
+    {
+      "id": 85,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.6 — Mitosis, meiosis and sites of division",
+      "intro": "",
+      "question": "<p>Name the process that features the pairing of homologous chromosomes before the first division.</p>",
+      "answer": "<p>Homologous chromosome pairing is a feature of prophase I of meiosis.</p>"
+    },
+    {
+      "id": 86,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.6 — Mitosis, meiosis and sites of division",
+      "intro": "",
+      "question": "<p>Select all features common to normal mitosis and normal meiosis.</p>",
+      "answer": "<p>Each uses previously replicated chromosomes and spindle fibres to distribute genetic material. Two divisions and homologous pairing are features of meiosis.</p>"
+    },
+    {
+      "id": 87,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.6 — Mitosis, meiosis and sites of division",
+      "intro": "",
+      "question": "<p>Identify the organ in which meiosis occurs to produce the haploid precursor cells of sperm, and the organ in which meiosis occurs during egg formation in humans.</p>",
+      "answer": "<p>Meiosis occurs in the testes during sperm formation and in the ovaries during egg formation.</p>"
+    },
+    {
+      "id": 88,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.6 — Mitosis, meiosis and sites of division",
+      "intro": "",
+      "question": "<p>In flowering plants, meiosis produces haploid spores. Select the two flower structures associated with these meiotic processes.</p>",
+      "answer": "<p>Microspores form through meiosis in anthers and megaspores in ovules. Gametes develop later via mitosis.</p>"
+    },
+    {
+      "id": 89,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.7 — Mixed data and investigation",
+      "intro": "",
+      "question": "<p>A researcher observes 60 dividing cells. Of these, 12 are in prophase, 18 in metaphase, 15 in anaphase and 15 in telophase. Calculate the percentage in metaphase (enter the number without %).</p>",
+      "answer": "<p>18 ÷ 60 × 100 = 30%.</p>"
+    },
+    {
+      "id": 90,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.7 — Mixed data and investigation",
+      "intro": "",
+      "question": "<p>A diploid meiotic cell has the following counts per nucleus: before replication 10 chromosomes and 10 chromatids; after replication 10 chromosomes and 20 chromatids. What changes during replication and what stays constant?</p>",
+      "answer": "<p>DNA replication changes the number of chromatids but does not change the number of centromeres used to count chromosomes.</p>"
+    },
+    {
+      "id": 91,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.7 — Mixed data and investigation",
+      "intro": "",
+      "question": "<p>A laboratory records the proportion of abnormal meiotic cells at three temperatures: 18°C = 2%, 22°C = 4%, 26°C = 10%. Identify the independent and dependent variables.</p>",
+      "answer": "<p>Temperature is changed; the percentage of abnormal cells is measured. These are invented practice data, not a claim about real organisms.</p>"
+    },
+    {
+      "id": 92,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.7 — Mixed data and investigation",
+      "intro": "",
+      "question": "<p>In the invented data above, the abnormal-cell percentages at 18°C and 26°C are 2% and 10%. What is the difference in percentage points?</p>",
+      "answer": "<p>10 − 2 = 8 percentage points.</p>"
+    },
+    {
+      "id": 93,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.7 — Mixed data and investigation",
+      "intro": "",
+      "question": "<p>In a study, a learner counts three microscope fields at every treatment and reports their mean percentage. Which change most directly improves reliability?</p>",
+      "answer": "<p>More independent repeat observations reduce the influence of unusual random results.</p>"
+    },
+    {
+      "id": 94,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.7 — Mixed data and investigation",
+      "intro": "",
+      "question": "<p>A cell in meiosis is haploid and has four duplicated chromosomes lined up individually at its equator. Name the stage and give the number of chromatids in the cell.</p>",
+      "answer": "<p>Individual replicated chromosomes in a haploid meiotic cell align at metaphase II; four chromosomes contain eight chromatids.</p>"
+    },
+    {
+      "id": 95,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.7 — Mixed data and investigation",
+      "intro": "",
+      "question": "<p>A normal diploid organism has 2n = 8. After meiosis I a single daughter nucleus has five chromosomes and the other has three. Identify the likely separation error and the usual number per nucleus.</p>",
+      "answer": "<p>Non-disjunction during meiosis I can send both homologues to one pole; the normal haploid number is four.</p>"
+    },
+    {
+      "id": 96,
+      "chapter": 2,
+      "chapterName": "Meiosis",
+      "exercise": "Exercise 2.7 — Mixed data and investigation",
+      "intro": "",
+      "question": "<p>A micrograph shows two cell nuclei, each with three duplicated chromosomes. The original diploid cell had six chromosomes. Select the best interpretation.</p>",
+      "answer": "<p>After meiosis I, the two nuclei are haploid but still contain replicated chromosomes.</p>"
     }
   ]
 }
