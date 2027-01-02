@@ -1859,6 +1859,5274 @@
    "diagramType": "image",
    "image": "pspicture/d0ff6921b62d078b1f07465f007b3261.png",
    "review": "The book gives 1,63; the correct value is 1,57."
+  },
+  {
+   "id": 80,
+   "text": "Give the molecular formula of CH₃CH₂CH₃.",
+   "fields": [
+    {
+     "id": "molecular",
+     "label": "Molecular formula",
+     "type": "text",
+     "accepted": [
+      "C3H8",
+      "C₃H₈"
+     ]
+    }
+   ],
+   "solution": "C₃H₈",
+   "review": "Drawing the structural formula cannot be typed; only the molecular formula is marked."
+  },
+  {
+   "id": 81,
+   "text": "Give the molecular formula of CH₃CH₂CH(CH₃)CH₃, and the number of the carbon carrying the methyl branch (number from the nearest end).",
+   "fields": [
+    {
+     "id": "molecular",
+     "label": "Molecular formula",
+     "type": "text",
+     "accepted": [
+      "C5H12",
+      "C₅H₁₂"
+     ]
+    },
+    {
+     "id": "carbon",
+     "label": "Carbon number",
+     "type": "decimal",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "C₅H₁₂; carbon 2"
+  },
+  {
+   "id": 82,
+   "text": "Give the molecular formula of CH₃CH₃.",
+   "fields": [
+    {
+     "id": "molecular",
+     "label": "Molecular formula",
+     "type": "text",
+     "accepted": [
+      "C2H6",
+      "C₂H₆"
+     ]
+    }
+   ],
+   "solution": "C₂H₆",
+   "review": "Drawing the structural formula cannot be typed; only the molecular formula is marked."
+  },
+  {
+   "id": 83,
+   "text": "Give the condensed structural formula and the molecular formula of this compound.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CHCHCH3",
+      "CH₃CHCHCH₃",
+      "CH3CH=CHCH3",
+      "CH₃CH=CHCH₃"
+     ]
+    },
+    {
+     "id": "molecular",
+     "label": "Molecular formula",
+     "type": "text",
+     "accepted": [
+      "C4H8",
+      "C₄H₈"
+     ]
+    }
+   ],
+   "solution": "CH₃CHCHCH₃; C₄H₈",
+   "diagramType": "image",
+   "image": "pspicture/9384b31be8120a1f3fecb3d1422f850a.png"
+  },
+  {
+   "id": 84,
+   "text": "Give the condensed structural formula and the molecular formula of this compound.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH2CHCH(CH3)CH3",
+      "CH₂CHCH(CH₃)CH₃",
+      "CH2=CHCH(CH3)CH3",
+      "CH₂=CHCH(CH₃)CH₃",
+      "CH2CHCH(CH3)2",
+      "CH₂CHCH(CH₃)₂",
+      "CH2=CHCH(CH3)2",
+      "CH₂=CHCH(CH₃)₂"
+     ]
+    },
+    {
+     "id": "molecular",
+     "label": "Molecular formula",
+     "type": "text",
+     "accepted": [
+      "C5H10",
+      "C₅H₁₀"
+     ]
+    }
+   ],
+   "solution": "CH₂CHCH(CH₃)CH₃; C₅H₁₀",
+   "diagramType": "image",
+   "image": "pspicture/18a5f242b69a741a094856416f1638ac.png"
+  },
+  {
+   "id": 85,
+   "text": "Two compounds have the molecular formula C₄H₁₀. Give the condensed structural formula of each.",
+   "fields": [
+    {
+     "id": "straight",
+     "label": "Straight-chain isomer",
+     "type": "text",
+     "accepted": [
+      "CH3CH2CH2CH3",
+      "CH₃CH₂CH₂CH₃",
+      "CH3(CH2)2CH3",
+      "CH₃(CH₂)₂CH₃"
+     ]
+    },
+    {
+     "id": "branched",
+     "label": "Branched isomer",
+     "type": "text",
+     "accepted": [
+      "CH3CH(CH3)CH3",
+      "CH₃CH(CH₃)CH₃",
+      "(CH3)3CH",
+      "(CH₃)₃CH",
+      "CH(CH3)3",
+      "CH(CH₃)₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂CH₂CH₃ and CH₃CH(CH₃)CH₃"
+  },
+  {
+   "id": 86,
+   "text": "What is the main difference between alkanes, alkenes and alkynes?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "Alkanes have only single C–C bonds; alkenes have a double bond; alkynes a triple bond"
+     ],
+     "options": [
+      "Alkanes have only single C–C bonds; alkenes have a double bond; alkynes a triple bond",
+      "Only alkynes contain hydrogen",
+      "They differ only in the number of carbon atoms",
+      "Alkanes have a double bond; alkenes only single bonds; alkynes a triple bond"
+     ]
+    }
+   ],
+   "solution": "The type of carbon–carbon bond."
+  },
+  {
+   "id": 87,
+   "text": "Give the general formula of the alkynes.",
+   "fields": [
+    {
+     "id": "general_formula",
+     "label": "General formula",
+     "type": "text",
+     "accepted": [
+      "CnH2n-2",
+      "CnH₂n-₂",
+      "CₙH₂ₙ₋₂",
+      "CnH(2n-2)"
+     ]
+    }
+   ],
+   "solution": "CₙH₂ₙ₋₂"
+  },
+  {
+   "id": 88,
+   "text": "Of the alkanes, alkenes and alkynes, which series is saturated?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Series",
+     "type": "choice",
+     "accepted": [
+      "alkanes"
+     ],
+     "options": [
+      "alkanes",
+      "alkenes",
+      "alkynes"
+     ]
+    }
+   ],
+   "solution": "Alkanes"
+  },
+  {
+   "id": 89,
+   "text": "Of the alkanes, alkenes and alkynes, which series are unsaturated?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Series",
+     "type": "choice",
+     "accepted": [
+      "alkenes and alkynes"
+     ],
+     "options": [
+      "alkanes and alkenes",
+      "alkanes and alkynes",
+      "alkanes only",
+      "alkenes and alkynes"
+     ]
+    }
+   ],
+   "solution": "Alkenes and alkynes"
+  },
+  {
+   "id": 90,
+   "text": "Which series is the least reactive, and why?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "Alkanes, because they have only single bonds"
+     ],
+     "options": [
+      "Alkanes, because they have only single bonds",
+      "Alkenes, because they have double bonds",
+      "Alkynes, because they have triple bonds",
+      "Alkanes, because they contain no hydrogen"
+     ]
+    }
+   ],
+   "solution": "Single bonds are less reactive than double or triple bonds.",
+   "review": "The book's explanation says saturated bonds are MORE reactive; that is a mistake."
+  },
+  {
+   "id": 91,
+   "text": "For CHCCH₃, give the molecular formula and the type of carbon–carbon bonding.",
+   "fields": [
+    {
+     "id": "molecular",
+     "label": "Molecular formula",
+     "type": "text",
+     "accepted": [
+      "C3H4",
+      "C₃H₄"
+     ]
+    },
+    {
+     "id": "bond",
+     "label": "Highest bond order",
+     "type": "choice",
+     "accepted": [
+      "triple"
+     ],
+     "options": [
+      "single only",
+      "double",
+      "triple"
+     ]
+    }
+   ],
+   "solution": "C₃H₄; triple",
+   "review": "Reworded from a drawing question."
+  },
+  {
+   "id": 92,
+   "text": "For CH₃CH₂CH₃, give the molecular formula and the type of carbon–carbon bonding.",
+   "fields": [
+    {
+     "id": "molecular",
+     "label": "Molecular formula",
+     "type": "text",
+     "accepted": [
+      "C3H8",
+      "C₃H₈"
+     ]
+    },
+    {
+     "id": "bond",
+     "label": "Highest bond order",
+     "type": "choice",
+     "accepted": [
+      "single only"
+     ],
+     "options": [
+      "single only",
+      "double",
+      "triple"
+     ]
+    }
+   ],
+   "solution": "C₃H₈; single only",
+   "review": "Reworded from a drawing question."
+  },
+  {
+   "id": 93,
+   "text": "For CH₂CHCH₃, give the molecular formula and the type of carbon–carbon bonding.",
+   "fields": [
+    {
+     "id": "molecular",
+     "label": "Molecular formula",
+     "type": "text",
+     "accepted": [
+      "C3H6",
+      "C₃H₆"
+     ]
+    },
+    {
+     "id": "bond",
+     "label": "Highest bond order",
+     "type": "choice",
+     "accepted": [
+      "double"
+     ],
+     "options": [
+      "single only",
+      "double",
+      "triple"
+     ]
+    }
+   ],
+   "solution": "C₃H₆; double",
+   "review": "Reworded from a drawing question."
+  },
+  {
+   "id": 94,
+   "text": "State whether each compound is saturated or unsaturated.",
+   "fields": [
+    {
+     "id": "a",
+     "label": "CH₃CH₂CH₃",
+     "type": "choice",
+     "accepted": [
+      "saturated"
+     ],
+     "options": [
+      "saturated",
+      "unsaturated"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "HC≡CH",
+     "type": "choice",
+     "accepted": [
+      "unsaturated"
+     ],
+     "options": [
+      "saturated",
+      "unsaturated"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "CH₃CH₂CHCHCH₂CH₂CH₃",
+     "type": "choice",
+     "accepted": [
+      "unsaturated"
+     ],
+     "options": [
+      "saturated",
+      "unsaturated"
+     ]
+    },
+    {
+     "id": "d",
+     "label": "heptane",
+     "type": "choice",
+     "accepted": [
+      "saturated"
+     ],
+     "options": [
+      "saturated",
+      "unsaturated"
+     ]
+    },
+    {
+     "id": "e",
+     "label": "CH₂=CH–CH₂–CH₃",
+     "type": "choice",
+     "accepted": [
+      "unsaturated"
+     ],
+     "options": [
+      "saturated",
+      "unsaturated"
+     ]
+    }
+   ],
+   "solution": "Compounds with double or triple bonds are unsaturated."
+  },
+  {
+   "id": 95,
+   "text": "In this model black is carbon, white is hydrogen and red is oxygen. Give the condensed structural formula and say whether the alcohol is primary, secondary or tertiary.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2CH2CH2OH",
+      "CH₃CH₂CH₂CH₂OH",
+      "CH2(OH)CH2CH2CH3",
+      "CH₂(OH)CH₂CH₂CH₃"
+     ]
+    },
+    {
+     "id": "kind",
+     "label": "Type of alcohol",
+     "type": "choice",
+     "accepted": [
+      "primary"
+     ],
+     "options": [
+      "primary",
+      "secondary",
+      "tertiary"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂CH₂CH₂OH; primary",
+   "diagramType": "image",
+   "image": "photos/butanol.jpg"
+  },
+  {
+   "id": 96,
+   "text": "In this model black is carbon, white is hydrogen and red is oxygen. Give the condensed structural formula and say whether the alcohol is primary, secondary or tertiary.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3C(CH3)(OH)CH3",
+      "CH₃C(CH₃)(OH)CH₃",
+      "CH3C(OH)(CH3)CH3",
+      "CH₃C(OH)(CH₃)CH₃",
+      "(CH3)3COH",
+      "(CH₃)₃COH",
+      "C(CH3)3OH",
+      "C(CH₃)₃OH"
+     ]
+    },
+    {
+     "id": "kind",
+     "label": "Type of alcohol",
+     "type": "choice",
+     "accepted": [
+      "tertiary"
+     ],
+     "options": [
+      "primary",
+      "secondary",
+      "tertiary"
+     ]
+    }
+   ],
+   "solution": "CH₃C(CH₃)(OH)CH₃; tertiary",
+   "diagramType": "image",
+   "image": "photos/2methyl2propanol.png"
+  },
+  {
+   "id": 97,
+   "text": "In this model black is carbon, white is hydrogen and red is oxygen. Give the condensed structural formula and say whether the alcohol is primary, secondary or tertiary.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH(OH)CH2CH3",
+      "CH₃CH(OH)CH₂CH₃",
+      "CH3CH2CH(OH)CH3",
+      "CH₃CH₂CH(OH)CH₃"
+     ]
+    },
+    {
+     "id": "kind",
+     "label": "Type of alcohol",
+     "type": "choice",
+     "accepted": [
+      "secondary"
+     ],
+     "options": [
+      "primary",
+      "secondary",
+      "tertiary"
+     ]
+    }
+   ],
+   "solution": "CH₃CH(OH)CH₂CH₃; secondary",
+   "diagramType": "image",
+   "image": "photos/2butanol.png"
+  },
+  {
+   "id": 98,
+   "text": "Give the general formula of haloalkanes with one halogen atom (use X for the halogen).",
+   "fields": [
+    {
+     "id": "general_formula",
+     "label": "General formula",
+     "type": "text",
+     "accepted": [
+      "CnH2n+1X",
+      "CnH₂n+₁X",
+      "CₙH₂ₙ₊₁X",
+      "CnH(2n+1)X"
+     ]
+    }
+   ],
+   "solution": "CₙH₂ₙ₊₁X"
+  },
+  {
+   "id": 99,
+   "text": "Are haloalkanes saturated compounds?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "Yes"
+     ],
+     "options": [
+      "No",
+      "Yes"
+     ]
+    }
+   ],
+   "solution": "Yes, they have only single bonds."
+  },
+  {
+   "id": 100,
+   "text": "For CH₂(Br)CH₂CH₃, give the molecular formula and the number of the carbon carrying the halogen.",
+   "fields": [
+    {
+     "id": "molecular",
+     "label": "Molecular formula",
+     "type": "text",
+     "accepted": [
+      "C3H7Br",
+      "C₃H₇Br"
+     ]
+    },
+    {
+     "id": "carbon",
+     "label": "Carbon number",
+     "type": "decimal",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "C₃H₇Br; carbon 1",
+   "review": "Reworded from a drawing question."
+  },
+  {
+   "id": 101,
+   "text": "For CH₃CH(Cl)CH₂CH₃, give the molecular formula and the number of the carbon carrying the halogen.",
+   "fields": [
+    {
+     "id": "molecular",
+     "label": "Molecular formula",
+     "type": "text",
+     "accepted": [
+      "C4H9Cl",
+      "C₄H₉Cl"
+     ]
+    },
+    {
+     "id": "carbon",
+     "label": "Carbon number",
+     "type": "decimal",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "C₄H₉Cl; carbon 2",
+   "review": "Reworded from a drawing question."
+  },
+  {
+   "id": 102,
+   "text": "For CH₂(F)CH₃, give the molecular formula and the number of the carbon carrying the halogen.",
+   "fields": [
+    {
+     "id": "molecular",
+     "label": "Molecular formula",
+     "type": "text",
+     "accepted": [
+      "C2H5F",
+      "C₂H₅F"
+     ]
+    },
+    {
+     "id": "carbon",
+     "label": "Carbon number",
+     "type": "decimal",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "C₂H₅F; carbon 1",
+   "review": "Reworded from a drawing question."
+  },
+  {
+   "id": 103,
+   "text": "Besides a carbonyl group, which other functional group does a carboxylic acid have?",
+   "fields": [
+    {
+     "id": "functional_group",
+     "label": "Functional group",
+     "type": "text",
+     "accepted": [
+      "hydroxyl",
+      "hydroxyl group",
+      "OH",
+      "-OH"
+     ]
+    }
+   ],
+   "solution": "The hydroxyl group"
+  },
+  {
+   "id": 104,
+   "text": "What is the main difference between aldehydes and ketones?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "An aldehyde's C=O is at the end of the chain; a ketone's is within the chain"
+     ],
+     "options": [
+      "Only aldehydes contain oxygen",
+      "Only ketones contain a C=O group",
+      "A ketone's C=O is at the end of the chain; an aldehyde's is within the chain",
+      "An aldehyde's C=O is at the end of the chain; a ketone's is within the chain"
+     ]
+    }
+   ],
+   "solution": "The position of the carbonyl group."
+  },
+  {
+   "id": 105,
+   "text": "Which two reactants are needed to make an ester?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Reactants",
+     "type": "choice",
+     "accepted": [
+      "an alcohol and a carboxylic acid"
+     ],
+     "options": [
+      "a carboxylic acid and an alkene",
+      "an alcohol and an alkane",
+      "an aldehyde and a ketone",
+      "an alcohol and a carboxylic acid"
+     ]
+    }
+   ],
+   "solution": "Alcohol and carboxylic acid"
+  },
+  {
+   "id": 106,
+   "text": "How is ethanoic acid produced?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Method",
+     "type": "choice",
+     "accepted": [
+      "oxidation of ethanol"
+     ],
+     "options": [
+      "dehydration of ethanol",
+      "hydrogenation of ethene",
+      "oxidation of ethanol",
+      "reduction of ethanol"
+     ]
+    }
+   ],
+   "solution": "Oxidation of ethanol"
+  },
+  {
+   "id": 107,
+   "text": "Which homologous series does CH₃COCH₃ belong to?",
+   "fields": [
+    {
+     "id": "series",
+     "label": "Homologous series",
+     "type": "choice",
+     "accepted": [
+      "ketone"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    }
+   ],
+   "solution": "ketone"
+  },
+  {
+   "id": 108,
+   "text": "Which homologous series does CH₃CH₂COOH belong to?",
+   "fields": [
+    {
+     "id": "series",
+     "label": "Homologous series",
+     "type": "choice",
+     "accepted": [
+      "carboxylic acid"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    }
+   ],
+   "solution": "carboxylic acid"
+  },
+  {
+   "id": 109,
+   "text": "Which homologous series does CH₃CH₂CHO belong to?",
+   "fields": [
+    {
+     "id": "series",
+     "label": "Homologous series",
+     "type": "choice",
+     "accepted": [
+      "aldehyde"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    }
+   ],
+   "solution": "aldehyde"
+  },
+  {
+   "id": 110,
+   "text": "Which homologous series does CH₃COOCH₃ belong to?",
+   "fields": [
+    {
+     "id": "series",
+     "label": "Homologous series",
+     "type": "choice",
+     "accepted": [
+      "ester"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    }
+   ],
+   "solution": "ester"
+  },
+  {
+   "id": 111,
+   "text": "Name the homologous series of CH₃CH(CH₃)CH₂CH(CH₃)CH₃.",
+   "fields": [
+    {
+     "id": "series",
+     "label": "Homologous series",
+     "type": "choice",
+     "accepted": [
+      "alkane"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    }
+   ],
+   "solution": "Alkane"
+  },
+  {
+   "id": 112,
+   "text": "Write the general formula of the series this compound belongs to.",
+   "fields": [
+    {
+     "id": "general_formula",
+     "label": "General formula",
+     "type": "text",
+     "accepted": [
+      "CnH2n",
+      "CnH₂n",
+      "CₙH₂ₙ"
+     ]
+    }
+   ],
+   "solution": "CₙH₂ₙ",
+   "diagramType": "image",
+   "image": "pspicture/c142875622d82d24d9a802077530b240.png"
+  },
+  {
+   "id": 113,
+   "text": "Name the homologous series of this compound.",
+   "fields": [
+    {
+     "id": "series",
+     "label": "Homologous series",
+     "type": "choice",
+     "accepted": [
+      "ester"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    }
+   ],
+   "solution": "Ester",
+   "diagramType": "image",
+   "image": "pspicture/7a959287a4cc4688717004c5087f1b2d.png"
+  },
+  {
+   "id": 114,
+   "text": "For CH₃CH₂COOH, give the molecular formula and the homologous series.",
+   "fields": [
+    {
+     "id": "molecular",
+     "label": "Molecular formula",
+     "type": "text",
+     "accepted": [
+      "C3H6O2",
+      "C₃H₆O₂"
+     ]
+    },
+    {
+     "id": "series",
+     "label": "Homologous series",
+     "type": "choice",
+     "accepted": [
+      "carboxylic acid"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    }
+   ],
+   "solution": "C₃H₆O₂; carboxylic acid",
+   "review": "Reworded from a drawing question."
+  },
+  {
+   "id": 115,
+   "text": "Identify the homologous series of each compound: (a) CH₃CH₂CH₂COOH (b) CH₃COOCH₂CH₂CH₃ (c) CH₃CHO (d) CH₃CH₂CH₃ (e) CH₃CCCH₂CH₂CH₂CH₃",
+   "fields": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "type": "choice",
+     "accepted": [
+      "carboxylic acid"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "type": "choice",
+     "accepted": [
+      "ester"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "type": "choice",
+     "accepted": [
+      "aldehyde"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    },
+    {
+     "id": "d",
+     "label": "(d)",
+     "type": "choice",
+     "accepted": [
+      "alkane"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    },
+    {
+     "id": "e",
+     "label": "(e)",
+     "type": "choice",
+     "accepted": [
+      "alkyne"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    }
+   ],
+   "solution": "acid, ester, aldehyde, alkane, alkyne"
+  },
+  {
+   "id": 116,
+   "text": "Give the molecular formula of each: (a) CH₃CH₂CH₂COOH (b) CH₃CHO (c) CH₃CCCH₂CH₂CH₂CH₃",
+   "fields": [
+    {
+     "id": "a",
+     "label": "(a)",
+     "type": "text",
+     "accepted": [
+      "C4H8O2",
+      "C₄H₈O₂"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "(b)",
+     "type": "text",
+     "accepted": [
+      "C2H4O",
+      "C₂H₄O"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "(c)",
+     "type": "text",
+     "accepted": [
+      "C7H12",
+      "C₇H₁₂"
+     ]
+    }
+   ],
+   "solution": "C₄H₈O₂, C₂H₄O, C₇H₁₂",
+   "review": "Reworded from a drawing question."
+  },
+  {
+   "id": 117,
+   "text": "Ethyl methanoate is formed in a reaction. Which homologous series does it belong to?",
+   "fields": [
+    {
+     "id": "series",
+     "label": "Homologous series",
+     "type": "choice",
+     "accepted": [
+      "ester"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    }
+   ],
+   "solution": "Ester"
+  },
+  {
+   "id": 118,
+   "text": "Which two types of reactant are used to make ethyl methanoate?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Reactants",
+     "type": "choice",
+     "accepted": [
+      "an alcohol and a carboxylic acid"
+     ],
+     "options": [
+      "an alkane and a carboxylic acid",
+      "an alcohol and a carboxylic acid",
+      "an alcohol and an aldehyde",
+      "two alcohols"
+     ]
+    }
+   ],
+   "solution": "Alcohol and carboxylic acid"
+  },
+  {
+   "id": 119,
+   "text": "Give the molecular formula of ethyl methanoate, HCOOCH₂CH₃.",
+   "fields": [
+    {
+     "id": "molecular",
+     "label": "Molecular formula",
+     "type": "text",
+     "accepted": [
+      "C3H6O2",
+      "C₃H₆O₂"
+     ]
+    }
+   ],
+   "solution": "C₃H₆O₂",
+   "review": "Reworded from a drawing question."
+  },
+  {
+   "id": 120,
+   "text": "In the reaction CH₃CHCH₂(g) + H₂(g) → CH₃CH₂CH₃(g), name the homologous series of the organic reactant.",
+   "fields": [
+    {
+     "id": "series",
+     "label": "Homologous series",
+     "type": "choice",
+     "accepted": [
+      "alkene"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    }
+   ],
+   "solution": "Alkene"
+  },
+  {
+   "id": 121,
+   "text": "In the reaction CH₃CHCH₂(g) + H₂(g) → CH₃CH₂CH₃(g), name the homologous series of the product.",
+   "fields": [
+    {
+     "id": "series",
+     "label": "Homologous series",
+     "type": "choice",
+     "accepted": [
+      "alkane"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    }
+   ],
+   "solution": "Alkane"
+  },
+  {
+   "id": 122,
+   "text": "In the reaction CH₃CHCH₂(g) + H₂(g) → CH₃CH₂CH₃(g), which compound is a saturated hydrocarbon?",
+   "fields": [
+    {
+     "id": "compound_name",
+     "label": "Compound name",
+     "type": "text",
+     "accepted": [
+      "propane",
+      "CH3CH2CH3",
+      "CH₃CH₂CH₃",
+      "C3H8",
+      "C₃H₈"
+     ]
+    }
+   ],
+   "solution": "Propane"
+  },
+  {
+   "id": 123,
+   "text": "Choose the isomer of each compound.",
+   "fields": [
+    {
+     "id": "a",
+     "label": "Isomer of CH₃CH₂CH₂OH",
+     "type": "choice",
+     "accepted": [
+      "CH₃CH(OH)CH₃"
+     ],
+     "options": [
+      "CH₃CH₂CH₃",
+      "CH₃CH(OH)CH₃",
+      "CH₃CH(CH₃)CH₃"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "Isomer of CH₃CH(CH₃)CH₃",
+     "type": "choice",
+     "accepted": [
+      "CH₃CH₂CH₂CH₃"
+     ],
+     "options": [
+      "CH₃CH₂CH₃",
+      "CH₃CH(OH)CH₃",
+      "CH₃CH₂CH₂CH₃"
+     ]
+    }
+   ],
+   "solution": "Isomers have the same molecular formula.",
+   "review": "The matching table was reduced to its two clearest pairs."
+  },
+  {
+   "id": 124,
+   "text": "Give the ketone that is an isomer of butanal (shown).",
+   "fields": [
+    {
+     "id": "name_or_condensed_formula",
+     "label": "Name or condensed formula",
+     "type": "text",
+     "accepted": [
+      "butanone",
+      "butan-2-one",
+      "2-butanone",
+      "CH3COCH2CH3",
+      "CH₃COCH₂CH₃",
+      "CH3CH2COCH3",
+      "CH₃CH₂COCH₃"
+     ]
+    }
+   ],
+   "solution": "Butan-2-one, CH₃COCH₂CH₃",
+   "diagramType": "image",
+   "image": "pspicture/24681547a41d59de9e5cadae1af68b8b.png"
+  },
+  {
+   "id": 125,
+   "text": "Name one carboxylic acid that is an isomer of the compound shown.",
+   "fields": [
+    {
+     "id": "name_or_condensed_formula",
+     "label": "Name or condensed formula",
+     "type": "text",
+     "accepted": [
+      "pentanoic acid",
+      "2-methylbutanoic acid",
+      "3-methylbutanoic acid",
+      "2,2-dimethylpropanoic acid",
+      "CH3CH2CH2CH2COOH",
+      "CH₃CH₂CH₂CH₂COOH",
+      "CH3CH2CH(CH3)COOH",
+      "CH₃CH₂CH(CH₃)COOH",
+      "CH3CH(CH3)CH2COOH",
+      "CH₃CH(CH₃)CH₂COOH",
+      "(CH3)3CCOOH",
+      "(CH₃)₃CCOOH"
+     ]
+    }
+   ],
+   "solution": "Any C₅H₁₀O₂ carboxylic acid",
+   "diagramType": "image",
+   "image": "pspicture/cf4525aedb03f56f780ac896b05d2d9a.png"
+  },
+  {
+   "id": 126,
+   "text": "Give the condensed structural formula of octane.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2CH2CH2CH2CH2CH2CH3",
+      "CH₃CH₂CH₂CH₂CH₂CH₂CH₂CH₃",
+      "CH3(CH2)6CH3",
+      "CH₃(CH₂)₆CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂CH₂CH₂CH₂CH₂CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 127,
+   "text": "Give the condensed structural formula of propane.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2CH3",
+      "CH₃CH₂CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 128,
+   "text": "Give the condensed structural formula of 2-methylpropane.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH(CH3)CH3",
+      "CH₃CH(CH₃)CH₃",
+      "(CH3)3CH",
+      "(CH₃)₃CH",
+      "CH(CH3)3",
+      "CH(CH₃)₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH(CH₃)CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 129,
+   "text": "Give the condensed structural formula of 3-ethylpentane.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2CH(CH2CH3)CH2CH3",
+      "CH₃CH₂CH(CH₂CH₃)CH₂CH₃",
+      "CH3CH2CH(C2H5)CH2CH3",
+      "CH₃CH₂CH(C₂H₅)CH₂CH₃",
+      "(C2H5)3CH",
+      "(C₂H₅)₃CH",
+      "CH(CH2CH3)3",
+      "CH(CH₂CH₃)₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂CH(CH₂CH₃)CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 130,
+   "text": "Give the IUPAC name of CH₃CH₂CH(CH₃)CH₂CH₃.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "3-methylpentane",
+      "3 methylpentane"
+     ]
+    }
+   ],
+   "solution": "3-methylpentane"
+  },
+  {
+   "id": 131,
+   "text": "Give the IUPAC name of CH₃CH(CH₃)CH₂CH(CH₃)CH₃.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "2,4-dimethylpentane",
+      "2,4 dimethylpentane"
+     ]
+    }
+   ],
+   "solution": "2,4-dimethylpentane"
+  },
+  {
+   "id": 132,
+   "text": "Give the IUPAC name of CH₃CH₂CH₂CH₂CH₂CH₃.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "hexane",
+      "n-hexane",
+      "n hexane"
+     ]
+    }
+   ],
+   "solution": "hexane"
+  },
+  {
+   "id": 133,
+   "text": "Give the IUPAC name of CH₃CH₃.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "ethane"
+     ]
+    }
+   ],
+   "solution": "ethane"
+  },
+  {
+   "id": 134,
+   "text": "Give the IUPAC name of the compound shown.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "2,3-dimethylbutane",
+      "2,3 dimethylbutane"
+     ]
+    }
+   ],
+   "solution": "2,3-dimethylbutane",
+   "diagramType": "image",
+   "image": "pspicture/c32a890e974d4ad6856ea03de3273675.png"
+  },
+  {
+   "id": 135,
+   "text": "Give the IUPAC name of the compound shown.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "2-methylbutane",
+      "2 methylbutane",
+      "methylbutane"
+     ]
+    }
+   ],
+   "solution": "2-methylbutane",
+   "diagramType": "image",
+   "image": "pspicture/5d3673bf71b013f71f21df475316ec0e.png"
+  },
+  {
+   "id": 136,
+   "text": "Give the IUPAC name of CH₂CHCH₂CH₂CH₃.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "pent-1-ene",
+      "pent 1 ene",
+      "1-pentene",
+      "1 pentene"
+     ]
+    }
+   ],
+   "solution": "pent-1-ene"
+  },
+  {
+   "id": 137,
+   "text": "Give the IUPAC name of CH₃CHCHCH₃.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "but-2-ene",
+      "but 2 ene",
+      "2-butene",
+      "2 butene"
+     ]
+    }
+   ],
+   "solution": "but-2-ene"
+  },
+  {
+   "id": 138,
+   "text": "Give the IUPAC name of the compound shown.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "but-1,3-diene",
+      "but 1,3 diene",
+      "buta-1,3-diene",
+      "buta 1,3 diene",
+      "1,3-butadiene",
+      "1,3 butadiene"
+     ]
+    }
+   ],
+   "solution": "but-1,3-diene",
+   "diagramType": "image",
+   "image": "pspicture/368913a0adacf35aac0af3608e00e6ca.png"
+  },
+  {
+   "id": 139,
+   "text": "Give the condensed structural formula of ethene.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH2=CH2",
+      "CH₂=CH₂",
+      "CH2CH2",
+      "CH₂CH₂"
+     ]
+    }
+   ],
+   "solution": "CH₂=CH₂",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 140,
+   "text": "Give the condensed structural formula of hex-1-ene.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH2=CHCH2CH2CH2CH3",
+      "CH₂=CHCH₂CH₂CH₂CH₃",
+      "CH2CHCH2CH2CH2CH3",
+      "CH₂CHCH₂CH₂CH₂CH₃",
+      "CH2=CH(CH2)3CH3",
+      "CH₂=CH(CH₂)₃CH₃",
+      "CH2CH(CH2)3CH3",
+      "CH₂CH(CH₂)₃CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₂=CHCH₂CH₂CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 141,
+   "text": "Give the condensed structural formula of hept-3-ene.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2CH=CHCH2CH2CH3",
+      "CH₃CH₂CH=CHCH₂CH₂CH₃",
+      "CH3CH2CHCHCH2CH2CH3",
+      "CH₃CH₂CHCHCH₂CH₂CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂CH=CHCH₂CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 142,
+   "text": "Give the condensed structural formula of 4-ethyloct-3-ene.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2CH=C(CH2CH3)CH2CH2CH2CH3",
+      "CH₃CH₂CH=C(CH₂CH₃)CH₂CH₂CH₂CH₃",
+      "CH3CH2CHC(CH2CH3)CH2CH2CH2CH3",
+      "CH₃CH₂CHC(CH₂CH₃)CH₂CH₂CH₂CH₃",
+      "CH3CH2CH=C(C2H5)CH2CH2CH2CH3",
+      "CH₃CH₂CH=C(C₂H₅)CH₂CH₂CH₂CH₃",
+      "CH3CH2CHC(C2H5)CH2CH2CH2CH3",
+      "CH₃CH₂CHC(C₂H₅)CH₂CH₂CH₂CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂CH=C(CH₂CH₃)CH₂CH₂CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 143,
+   "text": "Give the condensed structural formula of ethyne.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH≡CH",
+      "CHCH",
+      "CH#CH",
+      "HC≡CH",
+      "HCCH",
+      "HC#CH"
+     ]
+    }
+   ],
+   "solution": "CH≡CH",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 144,
+   "text": "Give the condensed structural formula of pent-1-yne.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH≡CCH2CH2CH3",
+      "CH≡CCH₂CH₂CH₃",
+      "CHCCH2CH2CH3",
+      "CHCCH₂CH₂CH₃",
+      "CH#CCH2CH2CH3",
+      "CH#CCH₂CH₂CH₃",
+      "HC≡CCH2CH2CH3",
+      "HC≡CCH₂CH₂CH₃",
+      "HCCCH2CH2CH3",
+      "HCCCH₂CH₂CH₃",
+      "HC#CCH2CH2CH3",
+      "HC#CCH₂CH₂CH₃"
+     ]
+    }
+   ],
+   "solution": "CH≡CCH₂CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 145,
+   "text": "Give the condensed structural formula of 5-methylhept-3-yne.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2C≡CCH(CH3)CH2CH3",
+      "CH₃CH₂C≡CCH(CH₃)CH₂CH₃",
+      "CH3CH2CCCH(CH3)CH2CH3",
+      "CH₃CH₂CCCH(CH₃)CH₂CH₃",
+      "CH3CH2C#CCH(CH3)CH2CH3",
+      "CH₃CH₂C#CCH(CH₃)CH₂CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂C≡CCH(CH₃)CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 146,
+   "text": "Give the IUPAC name of the compound shown.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "2,2-dimethylhex-3-yne",
+      "2,2 dimethylhex 3 yne"
+     ]
+    }
+   ],
+   "solution": "2,2-dimethylhex-3-yne",
+   "diagramType": "image",
+   "image": "pspicture/a77670ad5b4279c7d6820f78c8b96ed4.png"
+  },
+  {
+   "id": 147,
+   "text": "Give the IUPAC name of the compound shown.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "propyne",
+      "prop-1-yne",
+      "prop 1 yne",
+      "1-propyne",
+      "1 propyne"
+     ]
+    }
+   ],
+   "solution": "propyne",
+   "diagramType": "image",
+   "image": "pspicture/49cc9ad6bb87881dcaa45c95f033f4d7.png"
+  },
+  {
+   "id": 148,
+   "text": "Give the IUPAC name of CH₃CCCH₃.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "but-2-yne",
+      "but 2 yne",
+      "2-butyne",
+      "2 butyne"
+     ]
+    }
+   ],
+   "solution": "but-2-yne"
+  },
+  {
+   "id": 149,
+   "text": "Give the condensed structural formula of oct-2-ene.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH=CHCH2CH2CH2CH2CH3",
+      "CH₃CH=CHCH₂CH₂CH₂CH₂CH₃",
+      "CH3CHCHCH2CH2CH2CH2CH3",
+      "CH₃CHCHCH₂CH₂CH₂CH₂CH₃",
+      "CH3CH=CH(CH2)4CH3",
+      "CH₃CH=CH(CH₂)₄CH₃",
+      "CH3CHCH(CH2)4CH3",
+      "CH₃CHCH(CH₂)₄CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH=CHCH₂CH₂CH₂CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 150,
+   "text": "Give the condensed structural formula of 3-methylhexane.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2CH(CH3)CH2CH2CH3",
+      "CH₃CH₂CH(CH₃)CH₂CH₂CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂CH(CH₃)CH₂CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 151,
+   "text": "Give the condensed structural formula of hept-3-yne.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2C≡CCH2CH2CH3",
+      "CH₃CH₂C≡CCH₂CH₂CH₃",
+      "CH3CH2CCCH2CH2CH3",
+      "CH₃CH₂CCCH₂CH₂CH₃",
+      "CH3CH2C#CCH2CH2CH3",
+      "CH₃CH₂C#CCH₂CH₂CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂C≡CCH₂CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 152,
+   "text": "Give the condensed structural formula of 4-ethyl-4-methylhept-2-yne.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3C≡CC(CH2CH3)(CH3)CH2CH2CH3",
+      "CH₃C≡CC(CH₂CH₃)(CH₃)CH₂CH₂CH₃",
+      "CH3CCC(CH2CH3)(CH3)CH2CH2CH3",
+      "CH₃CCC(CH₂CH₃)(CH₃)CH₂CH₂CH₃",
+      "CH3C#CC(CH2CH3)(CH3)CH2CH2CH3",
+      "CH₃C#CC(CH₂CH₃)(CH₃)CH₂CH₂CH₃",
+      "CH3C≡CC(CH3)(CH2CH3)CH2CH2CH3",
+      "CH₃C≡CC(CH₃)(CH₂CH₃)CH₂CH₂CH₃",
+      "CH3CCC(CH3)(CH2CH3)CH2CH2CH3",
+      "CH₃CCC(CH₃)(CH₂CH₃)CH₂CH₂CH₃",
+      "CH3C#CC(CH3)(CH2CH3)CH2CH2CH3",
+      "CH₃C#CC(CH₃)(CH₂CH₃)CH₂CH₂CH₃",
+      "CH3C≡CC(C2H5)(CH3)CH2CH2CH3",
+      "CH₃C≡CC(C₂H₅)(CH₃)CH₂CH₂CH₃",
+      "CH3CCC(C2H5)(CH3)CH2CH2CH3",
+      "CH₃CCC(C₂H₅)(CH₃)CH₂CH₂CH₃",
+      "CH3C#CC(C2H5)(CH3)CH2CH2CH3",
+      "CH₃C#CC(C₂H₅)(CH₃)CH₂CH₂CH₃",
+      "CH3C≡CC(CH3)(C2H5)CH2CH2CH3",
+      "CH₃C≡CC(CH₃)(C₂H₅)CH₂CH₂CH₃",
+      "CH3CCC(CH3)(C2H5)CH2CH2CH3",
+      "CH₃CCC(CH₃)(C₂H₅)CH₂CH₂CH₃",
+      "CH3C#CC(CH3)(C2H5)CH2CH2CH3",
+      "CH₃C#CC(CH₃)(C₂H₅)CH₂CH₂CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃C≡CC(CH₂CH₃)(CH₃)CH₂CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 153,
+   "text": "Give the condensed structural formula of pentane.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2CH2CH2CH3",
+      "CH₃CH₂CH₂CH₂CH₃",
+      "CH3(CH2)3CH3",
+      "CH₃(CH₂)₃CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂CH₂CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 154,
+   "text": "Give the condensed structural formula of 2-methylbut-1-ene.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH2=C(CH3)CH2CH3",
+      "CH₂=C(CH₃)CH₂CH₃",
+      "CH2C(CH3)CH2CH3",
+      "CH₂C(CH₃)CH₂CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₂=C(CH₃)CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 155,
+   "text": "Give the condensed structural formula of propyne.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH≡CCH3",
+      "CH≡CCH₃",
+      "CHCCH3",
+      "CHCCH₃",
+      "CH#CCH3",
+      "CH#CCH₃",
+      "HC≡CCH3",
+      "HC≡CCH₃",
+      "HCCCH3",
+      "HCCCH₃",
+      "HC#CCH3",
+      "HC#CCH₃",
+      "CH3C≡CH",
+      "CH₃C≡CH",
+      "CH3CCH",
+      "CH₃CCH",
+      "CH3C#CH",
+      "CH₃C#CH"
+     ]
+    }
+   ],
+   "solution": "CH≡CCH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 156,
+   "text": "Give the IUPAC name of the compound shown.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "pent-2-ene",
+      "pent 2 ene",
+      "2-pentene",
+      "2 pentene"
+     ]
+    }
+   ],
+   "solution": "pent-2-ene",
+   "diagramType": "image",
+   "image": "pspicture/98b64b791732f9eb383fd62792f6b7b2.png"
+  },
+  {
+   "id": 157,
+   "text": "Give the IUPAC name of the compound shown.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "2-ethylbut-1-ene",
+      "2 ethylbut 1 ene",
+      "2-ethyl-1-butene",
+      "2 ethyl 1 butene"
+     ]
+    }
+   ],
+   "solution": "2-ethylbut-1-ene",
+   "diagramType": "image",
+   "image": "pspicture/5f505f6e9c19440006616b3a2c2292f4.png"
+  },
+  {
+   "id": 158,
+   "text": "Give the IUPAC name of CH₃CH₂CH₂CH₂CH₂CH₃.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "hexane",
+      "n-hexane",
+      "n hexane"
+     ]
+    }
+   ],
+   "solution": "hexane"
+  },
+  {
+   "id": 159,
+   "text": "Give the IUPAC name of CH₃CH₂CCH.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "but-1-yne",
+      "but 1 yne",
+      "1-butyne",
+      "1 butyne",
+      "butyne"
+     ]
+    }
+   ],
+   "solution": "but-1-yne"
+  },
+  {
+   "id": 160,
+   "text": "Give the IUPAC name of the compound shown.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "methane"
+     ]
+    }
+   ],
+   "solution": "methane",
+   "diagramType": "image",
+   "image": "pspicture/696b21dc78dd34a7cf09ef7acb20b0a2.png"
+  },
+  {
+   "id": 161,
+   "text": "Give the IUPAC name of C₂H₂.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "ethyne"
+     ]
+    }
+   ],
+   "solution": "ethyne"
+  },
+  {
+   "id": 162,
+   "text": "Give the IUPAC name of CH₃CHCH₂.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "propene",
+      "prop-1-ene",
+      "prop 1 ene"
+     ]
+    }
+   ],
+   "solution": "propene"
+  },
+  {
+   "id": 163,
+   "text": "Give the condensed structural formula of 2-chlorobutane.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH(Cl)CH2CH3",
+      "CH₃CH(Cl)CH₂CH₃",
+      "CH3CHClCH2CH3",
+      "CH₃CHClCH₂CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH(Cl)CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 164,
+   "text": "Give the condensed structural formula of 1-bromopropane.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH2(Br)CH2CH3",
+      "CH₂(Br)CH₂CH₃",
+      "CH2BrCH2CH3",
+      "CH₂BrCH₂CH₃",
+      "CH3CH2CH2Br",
+      "CH₃CH₂CH₂Br",
+      "BrCH2CH2CH3",
+      "BrCH₂CH₂CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₂(Br)CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 165,
+   "text": "Give the condensed structural formula of 2,3-difluoropentane.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH(F)CH(F)CH2CH3",
+      "CH₃CH(F)CH(F)CH₂CH₃",
+      "CH3CHFCHFCH2CH3",
+      "CH₃CHFCHFCH₂CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH(F)CH(F)CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 166,
+   "text": "Give the IUPAC name of the compound shown.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "2-iodopropane",
+      "2 iodopropane"
+     ]
+    }
+   ],
+   "solution": "2-iodopropane",
+   "diagramType": "image",
+   "image": "pspicture/024c68ca093bc3a64a28534a9688c8b4.png"
+  },
+  {
+   "id": 167,
+   "text": "Give the IUPAC name of CH₃CH(Br)CH(CH₃)CH₂CH₂CH₃.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "2-bromo-3-methylhexane",
+      "2 bromo 3 methylhexane"
+     ]
+    }
+   ],
+   "solution": "2-bromo-3-methylhexane"
+  },
+  {
+   "id": 168,
+   "text": "Give the IUPAC name of the compound shown.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "1,4-dichlorooctane",
+      "1,4 dichlorooctane"
+     ]
+    }
+   ],
+   "solution": "1,4-dichlorooctane",
+   "diagramType": "image",
+   "image": "pspicture/d49cca54b46b329d31bf85d654933c57.png"
+  },
+  {
+   "id": 169,
+   "text": "Give the IUPAC name of CH₂(F)C(I)₂CH₂CH₃.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "1-fluoro-2,2-diiodobutane",
+      "1 fluoro 2,2 diiodobutane"
+     ]
+    }
+   ],
+   "solution": "1-fluoro-2,2-diiodobutane"
+  },
+  {
+   "id": 170,
+   "text": "Give the condensed structural formula of pentan-3-ol.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2CH(OH)CH2CH3",
+      "CH₃CH₂CH(OH)CH₂CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂CH(OH)CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 171,
+   "text": "Give the condensed structural formula of butan-2,3-diol.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH(OH)CH(OH)CH3",
+      "CH₃CH(OH)CH(OH)CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH(OH)CH(OH)CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 172,
+   "text": "Give the condensed structural formula of 2-methylpropan-1-ol.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH(CH3)CH2OH",
+      "CH₃CH(CH₃)CH₂OH",
+      "(CH3)2CHCH2OH",
+      "(CH₃)₂CHCH₂OH",
+      "CH2(OH)CH(CH3)CH3",
+      "CH₂(OH)CH(CH₃)CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH(CH₃)CH₂OH",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 173,
+   "text": "Give the IUPAC name of CH₃CH₂CH(OH)CH₃.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "butan-2-ol",
+      "butan 2 ol",
+      "2-butanol",
+      "2 butanol"
+     ]
+    }
+   ],
+   "solution": "butan-2-ol"
+  },
+  {
+   "id": 174,
+   "text": "Give the IUPAC name of the compound shown.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "pentan-2-ol",
+      "pentan 2 ol",
+      "2-pentanol",
+      "2 pentanol"
+     ]
+    }
+   ],
+   "solution": "pentan-2-ol",
+   "diagramType": "image",
+   "image": "pspicture/3db18d056ce2d6db9342b4baa2034dff.png"
+  },
+  {
+   "id": 175,
+   "text": "Give the IUPAC name of the compound shown.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "4-methylheptan-3,3-diol",
+      "4 methylheptan 3,3 diol",
+      "4-methylheptane-3,3-diol",
+      "4 methylheptane 3,3 diol"
+     ]
+    }
+   ],
+   "solution": "4-methylheptan-3,3-diol",
+   "diagramType": "image",
+   "image": "pspicture/45edcd7e7029671319a4ef65a5b56edc.png"
+  },
+  {
+   "id": 176,
+   "text": "Give the IUPAC name of the compound shown.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "pentanal"
+     ]
+    }
+   ],
+   "solution": "pentanal",
+   "diagramType": "image",
+   "image": "pspicture/d446b050825556302d040094eaaffaf2.png"
+  },
+  {
+   "id": 177,
+   "text": "Give the IUPAC name of the compound shown.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "butan-2-one",
+      "butan 2 one",
+      "butanone",
+      "2-butanone",
+      "2 butanone"
+     ]
+    }
+   ],
+   "solution": "butan-2-one",
+   "diagramType": "image",
+   "image": "pspicture/b026f3d8ac022ddc2bb104fbc7f780da.png"
+  },
+  {
+   "id": 178,
+   "text": "Give the IUPAC name of the compound shown.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "hexanal"
+     ]
+    }
+   ],
+   "solution": "hexanal",
+   "diagramType": "image",
+   "image": "pspicture/abbd336978a03d7f983ff3636e8f7bfa.png"
+  },
+  {
+   "id": 179,
+   "text": "Give the IUPAC name of HCHO.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "methanal"
+     ]
+    }
+   ],
+   "solution": "methanal"
+  },
+  {
+   "id": 180,
+   "text": "Give the IUPAC name of CH₃CH₂COCH₂CH₃.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "pentan-3-one",
+      "pentan 3 one",
+      "3-pentanone",
+      "3 pentanone"
+     ]
+    }
+   ],
+   "solution": "pentan-3-one"
+  },
+  {
+   "id": 181,
+   "text": "Give the condensed structural formula of ethanal.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CHO",
+      "CH₃CHO"
+     ]
+    }
+   ],
+   "solution": "CH₃CHO",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 182,
+   "text": "Give the condensed structural formula of propanone.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3COCH3",
+      "CH₃COCH₃",
+      "(CH3)2CO",
+      "(CH₃)₂CO"
+     ]
+    }
+   ],
+   "solution": "CH₃COCH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 183,
+   "text": "Give the condensed structural formula of heptan-3-one.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2COCH2CH2CH2CH3",
+      "CH₃CH₂COCH₂CH₂CH₂CH₃",
+      "CH3CH2CO(CH2)3CH3",
+      "CH₃CH₂CO(CH₂)₃CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂COCH₂CH₂CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 184,
+   "text": "Give the condensed structural formula of pentanoic acid.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2CH2CH2COOH",
+      "CH₃CH₂CH₂CH₂COOH",
+      "CH3(CH2)3COOH",
+      "CH₃(CH₂)₃COOH"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂CH₂CH₂COOH",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 185,
+   "text": "Give the condensed structural formula of 4-ethyl-7-methyloctanoic acid.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH(CH3)CH2CH2CH(CH2CH3)CH2CH2COOH",
+      "CH₃CH(CH₃)CH₂CH₂CH(CH₂CH₃)CH₂CH₂COOH",
+      "(CH3)2CHCH2CH2CH(C2H5)CH2CH2COOH",
+      "(CH₃)₂CHCH₂CH₂CH(C₂H₅)CH₂CH₂COOH",
+      "CH3CH(CH3)CH2CH2CH(C2H5)CH2CH2COOH",
+      "CH₃CH(CH₃)CH₂CH₂CH(C₂H₅)CH₂CH₂COOH"
+     ]
+    }
+   ],
+   "solution": "CH₃CH(CH₃)CH₂CH₂CH(CH₂CH₃)CH₂CH₂COOH",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 186,
+   "text": "Give the condensed structural formula of 4,4-diethylheptanoic acid.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2CH2C(CH2CH3)2CH2CH2COOH",
+      "CH₃CH₂CH₂C(CH₂CH₃)₂CH₂CH₂COOH",
+      "CH3CH2CH2C(C2H5)2CH2CH2COOH",
+      "CH₃CH₂CH₂C(C₂H₅)₂CH₂CH₂COOH"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂CH₂C(CH₂CH₃)₂CH₂CH₂COOH",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 187,
+   "text": "Give the IUPAC name of the compound shown.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "ethanoic acid",
+      "ethanoicacid"
+     ]
+    }
+   ],
+   "solution": "ethanoic acid",
+   "diagramType": "image",
+   "image": "pspicture/d57b925c4a1044ec89e67bcaf0ae8fa9.png"
+  },
+  {
+   "id": 188,
+   "text": "Give the IUPAC name of CH₃C(CH₃)₂CH₂CH₂COOH.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "4,4-dimethylpentanoic acid",
+      "4,4 dimethylpentanoic acid",
+      "4,4-dimethylpentanoicacid"
+     ]
+    }
+   ],
+   "solution": "4,4-dimethylpentanoic acid"
+  },
+  {
+   "id": 189,
+   "text": "Give the IUPAC name of the compound shown.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "propanoic acid",
+      "propanoicacid"
+     ]
+    }
+   ],
+   "solution": "propanoic acid",
+   "diagramType": "image",
+   "image": "pspicture/0aacba9e11f5b89b574e3497289a4473.png"
+  },
+  {
+   "id": 190,
+   "text": "Give the IUPAC name of CH₃CH₂CH₂CH(CH₂CH₃)CH₂CH(CH₂CH₃)COOH.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "2,4-diethylheptanoic acid",
+      "2,4 diethylheptanoic acid",
+      "2,4-diethylheptanoicacid"
+     ]
+    }
+   ],
+   "solution": "2,4-diethylheptanoic acid"
+  },
+  {
+   "id": 191,
+   "text": "Give the IUPAC name of CH₃COOCH₂CH₃.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "ethyl ethanoate",
+      "ethylethanoate"
+     ]
+    }
+   ],
+   "solution": "ethyl ethanoate"
+  },
+  {
+   "id": 192,
+   "text": "Give the IUPAC name of the compound shown.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "pentyl methanoate",
+      "pentylmethanoate"
+     ]
+    }
+   ],
+   "solution": "pentyl methanoate",
+   "diagramType": "image",
+   "image": "pspicture/c89d57e5fb881535b607ccae2200c4c3.png"
+  },
+  {
+   "id": 193,
+   "text": "Give the IUPAC name of the compound shown.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "propyl hexanoate",
+      "propylhexanoate"
+     ]
+    }
+   ],
+   "solution": "propyl hexanoate",
+   "diagramType": "image",
+   "image": "pspicture/2b0b864f9ca0061645e83190709bf7d3.png"
+  },
+  {
+   "id": 194,
+   "text": "Give the condensed structural formula of heptyl propanoate.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2COOCH2CH2CH2CH2CH2CH2CH3",
+      "CH₃CH₂COOCH₂CH₂CH₂CH₂CH₂CH₂CH₃",
+      "CH3CH2COO(CH2)6CH3",
+      "CH₃CH₂COO(CH₂)₆CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂COOCH₂CH₂CH₂CH₂CH₂CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 195,
+   "text": "Give the condensed structural formula of methyl octanoate.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2CH2CH2CH2CH2CH2COOCH3",
+      "CH₃CH₂CH₂CH₂CH₂CH₂CH₂COOCH₃",
+      "CH3(CH2)6COOCH3",
+      "CH₃(CH₂)₆COOCH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂CH₂CH₂CH₂CH₂CH₂COOCH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 196,
+   "text": "Give the condensed structural formula of hexyl pentanoate.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2CH2CH2COOCH2CH2CH2CH2CH2CH3",
+      "CH₃CH₂CH₂CH₂COOCH₂CH₂CH₂CH₂CH₂CH₃",
+      "CH3(CH2)3COO(CH2)5CH3",
+      "CH₃(CH₂)₃COO(CH₂)₅CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂CH₂CH₂COOCH₂CH₂CH₂CH₂CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 197,
+   "text": "Give the condensed structural formula of 3-methylpentanal.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2CH(CH3)CH2CHO",
+      "CH₃CH₂CH(CH₃)CH₂CHO"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂CH(CH₃)CH₂CHO",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 198,
+   "text": "Give the condensed structural formula of butyl pentanoate.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2CH2CH2COOCH2CH2CH2CH3",
+      "CH₃CH₂CH₂CH₂COOCH₂CH₂CH₂CH₃",
+      "CH3(CH2)3COO(CH2)3CH3",
+      "CH₃(CH₂)₃COO(CH₂)₃CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂CH₂CH₂COOCH₂CH₂CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 199,
+   "text": "Give the condensed structural formula of 2-methylbutanoic acid.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2CH(CH3)COOH",
+      "CH₃CH₂CH(CH₃)COOH"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂CH(CH₃)COOH",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 200,
+   "text": "Give the condensed structural formula of octan-4-one.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2CH2COCH2CH2CH2CH3",
+      "CH₃CH₂CH₂COCH₂CH₂CH₂CH₃",
+      "CH3(CH2)2CO(CH2)3CH3",
+      "CH₃(CH₂)₂CO(CH₂)₃CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂CH₂COCH₂CH₂CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 201,
+   "text": "Give the IUPAC name of the compound shown.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "3-ethylhexan-2-one",
+      "3 ethylhexan 2 one",
+      "3-ethyl-2-hexanone",
+      "3 ethyl 2 hexanone"
+     ]
+    }
+   ],
+   "solution": "3-ethylhexan-2-one",
+   "diagramType": "image",
+   "image": "pspicture/febf0ef7e0a4e443625e132edff7e66b.png"
+  },
+  {
+   "id": 202,
+   "text": "Give the IUPAC name of CH₃CH₂CH₂CHO.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "butanal"
+     ]
+    }
+   ],
+   "solution": "butanal"
+  },
+  {
+   "id": 203,
+   "text": "Give the IUPAC name of the compound shown.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "propyl ethanoate",
+      "propylethanoate"
+     ]
+    }
+   ],
+   "solution": "propyl ethanoate",
+   "diagramType": "image",
+   "image": "pspicture/789fbdc62d9ce301f90e1d3cde5bc4c6.png"
+  },
+  {
+   "id": 204,
+   "text": "Give the IUPAC name of HCOOH.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "methanoic acid",
+      "methanoicacid"
+     ]
+    }
+   ],
+   "solution": "methanoic acid"
+  },
+  {
+   "id": 205,
+   "text": "Give the functional group (homologous series) of each compound.",
+   "fields": [
+    {
+     "id": "a",
+     "label": "propanoic acid",
+     "type": "choice",
+     "accepted": [
+      "carboxylic acid"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "2-chloroethane",
+     "type": "choice",
+     "accepted": [
+      "haloalkane"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "1-octanal",
+     "type": "choice",
+     "accepted": [
+      "aldehyde"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    },
+    {
+     "id": "d",
+     "label": "3-heptyne",
+     "type": "choice",
+     "accepted": [
+      "alkyne"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    },
+    {
+     "id": "e",
+     "label": "butanone",
+     "type": "choice",
+     "accepted": [
+      "ketone"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    },
+    {
+     "id": "f",
+     "label": "3-hexene",
+     "type": "choice",
+     "accepted": [
+      "alkene"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    },
+    {
+     "id": "g",
+     "label": "1-hexanol",
+     "type": "choice",
+     "accepted": [
+      "alcohol"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    },
+    {
+     "id": "h",
+     "label": "methyl pentanoate",
+     "type": "choice",
+     "accepted": [
+      "ester"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    }
+   ],
+   "solution": "propanoic acid: carboxylic acid; 2-chloroethane: haloalkane; 1-octanal: aldehyde; 3-heptyne: alkyne; butanone: ketone; 3-hexene: alkene; 1-hexanol: alcohol; methyl pentanoate: ester",
+   "review": "Matching table turned into one choice per compound."
+  },
+  {
+   "id": 206,
+   "text": "How many carbon atoms does each compound have?",
+   "fields": [
+    {
+     "id": "a",
+     "label": "propanoic acid",
+     "type": "decimal",
+     "accepted": [
+      "3"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "2-chloroethane",
+     "type": "decimal",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "1-octanal",
+     "type": "decimal",
+     "accepted": [
+      "8"
+     ]
+    },
+    {
+     "id": "d",
+     "label": "3-heptyne",
+     "type": "decimal",
+     "accepted": [
+      "7"
+     ]
+    },
+    {
+     "id": "e",
+     "label": "butanone",
+     "type": "decimal",
+     "accepted": [
+      "4"
+     ]
+    },
+    {
+     "id": "f",
+     "label": "3-hexene",
+     "type": "decimal",
+     "accepted": [
+      "6"
+     ]
+    },
+    {
+     "id": "g",
+     "label": "1-hexanol",
+     "type": "decimal",
+     "accepted": [
+      "6"
+     ]
+    },
+    {
+     "id": "h",
+     "label": "methyl pentanoate",
+     "type": "decimal",
+     "accepted": [
+      "6"
+     ]
+    }
+   ],
+   "solution": "3, 2, 8, 7, 4, 6, 6, 6"
+  },
+  {
+   "id": 207,
+   "text": "Match each IUPAC name to its condensed structural formula.",
+   "fields": [
+    {
+     "id": "a",
+     "label": "propane",
+     "type": "choice",
+     "accepted": [
+      "CH₃CH₂CH₃"
+     ],
+     "options": [
+      "CH₃CCH",
+      "CH₃CH(I)CH₃",
+      "CH₃CHCH₂",
+      "CH₃CH₂CHO",
+      "CH₃CH₂CH₃",
+      "CH₃CH₂COOH",
+      "CH₃COCH₃",
+      "HCOOCH₂CH₃"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "propyne",
+     "type": "choice",
+     "accepted": [
+      "CH₃CCH"
+     ],
+     "options": [
+      "CH₃CCH",
+      "CH₃CH(I)CH₃",
+      "CH₃CHCH₂",
+      "CH₃CH₂CHO",
+      "CH₃CH₂CH₃",
+      "CH₃CH₂COOH",
+      "CH₃COCH₃",
+      "HCOOCH₂CH₃"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "propanone",
+     "type": "choice",
+     "accepted": [
+      "CH₃COCH₃"
+     ],
+     "options": [
+      "CH₃CCH",
+      "CH₃CH(I)CH₃",
+      "CH₃CHCH₂",
+      "CH₃CH₂CHO",
+      "CH₃CH₂CH₃",
+      "CH₃CH₂COOH",
+      "CH₃COCH₃",
+      "HCOOCH₂CH₃"
+     ]
+    },
+    {
+     "id": "d",
+     "label": "propanoic acid",
+     "type": "choice",
+     "accepted": [
+      "CH₃CH₂COOH"
+     ],
+     "options": [
+      "CH₃CCH",
+      "CH₃CH(I)CH₃",
+      "CH₃CHCH₂",
+      "CH₃CH₂CHO",
+      "CH₃CH₂CH₃",
+      "CH₃CH₂COOH",
+      "CH₃COCH₃",
+      "HCOOCH₂CH₃"
+     ]
+    },
+    {
+     "id": "e",
+     "label": "2-iodopropane",
+     "type": "choice",
+     "accepted": [
+      "CH₃CH(I)CH₃"
+     ],
+     "options": [
+      "CH₃CCH",
+      "CH₃CH(I)CH₃",
+      "CH₃CHCH₂",
+      "CH₃CH₂CHO",
+      "CH₃CH₂CH₃",
+      "CH₃CH₂COOH",
+      "CH₃COCH₃",
+      "HCOOCH₂CH₃"
+     ]
+    },
+    {
+     "id": "f",
+     "label": "ethyl methanoate",
+     "type": "choice",
+     "accepted": [
+      "HCOOCH₂CH₃"
+     ],
+     "options": [
+      "CH₃CCH",
+      "CH₃CH(I)CH₃",
+      "CH₃CHCH₂",
+      "CH₃CH₂CHO",
+      "CH₃CH₂CH₃",
+      "CH₃CH₂COOH",
+      "CH₃COCH₃",
+      "HCOOCH₂CH₃"
+     ]
+    },
+    {
+     "id": "g",
+     "label": "propene",
+     "type": "choice",
+     "accepted": [
+      "CH₃CHCH₂"
+     ],
+     "options": [
+      "CH₃CCH",
+      "CH₃CH(I)CH₃",
+      "CH₃CHCH₂",
+      "CH₃CH₂CHO",
+      "CH₃CH₂CH₃",
+      "CH₃CH₂COOH",
+      "CH₃COCH₃",
+      "HCOOCH₂CH₃"
+     ]
+    },
+    {
+     "id": "h",
+     "label": "propanal",
+     "type": "choice",
+     "accepted": [
+      "CH₃CH₂CHO"
+     ],
+     "options": [
+      "CH₃CCH",
+      "CH₃CH(I)CH₃",
+      "CH₃CHCH₂",
+      "CH₃CH₂CHO",
+      "CH₃CH₂CH₃",
+      "CH₃CH₂COOH",
+      "CH₃COCH₃",
+      "HCOOCH₂CH₃"
+     ]
+    }
+   ],
+   "solution": "propane: CH₃CH₂CH₃; propyne: CH₃CCH; propanone: CH₃COCH₃; propanoic acid: CH₃CH₂COOH; 2-iodopropane: CH₃CH(I)CH₃; ethyl methanoate: HCOOCH₂CH₃; propene: CH₃CHCH₂; propanal: CH₃CH₂CHO",
+   "review": "Structure column omitted; students match name to condensed formula."
+  },
+  {
+   "id": 208,
+   "text": "Fill in the gaps.",
+   "fields": [
+    {
+     "id": "a",
+     "label": "IUPAC name of CH₃CH₂CH₂CHO",
+     "type": "text",
+     "accepted": [
+      "butanal"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "Functional group family of ethanol",
+     "type": "choice",
+     "accepted": [
+      "alcohol"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "IUPAC name of CH₃CH₂CH(CH₃)CH₂COOH",
+     "type": "text",
+     "accepted": [
+      "3-methylpentanoic acid",
+      "3 methylpentanoic acid",
+      "3-methylpentanoicacid"
+     ]
+    },
+    {
+     "id": "d",
+     "label": "Condensed formula of 2-methylpent-2-ene",
+     "type": "text",
+     "accepted": [
+      "CH3C(CH3)=CHCH2CH3",
+      "CH₃C(CH₃)=CHCH₂CH₃",
+      "CH3C(CH3)CHCH2CH3",
+      "CH₃C(CH₃)CHCH₂CH₃",
+      "(CH3)2C=CHCH2CH3",
+      "(CH₃)₂C=CHCH₂CH₃",
+      "(CH3)2CCHCH2CH3",
+      "(CH₃)₂CCHCH₂CH₃"
+     ]
+    },
+    {
+     "id": "e",
+     "label": "IUPAC name of CH₃COOCH₂CH₂CH₃",
+     "type": "text",
+     "accepted": [
+      "propyl ethanoate",
+      "propylethanoate"
+     ]
+    },
+    {
+     "id": "g",
+     "label": "Condensed formula of butanone",
+     "type": "text",
+     "accepted": [
+      "CH3COCH2CH3",
+      "CH₃COCH₂CH₃",
+      "CH3CH2COCH3",
+      "CH₃CH₂COCH₃"
+     ]
+    },
+    {
+     "id": "h",
+     "label": "Condensed formula of 1-pentyne",
+     "type": "text",
+     "accepted": [
+      "CH≡CCH2CH2CH3",
+      "CH≡CCH₂CH₂CH₃",
+      "CHCCH2CH2CH3",
+      "CHCCH₂CH₂CH₃",
+      "CH#CCH2CH2CH3",
+      "CH#CCH₂CH₂CH₃",
+      "HC≡CCH2CH2CH3",
+      "HC≡CCH₂CH₂CH₃",
+      "HCCCH2CH2CH3",
+      "HCCCH₂CH₂CH₃",
+      "HC#CCH2CH2CH3",
+      "HC#CCH₂CH₂CH₃"
+     ]
+    },
+    {
+     "id": "i",
+     "label": "IUPAC name of CH₂(Cl)CH₂CH₃",
+     "type": "text",
+     "accepted": [
+      "1-chloropropane",
+      "1 chloropropane"
+     ]
+    }
+   ],
+   "solution": "butanal; alcohol; 3-methylpentanoic acid; CH₃C(CH₃)CHCH₂CH₃; propyl ethanoate; CH₃COCH₂CH₃; CHCCH₂CH₂CH₃; 1-chloropropane",
+   "review": "Gap-filling table reduced to typed and choice fields; the alkane row is omitted."
+  },
+  {
+   "id": 209,
+   "text": "Why is the boiling point of hex-1-ene much lower than that of propanoic acid?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "Propanoic acid has hydrogen bonds, much stronger than the induced dipole forces in hex-1-ene"
+     ],
+     "options": [
+      "Propanoic acid has hydrogen bonds, much stronger than the induced dipole forces in hex-1-ene",
+      "Hex-1-ene has hydrogen bonds, which are weak",
+      "Hex-1-ene molecules have a much greater molecular mass",
+      "Propanoic acid has weaker intermolecular forces"
+     ]
+    }
+   ],
+   "solution": "Propanoic acid has hydrogen bonds, much stronger than the induced dipole forces in hex-1-ene"
+  },
+  {
+   "id": 210,
+   "text": "Why does water evaporate more slowly than propanone?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "Water has hydrogen bonds, stronger than propanone's dipole-dipole forces"
+     ],
+     "options": [
+      "Water has only induced dipole forces",
+      "Water molecules are much heavier than propanone molecules",
+      "Water has hydrogen bonds, stronger than propanone's dipole-dipole forces",
+      "Propanone has hydrogen bonds and water does not"
+     ]
+    }
+   ],
+   "solution": "Water has hydrogen bonds, stronger than propanone's dipole-dipole forces"
+  },
+  {
+   "id": 211,
+   "text": "Boiling points: A ethane −89,0 °C; B ethanol 78,4 °C; C ethanoic acid 118,5 °C. Which compound is a gas at room temperature?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "ethane"
+     ],
+     "options": [
+      "ethanol",
+      "ethane",
+      "ethanoic acid"
+     ]
+    }
+   ],
+   "solution": "ethane"
+  },
+  {
+   "id": 212,
+   "text": "Boiling points: A ethane −89,0 °C; B ethanol 78,4 °C; C ethanoic acid 118,5 °C. Name the main type of intermolecular force in each.",
+   "fields": [
+    {
+     "id": "A",
+     "label": "A (ethane)",
+     "type": "choice",
+     "accepted": [
+      "induced dipole forces"
+     ],
+     "options": [
+      "induced dipole forces",
+      "dipole-dipole forces",
+      "hydrogen bonding"
+     ]
+    },
+    {
+     "id": "B",
+     "label": "B (ethanol)",
+     "type": "choice",
+     "accepted": [
+      "hydrogen bonding"
+     ],
+     "options": [
+      "induced dipole forces",
+      "dipole-dipole forces",
+      "hydrogen bonding"
+     ]
+    },
+    {
+     "id": "C",
+     "label": "C (ethanoic acid)",
+     "type": "choice",
+     "accepted": [
+      "hydrogen bonding"
+     ],
+     "options": [
+      "induced dipole forces",
+      "dipole-dipole forces",
+      "hydrogen bonding"
+     ]
+    }
+   ],
+   "solution": "A induced dipole; B and C hydrogen bonding"
+  },
+  {
+   "id": 213,
+   "text": "Boiling points: A ethane −89,0 °C; B ethanol 78,4 °C; C ethanoic acid 118,5 °C. Why does ethanol boil higher than ethane?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "Ethanol has hydrogen bonding, stronger than ethane's induced dipole forces"
+     ],
+     "options": [
+      "Ethane has stronger forces than ethanol",
+      "Ethanol has fewer electrons than ethane",
+      "Ethanol has hydrogen bonding, stronger than ethane's induced dipole forces",
+      "Ethane has hydrogen bonding"
+     ]
+    }
+   ],
+   "solution": "Ethanol has hydrogen bonding, stronger than ethane's induced dipole forces"
+  },
+  {
+   "id": 214,
+   "text": "Boiling points: A ethane −89,0 °C; B ethanol 78,4 °C; C ethanoic acid 118,5 °C. Why does ethanoic acid boil higher than ethanol?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "Ethanoic acid can form two hydrogen bonds per pair of molecules (a dimer)"
+     ],
+     "options": [
+      "Ethanol has a greater molecular mass",
+      "Ethanoic acid has only induced dipole forces",
+      "Ethanoic acid can form two hydrogen bonds per pair of molecules (a dimer)",
+      "Ethanol cannot form hydrogen bonds"
+     ]
+    }
+   ],
+   "solution": "Ethanoic acid can form two hydrogen bonds per pair of molecules (a dimer)"
+  },
+  {
+   "id": 215,
+   "text": "Boiling points: A ethane −89,0 °C; B ethanol 78,4 °C; C ethanoic acid 118,5 °C. Give the condensed structural formula of A, B and C.",
+   "fields": [
+    {
+     "id": "A",
+     "label": "A (ethane)",
+     "type": "text",
+     "accepted": [
+      "CH3CH3",
+      "CH₃CH₃"
+     ]
+    },
+    {
+     "id": "B",
+     "label": "B (ethanol)",
+     "type": "text",
+     "accepted": [
+      "CH3CH2OH",
+      "CH₃CH₂OH",
+      "C2H5OH",
+      "C₂H₅OH"
+     ]
+    },
+    {
+     "id": "C",
+     "label": "C (ethanoic acid)",
+     "type": "text",
+     "accepted": [
+      "CH3COOH",
+      "CH₃COOH"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₃, CH₃CH₂OH, CH₃COOH"
+  },
+  {
+   "id": 216,
+   "text": "Which container (A or B) holds the compound with the higher vapour pressure, and why?",
+   "fields": [
+    {
+     "id": "container",
+     "label": "Container",
+     "type": "choice",
+     "accepted": [
+      "B"
+     ],
+     "options": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "id": "reason",
+     "label": "Reason",
+     "type": "choice",
+     "accepted": [
+      "More of its molecules are in the vapour phase"
+     ],
+     "options": [
+      "Its molecules are a different colour",
+      "More of its molecules are in the vapour phase",
+      "Fewer of its molecules are in the vapour phase"
+     ]
+    }
+   ],
+   "solution": "B: more molecules in the vapour phase.",
+   "diagramType": "image",
+   "image": "pspicture/17f73aed2eced6437259bc897eb85308.png"
+  },
+  {
+   "id": 217,
+   "text": "Give the condensed structural formula of propanoic acid.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2COOH",
+      "CH₃CH₂COOH"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂COOH",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 218,
+   "text": "Give the condensed structural formula of butan-1-ol.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH2(OH)CH2CH2CH3",
+      "CH₂(OH)CH₂CH₂CH₃",
+      "CH3CH2CH2CH2OH",
+      "CH₃CH₂CH₂CH₂OH"
+     ]
+    }
+   ],
+   "solution": "CH₂(OH)CH₂CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 219,
+   "text": "At 20 °C propanoic acid has a vapour pressure of 0,32 kPa and butan-1-ol 0,64 kPa. Why?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "Propanoic acid has two hydrogen-bonding sites, so its intermolecular forces are stronger"
+     ],
+     "options": [
+      "Butan-1-ol has a far smaller molecular mass",
+      "Propanoic acid has no hydrogen bonds",
+      "Propanoic acid has two hydrogen-bonding sites, so its intermolecular forces are stronger",
+      "Butan-1-ol has two hydrogen-bonding sites, so its forces are stronger"
+     ]
+    }
+   ],
+   "solution": "Propanoic acid has two hydrogen-bonding sites, so its intermolecular forces are stronger"
+  },
+  {
+   "id": 220,
+   "text": "At about 25 °C, which of these compounds are gases? Tick all that apply.",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Compounds",
+     "type": "multi",
+     "accepted": [
+      "butane",
+      "but-1-ene"
+     ],
+     "options": [
+      "butane",
+      "but-1-ene",
+      "butan-1-ol",
+      "butanoic acid"
+     ]
+    }
+   ],
+   "solution": "butane, but-1-ene",
+   "review": "The table this question refers to is missing from the source; the compounds are listed from the book's answer context. Please check."
+  },
+  {
+   "id": 221,
+   "text": "At about 25 °C, which of these compounds are liquids? Tick all that apply.",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Compounds",
+     "type": "multi",
+     "accepted": [
+      "butan-1-ol",
+      "butanoic acid"
+     ],
+     "options": [
+      "butane",
+      "but-1-ene",
+      "butan-1-ol",
+      "butanoic acid"
+     ]
+    }
+   ],
+   "solution": "butan-1-ol, butanoic acid",
+   "review": "The table this question refers to is missing from the source; the compounds are listed from the book's answer context. Please check."
+  },
+  {
+   "id": 222,
+   "text": "For an alkane, alkene, alcohol and carboxylic acid with the same number of carbons, which order gives boiling points from highest to lowest?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "carboxylic acid, alcohol, alkane, alkene"
+     ],
+     "options": [
+      "alcohol, carboxylic acid, alkene, alkane",
+      "alkane, alkene, alcohol, carboxylic acid",
+      "carboxylic acid, alcohol, alkane, alkene",
+      "carboxylic acid, alkane, alcohol, alkene"
+     ]
+    }
+   ],
+   "solution": "carboxylic acid, alcohol, alkane, alkene"
+  },
+  {
+   "id": 223,
+   "text": "Why do carboxylic acids have the highest melting and boiling points of these families?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "They form two hydrogen bonds between molecules (dimers)"
+     ],
+     "options": [
+      "They have only induced dipole forces",
+      "They are unsaturated",
+      "They form no hydrogen bonds",
+      "They form two hydrogen bonds between molecules (dimers)"
+     ]
+    }
+   ],
+   "solution": "They form two hydrogen bonds between molecules (dimers)"
+  },
+  {
+   "id": 224,
+   "text": "Complete the missing information about carboxylic acids.",
+   "fields": [
+    {
+     "id": "a",
+     "label": "Condensed formula of formic acid",
+     "type": "text",
+     "accepted": [
+      "HCOOH"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "IUPAC name of vinegar's acid, CH₃COOH",
+     "type": "text",
+     "accepted": [
+      "ethanoic acid",
+      "ethanoicacid"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "IUPAC name of propionic acid",
+     "type": "text",
+     "accepted": [
+      "propanoic acid",
+      "propanoicacid"
+     ]
+    },
+    {
+     "id": "d",
+     "label": "IUPAC name of butyric acid",
+     "type": "text",
+     "accepted": [
+      "butanoic acid",
+      "butanoicacid"
+     ]
+    },
+    {
+     "id": "e",
+     "label": "IUPAC name of CH₃(CH₂)₄COOH (caproic acid)",
+     "type": "text",
+     "accepted": [
+      "hexanoic acid",
+      "hexanoicacid"
+     ]
+    },
+    {
+     "id": "g",
+     "label": "IUPAC name of caprylic acid, CH₃(CH₂)₆COOH",
+     "type": "text",
+     "accepted": [
+      "octanoic acid",
+      "octanoicacid"
+     ]
+    }
+   ],
+   "solution": "HCOOH; ethanoic; propanoic; butanoic; hexanoic; octanoic"
+  },
+  {
+   "id": 225,
+   "text": "Give the condensed structural formula of butyric (butanoic) acid.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3CH2CH2COOH",
+      "CH₃CH₂CH₂COOH",
+      "CH3(CH2)2COOH",
+      "CH₃(CH₂)₂COOH"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂CH₂COOH",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 226,
+   "text": "Give the molecular formula of caprylic acid, CH₃(CH₂)₆COOH.",
+   "fields": [
+    {
+     "id": "molecular",
+     "label": "Molecular formula",
+     "type": "text",
+     "accepted": [
+      "C8H16O2",
+      "C₈H₁₆O₂"
+     ]
+    }
+   ],
+   "solution": "C₈H₁₆O₂"
+  },
+  {
+   "id": 227,
+   "text": "Boiling points (°C) of the straight-chain acids with 1 to 8 carbons: 101; 118,5; 141; 163,5; 186,5; 205,8; 223; 239,7. What would a graph of boiling point against molecular mass look like?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "Points rising roughly along a straight line"
+     ],
+     "options": [
+      "Points falling along a straight line",
+      "Points rising roughly along a straight line",
+      "A horizontal line",
+      "A curve that rises and then falls"
+     ]
+    }
+   ],
+   "solution": "Points rising roughly along a straight line",
+   "review": "Graph drawing turned into choosing its shape."
+  },
+  {
+   "id": 228,
+   "text": "Boiling points (°C) of the straight-chain acids with 1 to 8 carbons: 101; 118,5; 141; 163,5; 186,5; 205,8; 223; 239,7. Describe the trend.",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "Boiling point increases as molecular mass increases"
+     ],
+     "options": [
+      "Boiling point decreases as molecular mass increases",
+      "Boiling point increases as molecular mass increases",
+      "Boiling point does not depend on molecular mass"
+     ]
+    }
+   ],
+   "solution": "Boiling point increases as molecular mass increases"
+  },
+  {
+   "id": 229,
+   "text": "Boiling points (°C) of the straight-chain acids with 1 to 8 carbons: 101; 118,5; 141; 163,5; 186,5; 205,8; 223; 239,7. Suggest a reason for the trend.",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "Longer chains have more surface area, so stronger van der Waals forces"
+     ],
+     "options": [
+      "Longer chains have more surface area, so stronger van der Waals forces",
+      "Longer molecules have fewer electrons",
+      "Covalent bonds get stronger and must break on boiling",
+      "Longer chains lose their hydrogen bonds"
+     ]
+    }
+   ],
+   "solution": "Longer chains have more surface area, so stronger van der Waals forces"
+  },
+  {
+   "id": 230,
+   "text": "At about 25 °C, which of these compounds are gases? Tick all that apply.",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Compounds",
+     "type": "multi",
+     "accepted": [
+      "butane",
+      "butene"
+     ],
+     "options": [
+      "butane",
+      "butene",
+      "pentane",
+      "pentene",
+      "hexane",
+      "hexene"
+     ]
+    }
+   ],
+   "solution": "butane, butene",
+   "review": "The table this question refers to is missing from the source; the compounds are listed from the book's answer context. Please check."
+  },
+  {
+   "id": 231,
+   "text": "At about 25 °C, which of these compounds are liquids? Tick all that apply.",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Compounds",
+     "type": "multi",
+     "accepted": [
+      "pentane",
+      "pentene",
+      "hexane",
+      "hexene"
+     ],
+     "options": [
+      "butane",
+      "butene",
+      "pentane",
+      "pentene",
+      "hexane",
+      "hexene"
+     ]
+    }
+   ],
+   "solution": "pentane, pentene, hexane, hexene",
+   "review": "The table this question refers to is missing from the source; the compounds are listed from the book's answer context. Please check."
+  },
+  {
+   "id": 232,
+   "text": "In the alkanes, what happens to melting and boiling points as the number of carbon atoms increases?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "They increase"
+     ],
+     "options": [
+      "They stay the same",
+      "They decrease",
+      "They increase"
+     ]
+    }
+   ],
+   "solution": "They increase"
+  },
+  {
+   "id": 233,
+   "text": "Why do alkane boiling points rise with chain length?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "Larger surface area gives stronger intermolecular forces"
+     ],
+     "options": [
+      "Larger surface area gives stronger intermolecular forces",
+      "More hydrogen bonds form",
+      "The molecules become polar",
+      "The covalent bonds become stronger"
+     ]
+    }
+   ],
+   "solution": "Larger surface area gives stronger intermolecular forces"
+  },
+  {
+   "id": 234,
+   "text": "Rank these alkanes by boiling point: 1 = lowest, 6 = highest.",
+   "fields": [
+    {
+     "id": "propane",
+     "label": "propane",
+     "type": "decimal",
+     "accepted": [
+      "3"
+     ]
+    },
+    {
+     "id": "hexane",
+     "label": "hexane",
+     "type": "decimal",
+     "accepted": [
+      "5"
+     ]
+    },
+    {
+     "id": "methane",
+     "label": "methane",
+     "type": "decimal",
+     "accepted": [
+      "1"
+     ]
+    },
+    {
+     "id": "octane",
+     "label": "octane",
+     "type": "decimal",
+     "accepted": [
+      "6"
+     ]
+    },
+    {
+     "id": "butane",
+     "label": "butane",
+     "type": "decimal",
+     "accepted": [
+      "4"
+     ]
+    },
+    {
+     "id": "ethane",
+     "label": "ethane",
+     "type": "decimal",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "methane 1, ethane 2, propane 3, butane 4, hexane 5, octane 6"
+  },
+  {
+   "id": 235,
+   "text": "Give the condensed structural formula of but-2-yne.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3C≡CCH3",
+      "CH₃C≡CCH₃",
+      "CH3CCCH3",
+      "CH₃CCCH₃",
+      "CH3C#CCH3",
+      "CH₃C#CCH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃C≡CCH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 236,
+   "text": "Give the condensed structural formula of hex-2-yne.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3C≡CCH2CH2CH3",
+      "CH₃C≡CCH₂CH₂CH₃",
+      "CH3CCCH2CH2CH3",
+      "CH₃CCCH₂CH₂CH₃",
+      "CH3C#CCH2CH2CH3",
+      "CH₃C#CCH₂CH₂CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃C≡CCH₂CH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 237,
+   "text": "Give the condensed structural formula of pent-2-yne.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Condensed structural formula",
+     "type": "text",
+     "accepted": [
+      "CH3C≡CCH2CH3",
+      "CH₃C≡CCH₂CH₃",
+      "CH3CCCH2CH3",
+      "CH₃CCCH₂CH₃",
+      "CH3C#CCH2CH3",
+      "CH₃C#CCH₂CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃C≡CCH₂CH₃",
+   "review": "Asks for the condensed formula, since a drawing cannot be typed."
+  },
+  {
+   "id": 238,
+   "text": "Of but-2-yne, hex-2-yne and pent-2-yne, which has the highest viscosity?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "hex-2-yne"
+     ],
+     "options": [
+      "but-2-yne",
+      "hex-2-yne",
+      "pent-2-yne"
+     ]
+    }
+   ],
+   "solution": "hex-2-yne: longest chain, strongest van der Waals forces."
+  },
+  {
+   "id": 239,
+   "text": "Compound 1 is CH₃CH₂CH₂CH₂Cl (boiling point 78 °C). Compound 2 is (CH₃)₃CCl (boiling point 51 °C). Give the IUPAC name of each.",
+   "fields": [
+    {
+     "id": "a",
+     "label": "Compound 1",
+     "type": "text",
+     "accepted": [
+      "1-chlorobutane",
+      "1 chlorobutane"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "Compound 2",
+     "type": "text",
+     "accepted": [
+      "2-chloro-2-methylpropane",
+      "2 chloro 2 methylpropane"
+     ]
+    }
+   ],
+   "solution": "1-chlorobutane; 2-chloro-2-methylpropane"
+  },
+  {
+   "id": 240,
+   "text": "Compound 1 is CH₃CH₂CH₂CH₂Cl (boiling point 78 °C). Compound 2 is (CH₃)₃CCl (boiling point 51 °C). Explain the difference in boiling points.",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "Compound 2 is branched, with less surface area and weaker intermolecular forces"
+     ],
+     "options": [
+      "Compound 1 is branched, so its forces are stronger",
+      "Compound 2 has a much smaller molecular mass",
+      "Compound 2 is branched, with less surface area and weaker intermolecular forces",
+      "Compound 2 has hydrogen bonds, which are weaker"
+     ]
+    }
+   ],
+   "solution": "Compound 2 is branched, with less surface area and weaker intermolecular forces",
+   "review": "The book says 'melting points' but the data are boiling points."
+  },
+  {
+   "id": 241,
+   "text": "C₆H₁₄ has five isomers. Give the condensed structural formula of each of these two.",
+   "fields": [
+    {
+     "id": "a",
+     "label": "2-methylpentane",
+     "type": "text",
+     "accepted": [
+      "CH3CH(CH3)CH2CH2CH3",
+      "CH₃CH(CH₃)CH₂CH₂CH₃",
+      "(CH3)2CHCH2CH2CH3",
+      "(CH₃)₂CHCH₂CH₂CH₃",
+      "CH3CH2CH2CH(CH3)CH3",
+      "CH₃CH₂CH₂CH(CH₃)CH₃"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "2,2-dimethylbutane",
+     "type": "text",
+     "accepted": [
+      "CH3C(CH3)2CH2CH3",
+      "CH₃C(CH₃)₂CH₂CH₃",
+      "(CH3)3CCH2CH3",
+      "(CH₃)₃CCH₂CH₃",
+      "CH3CH2C(CH3)3",
+      "CH₃CH₂C(CH₃)₃",
+      "CH3CH2C(CH3)2CH3",
+      "CH₃CH₂C(CH₃)₂CH₃"
+     ]
+    }
+   ],
+   "solution": "CH₃CH(CH₃)CH₂CH₂CH₃ and CH₃C(CH₃)₂CH₂CH₃"
+  },
+  {
+   "id": 242,
+   "text": "Two isomers of C₆H₁₄ are 2-methylpentane and 2,2-dimethylbutane. Tick the other three.",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Isomers",
+     "type": "multi",
+     "accepted": [
+      "hexane",
+      "3-methylpentane",
+      "2,3-dimethylbutane"
+     ],
+     "options": [
+      "hexane",
+      "3-methylpentane",
+      "2,3-dimethylbutane",
+      "3-ethylpentane",
+      "2-methylhexane",
+      "cyclohexane"
+     ]
+    }
+   ],
+   "solution": "hexane, 3-methylpentane, 2,3-dimethylbutane"
+  },
+  {
+   "id": 243,
+   "text": "Give the semi-structural (condensed) formula of each isomer.",
+   "fields": [
+    {
+     "id": "a",
+     "label": "hexane",
+     "type": "text",
+     "accepted": [
+      "CH3CH2CH2CH2CH2CH3",
+      "CH₃CH₂CH₂CH₂CH₂CH₃",
+      "CH3(CH2)4CH3",
+      "CH₃(CH₂)₄CH₃"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "3-methylpentane",
+     "type": "text",
+     "accepted": [
+      "CH3CH2CH(CH3)CH2CH3",
+      "CH₃CH₂CH(CH₃)CH₂CH₃"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "2,3-dimethylbutane",
+     "type": "text",
+     "accepted": [
+      "CH3CH(CH3)CH(CH3)CH3",
+      "CH₃CH(CH₃)CH(CH₃)CH₃",
+      "(CH3)2CHCH(CH3)2",
+      "(CH₃)₂CHCH(CH₃)₂"
+     ]
+    }
+   ],
+   "solution": "See condensed formulae."
+  },
+  {
+   "id": 244,
+   "text": "The melting points of hexane, 3-methylpentane and 2,3-dimethylbutane are −118, −95 and −130 °C. Assign them.",
+   "fields": [
+    {
+     "id": "a",
+     "label": "hexane",
+     "type": "choice",
+     "accepted": [
+      "-95 °C"
+     ],
+     "options": [
+      "-118 °C",
+      "-95 °C",
+      "-130 °C"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "3-methylpentane",
+     "type": "choice",
+     "accepted": [
+      "-118 °C"
+     ],
+     "options": [
+      "-118 °C",
+      "-95 °C",
+      "-130 °C"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "2,3-dimethylbutane",
+     "type": "choice",
+     "accepted": [
+      "-130 °C"
+     ],
+     "options": [
+      "-118 °C",
+      "-95 °C",
+      "-130 °C"
+     ]
+    }
+   ],
+   "solution": "The most branched has the weakest forces and lowest melting point.",
+   "review": "Follows the book's values; have a teacher check them against a data table."
+  },
+  {
+   "id": 245,
+   "text": "Data: A is CH₃CH₂CH₃ (44,08 g·mol⁻¹, −42 °C); B is CH₃CHO (44,04 g·mol⁻¹, 20 °C); C is CH₃CH₂OH (46,06 g·mol⁻¹, 78 °C). Is A saturated or unsaturated, and why?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "Saturated, because it has only single carbon–carbon bonds"
+     ],
+     "options": [
+      "Saturated, because it has only single carbon–carbon bonds",
+      "Saturated, because it contains oxygen",
+      "Unsaturated, because it has only single bonds",
+      "Unsaturated, because it has a double bond"
+     ]
+    }
+   ],
+   "solution": "Saturated"
+  },
+  {
+   "id": 246,
+   "text": "Data: A is CH₃CH₂CH₃ (44,08 g·mol⁻¹, −42 °C); B is CH₃CHO (44,04 g·mol⁻¹, 20 °C); C is CH₃CH₂OH (46,06 g·mol⁻¹, 78 °C). To which homologous series does B belong?",
+   "fields": [
+    {
+     "id": "series",
+     "label": "Homologous series",
+     "type": "choice",
+     "accepted": [
+      "aldehyde"
+     ],
+     "options": [
+      "alkane",
+      "alkene",
+      "alkyne",
+      "alcohol",
+      "aldehyde",
+      "ketone",
+      "carboxylic acid",
+      "ester",
+      "haloalkane"
+     ]
+    }
+   ],
+   "solution": "Aldehydes"
+  },
+  {
+   "id": 247,
+   "text": "Data: A is CH₃CH₂CH₃ (44,08 g·mol⁻¹, −42 °C); B is CH₃CHO (44,04 g·mol⁻¹, 20 °C); C is CH₃CH₂OH (46,06 g·mol⁻¹, 78 °C). Give the IUPAC name of B.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "ethanal"
+     ]
+    }
+   ],
+   "solution": "ethanal"
+  },
+  {
+   "id": 248,
+   "text": "Data: A is CH₃CH₂CH₃ (44,08 g·mol⁻¹, −42 °C); B is CH₃CHO (44,04 g·mol⁻¹, 20 °C); C is CH₃CH₂OH (46,06 g·mol⁻¹, 78 °C). Give the IUPAC name of C.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "ethanol"
+     ]
+    }
+   ],
+   "solution": "ethanol"
+  },
+  {
+   "id": 249,
+   "text": "Data: A is CH₃CH₂CH₃ (44,08 g·mol⁻¹, −42 °C); B is CH₃CHO (44,04 g·mol⁻¹, 20 °C); C is CH₃CH₂OH (46,06 g·mol⁻¹, 78 °C). Explain the difference in boiling points of A and C.",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "C has hydrogen bonds; A has only weak van der Waals forces"
+     ],
+     "options": [
+      "C has a far stronger set of covalent bonds that break on boiling",
+      "A has hydrogen bonds; C has only weak van der Waals forces",
+      "C has hydrogen bonds; A has only weak van der Waals forces",
+      "A has a much larger molecular mass"
+     ]
+    }
+   ],
+   "solution": "C has hydrogen bonds; A has only weak van der Waals forces"
+  },
+  {
+   "id": 250,
+   "text": "Data: A is CH₃CH₂CH₃ (44,08 g·mol⁻¹, −42 °C); B is CH₃CHO (44,04 g·mol⁻¹, 20 °C); C is CH₃CH₂OH (46,06 g·mol⁻¹, 78 °C). Which of B or C has the higher vapour pressure at the same temperature, and why?",
+   "fields": [
+    {
+     "id": "compound",
+     "label": "Compound",
+     "type": "choice",
+     "accepted": [
+      "B"
+     ],
+     "options": [
+      "B",
+      "C"
+     ]
+    },
+    {
+     "id": "reason",
+     "label": "Reason",
+     "type": "choice",
+     "accepted": [
+      "It has weaker intermolecular forces (lower boiling point)"
+     ],
+     "options": [
+      "It has a higher boiling point",
+      "It has weaker intermolecular forces (lower boiling point)",
+      "It has stronger intermolecular forces"
+     ]
+    }
+   ],
+   "solution": "B, because its forces are weaker."
+  },
+  {
+   "id": 251,
+   "text": "Give the IUPAC name of the compound shown (boiling point 118 °C).",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "butan-1-ol",
+      "butan 1 ol",
+      "1-butanol",
+      "1 butanol"
+     ]
+    }
+   ],
+   "solution": "butan-1-ol",
+   "diagramType": "image",
+   "image": "pspicture/e9794606d4eab7ff5544b079e4c12d16.png"
+  },
+  {
+   "id": 252,
+   "text": "Give the IUPAC name of the compound shown (boiling point 99 °C).",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "butan-2-ol",
+      "butan 2 ol",
+      "2-butanol",
+      "2 butanol"
+     ]
+    }
+   ],
+   "solution": "butan-2-ol",
+   "diagramType": "image",
+   "image": "pspicture/8279f424e536c7ea7bb3fad7ffcf07e1.png"
+  },
+  {
+   "id": 253,
+   "text": "Give the IUPAC name of the compound shown (boiling point 82,5 °C).",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "2-methylpropan-2-ol",
+      "2 methylpropan 2 ol",
+      "2-methyl-2-propanol",
+      "2 methyl 2 propanol"
+     ]
+    }
+   ],
+   "solution": "2-methylpropan-2-ol",
+   "diagramType": "image",
+   "image": "pspicture/1157f661f4e67870b903d512cc59e5dd.png"
+  },
+  {
+   "id": 254,
+   "text": "Butan-1-ol boils at 118 °C, butan-2-ol at 99 °C and 2-methylpropan-2-ol at 82,5 °C. Why?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "The more crowded the OH group, the harder it is to hydrogen bond, so less energy is needed"
+     ],
+     "options": [
+      "Only butan-1-ol can form hydrogen bonds",
+      "Branched molecules have more surface area",
+      "The more crowded the OH group, the harder it is to hydrogen bond, so less energy is needed",
+      "The three alcohols have very different molecular masses"
+     ]
+    }
+   ],
+   "solution": "The more crowded the OH group, the harder it is to hydrogen bond, so less energy is needed"
+  },
+  {
+   "id": 255,
+   "text": "Balance the complete combustion of C₃H₈: a C₃H₈(g) + b O₂(g) → c CO₂(g) + d H₂O(g). Use the smallest whole numbers.",
+   "fields": [
+    {
+     "id": "a",
+     "label": "a",
+     "type": "decimal",
+     "accepted": [
+      "1"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "b",
+     "type": "decimal",
+     "accepted": [
+      "5"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "c",
+     "type": "decimal",
+     "accepted": [
+      "3"
+     ]
+    },
+    {
+     "id": "d",
+     "label": "d",
+     "type": "decimal",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "1 C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O"
+  },
+  {
+   "id": 256,
+   "text": "Balance the complete combustion of C₇H₁₆: a C₇H₁₆(l) + b O₂(g) → c CO₂(g) + d H₂O(g). Use the smallest whole numbers.",
+   "fields": [
+    {
+     "id": "a",
+     "label": "a",
+     "type": "decimal",
+     "accepted": [
+      "1"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "b",
+     "type": "decimal",
+     "accepted": [
+      "11"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "c",
+     "type": "decimal",
+     "accepted": [
+      "7"
+     ]
+    },
+    {
+     "id": "d",
+     "label": "d",
+     "type": "decimal",
+     "accepted": [
+      "8"
+     ]
+    }
+   ],
+   "solution": "1 C₇H₁₆ + 11 O₂ → 7 CO₂ + 8 H₂O"
+  },
+  {
+   "id": 257,
+   "text": "Balance the complete combustion of C₂H₆: a C₂H₆(g) + b O₂(g) → c CO₂(g) + d H₂O(g). Use the smallest whole numbers.",
+   "fields": [
+    {
+     "id": "a",
+     "label": "a",
+     "type": "decimal",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "b",
+     "type": "decimal",
+     "accepted": [
+      "7"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "c",
+     "type": "decimal",
+     "accepted": [
+      "4"
+     ]
+    },
+    {
+     "id": "d",
+     "label": "d",
+     "type": "decimal",
+     "accepted": [
+      "6"
+     ]
+    }
+   ],
+   "solution": "2 C₂H₆ + 7 O₂ → 4 CO₂ + 6 H₂O"
+  },
+  {
+   "id": 258,
+   "text": "Balance the complete combustion of C₈H₁₈: a C₈H₁₈(l) + b O₂(g) → c CO₂(g) + d H₂O(g). Use the smallest whole numbers.",
+   "fields": [
+    {
+     "id": "a",
+     "label": "a",
+     "type": "decimal",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "b",
+     "type": "decimal",
+     "accepted": [
+      "25"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "c",
+     "type": "decimal",
+     "accepted": [
+      "16"
+     ]
+    },
+    {
+     "id": "d",
+     "label": "d",
+     "type": "decimal",
+     "accepted": [
+      "18"
+     ]
+    }
+   ],
+   "solution": "2 C₈H₁₈ + 25 O₂ → 16 CO₂ + 18 H₂O"
+  },
+  {
+   "id": 259,
+   "text": "Balance the complete combustion of C₅H₁₂: a C₅H₁₂(l) + b O₂(g) → c CO₂(g) + d H₂O(g). Use the smallest whole numbers.",
+   "fields": [
+    {
+     "id": "a",
+     "label": "a",
+     "type": "decimal",
+     "accepted": [
+      "1"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "b",
+     "type": "decimal",
+     "accepted": [
+      "8"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "c",
+     "type": "decimal",
+     "accepted": [
+      "5"
+     ]
+    },
+    {
+     "id": "d",
+     "label": "d",
+     "type": "decimal",
+     "accepted": [
+      "6"
+     ]
+    }
+   ],
+   "solution": "1 C₅H₁₂ + 8 O₂ → 5 CO₂ + 6 H₂O"
+  },
+  {
+   "id": 260,
+   "text": "Balance the complete combustion of C₆H₁₄: a C₆H₁₄(l) + b O₂(g) → c CO₂(g) + d H₂O(g). Use the smallest whole numbers.",
+   "fields": [
+    {
+     "id": "a",
+     "label": "a",
+     "type": "decimal",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "b",
+     "type": "decimal",
+     "accepted": [
+      "19"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "c",
+     "type": "decimal",
+     "accepted": [
+      "12"
+     ]
+    },
+    {
+     "id": "d",
+     "label": "d",
+     "type": "decimal",
+     "accepted": [
+      "14"
+     ]
+    }
+   ],
+   "solution": "2 C₆H₁₄ + 19 O₂ → 12 CO₂ + 14 H₂O"
+  },
+  {
+   "id": 261,
+   "text": "Balance the complete combustion of C₄H₁₀: a C₄H₁₀(g) + b O₂(g) → c CO₂(g) + d H₂O(g). Use the smallest whole numbers.",
+   "fields": [
+    {
+     "id": "a",
+     "label": "a",
+     "type": "decimal",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "b",
+     "type": "decimal",
+     "accepted": [
+      "13"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "c",
+     "type": "decimal",
+     "accepted": [
+      "8"
+     ]
+    },
+    {
+     "id": "d",
+     "label": "d",
+     "type": "decimal",
+     "accepted": [
+      "10"
+     ]
+    }
+   ],
+   "solution": "2 C₄H₁₀ + 13 O₂ → 8 CO₂ + 10 H₂O"
+  },
+  {
+   "id": 262,
+   "text": "Is the combustion of alkanes exothermic or endothermic, and what does that mean?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "Exothermic: energy is released"
+     ],
+     "options": [
+      "Exothermic: energy is absorbed",
+      "Exothermic: energy is released",
+      "Endothermic: energy is absorbed",
+      "Endothermic: energy is released"
+     ]
+    }
+   ],
+   "solution": "Exothermic: energy is released."
+  },
+  {
+   "id": 263,
+   "text": "Give the IUPAC name of the ester formed when ethanoic acid reacts with methanol.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "methyl ethanoate",
+      "methylethanoate"
+     ]
+    }
+   ],
+   "solution": "methyl ethanoate"
+  },
+  {
+   "id": 264,
+   "text": "Give the IUPAC name of the ester formed when ethanoic acid reacts with octanol.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "octyl ethanoate",
+      "octylethanoate"
+     ]
+    }
+   ],
+   "solution": "octyl ethanoate"
+  },
+  {
+   "id": 265,
+   "text": "Give the IUPAC name of the ester formed when ethanoic acid reacts with hexanol.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "hexyl ethanoate",
+      "hexylethanoate"
+     ]
+    }
+   ],
+   "solution": "hexyl ethanoate"
+  },
+  {
+   "id": 266,
+   "text": "Give the IUPAC name of the ester formed when ethanoic acid reacts with propanol.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "propyl ethanoate",
+      "propylethanoate"
+     ]
+    }
+   ],
+   "solution": "propyl ethanoate"
+  },
+  {
+   "id": 267,
+   "text": "What is another name for the type of reaction in esterification?",
+   "fields": [
+    {
+     "id": "reaction_type",
+     "label": "Reaction type",
+     "type": "text",
+     "accepted": [
+      "acid-catalysed condensation",
+      "acid catalysed condensation",
+      "condensation",
+      "condensation reaction"
+     ]
+    }
+   ],
+   "solution": "Acid-catalysed condensation"
+  },
+  {
+   "id": 268,
+   "text": "Give the IUPAC name of the ester formed when butanol reacts with ethanoic acid.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "butyl ethanoate",
+      "butylethanoate"
+     ]
+    }
+   ],
+   "solution": "butyl ethanoate"
+  },
+  {
+   "id": 269,
+   "text": "Give the IUPAC name of the ester formed when butanol reacts with pentanoic acid.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "butyl pentanoate",
+      "butylpentanoate"
+     ]
+    }
+   ],
+   "solution": "butyl pentanoate"
+  },
+  {
+   "id": 270,
+   "text": "Give the IUPAC name of the ester formed when butanol reacts with heptanoic acid.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "butyl heptanoate",
+      "butylheptanoate"
+     ]
+    }
+   ],
+   "solution": "butyl heptanoate"
+  },
+  {
+   "id": 271,
+   "text": "Give the IUPAC name of the ester formed when butanol reacts with methanoic acid.",
+   "fields": [
+    {
+     "id": "name",
+     "label": "IUPAC name",
+     "type": "text",
+     "accepted": [
+      "butyl methanoate",
+      "butylmethanoate"
+     ]
+    }
+   ],
+   "solution": "butyl methanoate"
+  },
+  {
+   "id": 272,
+   "text": "Fill in the gaps: octanol + ______ → ______ hexanoate",
+   "fields": [
+    {
+     "id": "a",
+     "label": "Missing reactant",
+     "type": "text",
+     "accepted": [
+      "hexanoic acid",
+      "hexanoicacid"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "First word of the ester",
+     "type": "text",
+     "accepted": [
+      "octyl"
+     ]
+    }
+   ],
+   "solution": "hexanoic acid; octyl"
+  },
+  {
+   "id": 273,
+   "text": "Fill in the gaps: ______ + propanoic acid → hexyl ______",
+   "fields": [
+    {
+     "id": "a",
+     "label": "Missing reactant",
+     "type": "text",
+     "accepted": [
+      "hexanol",
+      "hexan-1-ol",
+      "hexan 1 ol",
+      "1-hexanol",
+      "1 hexanol"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "Second word of the ester",
+     "type": "text",
+     "accepted": [
+      "propanoate"
+     ]
+    }
+   ],
+   "solution": "hexanol; propanoate"
+  },
+  {
+   "id": 274,
+   "text": "Fill in the gaps: ______ + butanol → ______ pentanoate",
+   "fields": [
+    {
+     "id": "a",
+     "label": "Missing reactant",
+     "type": "text",
+     "accepted": [
+      "pentanoic acid",
+      "pentanoicacid"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "First word of the ester",
+     "type": "text",
+     "accepted": [
+      "butyl"
+     ]
+    }
+   ],
+   "solution": "pentanoic acid; butyl"
+  },
+  {
+   "id": 275,
+   "text": "Ethene (CH₂=CH₂) reacts with HCl in an addition reaction. Give the condensed structural formula of the product.",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Product",
+     "type": "text",
+     "accepted": [
+      "CH3CH2Cl",
+      "CH₃CH₂Cl",
+      "CH3CH2(Cl)",
+      "CH₃CH₂(Cl)",
+      "CH2(Cl)CH3",
+      "CH₂(Cl)CH₃",
+      "C2H5Cl",
+      "C₂H₅Cl"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂Cl"
+  },
+  {
+   "id": 276,
+   "text": "Ethene (CH₂=CH₂) reacts with HCl in an addition reaction. What is the condensed structural representation of the product?",
+   "fields": [
+    {
+     "id": "condensed",
+     "label": "Product",
+     "type": "text",
+     "accepted": [
+      "CH3CH2Cl",
+      "CH₃CH₂Cl",
+      "CH3CH2(Cl)",
+      "CH₃CH₂(Cl)",
+      "CH2(Cl)CH3",
+      "CH₂(Cl)CH₃",
+      "C2H5Cl",
+      "C₂H₅Cl"
+     ]
+    }
+   ],
+   "solution": "CH₃CH₂Cl"
+  },
+  {
+   "id": 277,
+   "text": "But-1-ene (CH₂=CHCH₂CH₃) reacts with water in an addition reaction. Give the condensed formula of the major product and the reason.",
+   "fields": [
+    {
+     "id": "p",
+     "label": "Major product",
+     "type": "text",
+     "accepted": [
+      "CH3CH(OH)CH2CH3",
+      "CH₃CH(OH)CH₂CH₃",
+      "CH3CH2CH(OH)CH3",
+      "CH₃CH₂CH(OH)CH₃"
+     ]
+    },
+    {
+     "id": "reason",
+     "label": "Reason",
+     "type": "choice",
+     "accepted": [
+      "OH adds to the more substituted carbon"
+     ],
+     "options": [
+      "OH adds to the end of the chain only",
+      "OH adds to the less substituted carbon",
+      "OH adds to the more substituted carbon"
+     ]
+    }
+   ],
+   "solution": "CH₃CH(OH)CH₂CH₃"
+  },
+  {
+   "id": 278,
+   "text": "But-1-ene (CH₂=CHCH₂CH₃) reacts with water in an addition reaction. Give the condensed formula of the minor product and the reason.",
+   "fields": [
+    {
+     "id": "p",
+     "label": "Minor product",
+     "type": "text",
+     "accepted": [
+      "CH2(OH)CH2CH2CH3",
+      "CH₂(OH)CH₂CH₂CH₃",
+      "CH3CH2CH2CH2OH",
+      "CH₃CH₂CH₂CH₂OH"
+     ]
+    },
+    {
+     "id": "reason",
+     "label": "Reason",
+     "type": "choice",
+     "accepted": [
+      "OH adds to the less substituted carbon"
+     ],
+     "options": [
+      "OH adds to the less substituted carbon",
+      "OH adds to the more substituted carbon",
+      "OH adds to the middle of the chain"
+     ]
+    }
+   ],
+   "solution": "CH₂(OH)CH₂CH₂CH₃"
+  },
+  {
+   "id": 279,
+   "text": "But-1-ene (CH₂=CHCH₂CH₃) reacts with water in an addition reaction. What type of addition reaction is this?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "hydration"
+     ],
+     "options": [
+      "hydration",
+      "hydrohalogenation",
+      "halogenation",
+      "hydrogenation"
+     ]
+    }
+   ],
+   "solution": "hydration"
+  },
+  {
+   "id": 280,
+   "text": "Which types of compound can undergo addition reactions?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "Those with double or triple bonds, such as alkenes and alkynes"
+     ],
+     "options": [
+      "Only those containing oxygen",
+      "Only haloalkanes",
+      "Only those with single bonds, such as alkanes",
+      "Those with double or triple bonds, such as alkenes and alkynes"
+     ]
+    }
+   ],
+   "solution": "Those with double or triple bonds, such as alkenes and alkynes"
+  },
+  {
+   "id": 281,
+   "text": "Is the series that but-1-ene belongs to saturated or unsaturated?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "unsaturated"
+     ],
+     "options": [
+      "saturated",
+      "unsaturated"
+     ]
+    }
+   ],
+   "solution": "Unsaturated"
+  },
+  {
+   "id": 282,
+   "text": "What two compounds do you need for a dehydrohalogenation reaction?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "a haloalkane and a base"
+     ],
+     "options": [
+      "an alcohol and an acid",
+      "a haloalkane and a base",
+      "an alkene and a halogen",
+      "a haloalkane and an acid"
+     ]
+    }
+   ],
+   "solution": "a haloalkane and a base"
+  },
+  {
+   "id": 283,
+   "text": "In dehydration (major product), from which carbon is the hydrogen removed?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "The more substituted carbon next to the carbon bonded to OH"
+     ],
+     "options": [
+      "The carbon bonded to OH",
+      "The carbon furthest from the OH group",
+      "The less substituted carbon next to the carbon bonded to OH",
+      "The more substituted carbon next to the carbon bonded to OH"
+     ]
+    }
+   ],
+   "solution": "The more substituted carbon next to the carbon bonded to OH"
+  },
+  {
+   "id": 284,
+   "text": "Are the reactants in an elimination reaction saturated or unsaturated?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "saturated"
+     ],
+     "options": [
+      "saturated",
+      "unsaturated"
+     ]
+    }
+   ],
+   "solution": "Saturated"
+  },
+  {
+   "id": 285,
+   "text": "Which elimination reaction is the reverse of a hydration addition reaction?",
+   "fields": [
+    {
+     "id": "reaction",
+     "label": "Reaction",
+     "type": "text",
+     "accepted": [
+      "dehydration",
+      "dehydration reaction",
+      "dehydration of an alcohol"
+     ]
+    }
+   ],
+   "solution": "Dehydration"
+  },
+  {
+   "id": 286,
+   "text": "To form a haloalkane by substitution from an alcohol, which type of alcohol works best?",
+   "fields": [
+    {
+     "id": "type",
+     "label": "Type",
+     "type": "choice",
+     "accepted": [
+      "tertiary"
+     ],
+     "options": [
+      "primary",
+      "tertiary",
+      "secondary"
+     ]
+    },
+    {
+     "id": "reason",
+     "label": "Reason",
+     "type": "choice",
+     "accepted": [
+      "It reacts quickly, even at room temperature"
+     ],
+     "options": [
+      "It reacts the slowest",
+      "It reacts quickly, even at room temperature",
+      "It needs the highest temperature"
+     ]
+    }
+   ],
+   "solution": "Tertiary"
+  },
+  {
+   "id": 287,
+   "text": "What is a substitution reaction?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "One atom or group in a compound is exchanged for another"
+     ],
+     "options": [
+      "One atom or group in a compound is exchanged for another",
+      "A molecule loses atoms to form a double bond",
+      "Two molecules join to form one",
+      "A compound burns in oxygen"
+     ]
+    }
+   ],
+   "solution": "One atom or group in a compound is exchanged for another"
+  },
+  {
+   "id": 288,
+   "text": "Which is the general equation for a substitution reaction between WX and YZ?",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Answer",
+     "type": "choice",
+     "accepted": [
+      "WX + YZ → WZ + YX"
+     ],
+     "options": [
+      "WX + YZ → WXYZ",
+      "WXYZ → WX + YZ",
+      "WX + YZ → WZ + YX",
+      "WX + YZ → W + X + YZ"
+     ]
+    }
+   ],
+   "solution": "WX + YZ → WZ + YX"
   }
  ]
 }
