@@ -26700,6 +26700,523 @@
    ],
    "solution": "The second function is $\\frac12f(x)$, a vertical compression by factor $\\frac12$. Both graphs have asymptotes $x=0$ and $y=0$. The values at $x=-1,1$ halve to $-1/2,1/2$.",
    "review": "Check graph construction values, both asymptotes and transformation; student performs actual sketch on paper."
+  },
+  {
+   "id": 1404,
+   "text": "Given $y=-\\frac23(3)^x+1$, calculate the y-coordinate of the y-intercept to two decimal places.",
+   "fields": [
+    {
+     "id": "y",
+     "label": "Y-coordinate",
+     "type": "decimal",
+     "accepted": [
+      "0.33"
+     ]
+    }
+   ],
+   "solution": "Set $x=0$: $y=-\\frac23(3)^0+1=1-\\frac23=\\frac13\\approx0.33$. The y-intercept is approximately $(0;0.33)$."
+  },
+  {
+   "id": 1405,
+   "text": "Given $y=-\\frac23(3)^x+1$, calculate the x-coordinate of the x-intercept to one decimal place.",
+   "fields": [
+    {
+     "id": "x",
+     "label": "X-coordinate",
+     "type": "decimal",
+     "accepted": [
+      "0.4"
+     ]
+    }
+   ],
+   "solution": "Set $y=0$: $\\frac23(3)^x=1$, so $3^x=1.5$. Testing powers gives $3^{0.3}\\approx1.39$ and $3^{0.4}\\approx1.55$. More precisely, $x\\approx0.3691$, which rounds to 0.4. The intercept is approximately $(0.4;0)$."
+  },
+  {
+   "id": 1406,
+   "text": "The graph has the form $y=a\\cdot2^x+q$. Point $A(-3;3.875)$ is on the curve. Use the horizontal asymptote and point A to determine $a$ and $q$, to the nearest integer.",
+   "fields": [
+    {
+     "id": "a",
+     "label": "$a=$",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    },
+    {
+     "id": "q",
+     "label": "$q=$",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "The horizontal asymptote is $y=4$, so $q=4$. Substitute A: $3.875=a\\cdot2^{-3}+4$. Thus $a/8=-0.125$ and $a=-1$.",
+   "diagramType": "image",
+   "image": "tikzpicture/bdf9007563f67f3e46c9f2d8f909213d.png",
+   "review": "Removed irrelevant preceding equation inherited by the source."
+  },
+  {
+   "id": 1407,
+   "text": "The graph has the form $y=a\\cdot2^x+q$. Point $A(-3;4.875)$ is on the curve. Use the horizontal asymptote and point A to determine $a$ and $q$, to the nearest integer.",
+   "fields": [
+    {
+     "id": "a",
+     "label": "$a=$",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    },
+    {
+     "id": "q",
+     "label": "$q=$",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "The horizontal asymptote is $y=5$, so $q=5$. Substitute A: $4.875=a\\cdot2^{-3}+5$. Thus $a/8=-0.125$ and $a=-1$.",
+   "diagramType": "image",
+   "image": "tikzpicture/d25712a97c797dd417068c302385a8b8.png",
+   "review": "Removed irrelevant preceding equation inherited by the source."
+  },
+  {
+   "id": 1408,
+   "text": "Given $y=\\frac14(4)^x-1$, calculate the y-coordinate of the y-intercept to two decimal places.",
+   "fields": [
+    {
+     "id": "y",
+     "label": "Y-coordinate",
+     "type": "decimal",
+     "accepted": [
+      "-0.75"
+     ]
+    }
+   ],
+   "solution": "At $x=0$, $y=\\frac14-1=-\\frac34=-0.75$. The y-intercept is $(0;-0.75)$."
+  },
+  {
+   "id": 1409,
+   "text": "Given $y=\\frac14(4)^x-1$, calculate the x-coordinate of the x-intercept.",
+   "fields": [
+    {
+     "id": "x",
+     "label": "$x=$",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "Set $y=0$. Then $\\frac14(4)^x=1$, so $4^x=4$ and $x=1$. The x-intercept is $(1;0)$."
+  },
+  {
+   "id": 1410,
+   "text": "Which labelled graph represents $y=2^x$?",
+   "fields": [
+    {
+     "id": "graph",
+     "label": "Function",
+     "type": "choice",
+     "accepted": [
+      "$g(x)$"
+     ],
+     "options": [
+      "$f(x)$",
+      "$g(x)$",
+      "$h(x)$",
+      "$k(x)$"
+     ]
+    }
+   ],
+   "solution": "The function increases and crosses the y-axis at $(0;1)$. This is $g(x)$.",
+   "diagramType": "image",
+   "image": "tikzpicture/dd66338e909f325818e81a3183efdbca.png"
+  },
+  {
+   "id": 1411,
+   "text": "Which labelled graph represents $y=-2^x$?",
+   "fields": [
+    {
+     "id": "graph",
+     "label": "Function",
+     "type": "choice",
+     "accepted": [
+      "$k(x)$"
+     ],
+     "options": [
+      "$f(x)$",
+      "$g(x)$",
+      "$h(x)$",
+      "$k(x)$"
+     ]
+    }
+   ],
+   "solution": "The function is negative for all real x and crosses the y-axis at $(0;-1)$. This is $k(x)$.",
+   "diagramType": "image",
+   "image": "tikzpicture/dd66338e909f325818e81a3183efdbca.png"
+  },
+  {
+   "id": 1412,
+   "text": "Which labelled graph represents $y=2\\cdot2^x$?",
+   "fields": [
+    {
+     "id": "graph",
+     "label": "Function",
+     "type": "choice",
+     "accepted": [
+      "$f(x)$"
+     ],
+     "options": [
+      "$f(x)$",
+      "$g(x)$",
+      "$h(x)$",
+      "$k(x)$"
+     ]
+    }
+   ],
+   "solution": "At $x=0$, $y=2$, and the function increases. The corresponding curve is $f(x)$.",
+   "diagramType": "image",
+   "image": "tikzpicture/dd66338e909f325818e81a3183efdbca.png"
+  },
+  {
+   "id": 1413,
+   "text": "Which labelled graph represents $y=(\\frac12)^x$?",
+   "fields": [
+    {
+     "id": "graph",
+     "label": "Function",
+     "type": "choice",
+     "accepted": [
+      "$h(x)$"
+     ],
+     "options": [
+      "$f(x)$",
+      "$g(x)$",
+      "$h(x)$",
+      "$k(x)$"
+     ]
+    }
+   ],
+   "solution": "The base lies between 0 and 1, so the curve decreases and has y-intercept $(0;1)$. It is $h(x)$.",
+   "diagramType": "image",
+   "image": "tikzpicture/dd66338e909f325818e81a3183efdbca.png"
+  },
+  {
+   "id": 1414,
+   "text": "Given $f(x)=2^x$ and $g(x)=(\\frac12)^x$, sketch the graphs on the same axes on paper. Enter the y-values for each of the five listed x-values and their common horizontal asymptote.",
+   "fields": [
+    {
+     "id": "f0",
+     "label": "At $x=-2$, $f(x)=$",
+     "type": "expression",
+     "accepted": [
+      "1/4"
+     ]
+    },
+    {
+     "id": "f1",
+     "label": "At $x=-1$, $f(x)=$",
+     "type": "expression",
+     "accepted": [
+      "1/2"
+     ]
+    },
+    {
+     "id": "f2",
+     "label": "At $x=0$, $f(x)=$",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    },
+    {
+     "id": "f3",
+     "label": "At $x=1$, $f(x)=$",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "id": "f4",
+     "label": "At $x=2$, $f(x)=$",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    },
+    {
+     "id": "g0",
+     "label": "At $x=-2$, $g(x)=$",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    },
+    {
+     "id": "g1",
+     "label": "At $x=-1$, $g(x)=$",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "id": "g2",
+     "label": "At $x=0$, $g(x)=$",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    },
+    {
+     "id": "g3",
+     "label": "At $x=1$, $g(x)=$",
+     "type": "expression",
+     "accepted": [
+      "1/2"
+     ]
+    },
+    {
+     "id": "g4",
+     "label": "At $x=2$, $g(x)=$",
+     "type": "expression",
+     "accepted": [
+      "1/4"
+     ]
+    },
+    {
+     "id": "asymptote",
+     "label": "Common horizontal asymptote: $y=$",
+     "type": "expression",
+     "accepted": [
+      "0"
+     ]
+    }
+   ],
+   "solution": "For $x=-2,-1,0,1,2$, f gives $\\frac14,\\frac12,1,2,4$ and g gives $4,2,1,\\frac12,\\frac14$. Both curves pass through $(0;1)$, stay above the x-axis and approach $y=0$. Plot both sets of points and sketch the increasing f and decreasing g.",
+   "review": "Grades table values and horizontal asymptote; the actual sketch is drawn on paper."
+  },
+  {
+   "id": 1415,
+   "text": "Given $f(x)=2^x$ and $g(x)=(\\frac12)^x$, decide whether the x-axis is an asymptote or an axis of symmetry for both graphs. Choose the reason.",
+   "fields": [
+    {
+     "id": "property",
+     "label": "The x-axis is …",
+     "type": "choice",
+     "accepted": [
+      "A horizontal asymptote"
+     ],
+     "options": [
+      "A horizontal asymptote",
+      "An axis of symmetry",
+      "Neither"
+     ]
+    },
+    {
+     "id": "reason",
+     "label": "Reason",
+     "type": "choice",
+     "accepted": [
+      "The curves approach y = 0 without reaching it"
+     ],
+     "options": [
+      "The curves approach y = 0 without reaching it",
+      "Each curve meets the x-axis at x = 0",
+      "The curves are mirrored in the x-axis"
+     ]
+    }
+   ],
+   "solution": "Both functions are strictly positive for all real x. Their outputs approach zero in opposite directions along the x-axis but never equal zero, so $y=0$ is a horizontal asymptote to both."
+  },
+  {
+   "id": 1416,
+   "text": "Given $f(x)=2^x$ and $g(x)=(\\frac12)^x$, identify which graph can also be written as $y=2^{-x}$. Select the equivalent expression that justifies your answer.",
+   "fields": [
+    {
+     "id": "function",
+     "label": "Function",
+     "type": "choice",
+     "accepted": [
+      "$g(x)$"
+     ],
+     "options": [
+      "$f(x)$",
+      "$g(x)$"
+     ]
+    },
+    {
+     "id": "identity",
+     "label": "Equivalent expression for $2^{-x}$",
+     "type": "choice",
+     "accepted": [
+      "$(\\frac12)^x$"
+     ],
+     "options": [
+      "$-2^x$",
+      "$(\\frac12)^x$",
+      "$2^x-1$"
+     ]
+    }
+   ],
+   "solution": "By the negative-exponent law, $2^{-x}=(2^{-1})^x=(\\frac12)^x$. Hence the graph is $g(x)$."
+  },
+  {
+   "id": 1417,
+   "text": "Given $f(x)=2^x$ and $g(x)=(\\frac12)^x$, find their point of intersection graphically and verify by substitution. Enter the intersection and the value of each function at its x-coordinate.",
+   "fields": [
+    {
+     "id": "intersection",
+     "label": "Intersection (x; y)",
+     "type": "coordinate",
+     "accepted": [
+      "(0;1)"
+     ]
+    },
+    {
+     "id": "f",
+     "label": "Value of f at intersection",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    },
+    {
+     "id": "g",
+     "label": "Value of g at intersection",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "From the sketches, the curves meet at $(0;1)$. Substitution verifies $2^0=1$ and $(\\frac12)^0=1$. The increasing and decreasing functions meet only once, so $x=0$ is the unique solution."
+  },
+  {
+   "id": 1418,
+   "text": "The diagram shows an exponential function $f$ with horizontal asymptote $y=0$ and points $A(0;1)$ and $B(2;9)$. Find its equation in the form $f(x)=a b^x$ with $b>0$.",
+   "fields": [
+    {
+     "id": "rule",
+     "label": "$f(x)=$",
+     "type": "expression",
+     "accepted": [
+      "3^x"
+     ]
+    }
+   ],
+   "solution": "Using A gives $1=a b^0=a$, so $a=1$. Point B gives $9=b^2$, hence $b=3$ because the exponential base is positive. Thus $f(x)=3^x$.",
+   "diagramType": "image",
+   "image": "tikzpicture/c09d25b4137fec9944ebdff25fd7e17b.png"
+  },
+  {
+   "id": 1419,
+   "text": "The diagram shows an exponential function $f$ with horizontal asymptote $y=0$ and points $A(0;1)$ and $B(2;9)$. Find $h(x)$, the reflection of f in the x-axis. Enter the right-hand side.",
+   "fields": [
+    {
+     "id": "rule",
+     "label": "$h(x)=$",
+     "type": "expression",
+     "accepted": [
+      "-(3^x)",
+      "-3^x",
+      "(-1)*3^x"
+     ]
+    }
+   ],
+   "solution": "From A and B, $f(x)=3^x$. Reflecting the graph in the x-axis changes every y-coordinate to its negative, so $h(x)=-3^x$.",
+   "diagramType": "image",
+   "image": "tikzpicture/c09d25b4137fec9944ebdff25fd7e17b.png"
+  },
+  {
+   "id": 1420,
+   "text": "The diagram shows an exponential function $f$ with horizontal asymptote $y=0$ and points $A(0;1)$ and $B(2;9)$. The function h is the reflection of f in the x-axis. Give the range of h by choosing the relation and entering the boundary.",
+   "fields": [
+    {
+     "id": "relation",
+     "label": "Relation of y to the boundary",
+     "type": "choice",
+     "accepted": [
+      "$<$"
+     ],
+     "options": [
+      "$<$",
+      "$\\leq$",
+      "$>$",
+      "$\\geq$"
+     ]
+    },
+    {
+     "id": "boundary",
+     "label": "Boundary",
+     "type": "expression",
+     "accepted": [
+      "0"
+     ]
+    }
+   ],
+   "solution": "Because $f(x)=3^x>0$ for every real x, $h(x)=-3^x<0$. The value 0 is never reached. The range is $(-\\infty;0)$.",
+   "diagramType": "image",
+   "image": "tikzpicture/c09d25b4137fec9944ebdff25fd7e17b.png"
+  },
+  {
+   "id": 1421,
+   "text": "The diagram shows an exponential function $f$ with horizontal asymptote $y=0$ and points $A(0;1)$ and $B(2;9)$. Find $g(x)$, the reflection of f in the y-axis. Enter the right-hand side.",
+   "fields": [
+    {
+     "id": "rule",
+     "label": "$g(x)=$",
+     "type": "expression",
+     "accepted": [
+      "3^(-x)",
+      "(1/3)^x",
+      "1/(3^x)"
+     ]
+    }
+   ],
+   "solution": "The original equation is $f(x)=3^x$. Reflecting in the y-axis changes x to $-x$. Therefore $g(x)=3^{-x}=(\\frac13)^x$.",
+   "diagramType": "image",
+   "image": "tikzpicture/c09d25b4137fec9944ebdff25fd7e17b.png"
+  },
+  {
+   "id": 1422,
+   "text": "The diagram shows an exponential function $f$ with horizontal asymptote $y=0$ and points $A(0;1)$ and $B(2;9)$. Determine $j(x)$ if j is a vertical stretch of f by a factor of 2. Enter the right-hand side.",
+   "fields": [
+    {
+     "id": "rule",
+     "label": "$j(x)=$",
+     "type": "expression",
+     "accepted": [
+      "2*3^x"
+     ]
+    }
+   ],
+   "solution": "$f(x)=3^x$. A vertical stretch by factor 2 multiplies each output by 2, so $j(x)=2\\cdot3^x$.",
+   "diagramType": "image",
+   "image": "tikzpicture/c09d25b4137fec9944ebdff25fd7e17b.png",
+   "review": "Clarified the source phrase “stretch by +2 units” as stretch by factor 2, matching the original memo."
+  },
+  {
+   "id": 1423,
+   "text": "The diagram shows an exponential function $f$ with horizontal asymptote $y=0$ and points $A(0;1)$ and $B(2;9)$. Determine $k(x)$ if k is shifted vertically 3 units down from f. Enter the right-hand side.",
+   "fields": [
+    {
+     "id": "rule",
+     "label": "$k(x)=$",
+     "type": "expression",
+     "accepted": [
+      "3^x-3"
+     ]
+    }
+   ],
+   "solution": "$f(x)=3^x$. A downward translation of 3 units subtracts 3 from each output: $k(x)=3^x-3$.",
+   "diagramType": "image",
+   "image": "tikzpicture/c09d25b4137fec9944ebdff25fd7e17b.png"
   }
  ]
 }
