@@ -20929,6 +20929,1054 @@
     }
    ],
    "solution": "Subtract 5 and divide by 2: $\\sin\\theta=-2.1$. Since sine ranges from $-1$ to $1$, there is no real solution."
+  },
+  {
+   "id": 1163,
+   "text": "Solve $3\\tan\\beta=1$ for $0^\\circ\\le \\beta\\le90^\\circ$. Give the angle in degrees to one decimal place.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$\\beta$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "18.4"
+     ]
+    }
+   ],
+   "solution": "Divide by 3: $\\tan\\beta=\\frac13$. $\\beta=\\tan^{-1}\\left(\\frac13\\right)\\approx18.4^\\circ$."
+  },
+  {
+   "id": 1164,
+   "text": "Solve $\\sin3\\alpha=1.2$ for a real angle, or state if there is no real solution.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "no solution",
+      "no real solution",
+      "not possible",
+      "impossible"
+     ]
+    }
+   ],
+   "solution": "For every real angle $u$, $-1\\le\\sin u\\le1$. Since $1.2>1$, the equation has no real solution."
+  },
+  {
+   "id": 1165,
+   "text": "Solve $\\tan\\left(\\frac{\\theta}{3}\\right)=\\sin48^\\circ$ for $0^\\circ\\le \\frac{\\theta}{3}\\le90^\\circ$. Give the angle in degrees to one decimal place.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$\\theta$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "109.9"
+     ]
+    }
+   ],
+   "solution": "Apply inverse tangent, then multiply the result by 3. $\\theta=3\\tan^{-1}(\\sin48^\\circ)\\approx109.9^\\circ$."
+  },
+  {
+   "id": 1166,
+   "text": "Solve $\\frac12\\cos2\\beta=0.3$ for $0^\\circ\\le 2\\beta\\le90^\\circ$. Give the angle in degrees to one decimal place.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$\\beta$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "26.6"
+     ]
+    }
+   ],
+   "solution": "Multiply by 2: $\\cos2\\beta=0.6$. $\\beta=\\frac12\\cos^{-1}(0.6)\\approx26.6^\\circ$."
+  },
+  {
+   "id": 1167,
+   "text": "Solve $2\\sin3\\theta+1=2.6$ for $0^\\circ\\le 3\\theta\\le90^\\circ$. Give the angle in degrees to one decimal place.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$\\theta$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "17.7"
+     ]
+    }
+   ],
+   "solution": "Subtract 1 and divide by 2: $\\sin3\\theta=0.8$. $\\theta=\\frac13\\sin^{-1}(0.8)\\approx17.7^\\circ$."
+  },
+  {
+   "id": 1168,
+   "text": "Given $x=16^\\circ$ and $y=36^\\circ$, calculate the expression in degree mode to three decimal places.\n\n$\\sin(x-y)$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (3 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "-0.342"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\sin(x-y)=\\sin(-20^\\circ)\\approx-0.342020\\approx-0.342$."
+  },
+  {
+   "id": 1169,
+   "text": "Given $x=16^\\circ$ and $y=36^\\circ$, calculate the expression in degree mode to three decimal places.\n\n$3\\sin x$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (3 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "0.827"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $3\\sin x=3\\sin16^\\circ\\approx0.826912\\approx0.827$."
+  },
+  {
+   "id": 1170,
+   "text": "Given $x=16^\\circ$ and $y=36^\\circ$, calculate the expression in degree mode to three decimal places.\n\n$\\tan x-\\tan y$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (3 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "-0.440"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\tan x-\\tan y=\\tan16^\\circ-\\tan36^\\circ\\approx-0.439797\\approx-0.440$."
+  },
+  {
+   "id": 1171,
+   "text": "Given $x=16^\\circ$ and $y=36^\\circ$, calculate the expression in degree mode to three decimal places.\n\n$\\cos x+\\cos y$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (3 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "1.770"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\cos x+\\cos y=\\cos16^\\circ+\\cos36^\\circ\\approx1.770279\\approx1.770$."
+  },
+  {
+   "id": 1172,
+   "text": "Given $x=16^\\circ$ and $y=36^\\circ$, calculate the expression in degree mode to three decimal places.\n\n$\\frac13\\tan y$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (3 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "0.242"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\frac13\\tan y=\\frac13\\tan36^\\circ\\approx0.242181\\approx0.242$."
+  },
+  {
+   "id": 1173,
+   "text": "Given $x=16^\\circ$ and $y=36^\\circ$, calculate the expression in degree mode to three decimal places.\n\n$\\operatorname{cosec}(x-y)$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (3 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "-2.924"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\operatorname{cosec}(x-y)=\\frac1{\\sin(-20^\\circ)}\\approx-2.923804\\approx-2.924$."
+  },
+  {
+   "id": 1174,
+   "text": "Given $x=16^\\circ$ and $y=36^\\circ$, calculate the expression in degree mode to three decimal places.\n\n$2\\cos x+\\cos3y$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (3 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "1.614"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $2\\cos x+\\cos3y=2\\cos16^\\circ+\\cos108^\\circ\\approx1.613506\\approx1.614$."
+  },
+  {
+   "id": 1175,
+   "text": "Given $x=16^\\circ$ and $y=36^\\circ$, calculate the expression in degree mode to three decimal places.\n\n$\\tan(2x-5y)$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (3 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "0.625"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\tan(2x-5y)=\\tan(-148^\\circ)\\approx0.624869\\approx0.625$."
+  },
+  {
+   "id": 1176,
+   "text": "Solve $\\sin x=0.814$ for $0^\\circ\\le x\\le90^\\circ$. Give the angle in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$x$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "54.49"
+     ]
+    }
+   ],
+   "solution": " $x=\\sin^{-1}(0.814)\\approx54.49^\\circ$."
+  },
+  {
+   "id": 1177,
+   "text": "Solve $\\sin x=\\tan45^\\circ$ for $0^\\circ\\le x\\le90^\\circ$. Give the angle in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$x$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "90.00"
+     ]
+    }
+   ],
+   "solution": "$\\tan45^\\circ=1$. $x=\\sin^{-1}(1)\\approx90.00^\\circ$."
+  },
+  {
+   "id": 1178,
+   "text": "Solve $\\tan2x=3.123$ for $0^\\circ\\le 2x\\le90^\\circ$. Give the angle in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$x$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "36.12"
+     ]
+    }
+   ],
+   "solution": " $x=\\frac12\\tan^{-1}(3.123)\\approx36.12^\\circ$."
+  },
+  {
+   "id": 1179,
+   "text": "Solve $\\tan x=3\\sin41^\\circ$ for $0^\\circ\\le x\\le90^\\circ$. Give the angle in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$x$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "63.07"
+     ]
+    }
+   ],
+   "solution": " $x=\\tan^{-1}(3\\sin41^\\circ)\\approx63.07^\\circ$."
+  },
+  {
+   "id": 1180,
+   "text": "Solve $\\sin(2x+45^\\circ)=0.123$ for $0^\\circ\\le 2x+45^\\circ\\le90^\\circ$. Give the angle in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$x$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "-18.97"
+     ]
+    }
+   ],
+   "solution": "Invert sine, subtract $45^\\circ$, then divide by 2. $x=\\frac{\\sin^{-1}(0.123)-45^\\circ}{2}\\approx-18.97^\\circ$.",
+   "review": "Specified principal argument interval because the original equation otherwise admits infinitely many solutions; x is negative."
+  },
+  {
+   "id": 1181,
+   "text": "Solve $\\sin(x-10^\\circ)=\\cos57^\\circ$ for $0^\\circ\\le x-10^\\circ\\le90^\\circ$. Give the angle in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$x$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "43.00"
+     ]
+    }
+   ],
+   "solution": "$\\cos57^\\circ=\\sin33^\\circ$, so $x-10^\\circ=33^\\circ$. $x=33^\\circ+10^\\circ\\approx43.00^\\circ$."
+  },
+  {
+   "id": 1182,
+   "text": "Point $B(1,-3)$ is on the Cartesian plane as shown. Work without a calculator. Find the exact value of $OB$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "sqrt(10)"
+     ]
+    }
+   ],
+   "solution": "$OB=\\sqrt{1^2+(-3)^2}=\\sqrt{10}$.",
+   "diagramType": "image",
+   "image": "tikzpicture/3df99ed762307d26f5d2236b8d75c0d1.png"
+  },
+  {
+   "id": 1183,
+   "text": "Point $B(1,-3)$ is on the Cartesian plane as shown. Work without a calculator. Find the exact value of $\\cos\\beta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "1/sqrt(10)",
+      "sqrt(10)/10"
+     ]
+    }
+   ],
+   "solution": "$r=\\sqrt{10}$ and $x=1$, so $\\cos\\beta=\\frac{x}{r}=\\frac1{\\sqrt{10}}$.",
+   "diagramType": "image",
+   "image": "tikzpicture/3df99ed762307d26f5d2236b8d75c0d1.png"
+  },
+  {
+   "id": 1184,
+   "text": "Point $B(1,-3)$ is on the Cartesian plane as shown. Work without a calculator. Find the exact value of $\\operatorname{cosec}\\beta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "-sqrt(10)/3",
+      "sqrt(10)/(-3)"
+     ]
+    }
+   ],
+   "solution": "$r=\\sqrt{10}$ and $y=-3$, so $\\operatorname{cosec}\\beta=\\frac ry=-\\frac{\\sqrt{10}}3$.",
+   "diagramType": "image",
+   "image": "tikzpicture/3df99ed762307d26f5d2236b8d75c0d1.png"
+  },
+  {
+   "id": 1185,
+   "text": "Point $B(1,-3)$ is on the Cartesian plane as shown. Work without a calculator. Find the exact value of $\\tan\\beta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "-3"
+     ]
+    }
+   ],
+   "solution": "$\\tan\\beta=\\frac yx=\\frac{-3}{1}=-3$.",
+   "diagramType": "image",
+   "image": "tikzpicture/3df99ed762307d26f5d2236b8d75c0d1.png"
+  },
+  {
+   "id": 1186,
+   "text": "Given $\\sin\\theta=0.4$ and $\\theta$ is obtuse, work without a calculator. Find the exact value of $\\cos\\theta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "-sqrt(21)/5",
+      "-sqrt(1-0.4^2)"
+     ]
+    }
+   ],
+   "solution": "$\\sin\\theta=\\frac25$. Since $\\theta$ is obtuse, cosine is negative. $\\cos\\theta=-\\sqrt{1-\\frac4{25}}=-\\frac{\\sqrt{21}}5$."
+  },
+  {
+   "id": 1187,
+   "text": "Given $\\sin\\theta=0.4$ and $\\theta$ is obtuse, work without a calculator. Find the exact value of $\\sqrt{21}\\tan\\theta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "-2"
+     ]
+    }
+   ],
+   "solution": "$\\cos\\theta=-\\frac{\\sqrt{21}}5$ and $\\sin\\theta=\\frac25$, so $\\tan\\theta=-\\frac2{\\sqrt{21}}$. Therefore $\\sqrt{21}\\tan\\theta=-2$."
+  },
+  {
+   "id": 1188,
+   "text": "Given $\\tan\\theta=\\frac t2$ and $0^\\circ<\\theta<90^\\circ$, express the result in terms of $t$ (simplify where possible). Find the exact value of $\\sec\\theta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "sqrt(t^2+4)/2",
+      "sqrt(1+t^2/4)"
+     ]
+    }
+   ],
+   "solution": "Choose opposite $t$ and adjacent 2, so the hypotenuse is $\\sqrt{t^2+4}$. Thus $\\sec\\theta=\\frac{\\sqrt{t^2+4}}2$."
+  },
+  {
+   "id": 1189,
+   "text": "Given $\\tan\\theta=\\frac t2$ and $0^\\circ<\\theta<90^\\circ$, express the result in terms of $t$ (simplify where possible). Find the exact value of $\\cot\\theta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "2/t"
+     ]
+    }
+   ],
+   "solution": "$\\cot\\theta=\\frac1{\\tan\\theta}=\\frac2t$.",
+   "review": "Restricted to acute angles so both tangent and cotangent are defined, including the implicit t>0."
+  },
+  {
+   "id": 1190,
+   "text": "Given $\\tan\\theta=\\frac t2$ and $0^\\circ<\\theta<90^\\circ$, express the result in terms of $t$ (simplify where possible). Find the exact value of $\\cos^2\\theta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "4/(t^2+4)",
+      "(2/sqrt(t^2+4))^2"
+     ]
+    }
+   ],
+   "solution": "$\\cos\\theta=\\frac2{\\sqrt{t^2+4}}$. Squaring gives $\\frac4{t^2+4}$."
+  },
+  {
+   "id": 1191,
+   "text": "Given $\\tan\\theta=\\frac t2$ and $0^\\circ<\\theta<90^\\circ$, express the result in terms of $t$ (simplify where possible). Find the exact value of $\\tan^2\\theta-\\sec^2\\theta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    }
+   ],
+   "solution": "$\\sec^2\\theta=1+\\tan^2\\theta$, hence $\\tan^2\\theta-\\sec^2\\theta=-1$."
+  },
+  {
+   "id": 1192,
+   "text": "Given $10\\cos\\beta+8=0$ and $180^\\circ<\\beta<360^\\circ$. Find the exact value of $\\cos\\beta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "-4/5",
+      "-0.8"
+     ]
+    }
+   ],
+   "solution": "$10\\cos\\beta=-8$, so $\\cos\\beta=-\\frac45$."
+  },
+  {
+   "id": 1193,
+   "text": "Given $10\\cos\\beta+8=0$ and $180^\\circ<\\beta<360^\\circ$. Find the exact value of $\\frac3{\\tan\\beta}+2\\sin^2\\beta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "118/25",
+      "4.72"
+     ]
+    }
+   ],
+   "solution": "$\\cos\\beta=-\\frac45$, so the angle is in quadrant III. Then $\\sin\\beta=-\\frac35$ and $\\tan\\beta=\\frac34$. Substitution gives $3\\div\\frac34+2\\cdot\\frac9{25}=4+\\frac{18}{25}=\\frac{118}{25}$.",
+   "review": "The original memo gives -82/25, but tangent is positive in quadrant III; independently verified the correct result is 118/25."
+  },
+  {
+   "id": 1194,
+   "text": "Given $\\sin\\theta=-\\frac{15}{17}$ and $\\cos\\theta<0$, work without a calculator. Find the exact value of $\\cos\\theta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "-8/17"
+     ]
+    }
+   ],
+   "solution": "$\\cos^2\\theta=1-\\frac{225}{289}=\\frac{64}{289}$. The sign is negative, so $\\cos\\theta=-\\frac8{17}$."
+  },
+  {
+   "id": 1195,
+   "text": "Given $\\sin\\theta=-\\frac{15}{17}$ and $\\cos\\theta<0$, work without a calculator. Find the exact value of $\\tan\\theta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "15/8",
+      "1.875"
+     ]
+    }
+   ],
+   "solution": "$\\cos\\theta=-\\frac8{17}$. Therefore $\\tan\\theta=\\frac{-15/17}{-8/17}=\\frac{15}8$."
+  },
+  {
+   "id": 1196,
+   "text": "Given $\\sin\\theta=-\\frac{15}{17}$ and $\\cos\\theta<0$, work without a calculator. Find the exact value of $\\cos^2\\theta+\\sin^2\\theta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "The Pythagorean identity gives $\\cos^2\\theta+\\sin^2\\theta=1$."
+  },
+  {
+   "id": 1197,
+   "text": "Given $13\\sin A-12=0$ and $\\cos A<0$, work without a calculator. Find the exact value of $\\sin A+\\cos A$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "7/13"
+     ]
+    }
+   ],
+   "solution": "$\\sin A=\\frac{12}{13}$. As $\\cos A<0$, $\\cos A=-\\sqrt{1-\\frac{144}{169}}=-\\frac5{13}$. Their sum is $\\frac7{13}$.",
+   "review": "Removed unrelated inherited introduction about theta."
+  },
+  {
+   "id": 1198,
+   "text": "Given $17\\cos\\theta=-8$ and $\\tan\\theta>0$, sketch a reference triangle and work without a calculator. Find the exact value of $\\frac{\\cos\\theta}{\\sin\\theta}$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "8/15"
+     ]
+    }
+   ],
+   "solution": "$\\cos\\theta=-\\frac8{17}$ and $\\tan\\theta>0$, so the angle is in quadrant III. Thus $\\sin\\theta=-\\frac{15}{17}$ and $\\frac{\\cos\\theta}{\\sin\\theta}=\\frac8{15}$."
+  },
+  {
+   "id": 1199,
+   "text": "Given $17\\cos\\theta=-8$ and $\\tan\\theta>0$, sketch a reference triangle and work without a calculator. Find the exact value of $17\\sin\\theta-16\\tan\\theta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "-45"
+     ]
+    }
+   ],
+   "solution": "In quadrant III, $\\sin\\theta=-\\frac{15}{17}$ and $\\tan\\theta=\\frac{15}8$. Then $17\\left(-\\frac{15}{17}\\right)-16\\left(\\frac{15}8\\right)=-15-30=-45$."
+  },
+  {
+   "id": 1200,
+   "text": "Point $L(5,8)$ lies on a Cartesian plane, and $K$ is the origin. The ray $KL$ makes angle $\\theta$ with the positive $x$-axis. Sketch the triangle. Find the exact value of $LK$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "sqrt(89)"
+     ]
+    }
+   ],
+   "solution": "$LK=\\sqrt{5^2+8^2}=\\sqrt{89}$.",
+   "review": "Explicitly defined K as the origin, as shown in the source memorandum."
+  },
+  {
+   "id": 1201,
+   "text": "Point $L(5,8)$ lies on a Cartesian plane, and $K$ is the origin. The ray $KL$ makes angle $\\theta$ with the positive $x$-axis. Sketch the triangle. Find the exact value of $\\sin\\theta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "8/sqrt(89)",
+      "8*sqrt(89)/89"
+     ]
+    }
+   ],
+   "solution": "$\\sin\\theta=\\frac{y}{r}=\\frac8{\\sqrt{89}}$.",
+   "review": "Explicitly defined K as the origin, as shown in the source memorandum."
+  },
+  {
+   "id": 1202,
+   "text": "Point $L(5,8)$ lies on a Cartesian plane, and $K$ is the origin. The ray $KL$ makes angle $\\theta$ with the positive $x$-axis. Sketch the triangle. Find the exact value of $\\cos\\theta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "5/sqrt(89)",
+      "5*sqrt(89)/89"
+     ]
+    }
+   ],
+   "solution": "$\\cos\\theta=\\frac{x}{r}=\\frac5{\\sqrt{89}}$.",
+   "review": "Explicitly defined K as the origin, as shown in the source memorandum."
+  },
+  {
+   "id": 1203,
+   "text": "Point $L(5,8)$ lies on a Cartesian plane, and $K$ is the origin. The ray $KL$ makes angle $\\theta$ with the positive $x$-axis. Sketch the triangle. Find the exact value of $\\tan\\theta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "8/5",
+      "1.6"
+     ]
+    }
+   ],
+   "solution": "$\\tan\\theta=\\frac yx=\\frac85$.",
+   "review": "Explicitly defined K as the origin, as shown in the source memorandum."
+  },
+  {
+   "id": 1204,
+   "text": "Point $L(5,8)$ lies on a Cartesian plane, and $K$ is the origin. The ray $KL$ makes angle $\\theta$ with the positive $x$-axis. Sketch the triangle. Find the exact value of $\\operatorname{cosec}\\theta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "sqrt(89)/8"
+     ]
+    }
+   ],
+   "solution": "$\\operatorname{cosec}\\theta=\\frac ry=\\frac{\\sqrt{89}}8$.",
+   "review": "Explicitly defined K as the origin, as shown in the source memorandum."
+  },
+  {
+   "id": 1205,
+   "text": "Point $L(5,8)$ lies on a Cartesian plane, and $K$ is the origin. The ray $KL$ makes angle $\\theta$ with the positive $x$-axis. Sketch the triangle. Find the exact value of $\\sec\\theta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "sqrt(89)/5"
+     ]
+    }
+   ],
+   "solution": "$\\sec\\theta=\\frac rx=\\frac{\\sqrt{89}}5$.",
+   "review": "Explicitly defined K as the origin, as shown in the source memorandum."
+  },
+  {
+   "id": 1206,
+   "text": "Point $L(5,8)$ lies on a Cartesian plane, and $K$ is the origin. The ray $KL$ makes angle $\\theta$ with the positive $x$-axis. Sketch the triangle. Find the exact value of $\\cot\\theta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "5/8",
+      "0.625"
+     ]
+    }
+   ],
+   "solution": "$\\cot\\theta=\\frac xy=\\frac58$.",
+   "review": "Explicitly defined K as the origin, as shown in the source memorandum."
+  },
+  {
+   "id": 1207,
+   "text": "Point $L(5,8)$ lies on a Cartesian plane, and $K$ is the origin. The ray $KL$ makes angle $\\theta$ with the positive $x$-axis. Sketch the triangle. Find the exact value of $\\sin^2\\theta+\\cos^2\\theta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "$\\left(\\frac8{\\sqrt{89}}\\right)^2+\\left(\\frac5{\\sqrt{89}}\\right)^2=\\frac{64+25}{89}=1$.",
+   "review": "Explicitly defined K as the origin, as shown in the source memorandum."
+  },
+  {
+   "id": 1208,
+   "text": "Using the diagram, suppose $\\cos\\theta=-\\frac{24}{25}$. Point $A(a,b)$ is in quadrant III. Find two possible pairs $(a,b)$ using radii $OA=25$ and $OA=50$.",
+   "fields": [
+    {
+     "id": "a25",
+     "label": "$a$ when $OA=25$",
+     "type": "expression",
+     "accepted": [
+      "-24"
+     ]
+    },
+    {
+     "id": "b25",
+     "label": "$b$ when $OA=25$",
+     "type": "expression",
+     "accepted": [
+      "-7"
+     ]
+    },
+    {
+     "id": "a50",
+     "label": "$a$ when $OA=50$",
+     "type": "expression",
+     "accepted": [
+      "-48"
+     ]
+    },
+    {
+     "id": "b50",
+     "label": "$b$ when $OA=50$",
+     "type": "expression",
+     "accepted": [
+      "-14"
+     ]
+    }
+   ],
+   "solution": "For $OA=25$, $a=-24$. Then $b=-\\sqrt{25^2-24^2}=-7$ because the point lies in quadrant III. Doubling the radius doubles both coordinates, giving $(-48,-14)$. More generally, any positive multiple of $(-24,-7)$ works.",
+   "diagramType": "image",
+   "image": "tikzpicture/7af5121d4a12e67a7b4b0f3bbac684d2.png",
+   "review": "Specified the two radii from the original worked example for deterministic grading; preserved both coordinate sets and the general scaling concept. Corrected the inconsistent positive a in the working."
+  },
+  {
+   "id": 1209,
+   "text": "Using the diagram, suppose $\\cos\\theta=-\\frac{24}{25}$. Point $A(a,b)$ is in quadrant III. If $OA=100$, calculate $a$ and $b$.",
+   "fields": [
+    {
+     "id": "a",
+     "label": "$a$",
+     "type": "expression",
+     "accepted": [
+      "-96"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "$b$",
+     "type": "expression",
+     "accepted": [
+      "-28"
+     ]
+    }
+   ],
+   "solution": "$a=100(-\\frac{24}{25})=-96$. Since $b<0$, $b=-\\sqrt{100^2-96^2}=-28$.",
+   "diagramType": "image",
+   "image": "tikzpicture/7af5121d4a12e67a7b4b0f3bbac684d2.png"
+  },
+  {
+   "id": 1210,
+   "text": "Using the diagram, suppose $\\cos\\theta=-\\frac{24}{25}$. Point $A(a,b)$ is in quadrant III. Work without a calculator. Find the exact value of $\\sin\\theta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "-7/25"
+     ]
+    }
+   ],
+   "solution": "$\\sin\\theta=-\\sqrt{1-(-\\frac{24}{25})^2}=-\\frac7{25}$, since the angle is in quadrant III.",
+   "diagramType": "image",
+   "image": "tikzpicture/7af5121d4a12e67a7b4b0f3bbac684d2.png"
+  },
+  {
+   "id": 1211,
+   "text": "Given $\\tan\\alpha=\\frac5{-12}$ and $0^\\circ\\le\\alpha\\le180^\\circ$, work without a calculator. Find the exact value of $\\frac{12}{\\cos\\alpha}$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "-13"
+     ]
+    }
+   ],
+   "solution": "Tangent is negative in quadrant II, so use $x=-12$, $y=5$ and $r=\\sqrt{144+25}=13$. Then $\\cos\\alpha=-\\frac{12}{13}$ and $12\\div(-\\frac{12}{13})=-13$.",
+   "review": "Removed unrelated inherited diagram and cosine instructions from preceding exercise."
+  },
+  {
+   "id": 1212,
+   "text": "Is this right-triangle trigonometric ratio written correctly?\n\n$\\sin\\theta=\\frac{\\text{hypotenuse}}{\\text{adjacent}}$",
+   "fields": [
+    {
+     "id": "valid",
+     "label": "Ratio",
+     "type": "choice",
+     "accepted": [
+      "Incorrect"
+     ],
+     "options": [
+      "Correct",
+      "Incorrect"
+     ]
+    }
+   ],
+   "solution": "$\\sin\\theta=\\frac{\\text{opposite}}{\\text{hypotenuse}}$. The given expression is secant."
+  },
+  {
+   "id": 1213,
+   "text": "Is this right-triangle trigonometric ratio written correctly?\n\n$\\tan\\theta=\\frac{\\text{opposite}}{\\text{adjacent}}$",
+   "fields": [
+    {
+     "id": "valid",
+     "label": "Ratio",
+     "type": "choice",
+     "accepted": [
+      "Correct"
+     ],
+     "options": [
+      "Correct",
+      "Incorrect"
+     ]
+    }
+   ],
+   "solution": "Tangent is opposite divided by adjacent. The ratio is correct."
+  },
+  {
+   "id": 1214,
+   "text": "Is this right-triangle trigonometric ratio written correctly?\n\n$\\sec\\theta=\\frac{\\text{hypotenuse}}{\\text{adjacent}}$",
+   "fields": [
+    {
+     "id": "valid",
+     "label": "Ratio",
+     "type": "choice",
+     "accepted": [
+      "Correct"
+     ],
+     "options": [
+      "Correct",
+      "Incorrect"
+     ]
+    }
+   ],
+   "solution": "$\\sec\\theta=\\frac1{\\cos\\theta}=\\frac{\\text{hypotenuse}}{\\text{adjacent}}$. The given ratio is correct.",
+   "review": "The source memorandum incorrectly labels this valid definition as incorrect."
+  },
+  {
+   "id": 1215,
+   "text": "Use a calculator in degree mode to evaluate to two decimal places.\n\n$\\tan80^\\circ$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "5.67"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\tan80^\\circ=\\tan80^\\circ\\approx5.67128\\approx5.67$."
+  },
+  {
+   "id": 1216,
+   "text": "Use a calculator in degree mode to evaluate to two decimal places.\n\n$\\cos73^\\circ$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "0.29"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\cos73^\\circ=\\cos73^\\circ\\approx0.29237\\approx0.29$."
+  },
+  {
+   "id": 1217,
+   "text": "Use a calculator in degree mode to evaluate to two decimal places.\n\n$\\sin17^\\circ$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "0.29"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\sin17^\\circ=\\sin17^\\circ\\approx0.29237\\approx0.29$."
+  },
+  {
+   "id": 1218,
+   "text": "Use a calculator in degree mode to evaluate to two decimal places.\n\n$\\tan313^\\circ$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "-1.07"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\tan313^\\circ=\\tan313^\\circ\\approx-1.07237\\approx-1.07$."
+  },
+  {
+   "id": 1219,
+   "text": "Use a calculator in degree mode to evaluate to two decimal places.\n\n$\\cos138^\\circ$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "-0.74"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\cos138^\\circ=\\cos138^\\circ\\approx-0.74314\\approx-0.74$."
+  },
+  {
+   "id": 1220,
+   "text": "Use a calculator in degree mode to evaluate to two decimal places.\n\n$\\sec56^\\circ$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "1.79"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\sec56^\\circ=\\frac1{\\cos56^\\circ}\\approx1.78829\\approx1.79$."
+  },
+  {
+   "id": 1221,
+   "text": "Use a calculator in degree mode to evaluate to two decimal places.\n\n$\\cot18^\\circ$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "3.08"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\cot18^\\circ=\\frac1{\\tan18^\\circ}\\approx3.07768\\approx3.08$."
+  },
+  {
+   "id": 1222,
+   "text": "Use a calculator in degree mode to evaluate to two decimal places.\n\n$\\operatorname{cosec}37^\\circ$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "1.66"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\operatorname{cosec}37^\\circ=\\frac1{\\sin37^\\circ}\\approx1.66164\\approx1.66$."
+  },
+  {
+   "id": 1223,
+   "text": "Use a calculator in degree mode to evaluate to two decimal places.\n\n$\\sec257^\\circ$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "-4.45"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\sec257^\\circ=\\frac1{\\cos257^\\circ}\\approx-4.44541\\approx-4.45$."
+  },
+  {
+   "id": 1224,
+   "text": "Use a calculator in degree mode to evaluate to two decimal places.\n\n$\\sec304^\\circ$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "1.79"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\sec304^\\circ=\\frac1{\\cos304^\\circ}\\approx1.78829\\approx1.79$."
+  },
+  {
+   "id": 1225,
+   "text": "Use a calculator in degree mode to evaluate to two decimal places.\n\n$3\\sin51^\\circ$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "2.33"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $3\\sin51^\\circ=3\\sin51^\\circ\\approx2.33144\\approx2.33$."
+  },
+  {
+   "id": 1226,
+   "text": "Use a calculator in degree mode to evaluate to two decimal places.\n\n$4\\cot54^\\circ+5\\tan44^\\circ$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "7.73"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $4\\cot54^\\circ+5\\tan44^\\circ=\\frac4{\\tan54^\\circ}+5\\tan44^\\circ\\approx7.73461\\approx7.73$."
   }
  ]
 }
