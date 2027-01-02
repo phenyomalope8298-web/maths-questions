@@ -21977,6 +21977,1199 @@
     }
    ],
    "solution": "Using degree mode, $4\\cot54^\\circ+5\\tan44^\\circ=\\frac4{\\tan54^\\circ}+5\\tan44^\\circ\\approx7.73461\\approx7.73$."
+  },
+  {
+   "id": 1227,
+   "text": "Use a calculator in degree mode to evaluate to two decimal places.\n\n$\\frac{\\cos205^\\circ}4$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "-0.23"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\frac{\\cos205^\\circ}4=\\frac{\\cos205^\\circ}4\\approx-0.226577\\approx-0.23$."
+  },
+  {
+   "id": 1228,
+   "text": "Use a calculator in degree mode to evaluate to two decimal places.\n\n$\\sqrt{\\sin99^\\circ}$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "0.99"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\sqrt{\\sin99^\\circ}=\\sqrt{\\sin99^\\circ}\\approx0.993825\\approx0.99$."
+  },
+  {
+   "id": 1229,
+   "text": "Use a calculator in degree mode to evaluate to two decimal places.\n\n$\\sqrt{\\cos687^\\circ+\\sin120^\\circ}$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "1.31"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\sqrt{\\cos687^\\circ+\\sin120^\\circ}=\\sqrt{\\cos687^\\circ+\\sin120^\\circ}\\approx1.305640\\approx1.31$."
+  },
+  {
+   "id": 1230,
+   "text": "Use a calculator in degree mode to evaluate to two decimal places.\n\n$\\frac{\\tan70^\\circ}{\\operatorname{cosec}1^\\circ}$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "0.05"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\frac{\\tan70^\\circ}{\\operatorname{cosec}1^\\circ}=\\tan70^\\circ\\sin1^\\circ\\approx0.047950\\approx0.05$."
+  },
+  {
+   "id": 1231,
+   "text": "Use a calculator in degree mode to evaluate to two decimal places.\n\n$\\sec84^\\circ+4\\sin0.4^\\circ\\times50\\cos50^\\circ$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "10.46"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\sec84^\\circ+4\\sin0.4^\\circ\\times50\\cos50^\\circ=\\frac1{\\cos84^\\circ}+200\\sin0.4^\\circ\\cos50^\\circ\\approx10.464266\\approx10.46$."
+  },
+  {
+   "id": 1232,
+   "text": "Use a calculator in degree mode to evaluate to two decimal places.\n\n$\\frac{\\cos40^\\circ}{\\sin35^\\circ}+\\tan38^\\circ$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "2.12"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\frac{\\cos40^\\circ}{\\sin35^\\circ}+\\tan38^\\circ=\\frac{\\cos40^\\circ}{\\sin35^\\circ}+\\tan38^\\circ\\approx2.116843\\approx2.12$."
+  },
+  {
+   "id": 1233,
+   "text": "Use the special-angle triangle shown, without a calculator. Find the exact value of $\\sin60^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "sqrt(3)/2"
+     ]
+    }
+   ],
+   "solution": "$\\sin60^\\circ=\\frac{\\sqrt3}2$ (opposite over hypotenuse).",
+   "diagramType": "image",
+   "image": "tikzpicture/41a845c825162522225bb3aed8a7ef4c.png"
+  },
+  {
+   "id": 1234,
+   "text": "Use the special-angle triangle shown, without a calculator. Find the exact value of $\\cos60^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "1/2",
+      "0.5"
+     ]
+    }
+   ],
+   "solution": "$\\cos60^\\circ=\\frac12$ (adjacent over hypotenuse).",
+   "diagramType": "image",
+   "image": "tikzpicture/41a845c825162522225bb3aed8a7ef4c.png"
+  },
+  {
+   "id": 1235,
+   "text": "Use the special-angle triangle shown, without a calculator. Find the exact value of $\\tan60^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "sqrt(3)"
+     ]
+    }
+   ],
+   "solution": "$\\tan60^\\circ=\\frac{\\sqrt3}1=\\sqrt3$.",
+   "diagramType": "image",
+   "image": "tikzpicture/41a845c825162522225bb3aed8a7ef4c.png"
+  },
+  {
+   "id": 1236,
+   "text": "Use the special-angle triangle shown, without a calculator. Find the exact value of $\\sin30^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "1/2",
+      "0.5"
+     ]
+    }
+   ],
+   "solution": "$\\sin30^\\circ=\\frac12$.",
+   "diagramType": "image",
+   "image": "tikzpicture/41a845c825162522225bb3aed8a7ef4c.png"
+  },
+  {
+   "id": 1237,
+   "text": "Use the special-angle triangle shown, without a calculator. Find the exact value of $\\cos30^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "sqrt(3)/2"
+     ]
+    }
+   ],
+   "solution": "$\\cos30^\\circ=\\frac{\\sqrt3}2$.",
+   "diagramType": "image",
+   "image": "tikzpicture/41a845c825162522225bb3aed8a7ef4c.png"
+  },
+  {
+   "id": 1238,
+   "text": "Use the special-angle triangle shown, without a calculator. Find the exact value of $\\tan30^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "1/sqrt(3)",
+      "sqrt(3)/3"
+     ]
+    }
+   ],
+   "solution": "$\\tan30^\\circ=\\frac1{\\sqrt3}=\\frac{\\sqrt3}3$.",
+   "diagramType": "image",
+   "image": "tikzpicture/41a845c825162522225bb3aed8a7ef4c.png"
+  },
+  {
+   "id": 1239,
+   "text": "Use the special-angle triangle shown, without a calculator. Find the exact value of $\\sin45^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "1/sqrt(2)",
+      "sqrt(2)/2"
+     ]
+    }
+   ],
+   "solution": "$\\sin45^\\circ=\\frac1{\\sqrt2}$.",
+   "diagramType": "image",
+   "image": "tikzpicture/3237396662f47d8b0c2b7f00d9840d83.png"
+  },
+  {
+   "id": 1240,
+   "text": "Use the special-angle triangle shown, without a calculator. Find the exact value of $\\cos45^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "1/sqrt(2)",
+      "sqrt(2)/2"
+     ]
+    }
+   ],
+   "solution": "$\\cos45^\\circ=\\frac1{\\sqrt2}$.",
+   "diagramType": "image",
+   "image": "tikzpicture/3237396662f47d8b0c2b7f00d9840d83.png"
+  },
+  {
+   "id": 1241,
+   "text": "Use the special-angle triangle shown, without a calculator. Find the exact value of $\\tan45^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "$\\tan45^\\circ=\\frac11=1$.",
+   "diagramType": "image",
+   "image": "tikzpicture/3237396662f47d8b0c2b7f00d9840d83.png"
+  },
+  {
+   "id": 1242,
+   "text": "Without using a calculator, select the exact value of $\\sin60^\\circ-\\tan60^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "choice",
+     "accepted": [
+      "$-\\frac{\\sqrt3}2$"
+     ],
+     "options": [
+      "$0$",
+      "$-\\frac12$",
+      "$\\frac2{\\sqrt3}$",
+      "$-\\frac{\\sqrt3}2$",
+      "$-\\frac2{\\sqrt3}$"
+     ]
+    }
+   ],
+   "solution": "$\\frac{\\sqrt3}2-\\sqrt3=-\\frac{\\sqrt3}2$."
+  },
+  {
+   "id": 1243,
+   "text": "Without using a calculator, select the exact value of $\\tan30^\\circ-\\cos30^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "choice",
+     "accepted": [
+      "$-\\frac1{2\\sqrt3}$"
+     ],
+     "options": [
+      "$0$",
+      "$-\\frac1{2\\sqrt3}$",
+      "$\\frac{\\sqrt3}2$",
+      "$-\\frac2{\\sqrt3}$",
+      "$-\\frac{\\sqrt3}2$"
+     ]
+    }
+   ],
+   "solution": "$\\frac1{\\sqrt3}-\\frac{\\sqrt3}2=-\\frac1{2\\sqrt3}$."
+  },
+  {
+   "id": 1244,
+   "text": "Without using a calculator, select the exact value of $\\tan60^\\circ-\\sin60^\\circ-\\tan60^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "choice",
+     "accepted": [
+      "$-\\frac{\\sqrt3}2$"
+     ],
+     "options": [
+      "$-\\frac{\\sqrt3}2$",
+      "$-\\sqrt3$",
+      "$-\\frac12$",
+      "$-1$",
+      "$-\\frac1{\\sqrt2}$"
+     ]
+    }
+   ],
+   "solution": "The tangent terms cancel, leaving $-\\sin60^\\circ=-\\frac{\\sqrt3}2$."
+  },
+  {
+   "id": 1245,
+   "text": "Without using a calculator, select the exact value of $\\sin30^\\circ\\times\\sin30^\\circ\\times\\sin30^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "choice",
+     "accepted": [
+      "$\\frac18$"
+     ],
+     "options": [
+      "$\\frac12$",
+      "$\\frac1{2\\sqrt3}$",
+      "$\\frac18$",
+      "$\\frac14$",
+      "$\\frac{\\sqrt3}{4\\sqrt2}$"
+     ]
+    }
+   ],
+   "solution": "$\\left(\\frac12\\right)^3=\\frac18$."
+  },
+  {
+   "id": 1246,
+   "text": "Without using a calculator, select the exact value of $\\sin45^\\circ\\times\\tan45^\\circ\\times\\tan60^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "choice",
+     "accepted": [
+      "$\\frac{\\sqrt3}{\\sqrt2}$"
+     ],
+     "options": [
+      "$\\frac3{2\\sqrt2}$",
+      "$\\frac{\\sqrt3}8$",
+      "$\\frac34$",
+      "$\\frac{\\sqrt3}{\\sqrt2}$",
+      "$\\frac14$"
+     ]
+    }
+   ],
+   "solution": "$\\frac1{\\sqrt2}\\times1\\times\\sqrt3=\\frac{\\sqrt3}{\\sqrt2}$."
+  },
+  {
+   "id": 1247,
+   "text": "Without using a calculator, select the exact value of $\\cos60^\\circ\\times\\cos45^\\circ\\times\\tan60^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "choice",
+     "accepted": [
+      "$\\frac{\\sqrt3}{2\\sqrt2}$"
+     ],
+     "options": [
+      "$\\frac{\\sqrt3}{2\\sqrt2}$",
+      "$\\frac{\\sqrt3}4$",
+      "$\\frac3{4\\sqrt2}$",
+      "$\\frac12$",
+      "$\\frac1{4\\sqrt3}$"
+     ]
+    }
+   ],
+   "solution": "$\\frac12\\times\\frac1{\\sqrt2}\\times\\sqrt3=\\frac{\\sqrt3}{2\\sqrt2}$."
+  },
+  {
+   "id": 1248,
+   "text": "Without using a calculator, select the exact value of $\\tan45^\\circ\\times\\sin60^\\circ\\times\\tan45^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "choice",
+     "accepted": [
+      "$\\frac{\\sqrt3}2$"
+     ],
+     "options": [
+      "$\\frac{\\sqrt3}2$",
+      "$\\frac38$",
+      "$\\frac13$",
+      "$\\frac{\\sqrt3}{2\\sqrt2}$",
+      "$\\frac1{4\\sqrt3}$"
+     ]
+    }
+   ],
+   "solution": "$1\\times\\frac{\\sqrt3}2\\times1=\\frac{\\sqrt3}2$."
+  },
+  {
+   "id": 1249,
+   "text": "Without using a calculator, select the exact value of $\\cos30^\\circ\\times\\cos60^\\circ\\times\\sin60^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "choice",
+     "accepted": [
+      "$\\frac38$"
+     ],
+     "options": [
+      "$\\frac38$",
+      "$\\frac3{2\\sqrt2}$",
+      "$\\frac{\\sqrt3}{4\\sqrt2}$",
+      "$\\frac1{2\\sqrt3}$",
+      "$\\frac1{4\\sqrt3}$"
+     ]
+    }
+   ],
+   "solution": "$\\frac{\\sqrt3}2\\times\\frac12\\times\\frac{\\sqrt3}2=\\frac38$."
+  },
+  {
+   "id": 1250,
+   "text": "Work without a calculator. Find the exact value of $\\sin60^\\circ\\cos30^\\circ-\\cos60^\\circ\\sin30^\\circ+\\tan45^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "3/2",
+      "1.5"
+     ]
+    }
+   ],
+   "solution": "$\\frac34-\\frac14+1=\\frac32$."
+  },
+  {
+   "id": 1251,
+   "text": "Use the triangle shown; give your result as a surd. Find the exact value of $\\sin\\theta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "sqrt(3)/2",
+      "3/(2*sqrt(3))",
+      "9/(6*sqrt(3))"
+     ]
+    }
+   ],
+   "solution": "$\\sin\\theta=\\frac9{6\\sqrt3}=\\frac{\\sqrt3}2$.",
+   "diagramType": "image",
+   "image": "tikzpicture/7f6b3584a1000e1c78d6db30aa01307b.png"
+  },
+  {
+   "id": 1252,
+   "text": "Use the triangle shown; give your result as a surd. Find the exact value of $\\tan\\theta$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "sqrt(3)"
+     ]
+    }
+   ],
+   "solution": "$\\tan\\theta=\\frac7{7/\\sqrt3}=\\sqrt3$.",
+   "diagramType": "image",
+   "image": "tikzpicture/82fcf271102c35904d5c7850092ce268.png"
+  },
+  {
+   "id": 1253,
+   "text": "A right-angled triangle has hypotenuse 13 mm and one acute angle $50^\\circ$. Calculate the lengths of its two legs to two decimal places.",
+   "fields": [
+    {
+     "id": "opp",
+     "label": "Opposite leg (mm)",
+     "type": "decimal",
+     "accepted": [
+      "9.96"
+     ]
+    },
+    {
+     "id": "adj",
+     "label": "Adjacent leg (mm)",
+     "type": "decimal",
+     "accepted": [
+      "8.36"
+     ]
+    }
+   ],
+   "solution": "Opposite leg: $13\\sin50^\\circ\\approx9.96$ mm. Adjacent leg: $13\\cos50^\\circ\\approx8.36$ mm.",
+   "review": "Removed irrelevant inherited multiple-choice instructions; labelled the two legs relative to the 50-degree angle."
+  },
+  {
+   "id": 1254,
+   "text": "Use the triangle to calculate $x$ to the nearest integer. Give the angle in degrees.",
+   "fields": [
+    {
+     "id": "x",
+     "label": "$x$ (degrees)",
+     "type": "number",
+     "accepted": [
+      "35"
+     ]
+    }
+   ],
+   "solution": "$x=\\cos^{-1}\\left(\\frac{8.19}{10}\\right)\\approx35.0152\\approx35^\\circ$.",
+   "diagramType": "image",
+   "image": "tikzpicture/6ce5d0a10e8cef805ecf77cfda56fa85.png"
+  },
+  {
+   "id": 1255,
+   "text": "Use the triangle to calculate $x$ to the nearest integer.",
+   "fields": [
+    {
+     "id": "x",
+     "label": "$x$",
+     "type": "number",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "$x=7\\cos55^\\circ\\approx4.0150\\approx4$.",
+   "diagramType": "image",
+   "image": "tikzpicture/f6ee76d2ffe29da099acea53dec6c6b5.png"
+  },
+  {
+   "id": 1256,
+   "text": "Use the triangle to calculate $x$ to the nearest integer.",
+   "fields": [
+    {
+     "id": "x",
+     "label": "$x$",
+     "type": "number",
+     "accepted": [
+      "7"
+     ]
+    }
+   ],
+   "solution": "$x=8\\sin55^\\circ\\approx6.5532\\approx7$.",
+   "diagramType": "image",
+   "image": "tikzpicture/18b0a6fa91381a240df0dc653dd55c0c.png"
+  },
+  {
+   "id": 1257,
+   "text": "Use the triangle to calculate $x$ to the nearest integer.",
+   "fields": [
+    {
+     "id": "x",
+     "label": "$x$",
+     "type": "number",
+     "accepted": [
+      "6"
+     ]
+    }
+   ],
+   "solution": "$x=\\frac{5.2}{\\sin60^\\circ}\\approx6.0044\\approx6$.",
+   "diagramType": "image",
+   "image": "tikzpicture/a83e9cdedab9b81c83c015b8ae948ce4.png"
+  },
+  {
+   "id": 1258,
+   "text": "Use the triangle to calculate $x$ to the nearest integer.",
+   "fields": [
+    {
+     "id": "x",
+     "label": "$x$",
+     "type": "number",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "$x=\\frac{4.1}{\\tan50^\\circ}\\approx3.4403\\approx3$.",
+   "diagramType": "image",
+   "image": "tikzpicture/a5e2223c2702d3ad9bf637500503e6c5.png"
+  },
+  {
+   "id": 1259,
+   "text": "Use the triangle to calculate $x$ to the nearest integer. Give the angle in degrees.",
+   "fields": [
+    {
+     "id": "x",
+     "label": "$x$ (degrees)",
+     "type": "number",
+     "accepted": [
+      "45"
+     ]
+    }
+   ],
+   "solution": "$x=\\sin^{-1}\\left(\\frac{4.24}{6}\\right)\\approx44.9643\\approx45^\\circ$.",
+   "diagramType": "image",
+   "image": "tikzpicture/d681200f5377e4125e15906a9711723d.png"
+  },
+  {
+   "id": 1260,
+   "text": "Use the triangle to calculate $x$ to the nearest integer. Give the angle in degrees.",
+   "fields": [
+    {
+     "id": "x",
+     "label": "$x$ (degrees)",
+     "type": "number",
+     "accepted": [
+      "55"
+     ]
+    }
+   ],
+   "solution": "$x=\\sin^{-1}\\left(\\frac{5.73}{7}\\right)\\approx54.9420\\approx55^\\circ$.",
+   "diagramType": "image",
+   "image": "tikzpicture/2e6a1b892fa295806eff760d865dee3e.png"
+  },
+  {
+   "id": 1261,
+   "text": "Use the triangle to calculate $x$ to the nearest integer. Give the angle in degrees.",
+   "fields": [
+    {
+     "id": "x",
+     "label": "$x$ (degrees)",
+     "type": "number",
+     "accepted": [
+      "65"
+     ]
+    }
+   ],
+   "solution": "$x=\\tan^{-1}\\left(\\frac{5.44}{2.54}\\right)\\approx64.9716\\approx65^\\circ$.",
+   "diagramType": "image",
+   "image": "tikzpicture/6d5934a933feb5823fc4aff1176494e9.png"
+  },
+  {
+   "id": 1262,
+   "text": "Use the triangle to calculate $x$ to the nearest integer.",
+   "fields": [
+    {
+     "id": "x",
+     "label": "$x$",
+     "type": "number",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "$x=7\\cos40^\\circ\\approx5.3623\\approx5$.",
+   "diagramType": "image",
+   "image": "tikzpicture/3f8502e8844c90242e6dd108d698ab61.png"
+  },
+  {
+   "id": 1263,
+   "text": "Calculate the seven unknown lengths in the two diagrams. Enter each length to two decimal places, using centimetres for the left diagram and metres for the right diagram.",
+   "fields": [
+    {
+     "id": "a",
+     "label": "$a$ (cm)",
+     "type": "decimal",
+     "accepted": [
+      "13.86"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "$b$ (cm)",
+     "type": "decimal",
+     "accepted": [
+      "12.56"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "$c$ (cm)",
+     "type": "decimal",
+     "accepted": [
+      "4.30"
+     ]
+    },
+    {
+     "id": "d",
+     "label": "$d$ (m)",
+     "type": "decimal",
+     "accepted": [
+      "7.78"
+     ]
+    },
+    {
+     "id": "e",
+     "label": "$e$ (m)",
+     "type": "decimal",
+     "accepted": [
+      "3.44"
+     ]
+    },
+    {
+     "id": "f",
+     "label": "$f$ (m)",
+     "type": "decimal",
+     "accepted": [
+      "1.19"
+     ]
+    },
+    {
+     "id": "g",
+     "label": "$g$ (m)",
+     "type": "decimal",
+     "accepted": [
+      "6.78"
+     ]
+    }
+   ],
+   "solution": "Left: $a=16\\cos30^\\circ\\approx13.86$, $b=a\\cos25^\\circ\\approx12.56$, $c=b\\sin20^\\circ\\approx4.30$ cm. Right: the vertical height is $h=5\\tan50^\\circ$. Then $d=5/\\cos50^\\circ\\approx7.78$, $e=h/\\tan60^\\circ\\approx3.44$. The inner diagonal is $q=h/\\sin60^\\circ$. Thus $f=q\\cos80^\\circ\\approx1.19$ and $g=q\\sin80^\\circ\\approx6.78$ m. Use full precision throughout.",
+   "diagramType": "image",
+   "image": "tikzpicture/0414b4c39c25c86c5aa3017bbbe5f730.png",
+   "review": "The source memo incorrectly adds hypotenuse squared to a leg squared to obtain the vertical height, then swaps the roles of the final legs. Independently solved from the right-angle markers; right diagram gives metres. Specified two decimal places as in the worked example instead of unrelated inherited instructions."
+  },
+  {
+   "id": 1264,
+   "text": "In $\\triangle PQR$, $PR=20$ cm, $QR=22$ cm and $\\angle PRQ=30^\\circ$. The perpendicular from $P$ meets $QR$ at $X$. Calculate $XR$ to two decimal places.",
+   "fields": [
+    {
+     "id": "xr",
+     "label": "$XR$ (cm)",
+     "type": "decimal",
+     "accepted": [
+      "17.32"
+     ]
+    }
+   ],
+   "solution": "$XR=20\\cos30^\\circ\\approx17.32$ cm."
+  },
+  {
+   "id": 1265,
+   "text": "In $\\triangle PQR$, $PR=20$ cm, $QR=22$ cm and $\\angle PRQ=30^\\circ$. The perpendicular from $P$ meets $QR$ at $X$. Calculate $PX$ to two decimal places.",
+   "fields": [
+    {
+     "id": "px",
+     "label": "$PX$ (cm)",
+     "type": "decimal",
+     "accepted": [
+      "10.00"
+     ]
+    }
+   ],
+   "solution": "$PX=20\\sin30^\\circ=10$ cm."
+  },
+  {
+   "id": 1266,
+   "text": "In $\\triangle PQR$, $PR=20$ cm, $QR=22$ cm and $\\angle PRQ=30^\\circ$. The perpendicular from $P$ meets $QR$ at $X$. Calculate $\\angle QPX$ in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "Angle (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "25.08"
+     ]
+    }
+   ],
+   "solution": "$QX=22-20\\cos30^\\circ$. Also $PX=10$. Hence $\\angle QPX=\\tan^{-1}\\left(\\frac{22-20\\cos30^\\circ}{10}\\right)\\approx25.08^\\circ$."
+  },
+  {
+   "id": 1267,
+   "text": "Using the diagram, calculate $\\angle ABC$ in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "Angle (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "53.55"
+     ]
+    }
+   ],
+   "solution": "$DC=9/\\tan41^\\circ$. Then $CB=17-DC$. As $AC=9$, $\\angle ABC=\\tan^{-1}\\left(\\frac9{17-9/\\tan41^\\circ}\\right)\\approx53.55^\\circ$.",
+   "diagramType": "image",
+   "image": "tikzpicture/342457dd66e3b6d91983e1387f45ed53.png",
+   "review": "Removed unrelated inherited PQR instructions. Source memo gives 44.44 degrees, inconsistent with printed triangle. Recalculated using DB=17, AC=9 and D=41 degrees."
+  },
+  {
+   "id": 1268,
+   "text": "Using the diagram, calculate $CD$ to two decimal places.",
+   "fields": [
+    {
+     "id": "cd",
+     "label": "$CD$",
+     "type": "decimal",
+     "accepted": [
+      "11.87"
+     ]
+    }
+   ],
+   "solution": "$\\angle ADB=35^\\circ-15^\\circ=20^\\circ$. Hence $DB=9/\\tan20^\\circ$ and $CB=9/\\tan35^\\circ$. Subtract: $CD=DB-CB\\approx11.87$.",
+   "diagramType": "image",
+   "image": "tikzpicture/13ce9d32acd9c6b8de0de15df6494a98.png",
+   "review": "Removed unrelated inherited PQR instructions. Memo rounds intermediate sides and gives 11.88; unrounded result is 11.87."
+  },
+  {
+   "id": 1269,
+   "text": "Use the triangle shown. Find the exact value of $EF$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "sqrt(55)"
+     ]
+    }
+   ],
+   "solution": "$EF=\\sqrt{EG^2-FG^2}=\\sqrt{64-9}=\\sqrt{55}$.",
+   "diagramType": "image",
+   "image": "tikzpicture/cce280d39f9ad6f17d217df1ee7a0651.png"
+  },
+  {
+   "id": 1270,
+   "text": "Use the triangle shown. Find the exact value of $\\tan(90^\\circ-\\theta)$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "3/sqrt(55)",
+      "3*sqrt(55)/55"
+     ]
+    }
+   ],
+   "solution": "The complementary angle is at $E$. Since $EF=\\sqrt{55}$, its tangent is $\\frac{FG}{EF}=\\frac3{\\sqrt{55}}$.",
+   "diagramType": "image",
+   "image": "tikzpicture/cce280d39f9ad6f17d217df1ee7a0651.png"
+  },
+  {
+   "id": 1271,
+   "text": "Using the triangle shown, calculate $\\theta$ in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$\\theta$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "67.98"
+     ]
+    }
+   ],
+   "solution": "$\\cos\\theta=\\frac38$, so $\\theta=\\cos^{-1}(3/8)\\approx67.98^\\circ$.",
+   "diagramType": "image",
+   "image": "tikzpicture/cce280d39f9ad6f17d217df1ee7a0651.png"
+  },
+  {
+   "id": 1272,
+   "text": "In the diagram, $\\widehat D=x$, $\\widehat C_1=2x$, $BC=12.2$ cm and $AB=24.6$ cm. Calculate $CD$ to two decimal places.",
+   "fields": [
+    {
+     "id": "cd",
+     "label": "$CD$ (cm)",
+     "type": "decimal",
+     "accepted": [
+      "27.46"
+     ]
+    }
+   ],
+   "solution": "$\\tan2x=\\frac{24.6}{12.2}$, so $x=\\frac12\\tan^{-1}(24.6/12.2)$. Using $\\triangle ABD$, $BD=24.6/\\tan x$. Subtract $12.2$: $CD\\approx27.46$ cm.",
+   "diagramType": "image",
+   "image": "tikzpicture/34efe4f9283a5f584ffdbaa77726749d.png",
+   "review": "Removed unrelated inherited EFG diagram and retained the question-specific ABCD diagram."
+  },
+  {
+   "id": 1273,
+   "text": "Solve $2\\sin\\theta=1.34$ for $0^\\circ<\\theta<90^\\circ$. Give the answer in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$\\theta$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "42.07"
+     ]
+    }
+   ],
+   "solution": "$\\sin\\theta=0.67$, so $\\theta=\\sin^{-1}(0.67)\\approx42.07^\\circ$."
+  },
+  {
+   "id": 1274,
+   "text": "Solve $1-\\tan\\theta=-1$ for $0^\\circ<\\theta<90^\\circ$. Give the answer in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$\\theta$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "63.43"
+     ]
+    }
+   ],
+   "solution": "$\\tan\\theta=2$, so $\\theta=\\tan^{-1}(2)\\approx63.43^\\circ$."
+  },
+  {
+   "id": 1275,
+   "text": "Solve $\\cos2\\theta=\\sin40^\\circ$ for $0^\\circ<\\theta<90^\\circ$. Give the answer in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$\\theta$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "25.00"
+     ]
+    }
+   ],
+   "solution": "$\\sin40^\\circ=\\cos50^\\circ$. Since $0^\\circ<2\\theta<180^\\circ$, $2\\theta=50^\\circ$ and $\\theta=25^\\circ$."
+  },
+  {
+   "id": 1276,
+   "text": "Solve $\\sec\\theta=1.8$ for $0^\\circ<\\theta<90^\\circ$. Give the answer in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$\\theta$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "56.25"
+     ]
+    }
+   ],
+   "solution": "$\\cos\\theta=1/1.8$, so $\\theta=\\cos^{-1}(1/1.8)\\approx56.25^\\circ$."
+  },
+  {
+   "id": 1277,
+   "text": "Solve $\\cot4\\theta=\\sin40^\\circ$ for all acute angles $0^\\circ<\\theta<90^\\circ$. Give both solutions in increasing order to two decimal places.",
+   "fields": [
+    {
+     "id": "smaller",
+     "label": "Smaller angle (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "14.32"
+     ]
+    },
+    {
+     "id": "larger",
+     "label": "Larger angle (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "59.32"
+     ]
+    }
+   ],
+   "solution": "$\\tan4\\theta=1/\\sin40^\\circ$. Since $0^\\circ<4\\theta<360^\\circ$, tangent is positive in quadrants I and III. Thus $4\\theta\\approx57.2676^\\circ$ or $237.2676^\\circ$, giving $\\theta\\approx14.32^\\circ$ or $59.32^\\circ$.",
+   "review": "Original memo lists only the principal angle; the original acute-angle interval permits a second solution."
+  },
+  {
+   "id": 1278,
+   "text": "Solve $\\sin3\\theta+5=4$ for a positive acute angle, $0^\\circ<\\theta<90^\\circ$, or state if there is no acute solution.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "no solution",
+      "no acute solution",
+      "no real solution in range",
+      "none",
+      "no solution in the interval"
+     ]
+    }
+   ],
+   "solution": "$\\sin3\\theta=-1$. In the interval $0^\\circ<3\\theta<270^\\circ$, sine never equals $-1$. The boundary $3\\theta=270^\\circ$ would give $\\theta=90^\\circ$, which is not acute. Hence no acute solution.",
+   "review": "Source memo incorrectly uses sin 90 degrees = -1. Angle 90 degrees is the only boundary solution and is excluded."
+  },
+  {
+   "id": 1279,
+   "text": "Solve $\\cos(4^\\circ+\\theta)=0.45$ for $0^\\circ<\\theta<90^\\circ$. Give the answer in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$\\theta$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "59.26"
+     ]
+    }
+   ],
+   "solution": "$4^\\circ+\\theta=\\cos^{-1}(0.45)$. Subtract $4^\\circ$ to obtain $\\theta\\approx59.26^\\circ$."
+  },
+  {
+   "id": 1280,
+   "text": "Solve $\\frac{\\sin\\theta}{\\cos\\theta}=1$ for $0^\\circ<\\theta<90^\\circ$. Give the answer in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$\\theta$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "45.00"
+     ]
+    }
+   ],
+   "solution": "$\\tan\\theta=1$, hence $\\theta=45^\\circ$."
+  },
+  {
+   "id": 1281,
+   "text": "Given $a=29^\\circ$, $b=38^\\circ$ and $c=47^\\circ$, evaluate in degree mode to two decimal places.\n\n$\\tan(a+c)$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "4.01"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\tan(a+c)=\\tan76^\\circ\\approx4.010781\\approx4.01$."
+  },
+  {
+   "id": 1282,
+   "text": "Given $a=29^\\circ$, $b=38^\\circ$ and $c=47^\\circ$, evaluate in degree mode to two decimal places.\n\n$\\operatorname{cosec}(c-b)$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "6.39"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\operatorname{cosec}(c-b)=1/\\sin9^\\circ\\approx6.392453\\approx6.39$."
+  },
+  {
+   "id": 1283,
+   "text": "Given $a=29^\\circ$, $b=38^\\circ$ and $c=47^\\circ$, evaluate in degree mode to two decimal places.\n\n$\\sin(a\\times b\\times c)$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "-0.72"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\sin(a\\times b\\times c)=\\sin(29\\times38\\times47^\\circ)\\approx-0.719340\\approx-0.72$."
+  },
+  {
+   "id": 1284,
+   "text": "Given $a=29^\\circ$, $b=38^\\circ$ and $c=47^\\circ$, evaluate in degree mode to two decimal places.\n\n$\\tan a+\\sin b+\\cos c$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "1.85"
+     ]
+    }
+   ],
+   "solution": "Using degree mode, $\\tan a+\\sin b+\\cos c=\\tan29^\\circ+\\sin38^\\circ+\\cos47^\\circ\\approx1.851969\\approx1.85$."
+  },
+  {
+   "id": 1285,
+   "text": "Given $3\\tan\\alpha=-5$ and $0^\\circ<\\alpha<270^\\circ$, use a sketch. Find the exact value of $\\cos\\alpha$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "-3/sqrt(34)",
+      "-3*sqrt(34)/34"
+     ]
+    }
+   ],
+   "solution": "$\\tan\\alpha=-\\frac53$ and the interval forces quadrant II. Take $x=-3$, $y=5$, $r=\\sqrt{34}$. Thus $\\cos\\alpha=-\\frac3{\\sqrt{34}}$."
+  },
+  {
+   "id": 1286,
+   "text": "Given $3\\tan\\alpha=-5$ and $0^\\circ<\\alpha<270^\\circ$, use a sketch. Find the exact value of $\\tan^2\\alpha-\\sec^2\\alpha$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact answer",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    }
+   ],
+   "solution": "$\\sec^2\\alpha=1+\\tan^2\\alpha$, so the difference is $-1$."
+  },
+  {
+   "id": 1287,
+   "text": "Given $A(5,0)$ and $B(11,4)$, find the acute angle between line $AB$ and the $x$-axis to two decimal places.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "Angle (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "33.69"
+     ]
+    }
+   ],
+   "solution": "The vertical change is 4 and the horizontal change is 6. The angle is $\\tan^{-1}(4/6)\\approx33.69^\\circ$.",
+   "review": "Removed unrelated inherited tangent instructions."
+  },
+  {
+   "id": 1288,
+   "text": "Given $C(0,-13)$ and $D(-12,14)$, find the acute angle between line $CD$ and the $y$-axis to two decimal places.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "Angle (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "23.96"
+     ]
+    }
+   ],
+   "solution": "The horizontal distance is 12 and the vertical distance is 27. Relative to the vertical axis, the angle is $\\tan^{-1}(12/27)\\approx23.96^\\circ$.",
+   "review": "Removed unrelated inherited tangent instructions."
+  },
+  {
+   "id": 1289,
+   "text": "Given $E(5,0)$, $F(6,2)$ and $G(8,-2)$, calculate $\\angle FEG$ to two decimal places.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "Angle (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "97.13"
+     ]
+    }
+   ],
+   "solution": "Ray $EF$ rises at angle $\\tan^{-1}(2/1)$ above the horizontal, while ray $EG$ falls at angle $\\tan^{-1}(2/3)$ below it. The included angle is their sum, $\\approx97.13^\\circ$.",
+   "review": "Removed unrelated inherited tangent instructions; source memo gives 97.12 due to premature rounding."
+  },
+  {
+   "id": 1290,
+   "text": "A triangle has angles $40^\\circ$, $40^\\circ$ and $100^\\circ$, with perimeter 20 cm. Find all three side lengths to two decimal places.",
+   "fields": [
+    {
+     "id": "leg1",
+     "label": "Side opposite first 40-degree angle (cm)",
+     "type": "decimal",
+     "accepted": [
+      "5.66"
+     ]
+    },
+    {
+     "id": "leg2",
+     "label": "Side opposite second 40-degree angle (cm)",
+     "type": "decimal",
+     "accepted": [
+      "5.66"
+     ]
+    },
+    {
+     "id": "base",
+     "label": "Side opposite 100-degree angle (cm)",
+     "type": "decimal",
+     "accepted": [
+      "8.68"
+     ]
+    }
+   ],
+   "solution": "The equal sides have length $s$. Drop the perpendicular from the 100-degree vertex to the base: half the base equals $s\\cos40^\\circ$. Thus $20=2s+2s\\cos40^\\circ$. Solve $s=\\frac{20}{2+2\\cos40^\\circ}\\approx5.66$ cm. The base is $2s\\cos40^\\circ\\approx8.68$ cm.",
+   "review": "Removed unrelated inherited tangent instructions; specified rounding and labelled all three sides."
+  },
+  {
+   "id": 1291,
+   "text": "Use the diagram to calculate the area of $\\triangle ABC$ to two decimal places.",
+   "fields": [
+    {
+     "id": "area",
+     "label": "Area (square units)",
+     "type": "decimal",
+     "accepted": [
+      "16944.53"
+     ]
+    }
+   ],
+   "solution": "$BD=280$, $AD=280/\\tan55^\\circ$, and $CD=280/\\tan75^\\circ$. Thus $AC=AD-CD$. The perpendicular height is $BD$, so area $=\\frac12(280/\\tan55^\\circ-280/\\tan75^\\circ)(280)\\approx16944.53$ square units.",
+   "diagramType": "image",
+   "image": "tikzpicture/895693703ab79879543f3f6cca1ae17e.png",
+   "review": "Removed unrelated inherited tangent instructions. Specified two decimal places and used unrounded distances."
   }
  ]
 }
