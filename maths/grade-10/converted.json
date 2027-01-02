@@ -19028,6 +19028,569 @@
    "solution": "The total is $D_n+L_n=\\frac{n(n+1)+3n(n-1)}2=2n^2-n$. For figures 1, 2, 3, 4, 5 and 20, the dots are 1, 3, 6, 10, 15, 210; lines 0, 3, 9, 18, 30, 570; totals 1, 6, 15, 28, 45, 780.",
    "diagramType": "image",
    "image": "tikzpicture/b0b4e09abd10230f8f4c7057c3672998.png"
+  },
+  {
+   "id": 1067,
+   "text": "Use the right-angled triangle shown. Complete $\\sin\\widehat{A}$ as a ratio of two sides. Enter each side using its endpoint letters.",
+   "fields": [
+    {
+     "id": "numerator",
+     "label": "Numerator (side name)",
+     "type": "text",
+     "accepted": [
+      "CB",
+      "BC"
+     ]
+    },
+    {
+     "id": "denominator",
+     "label": "Denominator (side name)",
+     "type": "text",
+     "accepted": [
+      "AC",
+      "CA"
+     ]
+    }
+   ],
+   "solution": "Sine is opposite divided by hypotenuse. Therefore $\\sin\\widehat{A}=\\frac{CB}{AC}$.",
+   "diagramType": "image",
+   "image": "tikzpicture/d3c0f31815d15ae88b6b149b3ef09dfd.png"
+  },
+  {
+   "id": 1068,
+   "text": "Use the right-angled triangle shown. Complete $\\cos\\widehat{A}$ as a ratio of two sides. Enter each side using its endpoint letters.",
+   "fields": [
+    {
+     "id": "numerator",
+     "label": "Numerator (side name)",
+     "type": "text",
+     "accepted": [
+      "AB",
+      "BA"
+     ]
+    },
+    {
+     "id": "denominator",
+     "label": "Denominator (side name)",
+     "type": "text",
+     "accepted": [
+      "AC",
+      "CA"
+     ]
+    }
+   ],
+   "solution": "Cosine is adjacent divided by hypotenuse. Therefore $\\cos\\widehat{A}=\\frac{AB}{AC}$.",
+   "diagramType": "image",
+   "image": "tikzpicture/d3c0f31815d15ae88b6b149b3ef09dfd.png"
+  },
+  {
+   "id": 1069,
+   "text": "Use the right-angled triangle shown. Complete $\\tan\\widehat{A}$ as a ratio of two sides. Enter each side using its endpoint letters.",
+   "fields": [
+    {
+     "id": "numerator",
+     "label": "Numerator (side name)",
+     "type": "text",
+     "accepted": [
+      "CB",
+      "BC"
+     ]
+    },
+    {
+     "id": "denominator",
+     "label": "Denominator (side name)",
+     "type": "text",
+     "accepted": [
+      "AB",
+      "BA"
+     ]
+    }
+   ],
+   "solution": "Tangent is opposite divided by adjacent. Therefore $\\tan\\widehat{A}=\\frac{CB}{AB}$.",
+   "diagramType": "image",
+   "image": "tikzpicture/d3c0f31815d15ae88b6b149b3ef09dfd.png"
+  },
+  {
+   "id": 1070,
+   "text": "Use the right-angled triangle shown. Complete $\\sin\\widehat{C}$ as a ratio of two sides. Enter each side using its endpoint letters.",
+   "fields": [
+    {
+     "id": "numerator",
+     "label": "Numerator (side name)",
+     "type": "text",
+     "accepted": [
+      "AB",
+      "BA"
+     ]
+    },
+    {
+     "id": "denominator",
+     "label": "Denominator (side name)",
+     "type": "text",
+     "accepted": [
+      "AC",
+      "CA"
+     ]
+    }
+   ],
+   "solution": "Sine is opposite divided by hypotenuse. Therefore $\\sin\\widehat{C}=\\frac{AB}{AC}$.",
+   "diagramType": "image",
+   "image": "tikzpicture/d3c0f31815d15ae88b6b149b3ef09dfd.png"
+  },
+  {
+   "id": 1071,
+   "text": "Use the right-angled triangle shown. Complete $\\cos\\widehat{C}$ as a ratio of two sides. Enter each side using its endpoint letters.",
+   "fields": [
+    {
+     "id": "numerator",
+     "label": "Numerator (side name)",
+     "type": "text",
+     "accepted": [
+      "CB",
+      "BC"
+     ]
+    },
+    {
+     "id": "denominator",
+     "label": "Denominator (side name)",
+     "type": "text",
+     "accepted": [
+      "AC",
+      "CA"
+     ]
+    }
+   ],
+   "solution": "Cosine is adjacent divided by hypotenuse. Therefore $\\cos\\widehat{C}=\\frac{CB}{AC}$.",
+   "diagramType": "image",
+   "image": "tikzpicture/d3c0f31815d15ae88b6b149b3ef09dfd.png"
+  },
+  {
+   "id": 1072,
+   "text": "Use the right-angled triangle shown. Complete $\\tan\\widehat{C}$ as a ratio of two sides. Enter each side using its endpoint letters.",
+   "fields": [
+    {
+     "id": "numerator",
+     "label": "Numerator (side name)",
+     "type": "text",
+     "accepted": [
+      "AB",
+      "BA"
+     ]
+    },
+    {
+     "id": "denominator",
+     "label": "Denominator (side name)",
+     "type": "text",
+     "accepted": [
+      "CB",
+      "BC"
+     ]
+    }
+   ],
+   "solution": "Tangent is opposite divided by adjacent. Therefore $\\tan\\widehat{C}=\\frac{AB}{CB}$.",
+   "diagramType": "image",
+   "image": "tikzpicture/d3c0f31815d15ae88b6b149b3ef09dfd.png"
+  },
+  {
+   "id": 1073,
+   "text": "Using a calculator in degree mode, calculate $\\operatorname{tan} 65^\\circ$ to two decimal places.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "2.14"
+     ]
+    }
+   ],
+   "solution": " Use degree mode. The value is approximately $2.14450692$; rounded to two decimal places: $2.14$."
+  },
+  {
+   "id": 1074,
+   "text": "Using a calculator in degree mode, calculate $\\operatorname{sin} 38^\\circ$ to two decimal places.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "0.62"
+     ]
+    }
+   ],
+   "solution": " Use degree mode. The value is approximately $0.61566148$; rounded to two decimal places: $0.62$."
+  },
+  {
+   "id": 1075,
+   "text": "Using a calculator in degree mode, calculate $\\operatorname{cos} 74^\\circ$ to two decimal places.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "0.28"
+     ]
+    }
+   ],
+   "solution": " Use degree mode. The value is approximately $0.27563736$; rounded to two decimal places: $0.28$."
+  },
+  {
+   "id": 1076,
+   "text": "Using a calculator in degree mode, calculate $\\operatorname{sin} 12^\\circ$ to two decimal places.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "0.21"
+     ]
+    }
+   ],
+   "solution": " Use degree mode. The value is approximately $0.20791169$; rounded to two decimal places: $0.21$."
+  },
+  {
+   "id": 1077,
+   "text": "Using a calculator in degree mode, calculate $\\operatorname{cos} 26^\\circ$ to two decimal places.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "0.90"
+     ]
+    }
+   ],
+   "solution": " Use degree mode. The value is approximately $0.89879405$; rounded to two decimal places: $0.90$."
+  },
+  {
+   "id": 1078,
+   "text": "Using a calculator in degree mode, calculate $\\operatorname{tan} 49^\\circ$ to two decimal places.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "1.15"
+     ]
+    }
+   ],
+   "solution": " Use degree mode. The value is approximately $1.15036841$; rounded to two decimal places: $1.15$."
+  },
+  {
+   "id": 1079,
+   "text": "Using a calculator in degree mode, calculate $\\operatorname{sin} 305^\\circ$ to two decimal places.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "-0.82"
+     ]
+    }
+   ],
+   "solution": " Use degree mode. The value is approximately $-0.81915204$; rounded to two decimal places: $-0.82$."
+  },
+  {
+   "id": 1080,
+   "text": "Using a calculator in degree mode, calculate $\\operatorname{tan} 124^\\circ$ to two decimal places.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "-1.48"
+     ]
+    }
+   ],
+   "solution": " Use degree mode. The value is approximately $-1.48256097$; rounded to two decimal places: $-1.48$."
+  },
+  {
+   "id": 1081,
+   "text": "Using a calculator in degree mode, calculate $\\operatorname{sec} 65^\\circ$ to two decimal places.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "2.37"
+     ]
+    }
+   ],
+   "solution": "$\\operatorname{sec}65^\\circ=\\frac{1}{\\cos65^\\circ}$. Use degree mode. The value is approximately $2.36620158$; rounded to two decimal places: $2.37$."
+  },
+  {
+   "id": 1082,
+   "text": "Using a calculator in degree mode, calculate $\\operatorname{sec} 10^\\circ$ to two decimal places.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "1.02"
+     ]
+    }
+   ],
+   "solution": "$\\operatorname{sec}10^\\circ=\\frac{1}{\\cos10^\\circ}$. Use degree mode. The value is approximately $1.01542661$; rounded to two decimal places: $1.02$."
+  },
+  {
+   "id": 1083,
+   "text": "Using a calculator in degree mode, calculate $\\operatorname{sec} 48^\\circ$ to two decimal places.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "1.49"
+     ]
+    }
+   ],
+   "solution": "$\\operatorname{sec}48^\\circ=\\frac{1}{\\cos48^\\circ}$. Use degree mode. The value is approximately $1.49447655$; rounded to two decimal places: $1.49$."
+  },
+  {
+   "id": 1084,
+   "text": "Using a calculator in degree mode, calculate $\\operatorname{cot} 32^\\circ$ to two decimal places.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "1.60"
+     ]
+    }
+   ],
+   "solution": "$\\operatorname{cot}32^\\circ=\\frac{1}{\\tan32^\\circ}$. Use degree mode. The value is approximately $1.60033453$; rounded to two decimal places: $1.60$."
+  },
+  {
+   "id": 1085,
+   "text": "Using a calculator in degree mode, calculate $\\operatorname{cosec} 140^\\circ$ to two decimal places.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "1.56"
+     ]
+    }
+   ],
+   "solution": "$\\operatorname{cosec}140^\\circ=\\frac{1}{\\sin140^\\circ}$. Use degree mode. The value is approximately $1.55572383$; rounded to two decimal places: $1.56$."
+  },
+  {
+   "id": 1086,
+   "text": "Using a calculator in degree mode, calculate $\\operatorname{cosec} 237^\\circ$ to two decimal places.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "-1.19"
+     ]
+    }
+   ],
+   "solution": "$\\operatorname{cosec}237^\\circ=\\frac{1}{\\sin237^\\circ}$. Use degree mode. The value is approximately $-1.19236329$; rounded to two decimal places: $-1.19$."
+  },
+  {
+   "id": 1087,
+   "text": "Using a calculator in degree mode, calculate $\\operatorname{sec} 231^\\circ$ to two decimal places.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "-1.59"
+     ]
+    }
+   ],
+   "solution": "$\\operatorname{sec}231^\\circ=\\frac{1}{\\cos231^\\circ}$. Use degree mode. The value is approximately $-1.58901573$; rounded to two decimal places: $-1.59$."
+  },
+  {
+   "id": 1088,
+   "text": "Using a calculator in degree mode, calculate $\\operatorname{cosec} 226^\\circ$ to two decimal places.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "-1.39"
+     ]
+    }
+   ],
+   "solution": "$\\operatorname{cosec}226^\\circ=\\frac{1}{\\sin226^\\circ}$. Use degree mode. The value is approximately $-1.39016359$; rounded to two decimal places: $-1.39$."
+  },
+  {
+   "id": 1089,
+   "text": "Evaluate, using degree mode, to two decimal places.\n\n$\\frac14\\cos20^\\circ$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "0.23"
+     ]
+    }
+   ],
+   "solution": "Calculate $\\cos20^\\circ$ first and divide by 4. The value is approximately $0.23492316$, which rounds to $0.23$."
+  },
+  {
+   "id": 1090,
+   "text": "Evaluate, using degree mode, to two decimal places.\n\n$3\\tan40^\\circ$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "2.52"
+     ]
+    }
+   ],
+   "solution": "Calculate $\\tan40^\\circ$ and multiply by 3. The value is approximately $2.51729889$, which rounds to $2.52$."
+  },
+  {
+   "id": 1091,
+   "text": "Evaluate, using degree mode, to two decimal places.\n\n$\\frac23\\sin90^\\circ$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "0.67"
+     ]
+    }
+   ],
+   "solution": "Since $\\sin90^\\circ=1$, the expression is $\\frac23$. The value is approximately $0.66666667$, which rounds to $0.67$."
+  },
+  {
+   "id": 1092,
+   "text": "Evaluate, using degree mode, to two decimal places.\n\n$\\frac5{\\cos4.3^\\circ}$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "5.01"
+     ]
+    }
+   ],
+   "solution": "Calculate $\\cos4.3^\\circ$ in degree mode and divide 5 by it. The value is approximately $5.01411406$, which rounds to $5.01$."
+  },
+  {
+   "id": 1093,
+   "text": "Evaluate, using degree mode, to two decimal places.\n\n$\\sqrt{\\sin55^\\circ}$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "0.91"
+     ]
+    }
+   ],
+   "solution": "Calculate $\\sin55^\\circ$ before taking the square root. The value is approximately $0.90507019$, which rounds to $0.91$."
+  },
+  {
+   "id": 1094,
+   "text": "Evaluate $\\frac{\\sin90^\\circ}{\\cos90^\\circ}$, or state if the expression is undefined.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "undefined",
+      "not defined",
+      "no defined value"
+     ]
+    }
+   ],
+   "solution": "$\\sin90^\\circ=1$ and $\\cos90^\\circ=0$. Division by zero is undefined."
+  },
+  {
+   "id": 1095,
+   "text": "Evaluate, using degree mode, to two decimal places.\n\n$\\tan35^\\circ+\\cot35^\\circ$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "2.13"
+     ]
+    }
+   ],
+   "solution": "Use $\\cot35^\\circ=1/\\tan35^\\circ$ and add. The value is approximately $2.12835554$, which rounds to $2.13$."
+  },
+  {
+   "id": 1096,
+   "text": "Evaluate, using degree mode, to two decimal places.\n\n$\\frac{2+\\cos310^\\circ}{2+\\sin87^\\circ}$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer (2 decimal places)",
+     "type": "decimal",
+     "accepted": [
+      "0.88"
+     ]
+    }
+   ],
+   "solution": "Calculate the numerator and denominator separately, then divide. The value is approximately $0.88133181$, which rounds to $0.88$."
+  },
+  {
+   "id": 1097,
+   "text": "Evaluate over the real numbers, rounding to two decimal places if a real value exists.\n\n$\\sqrt{4\\sec99^\\circ}$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "non-real",
+      "nonreal",
+      "not real",
+      "no real value",
+      "no real answer"
+     ]
+    }
+   ],
+   "solution": "Use $\\sec99^\\circ=\\frac1{\\cos99^\\circ}$. The radicand is approximately $-25.569813$, a negative number, so there is no real value."
+  },
+  {
+   "id": 1098,
+   "text": "Evaluate over the real numbers, rounding to two decimal places if a real value exists.\n\n$\\sqrt{\\frac{\\cot103^\\circ+\\sin1090^\\circ}{\\sec10^\\circ+5}}$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "non-real",
+      "nonreal",
+      "not real",
+      "no real value",
+      "no real answer"
+     ]
+    }
+   ],
+   "solution": "Use $\\cot103^\\circ=1/\\tan103^\\circ$ and $\\sec10^\\circ=1/\\cos10^\\circ$. The numerator is negative while the denominator is positive. The radicand is approximately $-0.009512$, a negative number, so there is no real value.",
+   "review": "Original question specifies cot 103°; source memo incorrectly substitutes cot 85°. Independently evaluated the printed question; its radicand is negative."
   }
  ]
 }
