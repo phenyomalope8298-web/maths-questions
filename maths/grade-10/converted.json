@@ -10837,6 +10837,5963 @@
    ],
    "solution": "Both sides equal 6, so the statement is true.",
    "review": "The book lists this under false statements, but it is true."
+  },
+  {
+   "id": 797,
+   "text": "Solve for $y$ over the real numbers.\n\n$2 y - 3=7$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $2 y - 10=0$. Factor: $2 \\left(y - 5\\right)=0$.  The valid solution is $y=5$."
+  },
+  {
+   "id": 798,
+   "text": "Solve for $c$ over the real numbers.\n\n$2 c=c - 8$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$c$",
+     "type": "expression",
+     "accepted": [
+      "-8"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $c + 8=0$. Factor: $c + 8=0$.  The valid solution is $c=-8$."
+  },
+  {
+   "id": 799,
+   "text": "Solve for $c$ over the real numbers.\n\n$3=1 - 2 c$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$c$",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $2 c + 2=0$. Factor: $2 \\left(c + 1\\right)=0$.  The valid solution is $c=-1$."
+  },
+  {
+   "id": 800,
+   "text": "Solve for $b$ over the real numbers.\n\n$4 b + 5=-7$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$b$",
+     "type": "expression",
+     "accepted": [
+      "-3"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $4 b + 12=0$. Factor: $4 \\left(b + 3\\right)=0$.  The valid solution is $b=-3$."
+  },
+  {
+   "id": 801,
+   "text": "Solve for $y$ over the real numbers.\n\n$- 3 y=0$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "0"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $- 3 y=0$. Factor: $- 3 y=0$.  The valid solution is $y=0$."
+  },
+  {
+   "id": 802,
+   "text": "Solve for $y$ over the real numbers.\n\n$16 y + 4=-10$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "-7/8"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $16 y + 14=0$. Factor: $2 \\left(8 y + 7\\right)=0$.  The valid solution is $y=- \\frac{7}{8}$."
+  },
+  {
+   "id": 803,
+   "text": "Solve for $y$ over the real numbers.\n\n$12 y + 0=144$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "12"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $12 y - 144=0$. Factor: $12 \\left(y - 12\\right)=0$.  The valid solution is $y=12$."
+  },
+  {
+   "id": 804,
+   "text": "Solve for $y$ over the real numbers.\n\n$5 y + 7=62$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "11"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $5 y - 55=0$. Factor: $5 \\left(y - 11\\right)=0$.  The valid solution is $y=11$."
+  },
+  {
+   "id": 805,
+   "text": "Solve for $x$ over the real numbers.\n\n$55=5 x + \\frac{3}{4}$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "217/20"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $217 - 20 x=0$. Factor: $217 - 20 x=0$.  The valid solution is $x=\\frac{217}{20}$."
+  },
+  {
+   "id": 806,
+   "text": "Solve for $x$ over the real numbers.\n\n$5 x=2 x + 45$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "15"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $3 x - 45=0$. Factor: $3 \\left(x - 15\\right)=0$.  The valid solution is $x=15$."
+  },
+  {
+   "id": 807,
+   "text": "Solve for $x$ over the real numbers.\n\n$23 x - 12=3 x + 6$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "9/10"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $20 x - 18=0$. Factor: $2 \\left(10 x - 9\\right)=0$.  The valid solution is $x=\\frac{9}{10}$."
+  },
+  {
+   "id": 808,
+   "text": "Solve for $x$ over the real numbers.\n\n$- 6 x + 34 x + 12=2 x - 64 - 24$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "-50/13"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $26 x + 100=0$. Factor: $2 \\left(13 x + 50\\right)=0$.  The valid solution is $x=- \\frac{50}{13}$."
+  },
+  {
+   "id": 809,
+   "text": "Solve for $x$ over the real numbers.\n\n$3 x + 6 x=4 - 5 \\left(2 x - 3\\right)$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $19 x - 19=0$. Factor: $19 \\left(x - 1\\right)=0$.  The valid solution is $x=1$."
+  },
+  {
+   "id": 810,
+   "text": "Solve for $p$ over the real numbers.\n\n$18 - 2 p=p + 9$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$p$",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $9 - 3 p=0$. Factor: $- 3 \\left(p - 3\\right)=0$.  The valid solution is $p=3$."
+  },
+  {
+   "id": 811,
+   "text": "Solve for $p$ over the real numbers. Assume all denominators are nonzero.\n\n$\\frac{4}{p}=\\frac{16}{24}$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$p$",
+     "type": "expression",
+     "accepted": [
+      "6"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $12 - 2 p=0$. Factor: $- 2 \\left(p - 6\\right)=0$.  The valid solution is $p=6$."
+  },
+  {
+   "id": 812,
+   "text": "Solve for $p$ over the real numbers.\n\n$p + 16=13 p - 1$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$p$",
+     "type": "expression",
+     "accepted": [
+      "17/12"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $17 - 12 p=0$. Factor: $17 - 12 p=0$.  The valid solution is $p=\\frac{17}{12}$."
+  },
+  {
+   "id": 813,
+   "text": "Solve for $f$ over the real numbers.\n\n$3 f - 10=10$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$f$",
+     "type": "expression",
+     "accepted": [
+      "20/3"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $3 f - 20=0$. Factor: $3 f - 20=0$.  The valid solution is $f=\\frac{20}{3}$."
+  },
+  {
+   "id": 814,
+   "text": "Solve for $f$ over the real numbers.\n\n$3 f + 16=4 f - 10$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$f$",
+     "type": "expression",
+     "accepted": [
+      "26"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $26 - f=0$. Factor: $26 - f=0$.  The valid solution is $f=26$."
+  },
+  {
+   "id": 815,
+   "text": "Solve for $f$ over the real numbers.\n\n$10 f + 5=- 3 f - 2 f + 80$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$f$",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $15 f - 75=0$. Factor: $15 \\left(f - 5\\right)=0$.  The valid solution is $f=5$."
+  },
+  {
+   "id": 816,
+   "text": "Solve for $f$ over the real numbers.\n\n$8 \\left(f - 4\\right)=5 \\left(f - 4\\right)$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$f$",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $3 f - 12=0$. Factor: $3 \\left(f - 4\\right)=0$.  The valid solution is $f=4$."
+  },
+  {
+   "id": 817,
+   "text": "Solve for $f$ over the real numbers.\n\n$6=5 f + 6 \\left(f + 7\\right)$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$f$",
+     "type": "expression",
+     "accepted": [
+      "-36/11"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $- 11 f - 36=0$. Factor: $- 11 f - 36=0$.  The valid solution is $f=- \\frac{36}{11}$."
+  },
+  {
+   "id": 818,
+   "text": "Solve for $x$ over the real numbers.\n\n$- 7 x=8 \\left(1 - x\\right)$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "8"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $x - 8=0$. Factor: $x - 8=0$.  The valid solution is $x=8$."
+  },
+  {
+   "id": 819,
+   "text": "Solve for $b$ over the real numbers. Assume all denominators are nonzero.\n\n$5 - \\frac{7}{b}=\\frac{2 \\left(b + 4\\right)}{b}$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$b$",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $3 b - 15=0$. Factor: $3 \\left(b - 5\\right)=0$.  The valid solution is $b=5$."
+  },
+  {
+   "id": 820,
+   "text": "Solve for $x$ over the real numbers.\n\n$\\frac{x + 2}{4} - \\frac{x - 6}{3}=1 \\cdot \\frac{1}{2}$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "24"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $24 - x=0$. Factor: $24 - x=0$.  The valid solution is $x=24$."
+  },
+  {
+   "id": 821,
+   "text": "Solve for $a$ over the real numbers. Assume all denominators are nonzero.\n\n$1=\\frac{3 a - 4}{2 a + 6}$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$a$",
+     "type": "expression",
+     "accepted": [
+      "10"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $10 - a=0$. Factor: $10 - a=0$.  The valid solution is $a=10$."
+  },
+  {
+   "id": 822,
+   "text": "Solve for $a$ over the real numbers.\n\n$\\frac{2 - 5 a}{3} - 6=- a + \\frac{4 a}{3} + 2$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$a$",
+     "type": "expression",
+     "accepted": [
+      "-11/3"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $- 6 a - 22=0$. Factor: $- 2 \\left(3 a + 11\\right)=0$.  The valid solution is $a=- \\frac{11}{3}$."
+  },
+  {
+   "id": 823,
+   "text": "Solve for $b$ over the real numbers. Assume all denominators are nonzero.\n\n$2 - \\frac{4}{b + 5}=\\frac{3 b}{b + 5}$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$b$",
+     "type": "expression",
+     "accepted": [
+      "6"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $6 - b=0$. Factor: $6 - b=0$.  The valid solution is $b=6$."
+  },
+  {
+   "id": 824,
+   "text": "Solve for $y$ over the real numbers.\n\n$3 - \\frac{y - 2}{4}=4$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "-2"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $- y - 2=0$. Factor: $- y - 2=0$.  The valid solution is $y=-2$."
+  },
+  {
+   "id": 825,
+   "text": "Solve for $x$ over the real numbers.\n\n$\\frac{3 x}{2} + \\frac{25}{8}=\\frac{5 x}{4}$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "-25/2"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $2 x + 25=0$. Factor: $2 x + 25=0$.  The valid solution is $x=- \\frac{25}{2}$."
+  },
+  {
+   "id": 826,
+   "text": "Solve for $x$ over the real numbers.\n\n$\\frac{13 \\left(\\frac{27 x}{10} + 1\\right)}{10}=\\frac{41}{10} - x$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "280/451"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $451 x - 280=0$. Factor: $451 x - 280=0$.  The valid solution is $x=\\frac{280}{451}$."
+  },
+  {
+   "id": 827,
+   "text": "Solve for $x$ over the real numbers.\n\n$\\frac{13 x}{2} - \\frac{83}{20}=\\frac{17 x}{4} + 7$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "223/45"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $45 x - 223=0$. Factor: $45 x - 223=0$.  The valid solution is $x=\\frac{223}{45}$."
+  },
+  {
+   "id": 828,
+   "text": "Solve for $P$.\n\n$\\frac{P}{3} + \\frac{P}{2} - 10=0$",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "$P$",
+     "type": "expression",
+     "accepted": [
+      "12"
+     ]
+    }
+   ],
+   "solution": "Multiply by 6: $2P+3P-60=0$. Thus $5P=60$ and $P=12$."
+  },
+  {
+   "id": 829,
+   "text": "Solve for $x$ over the real numbers.\n\n$\\frac{5 \\left(x - 1\\right)}{4} - \\frac{3 \\left(3 x + 2\\right)}{2}=0$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "-17/13"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $- 13 x - 17=0$. Factor: $- 13 x - 17=0$.  The valid solution is $x=- \\frac{17}{13}$."
+  },
+  {
+   "id": 830,
+   "text": "Solve for $x$ over the real numbers.\n\n$\\frac{x - 1}{5}=\\frac{x - 2}{3} + 3$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "-19"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $- 2 x - 38=0$. Factor: $- 2 \\left(x + 19\\right)=0$.  The valid solution is $x=-19$."
+  },
+  {
+   "id": 831,
+   "text": "Solve for $a$ over the real numbers. Assume all denominators are nonzero.\n\n$\\frac{1}{6 a} + \\frac{5}{2 a} - \\frac{3}{a}=2$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$a$",
+     "type": "expression",
+     "accepted": [
+      "-1/6"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $- 6 a - 1=0$. Factor: $- 6 a - 1=0$.  The valid solution is $a=- \\frac{1}{6}$."
+  },
+  {
+   "id": 832,
+   "text": "Write the equation in standard form $ar^2+br+c=0$ by expanding the left side and moving the right side to the left. Do not rescale the coefficients.\n\n$\\left(r + 4\\right) \\left(5 r - 4\\right)=-16$",
+   "fields": [
+    {
+     "id": "a",
+     "label": "a",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "b",
+     "type": "expression",
+     "accepted": [
+      "16"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "c",
+     "type": "expression",
+     "accepted": [
+      "0"
+     ]
+    }
+   ],
+   "solution": "Expand and collect like terms: $5 r^{2} + 16 r=0$."
+  },
+  {
+   "id": 833,
+   "text": "Write the equation in standard form $ar^2+br+c=0$ by expanding the left side and moving the right side to the left. Do not rescale the coefficients.\n\n$\\left(2 r - 3\\right) \\left(3 r - 8\\right)=-15$",
+   "fields": [
+    {
+     "id": "a",
+     "label": "a",
+     "type": "expression",
+     "accepted": [
+      "6"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "b",
+     "type": "expression",
+     "accepted": [
+      "-25"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "c",
+     "type": "expression",
+     "accepted": [
+      "39"
+     ]
+    }
+   ],
+   "solution": "Expand and collect like terms: $6 r^{2} - 25 r + 39=0$."
+  },
+  {
+   "id": 834,
+   "text": "Write the equation in standard form $ad^2+bd+c=0$ by expanding the left side and moving the right side to the left. Do not rescale the coefficients.\n\n$\\left(d + 5\\right) \\left(2 d + 5\\right)=8$",
+   "fields": [
+    {
+     "id": "a",
+     "label": "a",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "id": "b",
+     "label": "b",
+     "type": "expression",
+     "accepted": [
+      "15"
+     ]
+    },
+    {
+     "id": "c",
+     "label": "c",
+     "type": "expression",
+     "accepted": [
+      "17"
+     ]
+    }
+   ],
+   "solution": "Expand and collect like terms: $2 d^{2} + 15 d + 17=0$."
+  },
+  {
+   "id": 835,
+   "text": "Solve for $x$ over the real numbers.\n\n$x^{2} + 2 x - 15=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-5"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $x^{2} + 2 x - 15=0$. Factor: $\\left(x - 3\\right) \\left(x + 5\\right)=0$. Set each factor to zero.  The valid solutions are $x=-5$, $x=3$.",
+   "anyOrder": true
+  },
+  {
+   "id": 836,
+   "text": "Solve for $p$ over the real numbers.\n\n$p^{2} - 7 p - 18=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$p$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-2"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$p$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "9"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $p^{2} - 7 p - 18=0$. Factor: $\\left(p - 9\\right) \\left(p + 2\\right)=0$. Set each factor to zero.  The valid solutions are $p=-2$, $p=9$.",
+   "anyOrder": true
+  },
+  {
+   "id": 837,
+   "text": "Solve for $x$ over the real numbers.\n\n$9 x^{2} - 6 x - 8=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-2/3"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "4/3"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $9 x^{2} - 6 x - 8=0$. Factor: $\\left(3 x - 4\\right) \\left(3 x + 2\\right)=0$. Set each factor to zero.  The valid solutions are $x=- \\frac{2}{3}$, $x=\\frac{4}{3}$.",
+   "anyOrder": true
+  },
+  {
+   "id": 838,
+   "text": "Solve for $x$ over the real numbers.\n\n$5 x^{2} + 21 x - 54=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-6"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "9/5"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $5 x^{2} + 21 x - 54=0$. Factor: $\\left(x + 6\\right) \\left(5 x - 9\\right)=0$. Set each factor to zero.  The valid solutions are $x=-6$, $x=\\frac{9}{5}$.",
+   "anyOrder": true
+  },
+  {
+   "id": 839,
+   "text": "Solve for $z$ over the real numbers.\n\n$4 z^{2} + 12 z + 8=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$z$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-2"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$z$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $4 z^{2} + 12 z + 8=0$. Factor: $4 \\left(z + 1\\right) \\left(z + 2\\right)=0$. Set each factor to zero.  The valid solutions are $z=-2$, $z=-1$.",
+   "anyOrder": true
+  },
+  {
+   "id": 840,
+   "text": "Solve for $b$ over the real numbers.\n\n$- b^{2} + 7 b - 12=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$b$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$b$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $- b^{2} + 7 b - 12=0$. Factor: $- \\left(b - 4\\right) \\left(b - 3\\right)=0$. Set each factor to zero.  The valid solutions are $b=3$, $b=4$.",
+   "anyOrder": true
+  },
+  {
+   "id": 841,
+   "text": "Solve for $a$ over the real numbers.\n\n$- 3 a^{2} + 27 a - 54=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$a$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$a$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "6"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $- 3 a^{2} + 27 a - 54=0$. Factor: $- 3 \\left(a - 6\\right) \\left(a - 3\\right)=0$. Set each factor to zero.  The valid solutions are $a=3$, $a=6$.",
+   "anyOrder": true
+  },
+  {
+   "id": 842,
+   "text": "Solve for $y$ over the real numbers.\n\n$4 y^{2} - 9=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$y$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-3/2"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$y$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "3/2"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $4 y^{2} - 9=0$. Factor: $\\left(2 y - 3\\right) \\left(2 y + 3\\right)=0$. Set each factor to zero.  The valid solutions are $y=- \\frac{3}{2}$, $y=\\frac{3}{2}$.",
+   "anyOrder": true
+  },
+  {
+   "id": 843,
+   "text": "Solve for $x$ over the real numbers.\n\n$4 x^{2} + 16 x - 9=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-9/2"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "1/2"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $4 x^{2} + 16 x - 9=0$. Factor: $\\left(2 x - 1\\right) \\left(2 x + 9\\right)=0$. Set each factor to zero.  The valid solutions are $x=- \\frac{9}{2}$, $x=\\frac{1}{2}$.",
+   "anyOrder": true
+  },
+  {
+   "id": 844,
+   "text": "Solve for $x$ over the real numbers.\n\n$4 x^{2} - 12 x=-9$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "3/2"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $4 x^{2} - 12 x + 9=0$. Factor: $\\left(2 x - 3\\right)^{2}=0$. Set each factor to zero.  The valid solution is $x=\\frac{3}{2}$."
+  },
+  {
+   "id": 845,
+   "text": "Solve for $m$ over the real numbers.\n\n$25 m^{2} + 20 m=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$m$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-4/5"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$m$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "0"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $25 m^{2} + 20 m=0$. The discriminant is $\\Delta=400$. $m=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.  The valid solutions are $m=- \\frac{4}{5}$, $m=0$.",
+   "anyOrder": true
+  },
+  {
+   "id": 846,
+   "text": "Solve for $x$ over the real numbers.\n\n$2 x^{2} - 5 x - 12=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-3/2"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $2 x^{2} - 5 x - 12=0$. Factor: $\\left(x - 4\\right) \\left(2 x + 3\\right)=0$. Set each factor to zero.  The valid solutions are $x=- \\frac{3}{2}$, $x=4$.",
+   "anyOrder": true
+  },
+  {
+   "id": 847,
+   "text": "Solve for $x$ over the real numbers.\n\n$- 75 x^{2} + 290 x=240$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "6/5"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "8/3"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $- 75 x^{2} + 290 x - 240=0$. Factor: $- 5 \\left(3 x - 8\\right) \\left(5 x - 6\\right)=0$. Set each factor to zero.  The valid solutions are $x=\\frac{6}{5}$, $x=\\frac{8}{3}$.",
+   "anyOrder": true
+  },
+  {
+   "id": 848,
+   "text": "Solve for $x$ over the real numbers.\n\n$2 x=\\frac{x^{2}}{3} - 3 x + \\frac{44}{3}$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "11"
+     ]
+    }
+   ],
+   "solution": "Clear the denominators (which must be nonzero). $- x^{2} + 15 x - 44=0$. Factor: $- \\left(x - 11\\right) \\left(x - 4\\right)=0$. Set each factor to zero.  The valid solutions are $x=4$, $x=11$.",
+   "anyOrder": true
+  },
+  {
+   "id": 849,
+   "text": "Solve for $x$ over the real numbers.\n\n$x^{2} - 4 x=-4$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $x^{2} - 4 x + 4=0$. Factor: $\\left(x - 2\\right)^{2}=0$. Set each factor to zero.  The valid solution is $x=2$."
+  },
+  {
+   "id": 850,
+   "text": "Solve for $x$ over the real numbers.\n\n$- x^{2} + 4 x - 6=4 x^{2} - 14 x + 3$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "3/5"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $- 5 x^{2} + 18 x - 9=0$. Factor: $- \\left(x - 3\\right) \\left(5 x - 3\\right)=0$. Set each factor to zero.  The valid solutions are $x=\\frac{3}{5}$, $x=3$.",
+   "anyOrder": true
+  },
+  {
+   "id": 851,
+   "text": "Solve for $t$ over the real numbers.\n\n$t^{2}=3 t$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$t$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "0"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$t$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $t^{2} - 3 t=0$. The discriminant is $\\Delta=9$. $t=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.  The valid solutions are $t=0$, $t=3$.",
+   "anyOrder": true
+  },
+  {
+   "id": 852,
+   "text": "Solve for $x$ over the real numbers.\n\n$x^{2} - 10 x=-25$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $x^{2} - 10 x + 25=0$. Factor: $\\left(x - 5\\right)^{2}=0$. Set each factor to zero.  The valid solution is $x=5$."
+  },
+  {
+   "id": 853,
+   "text": "Solve for $x$ over the real numbers.\n\n$x^{2}=18$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-3*sqrt(2)"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "3*sqrt(2)"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $x^{2} - 18=0$. The discriminant is $\\Delta=72$. $x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.  The valid solutions are $x=- 3 \\sqrt{2}$, $x=3 \\sqrt{2}$.",
+   "anyOrder": true
+  },
+  {
+   "id": 854,
+   "text": "Solve for $p$ over the real numbers.\n\n$p^{2} - 6 p=7$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$p$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$p$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "7"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $p^{2} - 6 p - 7=0$. Factor: $\\left(p - 7\\right) \\left(p + 1\\right)=0$. Set each factor to zero.  The valid solutions are $p=-1$, $p=7$.",
+   "anyOrder": true
+  },
+  {
+   "id": 855,
+   "text": "Solve for $x$ over the real numbers.\n\n$4 x^{2} - 17 x - 77=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-11/4"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "7"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $4 x^{2} - 17 x - 77=0$. Factor: $\\left(x - 7\\right) \\left(4 x + 11\\right)=0$. Set each factor to zero.  The valid solutions are $x=- \\frac{11}{4}$, $x=7$.",
+   "anyOrder": true
+  },
+  {
+   "id": 856,
+   "text": "Solve for $x$ over the real numbers.\n\n$14 x^{2} + 5 x=6$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-6/7"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "1/2"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $14 x^{2} + 5 x - 6=0$. Factor: $\\left(2 x - 1\\right) \\left(7 x + 6\\right)=0$. Set each factor to zero.  The valid solutions are $x=- \\frac{6}{7}$, $x=\\frac{1}{2}$.",
+   "anyOrder": true
+  },
+  {
+   "id": 857,
+   "text": "Solve for $x$ over the real numbers.\n\n$2 x^{2} - 2 x=12$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-2"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $2 x^{2} - 2 x - 12=0$. Factor: $2 \\left(x - 3\\right) \\left(x + 2\\right)=0$. Set each factor to zero.  The valid solutions are $x=-2$, $x=3$.",
+   "anyOrder": true
+  },
+  {
+   "id": 858,
+   "text": "Solve for $a$ over the real numbers.\n\n$\\left(2 a - 3\\right)^{2} - 16=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$a$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-1/2"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$a$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "7/2"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $4 a^{2} - 12 a - 7=0$. Factor: $\\left(2 a - 7\\right) \\left(2 a + 1\\right)=0$. Set each factor to zero.  The valid solutions are $a=- \\frac{1}{2}$, $a=\\frac{7}{2}$.",
+   "anyOrder": true
+  },
+  {
+   "id": 859,
+   "text": "Solve for $x$ over the real numbers.\n\n$\\left(x - 6\\right)^{2} - 24=1$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "11"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $x^{2} - 12 x + 11=0$. Factor: $\\left(x - 11\\right) \\left(x - 1\\right)=0$. Set each factor to zero.  The valid solutions are $x=1$, $x=11$.",
+   "anyOrder": true
+  },
+  {
+   "id": 860,
+   "text": "Solve for $y$ over the real numbers. Assume all denominators are nonzero.\n\n$3 y=\\frac{54}{2 y}$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$y$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-3"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$y$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "Clear the denominators (which must be nonzero). $3 y^{2} - 27=0$. Factor: $3 \\left(y - 3\\right) \\left(y + 3\\right)=0$. Set each factor to zero.  The valid solutions are $y=-3$, $y=3$.",
+   "anyOrder": true
+  },
+  {
+   "id": 861,
+   "text": "Solve for $z$ over the real numbers. Assume all denominators are nonzero.\n\n$\\frac{10 z}{3}=1 - \\frac{1}{3 z}$",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Solution",
+     "type": "text",
+     "accepted": [
+      "no solution",
+      "no real solution",
+      "none",
+      "empty set"
+     ]
+    }
+   ],
+   "solution": "Exclude $z=0$. Multiply by $3z$: $10z^2=3z-1$, or $10z^2-3z+1=0$. Its discriminant is $9-40=-31<0$, so there are no real solutions.",
+   "review": "Independently solved from original equation, accounting for restrictions; source memo incorrect or incomplete."
+  },
+  {
+   "id": 862,
+   "text": "Solve for $x$ over the real numbers. Assume all denominators are nonzero.\n\n$x + 2=\\left(-1\\right) 1 + \\frac{18}{x}$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-6"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "Clear the denominators (which must be nonzero). $x^{2} + 3 x - 18=0$. Factor: $\\left(x - 3\\right) \\left(x + 6\\right)=0$. Set each factor to zero.  The valid solutions are $x=-6$, $x=3$.",
+   "anyOrder": true
+  },
+  {
+   "id": 863,
+   "text": "Solve for $y$ over the real numbers. Assume all denominators are nonzero.\n\n$y - 3=\\frac{5}{4} - \\frac{1}{y}$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$y$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "1/4"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$y$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "Clear the denominators (which must be nonzero). $4 y^{2} - 17 y + 4=0$. Factor: $\\left(y - 4\\right) \\left(4 y - 1\\right)=0$. Set each factor to zero.  The valid solutions are $y=\\frac{1}{4}$, $y=4$.",
+   "anyOrder": true
+  },
+  {
+   "id": 864,
+   "text": "Solve for $b$ over the real numbers. Assume all denominators are nonzero.\n\n$\\frac{b - 1}{2}=\\frac{4 + \\frac{2}{b}}{3}$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$b$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-1/3"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$b$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "Clear the denominators (which must be nonzero). $3 b^{2} - 11 b - 4=0$. Factor: $\\left(b - 4\\right) \\left(3 b + 1\\right)=0$. Set each factor to zero.  The valid solutions are $b=- \\frac{1}{3}$, $b=4$.",
+   "anyOrder": true
+  },
+  {
+   "id": 865,
+   "text": "Solve for $y$ over the real numbers. Assume all denominators are nonzero.\n\n$3 \\left(y + 1\\right)=2 + \\frac{4}{y}$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$y$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-4/3"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$y$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "Clear the denominators (which must be nonzero). $3 y^{2} + y - 4=0$. Factor: $\\left(y - 1\\right) \\left(3 y + 4\\right)=0$. Set each factor to zero.  The valid solutions are $y=- \\frac{4}{3}$, $y=1$.",
+   "anyOrder": true
+  },
+  {
+   "id": 866,
+   "text": "Solve for $x$ over the real numbers.\n\n$\\left(x + 1\\right)^{2} - 2 \\left(x + 1\\right) - 15=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-4"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $x^{2} - 16=0$. Factor: $\\left(x - 4\\right) \\left(x + 4\\right)=0$. Set each factor to zero.  The valid solutions are $x=-4$, $x=4$.",
+   "anyOrder": true
+  },
+  {
+   "id": 867,
+   "text": "Solve for $z$ over the real numbers.\n\n$z^{4} - 1=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$z$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$z$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $z^{4} - 1=0$. Factor: $\\left(z - 1\\right) \\left(z + 1\\right) \\left(z^{2} + 1\\right)=0$.  The valid solutions are $z=-1$, $z=1$.",
+   "anyOrder": true
+  },
+  {
+   "id": 868,
+   "text": "Solve for $b$ over the real numbers.\n\n$b^{4} - 13 b^{2} + 36=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$b$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-3"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$b$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "-2"
+     ]
+    },
+    {
+     "id": "root_3",
+     "label": "$b$ (solution 3)",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "id": "root_4",
+     "label": "$b$ (solution 4)",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $b^{4} - 13 b^{2} + 36=0$. Factor: $\\left(b - 3\\right) \\left(b - 2\\right) \\left(b + 2\\right) \\left(b + 3\\right)=0$.  The valid solutions are $b=-3$, $b=-2$, $b=2$, $b=3$.",
+   "anyOrder": true
+  },
+  {
+   "id": 869,
+   "text": "Solve for $a$ over the real numbers. Assume all denominators are nonzero.\n\n$\\frac{a + 1}{3 a - 4} + \\frac{2 a + 3}{2 a + 5} + \\frac{9}{2 a + 5}=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$a$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-43/8"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$a$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "Clear the denominators (which must be nonzero). $8 a^{2} + 35 a - 43=0$. Factor: $\\left(a - 1\\right) \\left(8 a + 43\\right)=0$. Set each factor to zero.  The valid solutions are $a=- \\frac{43}{8}$, $a=1$.",
+   "anyOrder": true
+  },
+  {
+   "id": 870,
+   "text": "Solve for $x$ over the real numbers. Assume all denominators are nonzero.\n\n$\\frac{x^{2} - 2 x - 3}{x + 1}=0$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "Clear the denominators (which must be nonzero). $x^{2} - 2 x - 3=0$. Factor: $\\left(x - 3\\right) \\left(x + 1\\right)=0$. Set each factor to zero.  The valid solution is $x=3$."
+  },
+  {
+   "id": 871,
+   "text": "Solve for $x$ over the real numbers, with $x\\ne2$.\n\n$x + 2=\\frac{6 x - 12}{x - 2}$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "With $x\\ne2$, cancel $(x-2)$ on the right to give $x+2=6$, so $x=4$."
+  },
+  {
+   "id": 872,
+   "text": "Solve for $a$ over the real numbers. Assume all denominators are nonzero.\n\n$\\frac{10 a + 3 \\left(a^{2} + 1\\right)}{3 a + 1}=1$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$a$",
+     "type": "expression",
+     "accepted": [
+      "-2"
+     ]
+    }
+   ],
+   "solution": "Clear the denominators (which must be nonzero). $3 a^{2} + 7 a + 2=0$. Factor: $\\left(a + 2\\right) \\left(3 a + 1\\right)=0$. Set each factor to zero.  The valid solution is $a=-2$."
+  },
+  {
+   "id": 873,
+   "text": "Solve for $a$ over the real numbers. Assume all denominators are nonzero.\n\n$- \\frac{3 a + 4}{27 a^{3} + 1} + \\frac{3}{9 a^{2} - 3 a + 1}=\\frac{1}{9 a^{2} - 1}$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$a$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "0"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$a$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "2/3"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $243 a^{5} - 162 a^{4} + 9 a^{2} - 6 a=0$. Factor: $3 a \\left(3 a - 2\\right) \\left(3 a + 1\\right) \\left(9 a^{2} - 3 a + 1\\right)=0$.  The valid solutions are $a=0$, $a=\\frac{2}{3}$.",
+   "anyOrder": true
+  },
+  {
+   "id": 874,
+   "text": "Use the graph to solve the simultaneous equations.\n\n$y=2 x + 1$ and $y=- x - 5$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "-2"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "-3"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=2 x + 1$. Substitute into the other equation: $3 \\left(x + 2\\right)=0$. Solve and substitute back: $x=-2,\\;y=-3$.",
+   "diagramType": "image",
+   "image": "tikzpicture/948fea85d5e2333ce402b8e391f975ed.png"
+  },
+  {
+   "id": 875,
+   "text": "Use the graph to solve the simultaneous equations.\n\n$y=2 x - 1$ and $y=2 x + 1$",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Number of solutions",
+     "type": "choice",
+     "accepted": [
+      "No solution"
+     ],
+     "options": [
+      "No solution",
+      "One solution",
+      "Infinitely many solutions"
+     ]
+    }
+   ],
+   "solution": "The equations represent distinct parallel lines (equal slopes and different intercepts), so they do not intersect.",
+   "diagramType": "image",
+   "image": "tikzpicture/9fc4dcc33ce4c3a24c9bcaf9a7b5189c.png"
+  },
+  {
+   "id": 876,
+   "text": "Use the graph to solve the simultaneous equations.\n\n$y=1 - 2 x$ and $y=- x - 1$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "-3"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=1 - 2 x$. Substitute into the other equation: $2 - x=0$. Solve and substitute back: $x=2,\\;y=-3$.",
+   "diagramType": "image",
+   "image": "tikzpicture/4679ae2a15aac4ffc857f4b6c150ad89.png"
+  },
+  {
+   "id": 877,
+   "text": "Solve the simultaneous equations.\n\n$- 10 x=-1$ and $- 4 x + 10 y=-9$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "1/10"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "-43/50"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=\\frac{2 x}{5} - \\frac{9}{10}$. Substitute into the other equation: $1 - 10 x=0$. Solve and substitute back: $x=\\frac{1}{10},\\;y=- \\frac{43}{50}$."
+  },
+  {
+   "id": 878,
+   "text": "Solve the simultaneous equations.\n\n$3 x - 14 y=0$ and $x - 4 y + 1=0$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "-7"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "-3/2"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=\\frac{3 x}{14}$. Substitute into the other equation: $\\frac{x + 7}{7}=0$. Solve and substitute back: $x=-7,\\;y=- \\frac{3}{2}$."
+  },
+  {
+   "id": 879,
+   "text": "Solve the simultaneous equations.\n\n$x + y=8$ and $3 x + 2 y=21$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=8 - x$. Substitute into the other equation: $x - 5=0$. Solve and substitute back: $x=5,\\;y=3$."
+  },
+  {
+   "id": 880,
+   "text": "Solve the simultaneous equations.\n\n$y=2 x + 1$ and $x + 2 y + 3=0$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=2 x + 1$. Substitute into the other equation: $5 \\left(x + 1\\right)=0$. Solve and substitute back: $x=-1,\\;y=-1$."
+  },
+  {
+   "id": 881,
+   "text": "Solve the simultaneous equations.\n\n$5 x - 4 y=69$ and $2 x + 3 y=23$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "13"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=\\frac{5 x}{4} - \\frac{69}{4}$. Substitute into the other equation: $\\frac{23 \\left(x - 13\\right)}{4}=0$. Solve and substitute back: $x=13,\\;y=-1$."
+  },
+  {
+   "id": 882,
+   "text": "Solve the simultaneous equations.\n\n$x + 3 y=26$ and $5 x + 4 y=75$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "11"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=\\frac{26}{3} - \\frac{x}{3}$. Substitute into the other equation: $\\frac{11 \\left(x - 11\\right)}{3}=0$. Solve and substitute back: $x=11,\\;y=5$."
+  },
+  {
+   "id": 883,
+   "text": "Solve the simultaneous equations.\n\n$3 x - 4 y=19$ and $2 x - 8 y=2$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "9"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=\\frac{3 x}{4} - \\frac{19}{4}$. Substitute into the other equation: $- 4 \\left(x - 9\\right)=0$. Solve and substitute back: $x=9,\\;y=2$."
+  },
+  {
+   "id": 884,
+   "text": "Solve the simultaneous equations.\n\n$\\frac{a}{2} + b=4$ and $\\frac{a}{4} - \\frac{b}{4}=1$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$a$",
+     "type": "expression",
+     "accepted": [
+      "16/3"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$b$",
+     "type": "expression",
+     "accepted": [
+      "4/3"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $b=4 - \\frac{a}{2}$. Substitute into the other equation: $\\frac{3 a - 16}{8}=0$. Solve and substitute back: $a=\\frac{16}{3},\\;b=\\frac{4}{3}$."
+  },
+  {
+   "id": 885,
+   "text": "Solve the simultaneous equations.\n\n$- 10 x + y=-1$ and $- 10 x - 2 y=5$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "-1/10"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "-2"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=10 x - 1$. Substitute into the other equation: $- 3 \\left(10 x + 1\\right)=0$. Solve and substitute back: $x=- \\frac{1}{10},\\;y=-2$."
+  },
+  {
+   "id": 886,
+   "text": "Solve the simultaneous equations.\n\n$- 10 x - 10 y=-2$ and $2 x + 3 y=2$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "-7/5"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "8/5"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=\\frac{1}{5} - x$. Substitute into the other equation: $- \\frac{5 x + 7}{5}=0$. Solve and substitute back: $x=- \\frac{7}{5},\\;y=\\frac{8}{5}$."
+  },
+  {
+   "id": 887,
+   "text": "Solve the simultaneous equations.\n\n$\\frac{1}{y} + \\frac{1}{x}=3$ and $- \\frac{1}{y} + \\frac{1}{x}=11$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "1/7"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "-1/4"
+     ]
+    }
+   ],
+   "solution": "Let $u=1/x$ and $v=1/y$. Then $u+v=3$ and $u-v=11$. Adding gives $2u=14$, so $u=7$, $v=-4$. Invert to obtain $x=1/7$, $y=-1/4$."
+  },
+  {
+   "id": 888,
+   "text": "Solve simultaneously: $y=\\frac{2(x^2+2)-3}{x^2+2}$ and $y=2-\\frac{3}{x^2+2}$. How many solutions are there? Give the common formula for $y$.",
+   "fields": [
+    {
+     "id": "count",
+     "label": "Number of solutions",
+     "type": "choice",
+     "accepted": [
+      "Infinitely many"
+     ],
+     "options": [
+      "None",
+      "One",
+      "Infinitely many"
+     ]
+    },
+    {
+     "id": "formula",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "2-3/(x^2+2)"
+     ]
+    }
+   ],
+   "solution": "The first numerator splits into $2(x^2+2)$ and $-3$. Both describe the same function $y=2-\\frac{3}{x^2+2}$ for every real $x$; its range is $\\frac12\\le y<2$."
+  },
+  {
+   "id": 889,
+   "text": "Solve $3a+b=\\frac{6}{2a}$ and $3a^2=3-ab$ simultaneously ($a\\ne0$). How many solutions are there? Express $b$ in terms of $a$.",
+   "fields": [
+    {
+     "id": "count",
+     "label": "Number of solutions",
+     "type": "choice",
+     "accepted": [
+      "Infinitely many"
+     ],
+     "options": [
+      "None",
+      "One",
+      "Infinitely many"
+     ]
+    },
+    {
+     "id": "formula",
+     "label": "$b$",
+     "type": "expression",
+     "accepted": [
+      "3/a-3*a"
+     ]
+    }
+   ],
+   "solution": "Multiplying the first by $a\\ne0$ gives $3a^2+ab=3$, identical to the second. Thus any nonzero real $a$ with $b=3/a-3a$ is a solution."
+  },
+  {
+   "id": 890,
+   "text": "Sketch both graphs and check the point of intersection algebraically.\n\n$2 x + y=0$ and $- 2 x + y - 4=0$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=- 2 x$. Substitute into the other equation: $- 4 \\left(x + 1\\right)=0$. Solve and substitute back: $x=-1,\\;y=2$."
+  },
+  {
+   "id": 891,
+   "text": "Sketch both graphs and check the point of intersection algebraically.\n\n$x + 2 y=1$ and $\\frac{x}{3} + \\frac{y}{2}=1$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "9"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "-4"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=\\frac{1}{2} - \\frac{x}{2}$. Substitute into the other equation: $\\frac{x - 9}{12}=0$. Solve and substitute back: $x=9,\\;y=-4$."
+  },
+  {
+   "id": 892,
+   "text": "Sketch both graphs and check the point of intersection algebraically.\n\n$y - 2=6 x$ and $- x + y=-3$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "-4"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=6 x + 2$. Substitute into the other equation: $5 \\left(x + 1\\right)=0$. Solve and substitute back: $x=-1,\\;y=-4$."
+  },
+  {
+   "id": 893,
+   "text": "Sketch both graphs and check the point of intersection algebraically.\n\n$2 x + y=5$ and $3 x - 2 y=4$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=5 - 2 x$. Substitute into the other equation: $7 \\left(x - 2\\right)=0$. Solve and substitute back: $x=2,\\;y=1$."
+  },
+  {
+   "id": 894,
+   "text": "Sketch both graphs and check the point of intersection algebraically.\n\n$5=x + y$ and $x=y - 2$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "3/2"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "7/2"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=5 - x$. Substitute into the other equation: $2 x - 3=0$. Solve and substitute back: $x=\\frac{3}{2},\\;y=\\frac{7}{2}$."
+  },
+  {
+   "id": 895,
+   "text": "Two jets take off simultaneously, flying towards each other from airports 1200 km apart at 250 km/h and 350 km/h. How long before they meet?",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Time (hours)",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "Their combined speed is $250+350=600$ km/h. The time is $1200/600=2$ hours."
+  },
+  {
+   "id": 896,
+   "text": "Two boats start simultaneously from harbours 144 km apart and travel towards each other at 63 km/h and 81 km/h. How long before they meet?",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Time (hours)",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "Combined speed $=63+81=144$ km/h. Time $=144/144=1$ hour."
+  },
+  {
+   "id": 897,
+   "text": "Zwelibanzi scored 12 marks more than Jessica. Their total is 148 marks. Find each mark.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Zwelibanzi",
+     "type": "expression",
+     "accepted": [
+      "80"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Jessica",
+     "type": "expression",
+     "accepted": [
+      "68"
+     ]
+    }
+   ],
+   "solution": "Let Jessica score $j$. Then $j+(j+12)=148$, so $j=68$ and Zwelibanzi scored $80$."
+  },
+  {
+   "id": 898,
+   "text": "Kadesh bought 20 shirts costing R980 in total. Large shirts cost R50 each and small shirts R40 each. How many of each size?",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Large shirts",
+     "type": "expression",
+     "accepted": [
+      "18"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Small shirts",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "Let $l$ be large shirts. Then $50l+40(20-l)=980$, giving $10l=180$. Thus there are 18 large and 2 small."
+  },
+  {
+   "id": 899,
+   "text": "A rectangle has a diagonal 25 cm longer than its width and length 17 cm longer than its width. Find its dimensions.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Width (cm)",
+     "type": "expression",
+     "accepted": [
+      "28"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Length (cm)",
+     "type": "expression",
+     "accepted": [
+      "45"
+     ]
+    }
+   ],
+   "solution": "By Pythagoras, $w^2+(w+17)^2=(w+25)^2$. Simplifying yields $w^2-16w-336=0$, or $(w-28)(w+12)=0$. Take positive $w=28$ and length $45$."
+  },
+  {
+   "id": 900,
+   "text": "The sum of 27 and 12 is 73 more than an unknown number. Find the number.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Number",
+     "type": "expression",
+     "accepted": [
+      "-34"
+     ]
+    }
+   ],
+   "solution": "$27+12=x+73$, so $x=39-73=-34$."
+  },
+  {
+   "id": 901,
+   "text": "A milkshake costs R7 more than a wrap. Eight milkshakes and two wraps cost R326. Find the price of each.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Milkshake (R)",
+     "type": "expression",
+     "accepted": [
+      "34"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Wrap (R)",
+     "type": "expression",
+     "accepted": [
+      "27"
+     ]
+    }
+   ],
+   "solution": "Let a wrap cost $w$. Then $8(w+7)+2w=326$, so $10w=270$, $w=27$ and a milkshake costs R34."
+  },
+  {
+   "id": 902,
+   "text": "The two acute angles of a right triangle are in the ratio 1:2. Find both angles.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Smaller (degrees)",
+     "type": "expression",
+     "accepted": [
+      "30"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Larger (degrees)",
+     "type": "expression",
+     "accepted": [
+      "60"
+     ]
+    }
+   ],
+   "solution": "The acute angles sum to $90^\\circ$: $x+2x=90$, so $x=30$ and $2x=60$."
+  },
+  {
+   "id": 903,
+   "text": "A rectangle is twice as long as it is wide and has area 128 square centimetres. Find the dimensions.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Breadth (cm)",
+     "type": "expression",
+     "accepted": [
+      "8"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Length (cm)",
+     "type": "expression",
+     "accepted": [
+      "16"
+     ]
+    }
+   ],
+   "solution": "$2b^2=128$ so $b^2=64$. Use the positive breadth $8$ cm; length $16$ cm."
+  },
+  {
+   "id": 904,
+   "text": "Four times a number increased by 6 equals 15 less than the square of that number. Find both possible numbers.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "First solution",
+     "type": "expression",
+     "accepted": [
+      "-3"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Second solution",
+     "type": "expression",
+     "accepted": [
+      "7"
+     ]
+    }
+   ],
+   "solution": "$4x+6=x^2-15$ gives $x^2-4x-21=0=(x-7)(x+3)$, so $x=-3$ or $7$.",
+   "anyOrder": true
+  },
+  {
+   "id": 905,
+   "text": "A rectangle has length 2 cm greater than its width and perimeter 20 cm. Find its dimensions.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Width (cm)",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Length (cm)",
+     "type": "expression",
+     "accepted": [
+      "6"
+     ]
+    }
+   ],
+   "solution": "$2w+2(w+2)=20$, so $4w=16$, $w=4$ and length $6$."
+  },
+  {
+   "id": 906,
+   "text": "One litre of a mixture contains 69% salt. How many litres of water must be added to reduce the salt concentration to 50%? Give a fraction.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Water (litres)",
+     "type": "expression",
+     "accepted": [
+      "19/50"
+     ]
+    }
+   ],
+   "solution": "The amount of salt stays $0.69$ litre-equivalent. Solve $0.69/(1+w)=0.50$, so $1+w=1.38$ and $w=0.38=19/50$."
+  },
+  {
+   "id": 907,
+   "text": "Two consecutive odd numbers have sum 20 and differ by 2. Find them.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Smaller number",
+     "type": "expression",
+     "accepted": [
+      "9"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Larger number",
+     "type": "expression",
+     "accepted": [
+      "11"
+     ]
+    }
+   ],
+   "solution": "$n+(n+2)=20$, so $n=9$ and the next odd number is $11$."
+  },
+  {
+   "id": 908,
+   "text": "A positive fraction has denominator one greater than its numerator. The fraction plus its reciprocal equals $5/2$. Find the fraction.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Fraction",
+     "type": "expression",
+     "accepted": [
+      "1/2"
+     ]
+    }
+   ],
+   "solution": "Let the fraction be $n/(n+1)$ with positive numerator. Multiply $n/(n+1)+(n+1)/n=5/2$ by $2n(n+1)$ to get $n^2+n-2=0$. Hence $n=1$ (the positive root) and the fraction is $1/2$.",
+   "review": "Specify positive numerator/denominator to match intended fraction; unrestricted fraction values also include 2."
+  },
+  {
+   "id": 909,
+   "text": "Masindi is 21 years older than Mulivhu; their ages add to 37. How old is Mulivhu?",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Age (years)",
+     "type": "expression",
+     "accepted": [
+      "8"
+     ]
+    }
+   ],
+   "solution": "$m+(m+21)=37$ gives $2m=16$, hence $m=8$."
+  },
+  {
+   "id": 910,
+   "text": "Tshamano is five times as old as Murunwa now. Seven years from now he will be three times Murunwa’s age. Find their current ages.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Tshamano (years)",
+     "type": "expression",
+     "accepted": [
+      "35"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Murunwa (years)",
+     "type": "expression",
+     "accepted": [
+      "7"
+     ]
+    }
+   ],
+   "solution": "$5m+7=3(m+7)$ gives $2m=14$, so $m=7$ and Tshamano is 35."
+  },
+  {
+   "id": 911,
+   "text": "Adding one to three times a number gives the number itself. Find it.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Number",
+     "type": "expression",
+     "accepted": [
+      "-1/2"
+     ]
+    }
+   ],
+   "solution": "$3x+1=x$ gives $2x=-1$ and $x=-1/2$."
+  },
+  {
+   "id": 912,
+   "text": "One third of the sum of a number and one equals two divided by that number. Find both possibilities.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "First solution",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Second solution",
+     "type": "expression",
+     "accepted": [
+      "-3"
+     ]
+    }
+   ],
+   "solution": "$(x+1)/3=2/x$, $x\\ne0$, implies $x(x+1)=6$. Factor $(x-2)(x+3)=0$; both roots are valid.",
+   "anyOrder": true
+  },
+  {
+   "id": 913,
+   "text": "A shop buys 40 sacks of rice and mealie meal for R5250. Rice costs R150 per sack and mealie meal R100. How many sacks of mealie meal?",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Mealie meal sacks",
+     "type": "expression",
+     "accepted": [
+      "15"
+     ]
+    }
+   ],
+   "solution": "$150(40-m)+100m=5250$ gives $50m=750$ and $m=15$."
+  },
+  {
+   "id": 914,
+   "text": "A box holds 100 blue and green soap bars. Blue bars weigh 50 g each, green bars 40 g each. Total mass is 4.66 kg. How many are green?",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Green bars",
+     "type": "expression",
+     "accepted": [
+      "34"
+     ]
+    }
+   ],
+   "solution": "$50(100-g)+40g=4660$, so $10g=340$ and $g=34$."
+  },
+  {
+   "id": 915,
+   "text": "Lisa has 170 beads weighing 1.216 kg in total. Blue beads weigh 13 g, red 4 g and purple 8 g. There are twice as many red beads as blue. Find each count.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Blue",
+     "type": "expression",
+     "accepted": [
+      "48"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Red",
+     "type": "expression",
+     "accepted": [
+      "96"
+     ]
+    },
+    {
+     "id": "part3",
+     "label": "Purple",
+     "type": "expression",
+     "accepted": [
+      "26"
+     ]
+    }
+   ],
+   "solution": "Let blue be $b$, red $2b$ and purple $170-3b$. Mass: $13b+4(2b)+8(170-3b)=1216$. This gives $b=48$, red 96, purple 26.",
+   "review": "Source memo says 36 purple beads, but 26 satisfies both original totals."
+  },
+  {
+   "id": 916,
+   "text": "Make $x$ the subject: $2x+4y=2$.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "1-2*y"
+     ]
+    }
+   ],
+   "solution": "$2x=2-4y$. Divide by 2: $x=1-2y$."
+  },
+  {
+   "id": 917,
+   "text": "Make $a$ the subject: $s=ut+\\frac12at^2$, with $t\\ne0$.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$a$",
+     "type": "expression",
+     "accepted": [
+      "2*(s-u*t)/t^2"
+     ]
+    }
+   ],
+   "solution": "$s-ut=\\frac12at^2$, so $a=2(s-ut)/t^2$."
+  },
+  {
+   "id": 918,
+   "text": "Make $n$ the subject: $pV=nRT$, with $RT\\ne0$.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$n$",
+     "type": "expression",
+     "accepted": [
+      "p*V/(R*T)"
+     ]
+    }
+   ],
+   "solution": "Divide both sides by $RT$: $n=pV/(RT)$."
+  },
+  {
+   "id": 919,
+   "text": "Make $x$ the subject: $\\frac1b+\\frac{2b}{x}=2$, with $bx\\ne0$ and $2b\\ne1$.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "2*b^2/(2*b-1)"
+     ]
+    }
+   ],
+   "solution": "$2b/x=2-1/b=(2b-1)/b$. Hence $x=2b^2/(2b-1)$."
+  },
+  {
+   "id": 920,
+   "text": "Solve $V=\\pi r^2h$ for $r$; assume $V/h>0$. Enter both real roots.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "First root",
+     "type": "expression",
+     "accepted": [
+      "sqrt(V/(pi*h))"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Second root",
+     "type": "expression",
+     "accepted": [
+      "-sqrt(V/(pi*h))"
+     ]
+    }
+   ],
+   "solution": "$r^2=V/(\\pi h)$, so $r=\\pm\\sqrt{V/(\\pi h)}$. If $r$ represents a radius, take the positive root.",
+   "anyOrder": true
+  },
+  {
+   "id": 921,
+   "text": "Make $h$ the subject: $E=\\frac{hc}{\\lambda}$, with $c\\lambda\\ne0$. Type lambda for $\\lambda$.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$h$",
+     "type": "expression",
+     "accepted": [
+      "E*lambda/c"
+     ]
+    }
+   ],
+   "solution": "$E\\lambda=hc$, so $h=E\\lambda/c$."
+  },
+  {
+   "id": 922,
+   "text": "Make $h$ the subject: $A=2\\pi rh+2\\pi r$, where $r\\ne0$.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$h$",
+     "type": "expression",
+     "accepted": [
+      "(A-2*pi*r)/(2*pi*r)"
+     ]
+    }
+   ],
+   "solution": "$A-2\\pi r=2\\pi rh$, so $h=\\frac{A-2\\pi r}{2\\pi r}$."
+  },
+  {
+   "id": 923,
+   "text": "Make $\\lambda$ the subject: $t=\\frac D{f\\lambda}$, where $ft\\ne0$ and $D\\ne0$.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$\\lambda$",
+     "type": "expression",
+     "accepted": [
+      "D/(f*t)"
+     ]
+    }
+   ],
+   "solution": "$tf\\lambda=D$, so $\\lambda=D/(ft)$."
+  },
+  {
+   "id": 924,
+   "text": "Make $m$ the subject: $E=mgh+\\frac12 mv^2$, assuming $gh+\\frac12v^2\\ne0$.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$m$",
+     "type": "expression",
+     "accepted": [
+      "E/(g*h+v^2/2)"
+     ]
+    }
+   ],
+   "solution": "Factor $m$: $E=m(gh+\\frac12v^2)$. Divide by the bracket."
+  },
+  {
+   "id": 925,
+   "text": "Solve $x^2+x(a+b)+ab=0$ for $x$. Enter both roots in either order (assume $a\\ne b$).",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "First root",
+     "type": "expression",
+     "accepted": [
+      "-a"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Second root",
+     "type": "expression",
+     "accepted": [
+      "-b"
+     ]
+    }
+   ],
+   "solution": "Factor: $(x+a)(x+b)=0$. Thus $x=-a$ or $-b$.",
+   "anyOrder": true
+  },
+  {
+   "id": 926,
+   "text": "Solve $c=\\sqrt{a^2+b^2}$ for $b$. Assume $c>|a|$. Enter both real solutions.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "First root",
+     "type": "expression",
+     "accepted": [
+      "sqrt(c^2-a^2)"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Second root",
+     "type": "expression",
+     "accepted": [
+      "-sqrt(c^2-a^2)"
+     ]
+    }
+   ],
+   "solution": "Square to obtain $c^2=a^2+b^2$. Then $b=\\pm\\sqrt{c^2-a^2}$.",
+   "anyOrder": true
+  },
+  {
+   "id": 927,
+   "text": "Make $U$ the subject: $1/V=1/U+1/W$, with $V,W\\ne0$ and $V\\ne W$.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$U$",
+     "type": "expression",
+     "accepted": [
+      "V*W/(W-V)"
+     ]
+    }
+   ],
+   "solution": "$1/U=(W-V)/(VW)$, so $U=VW/(W-V)$."
+  },
+  {
+   "id": 928,
+   "text": "Solve $A=\\pi R^2-\\pi r^2$ for $r$, assuming $A<\\pi R^2$. Enter both real roots.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "First root",
+     "type": "expression",
+     "accepted": [
+      "sqrt((pi*R^2-A)/pi)"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Second root",
+     "type": "expression",
+     "accepted": [
+      "-sqrt((pi*R^2-A)/pi)"
+     ]
+    }
+   ],
+   "solution": "$\\pi r^2=\\pi R^2-A$, so $r=\\pm\\sqrt{(\\pi R^2-A)/\\pi}$. If $r$ is a radius, take the nonnegative root.",
+   "anyOrder": true,
+   "review": "Corrected reversed sign beneath radical in original memo."
+  },
+  {
+   "id": 929,
+   "text": "Temperature conversion is $F=\\frac95 C+32$. Express degrees Celsius $C$ in terms of Fahrenheit $F$.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$C$",
+     "type": "expression",
+     "accepted": [
+      "5*(F-32)/9"
+     ]
+    }
+   ],
+   "solution": "$F-32=9C/5$, so $C=5(F-32)/9$."
+  },
+  {
+   "id": 930,
+   "text": "A ball has volume $V=\\frac43\\pi r^3$. Express its radius in terms of volume.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$r$",
+     "type": "expression",
+     "accepted": [
+      "(3*V/(4*pi))^(1/3)",
+      "cbrt(3*V/(4*pi))"
+     ]
+    }
+   ],
+   "solution": "$r^3=3V/(4\\pi)$; take the cube root, $r=\\sqrt[3]{3V/(4\\pi)}$."
+  },
+  {
+   "id": 931,
+   "text": "Solve $x^2-ax-3x=4+a$ for $x$ (assume $a\\ne-5$). Enter both roots.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "First root",
+     "type": "expression",
+     "accepted": [
+      "a+4"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Second root",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    }
+   ],
+   "solution": "Rearrange and factor: $(x+1)(x-a-4)=0$. Thus $x=-1$ or $a+4$.",
+   "anyOrder": true
+  },
+  {
+   "id": 932,
+   "text": "Solve $ax^2-4a+bx^2-4b=0$ for $x$, assuming $a+b\\ne0$.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "First root",
+     "type": "expression",
+     "accepted": [
+      "-2"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Second root",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "Factor: $(a+b)(x^2-4)=0$. Divide by $a+b$ and solve $(x-2)(x+2)=0$.",
+   "anyOrder": true
+  },
+  {
+   "id": 933,
+   "text": "Solve $v^2=u^2+2ax$ for $x$ if $v=2$, $u=0.3$, $a=0.5$.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "3.91"
+     ]
+    }
+   ],
+   "solution": "$x=(v^2-u^2)/(2a)=(4-0.09)/1=3.91$."
+  },
+  {
+   "id": 934,
+   "text": "Find $u$ if $f\\prime=\\frac{fv}{v-u}$, $v=13$, $f=40$, and $f\\prime=50$.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$u$",
+     "type": "expression",
+     "accepted": [
+      "2.6"
+     ]
+    }
+   ],
+   "solution": "$50(13-u)=40(13)=520$, hence $50u=130$ and $u=2.6$."
+  },
+  {
+   "id": 935,
+   "text": "Solve $I=bh^2/12$ for $h$ if $b=18$ and $I=384$. Enter both real solutions.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "First root",
+     "type": "expression",
+     "accepted": [
+      "-16"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Second root",
+     "type": "expression",
+     "accepted": [
+      "16"
+     ]
+    }
+   ],
+   "solution": "$h^2=12(384)/18=256$, so $h=\\pm16$.",
+   "anyOrder": true
+  },
+  {
+   "id": 936,
+   "text": "Find $r_2$ if $1/R=1/r_1+1/r_2$, $R=3/2$ and $r_1=2$.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$r_2$",
+     "type": "expression",
+     "accepted": [
+      "6"
+     ]
+    }
+   ],
+   "solution": "$1/r_2=2/3-1/2=1/6$, so $r_2=6$."
+  },
+  {
+   "id": 937,
+   "text": "Read the number line. Enter the boundary value(s) and select the inequality region.",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    },
+    {
+     "id": "bound2",
+     "label": "Boundary 2",
+     "type": "expression",
+     "accepted": [
+      "6"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Outside, only larger boundary included"
+     ],
+     "options": [
+      "Outside, neither boundary included",
+      "Outside, both boundaries included",
+      "Outside, only smaller boundary included",
+      "Outside, only larger boundary included"
+     ]
+    }
+   ],
+   "solution": "The shading is to the left of the open endpoint $-1$ or to the right of the closed endpoint $6$. Solution in interval notation: $\\left(-\\infty, -1\\right) \\cup \\left[6, \\infty\\right)$.",
+   "review": "Source memo uses and rather than or.",
+   "diagramType": "image",
+   "image": "tikzpicture/3cc950bbfae1d15a4c26c1f463b525d2.png"
+  },
+  {
+   "id": 938,
+   "text": "Read the number line. Enter the boundary value(s) and select the inequality region.",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    },
+    {
+     "id": "bound2",
+     "label": "Boundary 2",
+     "type": "expression",
+     "accepted": [
+      "6"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Between, neither boundary included"
+     ],
+     "options": [
+      "Between, neither boundary included",
+      "Between, both boundaries included",
+      "Between, only smaller boundary included",
+      "Between, only larger boundary included"
+     ]
+    }
+   ],
+   "solution": "The interval between 3 and 6 is shaded; both endpoints are open. Solution in interval notation: $\\left(3, 6\\right)$.",
+   "diagramType": "image",
+   "image": "tikzpicture/24113d6d12cf3c7e538cd16be5f4c854.png"
+  },
+  {
+   "id": 939,
+   "text": "Read the number line. Enter the boundary value(s) and select the inequality region.",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    },
+    {
+     "id": "bound2",
+     "label": "Boundary 2",
+     "type": "expression",
+     "accepted": [
+      "6"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "All real numbers except the two boundaries"
+     ],
+     "options": [
+      "All real numbers except the two boundaries",
+      "Between boundaries, neither included",
+      "Outside boundaries, neither included"
+     ]
+    }
+   ],
+   "solution": "All real values except 3 and 6 are shaded. Solution in interval notation: $\\left(-\\infty, 3\\right) \\cup \\left(3, 6\\right) \\cup \\left(6, \\infty\\right)$.",
+   "diagramType": "image",
+   "image": "tikzpicture/43f29b62e88548b502feeb431dd99518.png"
+  },
+  {
+   "id": 940,
+   "text": "Read the number line. Enter the boundary value(s) and select the inequality region.",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-10"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Greater than boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "The shading extends right from the open endpoint $-10$. Solution in interval notation: $\\left(-10, \\infty\\right)$.",
+   "diagramType": "image",
+   "image": "tikzpicture/0a0634ead1c94d3e129d8a9c20802fd8.png"
+  },
+  {
+   "id": 941,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$3 x + 4>5 x + 8$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-2"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Less than boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $- 2 x - 4>0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(-\\infty, -2\\right)$."
+  },
+  {
+   "id": 942,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$3 \\left(x - 1\\right) - 2\\le 6 x + 4$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-3"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Greater than or equal to boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $- 3 x - 9\\le0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left[-3, \\infty\\right)$."
+  },
+  {
+   "id": 943,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$\\frac{x - 7}{3}>\\frac{2 x - 3}{2}$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-5/4"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Less than boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $- \\frac{2 x}{3} - \\frac{5}{6}>0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(-\\infty, - \\frac{5}{4}\\right)$."
+  },
+  {
+   "id": 944,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$- 4 \\left(x - 1\\right)<x + 2$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "2/5"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Greater than boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $2 - 5 x<0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(\\frac{2}{5}, \\infty\\right)$."
+  },
+  {
+   "id": 945,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$\\frac{x}{2} + \\frac{x - 1}{3}\\ge \\frac{5 x}{6} - 1 \\cdot \\frac{1}{3}$",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Solution set",
+     "type": "choice",
+     "accepted": [
+      "All real numbers"
+     ],
+     "options": [
+      "All real numbers",
+      "No solutions",
+      "A restricted interval"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $0\\ge0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\mathbb{R}$."
+  },
+  {
+   "id": 946,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$x - 2\\le x - 1<3$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Less than boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $-1\\le0$, $x - 4<0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(-\\infty, 4\\right)$.",
+   "review": "Original memo interval inconsistent with the inequality; independently solved."
+  },
+  {
+   "id": 947,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$x - 5<2 x - 3\\le 7$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-2"
+     ]
+    },
+    {
+     "id": "bound2",
+     "label": "Boundary 2",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Between, only larger boundary included"
+     ],
+     "options": [
+      "Between, neither boundary included",
+      "Between, both boundaries included",
+      "Between, only smaller boundary included",
+      "Between, only larger boundary included"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $- x - 2<0$, $2 x - 10\\le0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(-2, 5\\right]$.",
+   "review": "Original memo interval inconsistent with the inequality; independently solved."
+  },
+  {
+   "id": 948,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$- 5 \\left(2 x - 3\\right) + 7 \\left(3 x + 2\\right)>7$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-2"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Greater than boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $11 x + 22>0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(-2, \\infty\\right)$."
+  },
+  {
+   "id": 949,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$\\frac{5 x - 1}{-6}\\ge \\frac{1 - 2 x}{3}$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Less than or equal to boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $- \\frac{x}{6} - \\frac{1}{6}\\ge0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(-\\infty, -1\\right]$.",
+   "review": "Original memo interval inconsistent with the inequality; independently solved."
+  },
+  {
+   "id": 950,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$3\\le 4 - x\\le 16$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-12"
+     ]
+    },
+    {
+     "id": "bound2",
+     "label": "Boundary 2",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Between, both boundaries included"
+     ],
+     "options": [
+      "Between, neither boundary included",
+      "Between, both boundaries included",
+      "Between, only smaller boundary included",
+      "Between, only larger boundary included"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $x - 1\\le0$, $- x - 12\\le0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left[-12, 1\\right]$.",
+   "review": "Original memo interval inconsistent with the inequality; independently solved."
+  },
+  {
+   "id": 951,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$- \\frac{7 y}{3} - 5>-7$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "6/7"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Less than boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $2 - \\frac{7 y}{3}>0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(-\\infty, \\frac{6}{7}\\right)$."
+  },
+  {
+   "id": 952,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$1\\le 1 - 2 y<9$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-4"
+     ]
+    },
+    {
+     "id": "bound2",
+     "label": "Boundary 2",
+     "type": "expression",
+     "accepted": [
+      "0"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Between, only larger boundary included"
+     ],
+     "options": [
+      "Between, neither boundary included",
+      "Between, both boundaries included",
+      "Between, only smaller boundary included",
+      "Between, only larger boundary included"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $2 y\\le0$, $- 2 y - 8<0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(-4, 0\\right]$."
+  },
+  {
+   "id": 953,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$-2<\\frac{x - 1}{-3}<7$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-20"
+     ]
+    },
+    {
+     "id": "bound2",
+     "label": "Boundary 2",
+     "type": "expression",
+     "accepted": [
+      "7"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Between, neither boundary included"
+     ],
+     "options": [
+      "Between, neither boundary included",
+      "Between, both boundaries included",
+      "Between, only smaller boundary included",
+      "Between, only larger boundary included"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $\\frac{x}{3} - \\frac{7}{3}<0$, $- \\frac{x}{3} - \\frac{20}{3}<0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(-20, 7\\right)$."
+  },
+  {
+   "id": 954,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$2 x - 1<3 \\left(x + 11\\right)$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-34"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Greater than boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $- x - 34<0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(-34, \\infty\\right)$."
+  },
+  {
+   "id": 955,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$x - 1<- 4 \\left(x - 6\\right)$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Less than boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $5 x - 25<0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(-\\infty, 5\\right)$."
+  },
+  {
+   "id": 956,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$\\frac{x - 1}{8}\\le \\frac{2 \\left(x - 2\\right)}{3}$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "29/13"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Greater than or equal to boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $\\frac{29}{24} - \\frac{13 x}{24}\\le0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left[\\frac{29}{13}, \\infty\\right)$."
+  },
+  {
+   "id": 957,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$\\frac{x + 2}{4}\\le - \\frac{2 \\left(x - 4\\right)}{7}$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "6/5"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Less than or equal to boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $\\frac{15 x}{28} - \\frac{9}{14}\\le0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(-\\infty, \\frac{6}{5}\\right]$."
+  },
+  {
+   "id": 958,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$\\frac{x}{5} - \\frac{5 \\left(x + 2\\right)}{4}>\\frac{x}{4} + 3$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-55/13"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Less than boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $- \\frac{13 x}{10} - \\frac{11}{2}>0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(-\\infty, - \\frac{55}{13}\\right)$."
+  },
+  {
+   "id": 959,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$\\frac{x}{5} - \\frac{2 \\left(x + 3\\right)}{5}\\ge \\frac{4 x}{2} + 3$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-21/11"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Less than or equal to boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $- \\frac{11 x}{5} - \\frac{21}{5}\\ge0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(-\\infty, - \\frac{21}{11}\\right]$."
+  },
+  {
+   "id": 960,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$4 x + 3<-3\\quad\\text{or}\\quad 4 x + 3>5$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-3/2"
+     ]
+    },
+    {
+     "id": "bound2",
+     "label": "Boundary 2",
+     "type": "expression",
+     "accepted": [
+      "1/2"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Outside, neither boundary included"
+     ],
+     "options": [
+      "Outside, neither boundary included",
+      "Outside, both boundaries included",
+      "Outside, only smaller boundary included",
+      "Outside, only larger boundary included"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $4 x + 6<0$, $4 x - 2>0$. Solve, reversing the inequality when dividing by a negative number. Take the union of the two solution sets. Solution in interval notation: $\\left(-\\infty, - \\frac{3}{2}\\right) \\cup \\left(\\frac{1}{2}, \\infty\\right)$."
+  },
+  {
+   "id": 961,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$4\\ge - 6 x - 6\\ge -3$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-5/3"
+     ]
+    },
+    {
+     "id": "bound2",
+     "label": "Boundary 2",
+     "type": "expression",
+     "accepted": [
+      "-1/2"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Between, both boundaries included"
+     ],
+     "options": [
+      "Between, neither boundary included",
+      "Between, both boundaries included",
+      "Between, only smaller boundary included",
+      "Between, only larger boundary included"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $6 x + 10\\ge0$, $- 6 x - 3\\ge0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left[- \\frac{5}{3}, - \\frac{1}{2}\\right]$."
+  },
+  {
+   "id": 962,
+   "text": "Solve $6b-3>b+2$ for integer $b$. Identify the first included integer and direction.",
+   "fields": [
+    {
+     "id": "first",
+     "label": "First included integer",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "id": "direction",
+     "label": "Direction",
+     "type": "choice",
+     "accepted": [
+      "Increasing"
+     ],
+     "options": [
+      "Increasing",
+      "Decreasing"
+     ]
+    }
+   ],
+   "solution": "$5b>5$ so $b>1$. The integers are $2,3,4,\\ldots$."
+  },
+  {
+   "id": 963,
+   "text": "Solve $3a-1<4a+6$, $a\\in\\mathbb N$ (positive natural numbers).",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Solutions",
+     "type": "choice",
+     "accepted": [
+      "All positive natural numbers"
+     ],
+     "options": [
+      "All positive natural numbers",
+      "Only values greater than 7",
+      "No natural numbers"
+     ]
+    }
+   ],
+   "solution": "$-7<a$, so every positive natural number is included."
+  },
+  {
+   "id": 964,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$\\frac{b - 3}{2} + 1<\\frac{b}{4} - 4$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-14"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Less than boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $\\frac{b}{4} + \\frac{7}{2}<0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(-\\infty, -14\\right)$."
+  },
+  {
+   "id": 965,
+   "text": "Solve $(4a+7)/3-5>a-2/3$, $a\\in\\mathbb N$. Identify the first included positive integer and direction.",
+   "fields": [
+    {
+     "id": "first",
+     "label": "First included integer",
+     "type": "expression",
+     "accepted": [
+      "7"
+     ]
+    },
+    {
+     "id": "direction",
+     "label": "Direction",
+     "type": "choice",
+     "accepted": [
+      "Increasing"
+     ],
+     "options": [
+      "Increasing",
+      "Decreasing"
+     ]
+    }
+   ],
+   "solution": "$4a+7-15>3a-2$ gives $a>6$, so the solutions are $7,8,9,\\ldots$."
+  },
+  {
+   "id": 966,
+   "text": "Solve for $a$ over the real numbers.\n\n$5 a - 7=-2$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$a$",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $5 a - 5=0$. Factor: $5 \\left(a - 1\\right)=0$.  The valid solution is $a=1$."
+  },
+  {
+   "id": 967,
+   "text": "Solve for $m$ over the real numbers.\n\n$5 m + 3=-2$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$m$",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $5 m + 5=0$. Factor: $5 \\left(m + 1\\right)=0$.  The valid solution is $m=-1$."
+  },
+  {
+   "id": 968,
+   "text": "Solve for $y$ over the real numbers.\n\n$1=4 - 3 y$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $3 y - 3=0$. Factor: $3 \\left(y - 1\\right)=0$.  The valid solution is $y=1$."
+  },
+  {
+   "id": 969,
+   "text": "Solve for $p$ over the real numbers.\n\n$2 \\left(p - 1\\right)=3 \\left(p + 2\\right)$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$p$",
+     "type": "expression",
+     "accepted": [
+      "-8"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $- p - 8=0$. Factor: $- p - 8=0$.  The valid solution is $p=-8$."
+  },
+  {
+   "id": 970,
+   "text": "Solve for $k$ over the real numbers.\n\n$3 - 6 k=2 k - 1$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$k$",
+     "type": "expression",
+     "accepted": [
+      "1/2"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $4 - 8 k=0$. Factor: $- 4 \\left(2 k - 1\\right)=0$.  The valid solution is $k=\\frac{1}{2}$."
+  },
+  {
+   "id": 971,
+   "text": "Solve for $x$ over the real numbers.\n\n$\\frac{21 x}{10} + 3=\\frac{41}{10} - \\frac{33 x}{10}$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "11/54"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $54 x - 11=0$. Factor: $54 x - 11=0$.  The valid solution is $x=\\frac{11}{54}$."
+  },
+  {
+   "id": 972,
+   "text": "Solve for $m$ over the real numbers.\n\n$m + 8 m + 6 \\left(1 - m\\right)=0$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$m$",
+     "type": "expression",
+     "accepted": [
+      "-2"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $3 m + 6=0$. Factor: $3 \\left(m + 2\\right)=0$.  The valid solution is $m=-2$."
+  },
+  {
+   "id": 973,
+   "text": "Solve for $k$ over the real numbers.\n\n$2 k + 3=2 - 3 \\left(k + 2\\right)$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$k$",
+     "type": "expression",
+     "accepted": [
+      "-7/5"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $5 k + 7=0$. Factor: $5 k + 7=0$.  The valid solution is $k=- \\frac{7}{5}$."
+  },
+  {
+   "id": 974,
+   "text": "Solve for $q$ over the real numbers.\n\n$\\frac{q}{5} + 3=\\frac{q}{2}$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$q$",
+     "type": "expression",
+     "accepted": [
+      "10"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $30 - 3 q=0$. Factor: $- 3 \\left(q - 10\\right)=0$.  The valid solution is $q=10$."
+  },
+  {
+   "id": 975,
+   "text": "Solve for $z$ over the real numbers. Assume all denominators are nonzero.\n\n$1 \\cdot \\frac{1}{2}=\\frac{4 z + 1}{5 z - 6}$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$z$",
+     "type": "expression",
+     "accepted": [
+      "-8/3"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $- 3 z - 8=0$. Factor: $- 3 z - 8=0$.  The valid solution is $z=- \\frac{8}{3}$."
+  },
+  {
+   "id": 976,
+   "text": "Solve for $a$ over the real numbers.\n\n$- \\frac{a}{3} + \\frac{a - 4}{2} + 2=7$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$a$",
+     "type": "expression",
+     "accepted": [
+      "42"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $a - 42=0$. Factor: $a - 42=0$.  The valid solution is $a=42$."
+  },
+  {
+   "id": 977,
+   "text": "Solve for $m$ over the real numbers. Assume all denominators are nonzero.\n\n$5 - \\frac{2 \\left(m + 4\\right)}{m}=\\frac{7}{m}$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$m$",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $3 m - 15=0$. Factor: $3 \\left(m - 5\\right)=0$.  The valid solution is $m=5$."
+  },
+  {
+   "id": 978,
+   "text": "Solve for $t$ over the real numbers. Assume all denominators are nonzero.\n\n$\\left(-1\\right) 2 - 1 \\cdot \\frac{1}{2} + \\frac{2}{t}=\\frac{1 + \\frac{2}{t}}{2}$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$t$",
+     "type": "expression",
+     "accepted": [
+      "1/3"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $1 - 3 t=0$. Factor: $1 - 3 t=0$.  The valid solution is $t=\\frac{1}{3}$."
+  },
+  {
+   "id": 979,
+   "text": "Solve for $b$ over the real numbers.\n\n$b^{2} + 6 b - 27=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$b$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-9"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$b$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $b^{2} + 6 b - 27=0$. Factor: $\\left(b - 3\\right) \\left(b + 9\\right)=0$. Set each factor to zero.  The valid solutions are $b=-9$, $b=3$.",
+   "anyOrder": true
+  },
+  {
+   "id": 980,
+   "text": "Solve for $x$ over the real numbers.\n\n$- x^{2} + 5 x + 6=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "6"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $- x^{2} + 5 x + 6=0$. Factor: $- \\left(x - 6\\right) \\left(x + 1\\right)=0$. Set each factor to zero.  The valid solutions are $x=-1$, $x=6$.",
+   "anyOrder": true
+  },
+  {
+   "id": 981,
+   "text": "Solve for $b$ over the real numbers.\n\n$- b^{2} - 3 b + 10=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$b$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-5"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$b$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $- b^{2} - 3 b + 10=0$. Factor: $- \\left(b - 2\\right) \\left(b + 5\\right)=0$. Set each factor to zero.  The valid solutions are $b=-5$, $b=2$.",
+   "anyOrder": true
+  },
+  {
+   "id": 982,
+   "text": "Solve for $b$ over the real numbers.\n\n$2 b - 15=- b^{2} + \\left(b + 1\\right) \\left(b - 6\\right)$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$b$",
+     "type": "expression",
+     "accepted": [
+      "9/7"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $7 b - 9=0$. Factor: $7 b - 9=0$.  The valid solution is $b=\\frac{9}{7}$."
+  },
+  {
+   "id": 983,
+   "text": "Solve for $x$ over the real numbers.\n\n$\\left(x - 3\\right) \\left(5 x + 1\\right)=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-1/5"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $5 x^{2} - 14 x - 3=0$. The discriminant is $\\Delta=256$. $x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.  The valid solutions are $x=- \\frac{1}{5}$, $x=3$.",
+   "anyOrder": true
+  },
+  {
+   "id": 984,
+   "text": "Solve for $t$ over the real numbers.\n\n$5 t - 1=t^{2} - \\left(t + 2\\right) \\left(t - 2\\right)$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$t$",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $5 t - 5=0$. Factor: $5 \\left(t - 1\\right)=0$.  The valid solution is $t=1$."
+  },
+  {
+   "id": 985,
+   "text": "Solve for $a$ over the real numbers. Assume all denominators are nonzero.\n\n$\\frac{a + 2}{a - 3}=\\frac{a + 8}{a + 4}$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$a$",
+     "type": "expression",
+     "accepted": [
+      "-32"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $a + 32=0$. Factor: $a + 32=0$.  The valid solution is $a=-32$."
+  },
+  {
+   "id": 986,
+   "text": "Solve for $n$ over the real numbers. Assume all denominators are nonzero.\n\n$\\frac{n + 3}{n - 2}=\\frac{n - 1}{n - 7}$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$n$",
+     "type": "expression",
+     "accepted": [
+      "-23"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $- n - 23=0$. Factor: $- n - 23=0$.  The valid solution is $n=-23$."
+  },
+  {
+   "id": 987,
+   "text": "Solve for $x$ over the real numbers.\n\n$x^{2} - 3 x + 2=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $x^{2} - 3 x + 2=0$. Factor: $\\left(x - 2\\right) \\left(x - 1\\right)=0$. Set each factor to zero.  The valid solutions are $x=1$, $x=2$.",
+   "anyOrder": true
+  },
+  {
+   "id": 988,
+   "text": "Solve for $y$ over the real numbers.\n\n$y^{2} + y=6$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$y$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-3"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$y$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $y^{2} + y - 6=0$. Factor: $\\left(y - 2\\right) \\left(y + 3\\right)=0$. Set each factor to zero.  The valid solutions are $y=-3$, $y=2$.",
+   "anyOrder": true
+  },
+  {
+   "id": 989,
+   "text": "Solve for $x$ over the real numbers.\n\n$0=2 x^{2} - 5 x - 18$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-2"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "9/2"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $- 2 x^{2} + 5 x + 18=0$. Factor: $- \\left(x + 2\\right) \\left(2 x - 9\\right)=0$. Set each factor to zero.  The valid solutions are $x=-2$, $x=\\frac{9}{2}$.",
+   "anyOrder": true,
+   "review": "Independently solved from original equation, accounting for restrictions; source memo incorrect or incomplete."
+  },
+  {
+   "id": 990,
+   "text": "Solve for $d$ over the real numbers.\n\n$- d + \\left(d + 4\\right) \\left(d - 3\\right)=- 8 d \\left(d - 1\\right) + \\left(3 d - 2\\right)^{2}$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$d$",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $4 d - 16=0$. Factor: $4 \\left(d - 4\\right)=0$.  The valid solution is $d=4$."
+  },
+  {
+   "id": 991,
+   "text": "Use the graph to solve the simultaneous equations.\n\n$y=3 x + 2$ and $y=2 x + 1$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=3 x + 2$. Substitute into the other equation: $x + 1=0$. Solve and substitute back: $x=-1,\\;y=-1$.",
+   "diagramType": "image",
+   "image": "tikzpicture/037341397dd04cf333f6975ea21bf439.png"
+  },
+  {
+   "id": 992,
+   "text": "Use the graph to solve the simultaneous equations.\n\n$y=1 - x$ and $y=- x - 1$",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Number of solutions",
+     "type": "choice",
+     "accepted": [
+      "No solution"
+     ],
+     "options": [
+      "No solution",
+      "One solution",
+      "Infinitely many solutions"
+     ]
+    }
+   ],
+   "solution": "The equations represent distinct parallel lines (equal slopes and different intercepts), so they do not intersect.",
+   "diagramType": "image",
+   "image": "tikzpicture/85f78a3186c12116a0c3acaad3571d9c.png"
+  },
+  {
+   "id": 993,
+   "text": "Use the graph to solve the simultaneous equations.\n\n$y=x + 4$ and $y=1 - 2 x$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=x + 4$. Substitute into the other equation: $3 \\left(x + 1\\right)=0$. Solve and substitute back: $x=-1,\\;y=3$.",
+   "diagramType": "image",
+   "image": "tikzpicture/aa557788cdd87fea6c067d60afbe102f.png"
+  },
+  {
+   "id": 994,
+   "text": "Solve the simultaneous equations.\n\n$7 x + 3 y=13$ and $2 x - 3 y=-4$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=\\frac{13}{3} - \\frac{7 x}{3}$. Substitute into the other equation: $9 \\left(x - 1\\right)=0$. Solve and substitute back: $x=1,\\;y=2$."
+  },
+  {
+   "id": 995,
+   "text": "Solve the simultaneous equations.\n\n$10=2 x + y$ and $y=x - 2$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=10 - 2 x$. Substitute into the other equation: $- 3 \\left(x - 4\\right)=0$. Solve and substitute back: $x=4,\\;y=2$."
+  },
+  {
+   "id": 996,
+   "text": "Solve the simultaneous equations.\n\n$7 x - 41=3 y$ and $17=3 x - y$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "-2"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=\\frac{7 x}{3} - \\frac{41}{3}$. Substitute into the other equation: $- \\frac{2 \\left(x - 5\\right)}{3}=0$. Solve and substitute back: $x=5,\\;y=-2$."
+  },
+  {
+   "id": 997,
+   "text": "Solve the simultaneous equations.\n\n$2 x - 4 y=32$ and $7 x + 2 y=32$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "6"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "-5"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=\\frac{x}{2} - 8$. Substitute into the other equation: $8 \\left(x - 6\\right)=0$. Solve and substitute back: $x=6,\\;y=-5$."
+  },
+  {
+   "id": 998,
+   "text": "Solve the simultaneous equations.\n\n$7 x + 6 y=-18$ and $4 x + 12 y=24$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "-6"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=- \\frac{7 x}{6} - 3$. Substitute into the other equation: $- 10 \\left(x + 6\\right)=0$. Solve and substitute back: $x=-6,\\;y=4$."
+  },
+  {
+   "id": 999,
+   "text": "Solve the simultaneous equations.\n\n$3 x - 4 y=-15$ and $12 x + 5 y=66$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "6"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=\\frac{3 x}{4} + \\frac{15}{4}$. Substitute into the other equation: $\\frac{63 \\left(x - 3\\right)}{4}=0$. Solve and substitute back: $x=3,\\;y=6$."
+  },
+  {
+   "id": 1000,
+   "text": "Solve the simultaneous equations.\n\n$x - 3 y=-22$ and $5 x + 2 y=-25$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "-7"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=\\frac{x}{3} + \\frac{22}{3}$. Substitute into the other equation: $\\frac{17 \\left(x + 7\\right)}{3}=0$. Solve and substitute back: $x=-7,\\;y=5$."
+  },
+  {
+   "id": 1001,
+   "text": "Solve the simultaneous equations.\n\n$3 x + 2 y=46$ and $15 x + 5 y=220$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "14"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=23 - \\frac{3 x}{2}$. Substitute into the other equation: $\\frac{15 \\left(x - 14\\right)}{2}=0$. Solve and substitute back: $x=14,\\;y=2$."
+  },
+  {
+   "id": 1002,
+   "text": "Solve the simultaneous equations.\n\n$6 x + 3 y=-63$ and $24 x + 4 y=-212$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "-8"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "-5"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=- 2 x - 21$. Substitute into the other equation: $16 \\left(x + 8\\right)=0$. Solve and substitute back: $x=-8,\\;y=-5$."
+  },
+  {
+   "id": 1003,
+   "text": "Solve the simultaneous equations.\n\n$5 x - 6 y=11$ and $25 x - 3 y=28$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=\\frac{5 x}{6} - \\frac{11}{6}$. Substitute into the other equation: $\\frac{45 \\left(x - 1\\right)}{2}=0$. Solve and substitute back: $x=1,\\;y=-1$."
+  },
+  {
+   "id": 1004,
+   "text": "Solve the simultaneous equations.\n\n$- 9 x + 3 y=4$ and $2 x + 2 y=6$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "5/12"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "31/12"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=3 x + \\frac{4}{3}$. Substitute into the other equation: $\\frac{2 \\left(12 x - 5\\right)}{3}=0$. Solve and substitute back: $x=\\frac{5}{12},\\;y=\\frac{31}{12}$."
+  },
+  {
+   "id": 1005,
+   "text": "Solve the simultaneous equations.\n\n$3 x - 7 y=-10$ and $10 x + 2 y=-6$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "-31/38"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "41/38"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=\\frac{3 x}{7} + \\frac{10}{7}$. Substitute into the other equation: $\\frac{2 \\left(38 x + 31\\right)}{7}=0$. Solve and substitute back: $x=- \\frac{31}{38},\\;y=\\frac{41}{38}$."
+  },
+  {
+   "id": 1006,
+   "text": "Solve the simultaneous equations.\n\n$2 y=x + 8$ and $4 y=2 x - 44$",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Number of solutions",
+     "type": "choice",
+     "accepted": [
+      "No solution"
+     ],
+     "options": [
+      "No solution",
+      "One solution",
+      "Infinitely many solutions"
+     ]
+    }
+   ],
+   "solution": "The equations represent distinct parallel lines (equal slopes and different intercepts), so they do not intersect."
+  },
+  {
+   "id": 1007,
+   "text": "Solve $2a(a-1)-4+a-b=0$ and $2a^2-a=b+4$ simultaneously. How many solutions are there? Express $b$ in terms of $a$.",
+   "fields": [
+    {
+     "id": "count",
+     "label": "Number of solutions",
+     "type": "choice",
+     "accepted": [
+      "Infinitely many"
+     ],
+     "options": [
+      "None",
+      "One",
+      "Infinitely many"
+     ]
+    },
+    {
+     "id": "formula",
+     "label": "$b$",
+     "type": "expression",
+     "accepted": [
+      "2*a^2-a-4"
+     ]
+    }
+   ],
+   "solution": "Expanding the first gives $2a^2-a-b-4=0$, identical to the second. Hence $b=2a^2-a-4$ for every real $a$."
+  },
+  {
+   "id": 1008,
+   "text": "Solve $y=(x-2)^2$ and $x(x+3)-y=3x+4(x-1)$ simultaneously. How many solutions? Express $y$ in terms of $x$.",
+   "fields": [
+    {
+     "id": "count",
+     "label": "Number of solutions",
+     "type": "choice",
+     "accepted": [
+      "Infinitely many"
+     ],
+     "options": [
+      "None",
+      "One",
+      "Infinitely many"
+     ]
+    },
+    {
+     "id": "formula",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "(x-2)^2"
+     ]
+    }
+   ],
+   "solution": "Rearrange the second equation: $y=x^2+3x-3x-4x+4=(x-2)^2$, identical to the first."
+  },
+  {
+   "id": 1009,
+   "text": "Solve the simultaneous equations.\n\n$\\frac{x + 1}{y}=7$ and $\\frac{x}{y + 1}=6$",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "48"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "7"
+     ]
+    }
+   ],
+   "solution": "Isolate one variable: $y=\\frac{x}{7} + \\frac{1}{7}$. Substitute into the other equation: $\\frac{x - 48}{x + 8}=0$. Solve and substitute back: $x=48,\\;y=7$."
+  },
+  {
+   "id": 1010,
+   "text": "Solve $(x+3)^2+(y-4)^2=0$ for real $x$ and $y$.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "-3"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "Both squared terms are nonnegative. Their sum is zero only when both equal zero, so $x=-3$, $y=4$."
+  },
+  {
+   "id": 1011,
+   "text": "$7/8$ of a number is 5 more than $1/3$ of the number. Find it.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Number",
+     "type": "expression",
+     "accepted": [
+      "120/13"
+     ]
+    }
+   ],
+   "solution": "$7x/8=x/3+5$ implies $13x/24=5$, hence $x=120/13$."
+  },
+  {
+   "id": 1012,
+   "text": "Three rulers and two pens cost R21. One ruler and one pen cost R8. Find their individual prices.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Ruler (R)",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Pen (R)",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "$3r+2p=21$ and $r+p=8$. Subtract twice the second equation to get $r=5$, so $p=3$."
+  },
+  {
+   "id": 1013,
+   "text": "A hotdog costs R6 more than a milkshake. Three hotdogs and two milkshakes cost R143. Find their individual prices.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Hotdog (R)",
+     "type": "expression",
+     "accepted": [
+      "31"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Milkshake (R)",
+     "type": "expression",
+     "accepted": [
+      "25"
+     ]
+    }
+   ],
+   "solution": "$3(m+6)+2m=143$, so $5m=125$ and $m=25$. The hotdog costs R31."
+  },
+  {
+   "id": 1014,
+   "text": "Monique scored 12 more marks than Lefu. Their marks sum to 166. Find both marks.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Monique",
+     "type": "expression",
+     "accepted": [
+      "89"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Lefu",
+     "type": "expression",
+     "accepted": [
+      "77"
+     ]
+    }
+   ],
+   "solution": "$l+(l+12)=166$ gives $l=77$; Monique has 89."
+  },
+  {
+   "id": 1015,
+   "text": "A man runs to a bus stop and back in 15 minutes. He runs at 5 km/h going there and 4 km/h coming back. Find the one-way distance in km.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Distance (km)",
+     "type": "expression",
+     "accepted": [
+      "5/9"
+     ]
+    }
+   ],
+   "solution": "15 minutes equals $1/4$ hour. For one-way distance $d$, $d/5+d/4=1/4$. Thus $9d=5$ and $d=5/9$ km."
+  },
+  {
+   "id": 1016,
+   "text": "Two trucks leave simultaneously, travelling towards each other from factories 175 km apart at 82 km/h and 93 km/h. When do they meet?",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Time (hours)",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "The combined speed is $82+93=175$ km/h. Time is $175/175=1$ hour."
+  },
+  {
+   "id": 1017,
+   "text": "Zanele and Piet skate towards each other from 20 km apart. Zanele skates at 15 km/h and Piet at 10 km/h. How far has Piet skated when they meet?",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Piet’s distance (km)",
+     "type": "expression",
+     "accepted": [
+      "8"
+     ]
+    }
+   ],
+   "solution": "They meet after $20/(15+10)=0.8$ hours. Piet covers $10(0.8)=8$ km."
+  },
+  {
+   "id": 1018,
+   "text": "When the price of a chocolate increases by R10, R300 buys five fewer chocolates. What was the original price?",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Original price (R)",
+     "type": "expression",
+     "accepted": [
+      "20"
+     ]
+    }
+   ],
+   "solution": "$300/p-300/(p+10)=5$. Clear denominators: $3000=5p(p+10)$, so $p^2+10p-600=0=(p-20)(p+30)$. Take the positive price R20."
+  },
+  {
+   "id": 1019,
+   "text": "A teacher spends R11 300 on 97 Science and Mathematics textbooks. Science books cost R100 each and Mathematics books R125 each. How many Science books?",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Science books",
+     "type": "expression",
+     "accepted": [
+      "33"
+     ]
+    }
+   ],
+   "solution": "$100s+125(97-s)=11300$ gives $25s=825$ and $s=33$."
+  },
+  {
+   "id": 1020,
+   "text": "Thom’s mother spends R91.50 on 72 eggs. Blue eggs cost R2, green eggs R1.50 and yellow eggs R1 each. She buys three times as many yellow as green eggs. How many blue eggs?",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Blue eggs",
+     "type": "expression",
+     "accepted": [
+      "12"
+     ]
+    }
+   ],
+   "solution": "Let green be $g$, yellow $3g$ and blue $72-4g$. Then $2(72-4g)+1.5g+3g=91.5$, giving $g=15$. Blue eggs: $72-60=12$."
+  },
+  {
+   "id": 1021,
+   "text": "Two equal fractions both have numerator 1. Their denominators are a number plus 2, and twice the number minus 3. Find the number.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "Number",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "$1/(x+2)=1/(2x-3)$ implies $x+2=2x-3$ (both denominators nonzero). Therefore $x=5$."
+  },
+  {
+   "id": 1022,
+   "text": "Make $x$ the subject of $a-bx=c$, where $b\\ne0$.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "(a-c)/b"
+     ]
+    }
+   ],
+   "solution": "$bx=a-c$, hence $x=(a-c)/b$."
+  },
+  {
+   "id": 1023,
+   "text": "Make $I$ the subject of $P=VI$, where $V\\ne0$.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$I$",
+     "type": "expression",
+     "accepted": [
+      "P/V"
+     ]
+    }
+   ],
+   "solution": "Divide by $V$: $I=P/V$."
+  },
+  {
+   "id": 1024,
+   "text": "Make $m$ the subject of $E=mc^2$, where $c\\ne0$.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$m$",
+     "type": "expression",
+     "accepted": [
+      "E/c^2"
+     ]
+    }
+   ],
+   "solution": "$m=E/c^2$."
+  },
+  {
+   "id": 1025,
+   "text": "Make $t$ the subject of $v=u+at$, where $a\\ne0$.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$t$",
+     "type": "expression",
+     "accepted": [
+      "(v-u)/a"
+     ]
+    }
+   ],
+   "solution": "$at=v-u$, so $t=(v-u)/a$."
+  },
+  {
+   "id": 1026,
+   "text": "Make $f$ the subject of $1/u+1/v=1/f$, where $uv\\ne0$ and $u+v\\ne0$.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$f$",
+     "type": "expression",
+     "accepted": [
+      "u*v/(u+v)"
+     ]
+    }
+   ],
+   "solution": "$1/f=(v+u)/(uv)$, so $f=uv/(u+v)$."
+  },
+  {
+   "id": 1027,
+   "text": "Make $y$ the subject of $m=(y-c)/x$, where $x\\ne0$.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$y$",
+     "type": "expression",
+     "accepted": [
+      "m*x+c"
+     ]
+    }
+   ],
+   "solution": "$mx=y-c$, so $y=mx+c$."
+  },
+  {
+   "id": 1028,
+   "text": "Solve $ax-4a+ab=4b-bx-b^2+4c-cx-bc$ for $x$. Give the ordinary solution and the solution set if $a+b+c=0$.",
+   "fields": [
+    {
+     "id": "formula",
+     "label": "$x$ when $a+b+c\ne0$",
+     "type": "expression",
+     "accepted": [
+      "4-b"
+     ]
+    },
+    {
+     "id": "case",
+     "label": "When a+b+c=0",
+     "type": "choice",
+     "accepted": [
+      "All real x"
+     ],
+     "options": [
+      "All real x",
+      "No solutions",
+      "Only x=0"
+     ]
+    }
+   ],
+   "solution": "Collect and factor: $(a+b+c)(x-4+b)=0$. If $a+b+c\\ne0$, $x=4-b$. If $a+b+c=0$, every real $x$ satisfies the equation."
+  },
+  {
+   "id": 1029,
+   "text": "Solve $S=a/(1-r)$ for $r$ when $a=0.4$ and $S=3$.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "$r$",
+     "type": "expression",
+     "accepted": [
+      "13/15"
+     ]
+    }
+   ],
+   "solution": "$3(1-r)=0.4$ gives $r=1-0.4/3=13/15$."
+  },
+  {
+   "id": 1030,
+   "text": "Solve $I=\\frac12 M(a^2+b^2)$ for $b$ when $a=4$, $M=8$, $I=320$. Give both real roots.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "First root",
+     "type": "expression",
+     "accepted": [
+      "8"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Second root",
+     "type": "expression",
+     "accepted": [
+      "-8"
+     ]
+    }
+   ],
+   "solution": "$320=4(16+b^2)$, so $b^2=64$ and $b=\\pm8$.",
+   "anyOrder": true
+  },
+  {
+   "id": 1031,
+   "text": "Read the number line. Enter the boundary value(s) and select the inequality region.",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    },
+    {
+     "id": "bound2",
+     "label": "Boundary 2",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Outside, only larger boundary included"
+     ],
+     "options": [
+      "Outside, neither boundary included",
+      "Outside, both boundaries included",
+      "Outside, only smaller boundary included",
+      "Outside, only larger boundary included"
+     ]
+    }
+   ],
+   "solution": "Shade left of the open point $-1$ or right of the filled point $4$. Solution in interval notation: $\\left(-\\infty, -1\\right) \\cup \\left[4, \\infty\\right)$.",
+   "review": "Use or rather than the source memo’s and.",
+   "diagramType": "image",
+   "image": "tikzpicture/7338c8abdbef6b384d3ee99ca45cd0f3.png"
+  },
+  {
+   "id": 1032,
+   "text": "Read the number line. Enter the boundary value(s) and select the inequality region.",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-2"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Greater than or equal to boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "The filled point at $-2$ and shading to the right mean $x\\ge-2$. Solution in interval notation: $\\left[-2, \\infty\\right)$.",
+   "diagramType": "image",
+   "image": "tikzpicture/9bae340206a6f9c0a92f707b3259c536.png"
+  },
+  {
+   "id": 1033,
+   "text": "Read the number line. Enter the boundary value(s) and select the inequality region.",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    },
+    {
+     "id": "bound2",
+     "label": "Boundary 2",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Between, only larger boundary included"
+     ],
+     "options": [
+      "Between, neither boundary included",
+      "Between, both boundaries included",
+      "Between, only smaller boundary included",
+      "Between, only larger boundary included"
+     ]
+    }
+   ],
+   "solution": "The open endpoint is $-1$ and the closed endpoint is $2$. Solution in interval notation: $\\left(-1, 2\\right]$.",
+   "review": "Original memo has a sign typo at the upper bound.",
+   "diagramType": "image",
+   "image": "tikzpicture/02acfac7498c5791521fab59a7d86bfd.png"
+  },
+  {
+   "id": 1034,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$1 - 4 x>- 2 \\left(x - 15\\right)$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-29/2"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Less than boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $- 2 x - 29>0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(-\\infty, - \\frac{29}{2}\\right)$."
+  },
+  {
+   "id": 1035,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$\\frac{x + 2}{4}\\le \\frac{- x - 1}{6}$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-8/5"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Less than or equal to boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $\\frac{5 x}{12} + \\frac{2}{3}\\le0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(-\\infty, - \\frac{8}{5}\\right]$."
+  },
+  {
+   "id": 1036,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$\\frac{x}{4} + \\frac{2 \\left(x + 1\\right)}{3}\\ge \\frac{2 x}{5} + 2$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "80/31"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Greater than or equal to boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $\\frac{31 x}{60} - \\frac{4}{3}\\ge0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left[\\frac{80}{31}, \\infty\\right)$."
+  },
+  {
+   "id": 1037,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$3 x - 3>14\\quad\\text{or}\\quad 3 x - 3<-2$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "1/3"
+     ]
+    },
+    {
+     "id": "bound2",
+     "label": "Boundary 2",
+     "type": "expression",
+     "accepted": [
+      "17/3"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Outside, neither boundary included"
+     ],
+     "options": [
+      "Outside, neither boundary included",
+      "Outside, both boundaries included",
+      "Outside, only smaller boundary included",
+      "Outside, only larger boundary included"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $3 x - 17>0$, $3 x - 1<0$. Solve, reversing the inequality when dividing by a negative number. Take the union of the two solution sets. Solution in interval notation: $\\left(-\\infty, \\frac{1}{3}\\right) \\cup \\left(\\frac{17}{3}, \\infty\\right)$."
+  },
+  {
+   "id": 1038,
+   "text": "Solve $2x-3<(3x-2)/2$ for positive natural numbers $x$. Give the three included integers in increasing order.",
+   "fields": [
+    {
+     "id": "first",
+     "label": "First",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    },
+    {
+     "id": "second",
+     "label": "Second",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "id": "third",
+     "label": "Third",
+     "type": "expression",
+     "accepted": [
+      "3"
+     ]
+    }
+   ],
+   "solution": "$4x-6<3x-2$ implies $x<4$; positive natural solutions are 1, 2, 3."
+  },
+  {
+   "id": 1039,
+   "text": "Solve $3(1-b)-4+b>7+b$ for integer $b$. Identify the greatest included integer and direction.",
+   "fields": [
+    {
+     "id": "greatest",
+     "label": "Greatest included integer",
+     "type": "expression",
+     "accepted": [
+      "-3"
+     ]
+    },
+    {
+     "id": "direction",
+     "label": "Direction",
+     "type": "choice",
+     "accepted": [
+      "Decreasing"
+     ],
+     "options": [
+      "Increasing",
+      "Decreasing"
+     ]
+    }
+   ],
+   "solution": "$-1-2b>7+b$ gives $-3b>8$, so $b<-8/3$. Integers are $-3,-4,-5,\\ldots$.",
+   "review": "Independently solved: source number line and inequality do not match the prompt."
+  },
+  {
+   "id": 1040,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$1 - 5 x>4 \\left(x + 1\\right) - 3$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "0"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Less than boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $- 9 x>0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(-\\infty, 0\\right)$."
+  },
+  {
+   "id": 1041,
+   "text": "Solve for $x$ over the real numbers.\n\n$\\frac{7 \\left(x + 4\\right)}{3} + 2=\\frac{3 - x}{5} + 1 \\cdot \\frac{1}{6}$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "-317/76"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $76 x + 317=0$. Factor: $76 x + 317=0$.  The valid solution is $x=- \\frac{317}{76}$."
+  },
+  {
+   "id": 1042,
+   "text": "Solve for $x$ over the real numbers.\n\n$36 - \\left(x - 4\\right)^{2}=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-2"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "10"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $- x^{2} + 8 x + 20=0$. Factor: $- \\left(x - 10\\right) \\left(x + 2\\right)=0$. Set each factor to zero.  The valid solutions are $x=-2$, $x=10$.",
+   "anyOrder": true
+  },
+  {
+   "id": 1043,
+   "text": "Solve for $a$ over the real numbers.\n\n$64 - \\left(a + 3\\right)^{2}=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$a$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-11"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$a$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "5"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $- a^{2} - 6 a + 55=0$. Factor: $- \\left(a - 5\\right) \\left(a + 11\\right)=0$. Set each factor to zero.  The valid solutions are $a=-11$, $a=5$.",
+   "anyOrder": true
+  },
+  {
+   "id": 1044,
+   "text": "Solve for $x$ over the real numbers. Assume all denominators are nonzero.\n\n$\\frac{x}{2} - \\frac{2}{x}=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-2"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "Clear the denominators (which must be nonzero). $x^{2} - 4=0$. Factor: $\\left(x - 2\\right) \\left(x + 2\\right)=0$. Set each factor to zero.  The valid solutions are $x=-2$, $x=2$.",
+   "anyOrder": true
+  },
+  {
+   "id": 1045,
+   "text": "Solve for $a$ over the real numbers. Assume all denominators are nonzero.\n\n$a - 3=2 \\left(1 + \\frac{6}{a}\\right)$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$a$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "5/2 - sqrt(73)/2"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$a$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "5/2 + sqrt(73)/2"
+     ]
+    }
+   ],
+   "solution": "Exclude $a=0$. Multiply by $a$: $a^2-3a=12+2a$, so $a^2-5a-12=0$. The discriminant is $73$. The quadratic formula gives $a=\\frac{5\\pm\\sqrt{73}}2$. Both are nonzero.",
+   "anyOrder": true,
+   "review": "Independently solved from original equation, accounting for restrictions; source memo incorrect or incomplete."
+  },
+  {
+   "id": 1046,
+   "text": "Solve for $a$ over the real numbers. Assume all denominators are nonzero.\n\n$a - \\frac{6}{a}=-1$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$a$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-3"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$a$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "Clear the denominators (which must be nonzero). $a^{2} + a - 6=0$. Factor: $\\left(a - 2\\right) \\left(a + 3\\right)=0$. Set each factor to zero.  The valid solutions are $a=-3$, $a=2$.",
+   "anyOrder": true
+  },
+  {
+   "id": 1047,
+   "text": "Solve for $a$ over the real numbers.\n\n$\\left(a + 6\\right)^{2} - 5 \\left(a + 6\\right) - 24=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$a$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-9"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$a$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $a^{2} + 7 a - 18=0$. Factor: $\\left(a - 2\\right) \\left(a + 9\\right)=0$. Set each factor to zero.  The valid solutions are $a=-9$, $a=2$.",
+   "anyOrder": true
+  },
+  {
+   "id": 1048,
+   "text": "Solve for $a$ over the real numbers.\n\n$a^{4} - 4 a^{2} + 3=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$a$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$a$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    },
+    {
+     "id": "root_3",
+     "label": "$a$ (solution 3)",
+     "type": "expression",
+     "accepted": [
+      "sqrt(3)"
+     ]
+    },
+    {
+     "id": "root_4",
+     "label": "$a$ (solution 4)",
+     "type": "expression",
+     "accepted": [
+      "-sqrt(3)"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $a^{4} - 4 a^{2} + 3=0$. Factor: $\\left(a - 1\\right) \\left(a + 1\\right) \\left(a^{2} - 3\\right)=0$.  The valid solutions are $a=-1$, $a=1$, $a=\\sqrt{3}$, $a=- \\sqrt{3}$.",
+   "anyOrder": true
+  },
+  {
+   "id": 1049,
+   "text": "Solve for $y$ over the real numbers.\n\n$9 y^{4} - 13 y^{2} + 4=0$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$y$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$y$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "-2/3"
+     ]
+    },
+    {
+     "id": "root_3",
+     "label": "$y$ (solution 3)",
+     "type": "expression",
+     "accepted": [
+      "2/3"
+     ]
+    },
+    {
+     "id": "root_4",
+     "label": "$y$ (solution 4)",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "Rearrange (clearing nonzero denominators if necessary): $9 y^{4} - 13 y^{2} + 4=0$. Factor: $\\left(y - 1\\right) \\left(y + 1\\right) \\left(3 y - 2\\right) \\left(3 y + 2\\right)=0$.  The valid solutions are $y=-1$, $y=- \\frac{2}{3}$, $y=\\frac{2}{3}$, $y=1$.",
+   "anyOrder": true
+  },
+  {
+   "id": 1050,
+   "text": "Solve for $b$ over the real numbers. Assume all denominators are nonzero.\n\n$\\frac{\\left(b + 1\\right)^{2} - 16}{b + 5}=1$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$b$",
+     "type": "expression",
+     "accepted": [
+      "4"
+     ]
+    }
+   ],
+   "solution": "Clear the denominators (which must be nonzero). $b^{2} + b - 20=0$. Factor: $\\left(b - 4\\right) \\left(b + 5\\right)=0$. Set each factor to zero.  The valid solution is $b=4$."
+  },
+  {
+   "id": 1051,
+   "text": "Solve for $a$ over the real numbers. Assume all denominators are nonzero.\n\n$\\frac{a^{2} + 8 a + 7}{a + 7}=2$",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$a$",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "Clear the denominators (which must be nonzero). $a^{2} + 6 a - 7=0$. Factor: $\\left(a - 1\\right) \\left(a + 7\\right)=0$. Set each factor to zero.  The valid solution is $a=1$."
+  },
+  {
+   "id": 1052,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$5 x + 2\\le 4 \\left(2 x - 1\\right)$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Greater than or equal to boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $6 - 3 x\\le0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left[2, \\infty\\right)$."
+  },
+  {
+   "id": 1053,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$\\frac{4 x - 2}{6}>2 x + 1$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Less than boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $- \\frac{4 x}{3} - \\frac{4}{3}>0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(-\\infty, -1\\right)$."
+  },
+  {
+   "id": 1054,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$\\frac{x}{3} - 14>14 - \\frac{x}{7}$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "294/5"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Greater than boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $\\frac{10 x}{21} - 28>0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(\\frac{294}{5}, \\infty\\right)$."
+  },
+  {
+   "id": 1055,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$\\frac{1 - a}{2} - \\frac{2 - a}{3}\\ge 1$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-7"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Less than or equal to boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $- \\frac{a}{6} - \\frac{7}{6}\\ge0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(-\\infty, -7\\right]$."
+  },
+  {
+   "id": 1056,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$-5\\le 2 k + 1<5$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-3"
+     ]
+    },
+    {
+     "id": "bound2",
+     "label": "Boundary 2",
+     "type": "expression",
+     "accepted": [
+      "2"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Between, only smaller boundary included"
+     ],
+     "options": [
+      "Between, neither boundary included",
+      "Between, both boundaries included",
+      "Between, only smaller boundary included",
+      "Between, only larger boundary included"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $- 2 k - 6\\le0$, $2 k - 4<0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left[-3, 2\\right)$."
+  },
+  {
+   "id": 1057,
+   "text": "Solve for $x$ over the real numbers. Assume all denominators are nonzero.\n\n$x - 1=\\frac{42}{x}$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-6"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "7"
+     ]
+    }
+   ],
+   "solution": "Clear the denominators (which must be nonzero). $x^{2} - x - 42=0$. Factor: $\\left(x - 7\\right) \\left(x + 6\\right)=0$. Set each factor to zero.  The valid solutions are $x=-6$, $x=7$.",
+   "anyOrder": true
+  },
+  {
+   "id": 1058,
+   "text": "Solve for $x$ over the real numbers.\n\n$\\left(x + 1\\right)^{2}=\\left(x + 1\\right) \\left(2 x + 3\\right)$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-2"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $- x^{2} - 3 x - 2=0$. Factor: $- \\left(x + 1\\right) \\left(x + 2\\right)=0$. Set each factor to zero.  The valid solutions are $x=-2$, $x=-1$.",
+   "anyOrder": true
+  },
+  {
+   "id": 1059,
+   "text": "Solve $3ax+2a-ax=5ax-6a$ for $x$. Give the ordinary solution and the solution set when $a=0$.",
+   "fields": [
+    {
+     "id": "formula",
+     "label": "$x$ when $a\ne0$",
+     "type": "expression",
+     "accepted": [
+      "8/3"
+     ]
+    },
+    {
+     "id": "case",
+     "label": "When a=0",
+     "type": "choice",
+     "accepted": [
+      "All real x"
+     ],
+     "options": [
+      "All real x",
+      "No solutions",
+      "Only x=0"
+     ]
+    }
+   ],
+   "solution": "Collect terms: $8a=3ax$. If $a\\ne0$, $x=8/3$. If $a=0$, every real $x$ is a solution."
+  },
+  {
+   "id": 1060,
+   "text": "Solve $ax/b-bx/a=a/b+1$ for $x$, assuming $ab\\ne0$ and $a\\ne\\pm b$.",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "$x$",
+     "type": "expression",
+     "accepted": [
+      "a/(a-b)"
+     ]
+    }
+   ],
+   "solution": "Multiply by $ab$: $x(a^2-b^2)=a(a+b)$. Factor and cancel the nonzero $a+b$: $x=a/(a-b)$.",
+   "review": "Exclude a=-b too, since that case has infinitely many solutions."
+  },
+  {
+   "id": 1061,
+   "text": "Solve $3x^2-xy-2y^2=0$ for $x$ (assume $y\\ne0$). Enter both roots in either order.",
+   "fields": [
+    {
+     "id": "part1",
+     "label": "First root",
+     "type": "expression",
+     "accepted": [
+      "-2*y/3"
+     ]
+    },
+    {
+     "id": "part2",
+     "label": "Second root",
+     "type": "expression",
+     "accepted": [
+      "y"
+     ]
+    }
+   ],
+   "solution": "Factor as $(3x+2y)(x-y)=0$, giving $x=-2y/3$ or $x=y$.",
+   "anyOrder": true
+  },
+  {
+   "id": 1062,
+   "text": "Solve for $x$ over the real numbers.\n\n$x \\left(2 x + 1\\right)=1$ Enter the solutions in either order.",
+   "fields": [
+    {
+     "id": "root_1",
+     "label": "$x$ (solution 1)",
+     "type": "expression",
+     "accepted": [
+      "-1"
+     ]
+    },
+    {
+     "id": "root_2",
+     "label": "$x$ (solution 2)",
+     "type": "expression",
+     "accepted": [
+      "1/2"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $2 x^{2} + x - 1=0$. Factor: $\\left(x + 1\\right) \\left(2 x - 1\\right)=0$. Set each factor to zero.  The valid solutions are $x=-1$, $x=\\frac{1}{2}$.",
+   "anyOrder": true
+  },
+  {
+   "id": 1063,
+   "text": "Solve for $x$ over the real numbers. Assume all denominators are nonzero.\n\n$\\frac{2 x - 5}{\\left(x + 2\\right) \\left(x - 4\\right)}=\\frac{1}{2 \\left(x - 4\\right)}$",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Solution",
+     "type": "text",
+     "accepted": [
+      "no solution",
+      "no real solution",
+      "none",
+      "empty set"
+     ]
+    }
+   ],
+   "solution": "Exclude $x=-2$ and $x=4$. Multiplying by $2(x+2)(x-4)$ gives $2(2x-5)=x+2$, hence $3x=12$ and $x=4$. This is excluded, so no real solution.",
+   "review": "Independently solved from original equation, accounting for restrictions; source memo incorrect or incomplete."
+  },
+  {
+   "id": 1064,
+   "text": "Solve for $x$ over the real numbers.\n\n$x^{2} + 1=0$",
+   "fields": [
+    {
+     "id": "answer",
+     "label": "Solution",
+     "type": "text",
+     "accepted": [
+      "no solution",
+      "no real solution",
+      "none",
+      "empty set"
+     ]
+    }
+   ],
+   "solution": "Rearrange to standard form. $x^{2} + 1=0$. The discriminant is $\\Delta=-4$. $x=\\frac{-b\\pm\\sqrt{b^2-4ac}}{2a}$.  There are no real solutions."
+  },
+  {
+   "id": 1065,
+   "text": "Solve the inequality over the real numbers. Enter boundary values in ascending order and select the correct interval/number-line region.\n\n$\\frac{x + 4}{3} - 2>- \\frac{x + 1}{4} + \\frac{x - 3}{2}$",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "-13"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Greater than boundary"
+     ],
+     "options": [
+      "Less than boundary",
+      "Less than or equal to boundary",
+      "Greater than boundary",
+      "Greater than or equal to boundary"
+     ]
+    }
+   ],
+   "solution": "Rearrange each comparison to $\\frac{x}{12} + \\frac{13}{12}>0$. Solve, reversing the inequality when dividing by a negative number. Keep values satisfying every comparison. Solution in interval notation: $\\left(-13, \\infty\\right)$."
+  },
+  {
+   "id": 1066,
+   "text": "Luke rounded the solution of an equation to 4.5, to one decimal place. Identify the possible original values on the number line.",
+   "fields": [
+    {
+     "id": "bound1",
+     "label": "Boundary 1",
+     "type": "expression",
+     "accepted": [
+      "89/20"
+     ]
+    },
+    {
+     "id": "bound2",
+     "label": "Boundary 2",
+     "type": "expression",
+     "accepted": [
+      "91/20"
+     ]
+    },
+    {
+     "id": "region",
+     "label": "Number line / interval",
+     "type": "choice",
+     "accepted": [
+      "Between, only smaller boundary included"
+     ],
+     "options": [
+      "Between, neither boundary included",
+      "Between, both boundaries included",
+      "Between, only smaller boundary included",
+      "Between, only larger boundary included"
+     ]
+    }
+   ],
+   "solution": "Using ordinary round-half-up rounding, numbers from 4.45 inclusive to 4.55 exclusive round to 4.5. Solution in interval notation: $\\left[\\frac{89}{20}, \\frac{91}{20}\\right)$."
   }
  ]
 }
