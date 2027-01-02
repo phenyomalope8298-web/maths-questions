@@ -1,5 +1,5 @@
 {
-  "attribution": "Original practice questions, diagrams and solutions by The Dancing Tutor. Curriculum reference: DBE Grade 12 Life Sciences Learner Textbook, Chapters 1–2 (printed pp. 6–60); DBE 2021 examination guidelines, DNA and meiosis topics. No textbook exercise or illustration is reproduced.",
+  "attribution": "Original practice questions, diagrams and solutions by The Dancing Tutor. Curriculum reference: DBE Grade 12 Life Sciences Learner Textbook, Chapters 1–3 (printed pp. 6–69); DBE 2021 examination guidelines, DNA, meiosis and vertebrate reproductive strategies. No textbook exercise or illustration is reproduced.",
   "referenceUrl": "https://www.education.gov.za/Portals/0/Documents/Manuals/Digital%20Content/Grade%2010-12%20Life%20Science_2020/Grade%2012%20Life%20Sciences_Learner%20Book.pdf",
   "questions": [
     {
@@ -2236,6 +2236,945 @@
         }
       ],
       "solution": "After meiosis I, the two nuclei are haploid but still contain replicated chromosomes.",
+      "sectionLabel": "Mixed data and investigation"
+    },
+    {
+      "id": 97,
+      "text": "A population of stream-breeding amphibians releases eggs and sperm into shallow water. Name the type of fertilisation and identify one property of water that helps gametes meet.",
+      "fields": [
+        {
+          "label": "Type of fertilisation",
+          "type": "text",
+          "accepted": [
+            "external fertilisation",
+            "external fertilization",
+            "external"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        },
+        {
+          "label": "Property of water",
+          "type": "choice",
+          "options": [
+            "Prevents all eggs being eaten",
+            "Supplies the embryo with yolk",
+            "Makes all sperm identical",
+            "Allows sperm to move towards eggs"
+          ],
+          "accepted": [
+            "Allows sperm to move towards eggs"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "Fertilisation occurs outside the female's body. A watery medium allows sperm to move towards eggs.",
+      "sectionLabel": "Fertilisation strategies"
+    },
+    {
+      "id": 98,
+      "text": "In a fictional reptile species, the sperm joins the egg before the egg leaves the female. What is the fertilisation strategy?",
+      "fields": [
+        {
+          "label": "Strategy",
+          "type": "text",
+          "accepted": [
+            "internal fertilisation",
+            "internal fertilization",
+            "internal"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        }
+      ],
+      "solution": "The fusion of gametes occurs inside the female's body, so fertilisation is internal.",
+      "sectionLabel": "Fertilisation strategies"
+    },
+    {
+      "id": 99,
+      "text": "In a freshwater fish species, the adults arrive at a spawning site at the same time. Which two features would most directly increase the chance of gametes meeting?",
+      "fields": [
+        {
+          "label": "Select two",
+          "type": "multi",
+          "options": [
+            "Release of sperm several weeks before eggs",
+            "Eggs developing a hard waterproof coating before gametes meet",
+            "Release of eggs and sperm near one another",
+            "Release of many gametes"
+          ],
+          "accepted": [
+            "Release of eggs and sperm near one another",
+            "Release of many gametes"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Releasing many gametes close together in space and time increases the likelihood that sperm reach eggs.",
+      "sectionLabel": "Fertilisation strategies"
+    },
+    {
+      "id": 100,
+      "text": "An animal lives in a dry habitat. Why can internal fertilisation be advantageous compared with fertilisation in exposed pools?",
+      "fields": [
+        {
+          "label": "Best reason",
+          "type": "choice",
+          "options": [
+            "Every fertilised egg must develop outside the body",
+            "Gametes can meet in a protected moist environment",
+            "All offspring immediately become independent",
+            "The animal no longer produces gametes"
+          ],
+          "accepted": [
+            "Gametes can meet in a protected moist environment"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Internal fertilisation reduces dependence on external water for sperm movement and limits exposure of gametes to drying conditions.",
+      "sectionLabel": "Fertilisation strategies"
+    },
+    {
+      "id": 101,
+      "text": "Classify the fertilisation in these two observed vertebrates. Species P is a pond fish whose eggs and sperm fuse in water; species Q is a ground-nesting bird whose eggs are fertilised before being laid.",
+      "fields": [
+        {
+          "label": "Species P",
+          "type": "choice",
+          "options": [
+            "External",
+            "Internal"
+          ],
+          "accepted": [
+            "External"
+          ],
+          "id": "part1"
+        },
+        {
+          "label": "Species Q",
+          "type": "choice",
+          "options": [
+            "External",
+            "Internal"
+          ],
+          "accepted": [
+            "Internal"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "P has external fertilisation, while Q has internal fertilisation. Laying eggs does not by itself indicate external fertilisation.",
+      "sectionLabel": "Fertilisation strategies"
+    },
+    {
+      "id": 102,
+      "text": "A learner argues that any vertebrate laying eggs must use external fertilisation. Select the observation that disproves the claim.",
+      "fields": [
+        {
+          "label": "Counterexample",
+          "type": "choice",
+          "options": [
+            "A bird's eggs are fertilised inside the female before being laid",
+            "A frog produces many eggs",
+            "An embryo uses stored nutrients",
+            "A fish releases unfertilised eggs into water"
+          ],
+          "accepted": [
+            "A bird's eggs are fertilised inside the female before being laid"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "An egg-laying bird can use internal fertilisation; the site of fertilisation and the site of embryo development are different aspects of reproduction.",
+      "sectionLabel": "Fertilisation strategies"
+    },
+    {
+      "id": 103,
+      "text": "A desert lizard lays fertilised eggs in a nest. The embryo develops outside the female, using nutrients stored in the egg. Name this reproductive strategy.",
+      "fields": [
+        {
+          "label": "Strategy",
+          "type": "text",
+          "accepted": [
+            "ovipary",
+            "oviparity",
+            "oviparous"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        }
+      ],
+      "solution": "Ovipary involves eggs being laid and embryonic development continuing outside the maternal body.",
+      "sectionLabel": "Ovipary, ovovivipary and vivipary"
+    },
+    {
+      "id": 104,
+      "text": "In a hypothetical snake species, eggs are retained inside the female until they hatch. The developing young obtain nutrients from egg yolk rather than directly from the mother. Identify the strategy.",
+      "fields": [
+        {
+          "label": "Strategy",
+          "type": "text",
+          "accepted": [
+            "ovovivipary",
+            "ovoviviparity",
+            "ovoviviparous"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        }
+      ],
+      "solution": "In ovovivipary the eggs remain within the female until hatching, and the embryos rely mainly on stored yolk.",
+      "sectionLabel": "Ovipary, ovovivipary and vivipary"
+    },
+    {
+      "id": 105,
+      "text": "A hoofed mammal carries a developing embryo and supplies nutrients through a placenta. Name the reproductive strategy and the structure through which nutrients are exchanged.",
+      "fields": [
+        {
+          "label": "Strategy",
+          "type": "text",
+          "accepted": [
+            "vivipary",
+            "viviparity",
+            "viviparous"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        },
+        {
+          "label": "Exchange structure",
+          "type": "text",
+          "accepted": [
+            "placenta"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part2"
+        }
+      ],
+      "solution": "This is vivipary. In placental mammals the placenta allows exchange between maternal and embryonic blood supplies.",
+      "sectionLabel": "Ovipary, ovovivipary and vivipary"
+    },
+    {
+      "id": 106,
+      "text": "For each fictional species choose the reproductive mode. Species A lays eggs in gravel. Species B retains eggs until hatching, with yolk as the nutrient source. Species C carries young that receive nourishment through a placenta.",
+      "fields": [
+        {
+          "label": "A",
+          "type": "choice",
+          "options": [
+            "Ovovivipary",
+            "Ovipary",
+            "Vivipary"
+          ],
+          "accepted": [
+            "Ovipary"
+          ],
+          "id": "part1"
+        },
+        {
+          "label": "B",
+          "type": "choice",
+          "options": [
+            "Vivipary",
+            "Ovovivipary",
+            "Ovipary"
+          ],
+          "accepted": [
+            "Ovovivipary"
+          ],
+          "id": "part2"
+        },
+        {
+          "label": "C",
+          "type": "choice",
+          "options": [
+            "Ovovivipary",
+            "Ovipary",
+            "Vivipary"
+          ],
+          "accepted": [
+            "Vivipary"
+          ],
+          "id": "part3"
+        }
+      ],
+      "solution": "A lays eggs, B retains yolk-dependent eggs until hatching, and C receives maternal nourishment during development.",
+      "sectionLabel": "Ovipary, ovovivipary and vivipary"
+    },
+    {
+      "id": 107,
+      "text": "Which distinction is the most useful when comparing ovovivipary with vivipary in the examples used in this chapter?",
+      "fields": [
+        {
+          "label": "Distinction",
+          "type": "choice",
+          "options": [
+            "Whether the developing embryo mainly uses yolk or receives nutrients from the mother",
+            "Whether sperm and eggs are haploid",
+            "Whether the offspring can breathe after hatching or birth",
+            "Whether the offspring have a vertebral column"
+          ],
+          "accepted": [
+            "Whether the developing embryo mainly uses yolk or receives nutrients from the mother"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Both can produce live young. The main contrast in the CAPS examples is the source of embryonic nourishment.",
+      "sectionLabel": "Ovipary, ovovivipary and vivipary"
+    },
+    {
+      "id": 108,
+      "text": "A species retains its eggs while the embryos develop. What additional observation would support ovovivipary rather than placental vivipary?",
+      "fields": [
+        {
+          "label": "Observation",
+          "type": "choice",
+          "options": [
+            "The embryos rely on the yolk in each retained egg",
+            "The newborns can move",
+            "The eggs contain chromosomes",
+            "The adults are larger than their young"
+          ],
+          "accepted": [
+            "The embryos rely on the yolk in each retained egg"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Yolk-based nourishment in retained eggs is characteristic of ovovivipary.",
+      "sectionLabel": "Ovipary, ovovivipary and vivipary"
+    },
+    {
+      "id": 109,
+      "text": "In the simplified egg cross-section, identify structures A, B, C and D.",
+      "fields": [
+        {
+          "label": "A",
+          "type": "text",
+          "accepted": [
+            "shell",
+            "egg shell",
+            "eggshell"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        },
+        {
+          "label": "B",
+          "type": "text",
+          "accepted": [
+            "chorion",
+            "chorionic membrane"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part2"
+        },
+        {
+          "label": "C",
+          "type": "text",
+          "accepted": [
+            "amnion",
+            "amniotic membrane"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part3"
+        },
+        {
+          "label": "D",
+          "type": "text",
+          "accepted": [
+            "yolk sac",
+            "yolk-sac"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part4"
+        }
+      ],
+      "solution": "A is the shell, B the chorion, C the amnion and D the yolk sac. They respectively provide outer protection, aid exchange, surround the embryo with protective fluid and supply stored nutrients.",
+      "diagramType": "svg",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 325\" role=\"img\" aria-label=\"Simplified cross-section of an egg. A points to the thick tan outer boundary, B to the thin green line just inside it, C to the blue oval boundary around the embryo, and D to the golden oval below the embryo.\"><rect width=\"480\" height=\"325\" rx=\"10\" fill=\"#f8fafc\"/><g stroke=\"#334155\" stroke-width=\"2\"><ellipse cx=\"239\" cy=\"164\" rx=\"155\" ry=\"125\" fill=\"#e7d9bc\" stroke-width=\"7\"/><ellipse cx=\"239\" cy=\"164\" rx=\"143\" ry=\"113\" fill=\"#e6f4ef\" stroke=\"#3b8267\" stroke-width=\"3\"/><path d=\"M111 125 Q153 66 222 65 Q172 103 172 157 Q131 159 111 125Z\" fill=\"#fbcfe8\" stroke=\"#be507b\"/><ellipse cx=\"248\" cy=\"203\" rx=\"76\" ry=\"59\" fill=\"#fce49a\" stroke=\"#a66e16\" stroke-width=\"3\"/><ellipse cx=\"255\" cy=\"125\" rx=\"55\" ry=\"42\" fill=\"#c7e8ff\" stroke=\"#277fa6\" stroke-width=\"3\"/><path d=\"M242 137 Q220 128 234 110 Q248 95 262 112 Q272 123 261 131 Q280 145 263 151 Q247 157 242 137Z\" fill=\"#94a3b8\" stroke=\"#475569\"/><path d=\"M249 158 L248 145\" fill=\"none\" stroke=\"#a66e16\" stroke-width=\"4\"/></g><g fill=\"#0f172a\" font-family=\"sans-serif\" font-size=\"17\" font-weight=\"bold\"><text x=\"29\" y=\"63\">A</text><text x=\"27\" y=\"161\">B</text><text x=\"436\" y=\"89\">C</text><text x=\"437\" y=\"250\">D</text></g><g fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"><path d=\"M49 58H115 L144 65\"/><path d=\"M47 155H96\"/><path d=\"M429 84H352 L297 103\"/><path d=\"M432 245H344 L313 235\"/></g></svg>",
+      "sectionLabel": "The amniotic egg"
+    },
+    {
+      "id": 110,
+      "text": "An embryo is surrounded by a fluid-filled sac. Name the membrane enclosing this fluid and identify the main benefit of the fluid during movement of the egg.",
+      "fields": [
+        {
+          "label": "Membrane",
+          "type": "text",
+          "accepted": [
+            "amnion",
+            "amniotic membrane"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        },
+        {
+          "label": "Benefit",
+          "type": "choice",
+          "options": [
+            "Replaces all oxygen in the egg",
+            "Cushions the embryo against mechanical shocks",
+            "Prevents the embryo from growing",
+            "Acts as the main source of yolk"
+          ],
+          "accepted": [
+            "Cushions the embryo against mechanical shocks"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "The amnion encloses amniotic fluid, which cushions and protects the developing embryo.",
+      "sectionLabel": "The amniotic egg"
+    },
+    {
+      "id": 111,
+      "text": "Name the extra-embryonic structure that stores nitrogenous wastes and may also assist gas exchange in an amniotic egg.",
+      "fields": [
+        {
+          "label": "Structure",
+          "type": "text",
+          "accepted": [
+            "allantois",
+            "allantoic sac"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        }
+      ],
+      "solution": "The allantois collects waste and, alongside the chorion, plays a role in gaseous exchange.",
+      "sectionLabel": "The amniotic egg"
+    },
+    {
+      "id": 112,
+      "text": "An intact egg has a shell with microscopic pores. Select TWO functions of this shell that contribute to successful development on land.",
+      "fields": [
+        {
+          "label": "Select two",
+          "type": "multi",
+          "options": [
+            "Produces sperm cells",
+            "Reduces excessive water loss",
+            "Permits diffusion of respiratory gases",
+            "Prevents all gas exchange",
+            "Provides a direct placental blood supply"
+          ],
+          "accepted": [
+            "Reduces excessive water loss",
+            "Permits diffusion of respiratory gases"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "A porous protective shell limits drying while still allowing oxygen and carbon dioxide to diffuse.",
+      "sectionLabel": "The amniotic egg"
+    },
+    {
+      "id": 113,
+      "text": "Match each need to a structure in an amniotic egg: (a) a reservoir of nutrients; (b) a membrane close to the shell involved in respiratory gas exchange.",
+      "fields": [
+        {
+          "label": "a",
+          "type": "text",
+          "accepted": [
+            "yolk sac",
+            "yolk-sac"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        },
+        {
+          "label": "b",
+          "type": "text",
+          "accepted": [
+            "chorion",
+            "chorionic membrane"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part2"
+        }
+      ],
+      "solution": "The yolk sac provides stored nourishment and the chorion forms an outer membrane involved in gas exchange.",
+      "sectionLabel": "The amniotic egg"
+    },
+    {
+      "id": 114,
+      "text": "A fictional egg develops a fault that greatly reduces its shell's permeability to oxygen. Which process is most directly affected and what is the most likely consequence for the embryo?",
+      "fields": [
+        {
+          "label": "Process",
+          "type": "choice",
+          "options": [
+            "DNA base pairing in all organisms",
+            "Meiosis in the adult",
+            "Aerobic cellular respiration",
+            "External fertilisation"
+          ],
+          "accepted": [
+            "Aerobic cellular respiration"
+          ],
+          "id": "part1"
+        },
+        {
+          "label": "Consequence",
+          "type": "choice",
+          "options": [
+            "The yolk sac immediately becomes a placenta",
+            "The embryo no longer needs oxygen",
+            "The shell produces more sperm",
+            "Less energy is available for development"
+          ],
+          "accepted": [
+            "Less energy is available for development"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "Oxygen is required for aerobic respiration, which releases energy needed for development.",
+      "sectionLabel": "The amniotic egg"
+    },
+    {
+      "id": 115,
+      "text": "Using the observations of species R and S, classify their development at hatching.",
+      "fields": [
+        {
+          "label": "R",
+          "type": "choice",
+          "options": [
+            "Precocial",
+            "Altricial"
+          ],
+          "accepted": [
+            "Precocial"
+          ],
+          "id": "part1"
+        },
+        {
+          "label": "S",
+          "type": "choice",
+          "options": [
+            "Altricial",
+            "Precocial"
+          ],
+          "accepted": [
+            "Altricial"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "R is mobile and relatively developed at hatching, indicating precocial development. S is less developed and more dependent on care, indicating altricial development.",
+      "diagramType": "svg",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 225\" role=\"img\" aria-label=\"Observation table showing two fictional birds. At hatching, species R eyes open, has down, walks. Species S eyes closed, little down, stays in nest.\"><rect width=\"470\" height=\"225\" rx=\"10\" fill=\"#f8fafc\"/><g font-family=\"sans-serif\" fill=\"#0f172a\" font-size=\"15\"><rect x=\"12\" y=\"18\" width=\"446\" height=\"43\" rx=\"5\" fill=\"#dbeafe\"/><g font-weight=\"bold\"><text x=\"26\" y=\"44\">Observation at hatching</text><text x=\"259\" y=\"44\">R</text><text x=\"370\" y=\"44\">S</text></g><g stroke=\"#cbd5e1\" stroke-width=\"1\"><path d=\"M12 61H458 M12 111H458 M12 161H458 M12 210H458 M230 18V210 M343 18V210\"/></g><text x=\"26\" y=\"92\">Eyes</text><text x=\"246\" y=\"92\">Open</text><text x=\"357\" y=\"92\">Closed</text><text x=\"26\" y=\"143\">Body covering</text><text x=\"246\" y=\"143\">Down</text><text x=\"357\" y=\"143\">Little down</text><text x=\"26\" y=\"191\">Movement</text><text x=\"246\" y=\"191\">Walks</text><text x=\"357\" y=\"191\">Stays in nest</text></g></svg>",
+      "sectionLabel": "Precocial and altricial development"
+    },
+    {
+      "id": 116,
+      "text": "A newborn antelope can stand and follow its parent shortly after birth. Name the development pattern.",
+      "fields": [
+        {
+          "label": "Development",
+          "type": "text",
+          "accepted": [
+            "precocial",
+            "precocial development",
+            "precocially developed"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        }
+      ],
+      "solution": "Relatively mature, mobile offspring at birth show precocial development.",
+      "sectionLabel": "Precocial and altricial development"
+    },
+    {
+      "id": 117,
+      "text": "A nestling remains in the nest with limited mobility and depends on adults for food and warmth. Name its development pattern.",
+      "fields": [
+        {
+          "label": "Development",
+          "type": "text",
+          "accepted": [
+            "altricial",
+            "altricial development",
+            "altricially developed"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        }
+      ],
+      "solution": "Altricial young are born or hatched less developed and require substantial parental care.",
+      "sectionLabel": "Precocial and altricial development"
+    },
+    {
+      "id": 118,
+      "text": "Select TWO observations that would support classifying a hatchling as precocial.",
+      "fields": [
+        {
+          "label": "Select two",
+          "type": "multi",
+          "options": [
+            "Can move soon after hatching",
+            "Cannot maintain any movement outside the nest",
+            "Eyes are already open",
+            "Requires adults to place all food directly into its mouth"
+          ],
+          "accepted": [
+            "Can move soon after hatching",
+            "Eyes are already open"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Early mobility and open eyes are typical evidence of relatively advanced development at hatching.",
+      "sectionLabel": "Precocial and altricial development"
+    },
+    {
+      "id": 119,
+      "text": "Two birds have altricial young. Which parental behaviour is especially important during the early nestling period?",
+      "fields": [
+        {
+          "label": "Behaviour",
+          "type": "choice",
+          "options": [
+            "Leaving eggs before incubation begins",
+            "Producing fewer chromosomes in the young",
+            "Preventing all air from reaching the nest",
+            "Regularly bringing food to the nest"
+          ],
+          "accepted": [
+            "Regularly bringing food to the nest"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Altricial nestlings often cannot gather their own food and depend on adults to feed them.",
+      "sectionLabel": "Precocial and altricial development"
+    },
+    {
+      "id": 120,
+      "text": "A learner claims that precocial young never receive parental care. Which example is the clearest counterexample?",
+      "fields": [
+        {
+          "label": "Example",
+          "type": "choice",
+          "options": [
+            "A mobile duckling follows its parent, which leads it to feeding sites",
+            "A nestling has closed eyes",
+            "A fish releases sperm into water",
+            "An egg contains a yolk sac"
+          ],
+          "accepted": [
+            "A mobile duckling follows its parent, which leads it to feeding sites"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Precocial young may move and feed relatively independently but still benefit from protection, guidance and other parental care.",
+      "sectionLabel": "Precocial and altricial development"
+    },
+    {
+      "id": 121,
+      "text": "A nest-building fish defends its eggs until they hatch. Which direct benefit is most likely to improve reproductive success?",
+      "fields": [
+        {
+          "label": "Benefit",
+          "type": "choice",
+          "options": [
+            "The fish no longer needs nutrients",
+            "Fewer eggs are lost to predators",
+            "Every egg becomes identical",
+            "All gametes become diploid"
+          ],
+          "accepted": [
+            "Fewer eggs are lost to predators"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Guarding young or eggs can reduce predation, increasing the chance that offspring survive.",
+      "sectionLabel": "Parental care and reproductive success"
+    },
+    {
+      "id": 122,
+      "text": "A parent bird sits on eggs, adjusting its position to maintain warmth. Name this behaviour and select its benefit.",
+      "fields": [
+        {
+          "label": "Behaviour",
+          "type": "text",
+          "accepted": [
+            "incubation",
+            "incubating",
+            "brooding"
+          ],
+          "placeholder": "Type your answer",
+          "id": "part1"
+        },
+        {
+          "label": "Benefit",
+          "type": "choice",
+          "options": [
+            "Eliminates the need for gas exchange",
+            "Increases the chromosome number of embryos",
+            "Provides suitable temperatures for embryo development",
+            "Changes external fertilisation to internal fertilisation"
+          ],
+          "accepted": [
+            "Provides suitable temperatures for embryo development"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "Incubation maintains an appropriate thermal environment for developing eggs.",
+      "sectionLabel": "Parental care and reproductive success"
+    },
+    {
+      "id": 123,
+      "text": "A fictional population of small mammals produces relatively few young but feeds and protects them for an extended period. What trade-off is illustrated?",
+      "fields": [
+        {
+          "label": "Trade-off",
+          "type": "choice",
+          "options": [
+            "Greater care guarantees all young survive",
+            "Fewer young always means higher total reproductive success",
+            "Care eliminates genetic differences",
+            "Greater investment per offspring may improve survival but requires time and energy"
+          ],
+          "accepted": [
+            "Greater investment per offspring may improve survival but requires time and energy"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Intensive care can increase survival per offspring, but it costs parental time and energy. Outcomes depend on the environment.",
+      "sectionLabel": "Parental care and reproductive success"
+    },
+    {
+      "id": 124,
+      "text": "Select TWO behaviours that count as parental care after fertilisation.",
+      "fields": [
+        {
+          "label": "Select two",
+          "type": "multi",
+          "options": [
+            "Feeding dependent young",
+            "Random arrangement of chromosomes during meiosis",
+            "Diffusion of oxygen through an egg shell",
+            "Guarding a clutch of eggs"
+          ],
+          "accepted": [
+            "Feeding dependent young",
+            "Guarding a clutch of eggs"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Feeding and guarding are adult behaviours that can directly benefit offspring.",
+      "sectionLabel": "Parental care and reproductive success"
+    },
+    {
+      "id": 125,
+      "text": "A fictional fish produces 160 eggs and 40 survive to a specified juvenile stage. What percentage of the original eggs survived? Enter a number without the percent sign.",
+      "fields": [
+        {
+          "label": "Survival (%)",
+          "type": "number",
+          "accepted": [
+            "25"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Survival = 40 ÷ 160 × 100 = 25%.",
+      "sectionLabel": "Parental care and reproductive success"
+    },
+    {
+      "id": 126,
+      "text": "Two same-species nests are monitored. Nest X starts with 12 hatchlings and 9 survive; nest Y starts with 16 hatchlings and 8 survive. Calculate the survival percentage in each nest.",
+      "fields": [
+        {
+          "label": "X (%)",
+          "type": "number",
+          "accepted": [
+            "75"
+          ],
+          "id": "part1"
+        },
+        {
+          "label": "Y (%)",
+          "type": "number",
+          "accepted": [
+            "50"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "X: 9 ÷ 12 × 100 = 75%. Y: 8 ÷ 16 × 100 = 50%. A percentage allows comparison despite unequal starting numbers.",
+      "sectionLabel": "Parental care and reproductive success"
+    },
+    {
+      "id": 127,
+      "text": "The graph shows invented observations of juvenile survival in three groups of the same species: A had continuous guarding, B no guarding, and C intermittent guarding. Each began with 60 eggs. Which group had the highest survival percentage, and what was that percentage?",
+      "fields": [
+        {
+          "label": "Group",
+          "type": "choice",
+          "options": [
+            "C",
+            "B",
+            "A"
+          ],
+          "accepted": [
+            "A"
+          ],
+          "id": "part1"
+        },
+        {
+          "label": "Survival (%)",
+          "type": "number",
+          "accepted": [
+            "70"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "Group A had 42 survivors. 42 ÷ 60 × 100 = 70%. The invented results illustrate an association, not proof of causation.",
+      "diagramType": "svg",
+      "diagramSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 310\" role=\"img\" aria-label=\"Illustrative bar chart of juvenile survival from 60 eggs per group: Group A 42, group B 24, group C 36. The vertical axis runs from 0 to 60.\"><rect width=\"460\" height=\"310\" rx=\"8\" fill=\"#f8fafc\"/><g stroke=\"#cbd5e1\" stroke-width=\"1\"><path d=\"M68 45H430 M68 105H430 M68 165H430 M68 225H430\"/></g><g stroke=\"#334155\" stroke-width=\"2\"><path d=\"M68 45V225H430\" fill=\"none\"/></g><g font-family=\"sans-serif\" fill=\"#0f172a\" font-size=\"13\"><text x=\"40\" y=\"49\">60</text><text x=\"40\" y=\"109\">40</text><text x=\"40\" y=\"169\">20</text><text x=\"46\" y=\"229\">0</text><text x=\"18\" y=\"139\" transform=\"rotate(-90 18 139)\" text-anchor=\"middle\">Juveniles surviving</text><text x=\"140\" y=\"247\" text-anchor=\"middle\">A</text><text x=\"250\" y=\"247\" text-anchor=\"middle\">B</text><text x=\"360\" y=\"247\" text-anchor=\"middle\">C</text><text x=\"250\" y=\"277\" text-anchor=\"middle\">Group (60 eggs each)</text><text x=\"140\" y=\"92\" text-anchor=\"middle\" font-weight=\"bold\">42</text><text x=\"250\" y=\"146\" text-anchor=\"middle\" font-weight=\"bold\">24</text><text x=\"360\" y=\"110\" text-anchor=\"middle\" font-weight=\"bold\">36</text></g><g stroke=\"#245f63\" stroke-width=\"1\"><rect x=\"108\" y=\"99\" width=\"64\" height=\"126\" fill=\"#70b4ba\"/><rect x=\"218\" y=\"153\" width=\"64\" height=\"72\" fill=\"#70b4ba\"/><rect x=\"328\" y=\"117\" width=\"64\" height=\"108\" fill=\"#70b4ba\"/></g></svg>",
+      "sectionLabel": "Mixed data and investigation"
+    },
+    {
+      "id": 128,
+      "text": "In a classroom dataset, guarded nests averaged 35 surviving young per 50 eggs and unguarded nests averaged 20 per 50. How many percentage points higher was survival in guarded nests?",
+      "fields": [
+        {
+          "label": "Difference (percentage points)",
+          "type": "number",
+          "accepted": [
+            "30"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Guarded: 35 ÷ 50 × 100 = 70%. Unguarded: 20 ÷ 50 × 100 = 40%. Difference: 30 percentage points.",
+      "sectionLabel": "Mixed data and investigation"
+    },
+    {
+      "id": 129,
+      "text": "Researchers compare previously recorded survival rates of the same bird species at nests with different lengths of parental attendance. Identify the independent variable and the dependent variable in their comparison.",
+      "fields": [
+        {
+          "label": "Independent variable",
+          "type": "choice",
+          "options": [
+            "Number of young surviving at the end",
+            "Colour of the recording sheet",
+            "Age of the researchers",
+            "Length of parental attendance"
+          ],
+          "accepted": [
+            "Length of parental attendance"
+          ],
+          "id": "part1"
+        },
+        {
+          "label": "Dependent variable",
+          "type": "choice",
+          "options": [
+            "Survival rate of young",
+            "Name of the bird species",
+            "Length of parental attendance",
+            "Calendar used to record data"
+          ],
+          "accepted": [
+            "Survival rate of young"
+          ],
+          "id": "part2"
+        }
+      ],
+      "solution": "Parental attendance is the factor being compared; the outcome measured is survival rate.",
+      "sectionLabel": "Mixed data and investigation"
+    },
+    {
+      "id": 130,
+      "text": "A research group compares species of different sizes to investigate parental care and survival. Which method would improve the validity of a comparison of parental care itself?",
+      "fields": [
+        {
+          "label": "Method",
+          "type": "choice",
+          "options": [
+            "Use only the nest with the highest survival",
+            "Exclude data whenever it disagrees with the prediction",
+            "Compare nests of the same species under similar environmental conditions",
+            "Compare different seasons without recording them"
+          ],
+          "accepted": [
+            "Compare nests of the same species under similar environmental conditions"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "Using the same species and similar conditions reduces the effects of other variables that could explain differing survival.",
+      "sectionLabel": "Mixed data and investigation"
+    },
+    {
+      "id": 131,
+      "text": "Researchers record these invented results for two strategies: species L lays 240 eggs with 12 surviving; species M produces 10 young with 8 surviving. Calculate the survival percentage for each and identify the species with more surviving offspring in absolute numbers.",
+      "fields": [
+        {
+          "label": "L (%)",
+          "type": "number",
+          "accepted": [
+            "5"
+          ],
+          "id": "part1"
+        },
+        {
+          "label": "M (%)",
+          "type": "number",
+          "accepted": [
+            "80"
+          ],
+          "id": "part2"
+        },
+        {
+          "label": "More surviving offspring",
+          "type": "choice",
+          "options": [
+            "Species M",
+            "Species L"
+          ],
+          "accepted": [
+            "Species L"
+          ],
+          "id": "part3"
+        }
+      ],
+      "solution": "L has 12 ÷ 240 × 100 = 5%; M has 8 ÷ 10 × 100 = 80%. L has greater absolute offspring survival (12 versus 8), despite a lower percentage.",
+      "sectionLabel": "Mixed data and investigation"
+    },
+    {
+      "id": 132,
+      "text": "A small fictional dataset shows 70% survival with parental guarding and 40% without. Which conclusion is best supported by these observations alone?",
+      "fields": [
+        {
+          "label": "Conclusion",
+          "type": "choice",
+          "options": [
+            "Guarding guarantees survival in all vertebrates",
+            "No other variables can affect survival",
+            "In this dataset, guarded groups had higher survival; other factors may contribute",
+            "Guarding changes chromosome number"
+          ],
+          "accepted": [
+            "In this dataset, guarded groups had higher survival; other factors may contribute"
+          ],
+          "id": "part1"
+        }
+      ],
+      "solution": "These observations support an association in this dataset. Stronger conclusions require larger samples and careful control or accounting for other variables.",
       "sectionLabel": "Mixed data and investigation"
     }
   ]
