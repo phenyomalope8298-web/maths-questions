@@ -19591,6 +19591,1344 @@
    ],
    "solution": "Use $\\cot103^\\circ=1/\\tan103^\\circ$ and $\\sec10^\\circ=1/\\cos10^\\circ$. The numerator is negative while the denominator is positive. The radicand is approximately $-0.009512$, a negative number, so there is no real value.",
    "review": "Original question specifies cot 103°; source memo incorrectly substitutes cot 85°. Independently evaluated the printed question; its radicand is negative."
+  },
+  {
+   "id": 1099,
+   "text": "Given $x=39^\\circ$ and $y=21^\\circ$, decide whether the statement is true or false. Use calculator degree mode.\n\n$\\cos x+2\\cos x=3\\cos x$",
+   "fields": [
+    {
+     "id": "truth",
+     "label": "Statement",
+     "type": "choice",
+     "accepted": [
+      "True"
+     ],
+     "options": [
+      "True",
+      "False"
+     ]
+    }
+   ],
+   "solution": "Combine like terms: $1+2=3$. The left side is approximately $2.3314$ and the right side is approximately $2.3314$. The statement is true."
+  },
+  {
+   "id": 1100,
+   "text": "Given $x=39^\\circ$ and $y=21^\\circ$, decide whether the statement is true or false. Use calculator degree mode.\n\n$\\cos 2y=\\cos y+\\cos y$",
+   "fields": [
+    {
+     "id": "truth",
+     "label": "Statement",
+     "type": "choice",
+     "accepted": [
+      "False"
+     ],
+     "options": [
+      "True",
+      "False"
+     ]
+    }
+   ],
+   "solution": "Evaluate $\\cos42^\\circ$ and $2\\cos21^\\circ$ separately. The left side is approximately $0.7431$ and the right side is approximately $1.8672$. The statement is false."
+  },
+  {
+   "id": 1101,
+   "text": "Given $x=39^\\circ$ and $y=21^\\circ$, decide whether the statement is true or false. Use calculator degree mode.\n\n$\\tan x=\\frac{\\sin x}{\\cos x}$",
+   "fields": [
+    {
+     "id": "truth",
+     "label": "Statement",
+     "type": "choice",
+     "accepted": [
+      "True"
+     ],
+     "options": [
+      "True",
+      "False"
+     ]
+    }
+   ],
+   "solution": "The tangent identity holds because $\\cos39^\\circ\\ne0$. The left side is approximately $0.8098$ and the right side is approximately $0.8098$. The statement is true."
+  },
+  {
+   "id": 1102,
+   "text": "Given $x=39^\\circ$ and $y=21^\\circ$, decide whether the statement is true or false. Use calculator degree mode.\n\n$\\cos(x+y)=\\cos x+\\cos y$",
+   "fields": [
+    {
+     "id": "truth",
+     "label": "Statement",
+     "type": "choice",
+     "accepted": [
+      "False"
+     ],
+     "options": [
+      "True",
+      "False"
+     ]
+    }
+   ],
+   "solution": "Calculate $\\cos60^\\circ$ and compare with $\\cos39^\\circ+\\cos21^\\circ$. The left side is approximately $0.5000$ and the right side is approximately $1.7107$. The statement is false."
+  },
+  {
+   "id": 1103,
+   "text": "Solve $5^{\\tan x}=125$ for the acute angle $x$. Give your answer in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "x",
+     "label": "$x$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "71.57"
+     ]
+    }
+   ],
+   "solution": "$125=5^3$, so $\\tan x=3$. Therefore $x=\\tan^{-1}(3)\\approx71.57^\\circ$.",
+   "review": "Removed unrelated inherited true/false instructions; specified acute solution."
+  },
+  {
+   "id": 1104,
+   "text": "Without using a calculator, select the exact value of $\\cos45^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact value",
+     "type": "choice",
+     "accepted": [
+      "$\\frac1{\\sqrt2}$"
+     ],
+     "options": [
+      "$\\frac12$",
+      "$1$",
+      "$\\sqrt2$",
+      "$\\frac1{\\sqrt3}$",
+      "$\\frac1{\\sqrt2}$"
+     ]
+    }
+   ],
+   "solution": "In a $45^\\circ$ right triangle, adjacent and hypotenuse are in the ratio $1:\\sqrt2$, so $\\cos45^\\circ=\\frac1{\\sqrt2}$."
+  },
+  {
+   "id": 1105,
+   "text": "Without using a calculator, select the exact value of $\\sin45^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact value",
+     "type": "choice",
+     "accepted": [
+      "$\\frac1{\\sqrt2}$"
+     ],
+     "options": [
+      "$\\sqrt2$",
+      "$\\frac12$",
+      "$\\frac1{\\sqrt2}$",
+      "$\\sqrt3$",
+      "$1$"
+     ]
+    }
+   ],
+   "solution": "In a $45^\\circ$ right triangle, opposite and hypotenuse are in the ratio $1:\\sqrt2$, so $\\sin45^\\circ=\\frac1{\\sqrt2}$."
+  },
+  {
+   "id": 1106,
+   "text": "Without using a calculator, select the exact value of $\\tan30^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact value",
+     "type": "choice",
+     "accepted": [
+      "$\\frac1{\\sqrt3}$"
+     ],
+     "options": [
+      "$\\frac12$",
+      "$\\sqrt3$",
+      "$\\frac1{\\sqrt2}$",
+      "$\\frac{\\sqrt3}2$",
+      "$\\frac1{\\sqrt3}$"
+     ]
+    }
+   ],
+   "solution": "The opposite and adjacent sides at $30^\\circ$ have ratio $1:\\sqrt3$. Thus $\\tan30^\\circ=\\frac1{\\sqrt3}$."
+  },
+  {
+   "id": 1107,
+   "text": "Without using a calculator, select the exact value of $\\tan60^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact value",
+     "type": "choice",
+     "accepted": [
+      "$\\sqrt3$"
+     ],
+     "options": [
+      "$\\frac{\\sqrt3}2$",
+      "$\\frac1{\\sqrt2}$",
+      "$\\frac1{\\sqrt3}$",
+      "$\\sqrt3$",
+      "$1$"
+     ]
+    }
+   ],
+   "solution": "The opposite and adjacent sides at $60^\\circ$ have ratio $\\sqrt3:1$. Thus $\\tan60^\\circ=\\sqrt3$."
+  },
+  {
+   "id": 1108,
+   "text": "Without using a calculator, select the exact value of $\\cos45^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact value",
+     "type": "choice",
+     "accepted": [
+      "$\\frac1{\\sqrt2}$"
+     ],
+     "options": [
+      "$\\frac{\\sqrt3}2$",
+      "$\\frac12$",
+      "$\\frac1{\\sqrt3}$",
+      "$\\frac1{\\sqrt2}$",
+      "$\\sqrt2$"
+     ]
+    }
+   ],
+   "solution": "$\\cos45^\\circ=\\frac1{\\sqrt2}$."
+  },
+  {
+   "id": 1109,
+   "text": "Without using a calculator, select the exact value of $\\tan30^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact value",
+     "type": "choice",
+     "accepted": [
+      "$\\frac1{\\sqrt3}$"
+     ],
+     "options": [
+      "$\\frac1{\\sqrt2}$",
+      "$\\frac12$",
+      "$\\frac{\\sqrt3}2$",
+      "$1$",
+      "$\\frac1{\\sqrt3}$"
+     ]
+    }
+   ],
+   "solution": "$\\tan30^\\circ=\\frac1{\\sqrt3}$."
+  },
+  {
+   "id": 1110,
+   "text": "Without using a calculator, select the exact value of $\\tan30^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact value",
+     "type": "choice",
+     "accepted": [
+      "$\\frac1{\\sqrt3}$"
+     ],
+     "options": [
+      "$\\frac1{\\sqrt3}$",
+      "$\\frac12$",
+      "$\\frac1{\\sqrt2}$",
+      "$\\frac{\\sqrt3}2$",
+      "$\\sqrt3$"
+     ]
+    }
+   ],
+   "solution": "$\\tan30^\\circ=\\frac1{\\sqrt3}$."
+  },
+  {
+   "id": 1111,
+   "text": "Without using a calculator, select the exact value of $\\cos60^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact value",
+     "type": "choice",
+     "accepted": [
+      "$\\frac12$"
+     ],
+     "options": [
+      "$\\frac1{\\sqrt3}$",
+      "$\\frac12$",
+      "$\\frac{\\sqrt3}2$",
+      "$\\sqrt3$",
+      "$\\frac1{\\sqrt2}$"
+     ]
+    }
+   ],
+   "solution": "The adjacent and hypotenuse have ratio $1:2$, so $\\cos60^\\circ=\\frac12$."
+  },
+  {
+   "id": 1112,
+   "text": "Find $\\cos\\theta$ in exact surd form using the triangle.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact value",
+     "type": "expression",
+     "accepted": [
+      "1/sqrt(2)",
+      "sqrt(2)/2"
+     ]
+    }
+   ],
+   "solution": "$\\cos\\theta=\\frac{5}{5\\sqrt2}=\\frac1{\\sqrt2}=\\frac{\\sqrt2}2$.",
+   "diagramType": "image",
+   "image": "tikzpicture/e14cfb8e993042ff234dd91be81ddc57.png"
+  },
+  {
+   "id": 1113,
+   "text": "Find $\\tan\\theta$ in exact surd form using the triangle.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact value",
+     "type": "expression",
+     "accepted": [
+      "1/sqrt(3)",
+      "sqrt(3)/3"
+     ]
+    }
+   ],
+   "solution": "$\\tan\\theta=\\frac6{6\\sqrt3}=\\frac1{\\sqrt3}=\\frac{\\sqrt3}3$.",
+   "diagramType": "image",
+   "image": "tikzpicture/425827c03ab1068b5369278b6121817e.png"
+  },
+  {
+   "id": 1114,
+   "text": "Calculate without a calculator. Give an exact answer.\n\n$\\sin45^\\circ\\times\\cos45^\\circ$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact value",
+     "type": "expression",
+     "accepted": [
+      "1/2",
+      "0.5"
+     ]
+    }
+   ],
+   "solution": "$\\frac{\\sqrt2}2\\times\\frac{\\sqrt2}2=\\frac12$."
+  },
+  {
+   "id": 1115,
+   "text": "Calculate without a calculator. Give an exact answer.\n\n$\\cos60^\\circ+\\tan45^\\circ$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact value",
+     "type": "expression",
+     "accepted": [
+      "3/2",
+      "1.5"
+     ]
+    }
+   ],
+   "solution": "$\\frac12+1=\\frac32$."
+  },
+  {
+   "id": 1116,
+   "text": "Calculate without a calculator. Give an exact answer.\n\n$\\sin60^\\circ-\\cos60^\\circ$",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact value",
+     "type": "expression",
+     "accepted": [
+      "(sqrt(3)-1)/2",
+      "sqrt(3)/2-1/2"
+     ]
+    }
+   ],
+   "solution": "$\\frac{\\sqrt3}2-\\frac12=\\frac{\\sqrt3-1}2$."
+  },
+  {
+   "id": 1117,
+   "text": "Without using a calculator, select the exact value of $\\tan45^\\circ\\div\\sin60^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact value",
+     "type": "choice",
+     "accepted": [
+      "$\\frac2{\\sqrt3}$"
+     ],
+     "options": [
+      "$\\frac2{\\sqrt3}$",
+      "$\\sqrt3$",
+      "$\\frac{\\sqrt2}{\\sqrt3}$",
+      "$1$",
+      "$\\frac12$"
+     ]
+    }
+   ],
+   "solution": "$1\\div\\frac{\\sqrt3}2=\\frac2{\\sqrt3}$."
+  },
+  {
+   "id": 1118,
+   "text": "Without using a calculator, select the exact value of $\\tan30^\\circ-\\sin60^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact value",
+     "type": "choice",
+     "accepted": [
+      "$-\\frac1{2\\sqrt3}$"
+     ],
+     "options": [
+      "$0$",
+      "$\\frac12$",
+      "$-\\frac{\\sqrt3}2$",
+      "$-\\frac1{2\\sqrt3}$",
+      "$\\frac{\\sqrt3}2$"
+     ]
+    }
+   ],
+   "solution": "$\\frac1{\\sqrt3}-\\frac{\\sqrt3}2=\\frac{2-3}{2\\sqrt3}=-\\frac1{2\\sqrt3}$."
+  },
+  {
+   "id": 1119,
+   "text": "Without using a calculator, select the exact value of $\\sin30^\\circ-\\tan45^\\circ-\\sin30^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact value",
+     "type": "choice",
+     "accepted": [
+      "$-1$"
+     ],
+     "options": [
+      "$-\\frac{\\sqrt3}2$",
+      "$-1$",
+      "$-\\frac1{\\sqrt3}$",
+      "$-\\sqrt3$",
+      "$-\\frac7{2\\sqrt3}$"
+     ]
+    }
+   ],
+   "solution": "$\\frac12-1-\\frac12=-1$."
+  },
+  {
+   "id": 1120,
+   "text": "Without using a calculator, select the exact value of $\\tan30^\\circ\\div\\tan30^\\circ\\div\\sin45^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact value",
+     "type": "choice",
+     "accepted": [
+      "$\\sqrt2$"
+     ],
+     "options": [
+      "$\\sqrt3$",
+      "$\\frac{2\\sqrt3}{\\sqrt2}$",
+      "$\\frac2{\\sqrt3}$",
+      "$\\sqrt2$",
+      "$\\frac{2\\sqrt2}{\\sqrt3}$"
+     ]
+    }
+   ],
+   "solution": "Work from left to right: $\\frac1{\\sqrt3}\\div\\frac1{\\sqrt3}=1$, then $1\\div\\frac1{\\sqrt2}=\\sqrt2$."
+  },
+  {
+   "id": 1121,
+   "text": "Without using a calculator, select the exact value of $\\sin45^\\circ\\div\\sin30^\\circ\\div\\cos45^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact value",
+     "type": "choice",
+     "accepted": [
+      "$2$"
+     ],
+     "options": [
+      "$\\frac{\\sqrt2}{\\sqrt3}$",
+      "$\\frac1{\\sqrt2}$",
+      "$\\frac4{\\sqrt3}$",
+      "$2$",
+      "$\\frac{2\\sqrt2}{\\sqrt3}$"
+     ]
+    }
+   ],
+   "solution": "Work left to right: $\\frac1{\\sqrt2}\\div\\frac12\\div\\frac1{\\sqrt2}=2$."
+  },
+  {
+   "id": 1122,
+   "text": "Without using a calculator, select the exact value of $\\tan60^\\circ-\\tan60^\\circ-\\sin60^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact value",
+     "type": "choice",
+     "accepted": [
+      "$-\\frac{\\sqrt3}2$"
+     ],
+     "options": [
+      "$-\\frac1{\\sqrt3}$",
+      "$-\\frac12$",
+      "$-\\frac1{\\sqrt2}$",
+      "$-1$",
+      "$-\\frac{\\sqrt3}2$"
+     ]
+    }
+   ],
+   "solution": "$\\sqrt3-\\sqrt3-\\frac{\\sqrt3}2=-\\frac{\\sqrt3}2$."
+  },
+  {
+   "id": 1123,
+   "text": "Without using a calculator, select the exact value of $\\cos45^\\circ-\\sin60^\\circ-\\sin45^\\circ$.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Exact value",
+     "type": "choice",
+     "accepted": [
+      "$-\\frac{\\sqrt3}2$"
+     ],
+     "options": [
+      "$-\\frac12$",
+      "$-\\frac1{\\sqrt2}$",
+      "$-\\frac7{2\\sqrt3}$",
+      "$-\\frac{\\sqrt3}2$",
+      "$-\\frac1{\\sqrt3}$"
+     ]
+    }
+   ],
+   "solution": "$\\cos45^\\circ=\\sin45^\\circ$, so their terms cancel, leaving $-\\frac{\\sqrt3}2$."
+  },
+  {
+   "id": 1124,
+   "text": "Prove $\\frac{\\sin60^\\circ}{\\cos60^\\circ}=\\tan60^\\circ$ using special angles. Enter the exact values of the two sides.",
+   "fields": [
+    {
+     "id": "sin",
+     "label": "Exact $\\sin60^\\circ$",
+     "type": "expression",
+     "accepted": [
+      "sqrt(3)/2"
+     ]
+    },
+    {
+     "id": "cos",
+     "label": "Exact $\\cos60^\\circ$",
+     "type": "expression",
+     "accepted": [
+      "1/2"
+     ]
+    },
+    {
+     "id": "lhs",
+     "label": "Left-hand side",
+     "type": "expression",
+     "accepted": [
+      "sqrt(3)"
+     ]
+    },
+    {
+     "id": "rhs",
+     "label": "Right-hand side",
+     "type": "expression",
+     "accepted": [
+      "sqrt(3)"
+     ]
+    }
+   ],
+   "solution": "$\\sin60^\\circ=\\frac{\\sqrt3}2$ and $\\cos60^\\circ=\\frac12$. Their quotient is $\\sqrt3$, equal to $\\tan60^\\circ$."
+  },
+  {
+   "id": 1125,
+   "text": "Prove $\\sin^2 45^\\circ+\\cos^2 45^\\circ=1$ using special angles.",
+   "fields": [
+    {
+     "id": "sin_squared",
+     "label": "$\\sin^2 45^\\circ$",
+     "type": "expression",
+     "accepted": [
+      "1/2"
+     ]
+    },
+    {
+     "id": "cos_squared",
+     "label": "$\\cos^2 45^\\circ$",
+     "type": "expression",
+     "accepted": [
+      "1/2"
+     ]
+    },
+    {
+     "id": "sum",
+     "label": "Sum",
+     "type": "expression",
+     "accepted": [
+      "1"
+     ]
+    }
+   ],
+   "solution": "Both $\\sin45^\\circ$ and $\\cos45^\\circ$ equal $\\frac1{\\sqrt2}$. Squaring each gives $\\frac12$, and $\\frac12+\\frac12=1$."
+  },
+  {
+   "id": 1126,
+   "text": "Prove $\\cos30^\\circ=\\sqrt{1-\\sin^2 30^\\circ}$ using special angles.",
+   "fields": [
+    {
+     "id": "sin",
+     "label": "$\\sin30^\\circ$",
+     "type": "expression",
+     "accepted": [
+      "1/2"
+     ]
+    },
+    {
+     "id": "radicand",
+     "label": "$1-\\sin^2 30^\\circ$",
+     "type": "expression",
+     "accepted": [
+      "3/4"
+     ]
+    },
+    {
+     "id": "rhs",
+     "label": "Right-hand side",
+     "type": "expression",
+     "accepted": [
+      "sqrt(3)/2"
+     ]
+    },
+    {
+     "id": "lhs",
+     "label": "Left-hand side",
+     "type": "expression",
+     "accepted": [
+      "sqrt(3)/2"
+     ]
+    }
+   ],
+   "solution": "$\\sin30^\\circ=\\frac12$, so $\\sqrt{1-\\frac14}=\\sqrt{\\frac34}=\\frac{\\sqrt3}2=\\cos30^\\circ$."
+  },
+  {
+   "id": 1127,
+   "text": "Why is $\\sin\\alpha\\le1$ for every real angle $\\alpha$? Select the statement that justifies the bound.",
+   "fields": [
+    {
+     "id": "reason",
+     "label": "Reason",
+     "type": "choice",
+     "accepted": [
+      "On the unit circle, the vertical coordinate is never greater than 1."
+     ],
+     "options": [
+      "The opposite leg is always longer than the hypotenuse.",
+      "On the unit circle, the vertical coordinate is never greater than 1.",
+      "Sine is the reciprocal of cosine.",
+      "Sine is always equal to 1."
+     ]
+    }
+   ],
+   "solution": "On the unit circle, $\\sin\\alpha$ is the vertical coordinate, whose values range from $-1$ to $1$. Equivalently, in a right triangle, the opposite leg cannot exceed the hypotenuse."
+  },
+  {
+   "id": 1128,
+   "text": "Why does $\\cos\\alpha$ have maximum value 1? Select the correct explanation.",
+   "fields": [
+    {
+     "id": "reason",
+     "label": "Reason",
+     "type": "choice",
+     "accepted": [
+      "On the unit circle, the horizontal coordinate cannot exceed 1 and equals 1 at 0 degrees."
+     ],
+     "options": [
+      "The adjacent leg is always longer than the hypotenuse.",
+      "Cosine equals the vertical coordinate.",
+      "On the unit circle, the horizontal coordinate cannot exceed 1 and equals 1 at 0 degrees.",
+      "Cosine always equals zero."
+     ]
+    }
+   ],
+   "solution": "$\\cos\\alpha$ is the horizontal coordinate on the unit circle, so $-1\\le\\cos\\alpha\\le1$, with equality at $\\alpha=0^\\circ$."
+  },
+  {
+   "id": 1129,
+   "text": "Does $\\tan\\alpha$ have a maximum value?",
+   "fields": [
+    {
+     "id": "maximum",
+     "label": "Maximum exists?",
+     "type": "choice",
+     "accepted": [
+      "No"
+     ],
+     "options": [
+      "Yes",
+      "No"
+     ]
+    },
+    {
+     "id": "reason",
+     "label": "Reason",
+     "type": "choice",
+     "accepted": [
+      "The denominator $\\cos\\alpha$ can approach zero while $\\sin\\alpha$ approaches 1."
+     ],
+     "options": [
+      "Tangent is always between $-1$ and $1$.",
+      "The denominator $\\cos\\alpha$ can approach zero while $\\sin\\alpha$ approaches 1.",
+      "Tangent equals cosine.",
+      "Tangent is zero at every angle."
+     ]
+    }
+   ],
+   "solution": "$\\tan\\alpha=\\frac{\\sin\\alpha}{\\cos\\alpha}$. As $\\alpha$ approaches $90^\\circ$ from below, the denominator tends to zero from above, so tangent increases without bound."
+  },
+  {
+   "id": 1130,
+   "text": "Find the length of $a$ in the right-angled triangle. Give your answer to two decimal places.",
+   "fields": [
+    {
+     "id": "a",
+     "label": "$a$",
+     "type": "decimal",
+     "accepted": [
+      "37.31"
+     ]
+    }
+   ],
+   "solution": "$a=62\\sin37^\\circ\\approx37.31$.",
+   "diagramType": "image",
+   "image": "tikzpicture/56e3ae28b8fc39c2be46e3d476de30ce.png",
+   "review": "Source memo uses a different hypotenuse; the diagram gives 62. Correct answer is 37.31."
+  },
+  {
+   "id": 1131,
+   "text": "Find the length of $b$ in the right-angled triangle. Give your answer to two decimal places.",
+   "fields": [
+    {
+     "id": "b",
+     "label": "$b$",
+     "type": "decimal",
+     "accepted": [
+      "8.91"
+     ]
+    }
+   ],
+   "solution": "$b=21\\tan23^\\circ\\approx8.91$.",
+   "diagramType": "image",
+   "image": "tikzpicture/14fdb44af1ba7cec7fa762fbfa1afc82.png"
+  },
+  {
+   "id": 1132,
+   "text": "Find the length of $c$ in the right-angled triangle. Give your answer to two decimal places.",
+   "fields": [
+    {
+     "id": "c",
+     "label": "$c$",
+     "type": "decimal",
+     "accepted": [
+      "10.90"
+     ]
+    }
+   ],
+   "solution": "$c=19\\cos55^\\circ\\approx10.90$.",
+   "diagramType": "image",
+   "image": "tikzpicture/824df6d81788f505e3e3d222e40c89cc.png"
+  },
+  {
+   "id": 1133,
+   "text": "Find the length of $d$ in the right-angled triangle. Give your answer to two decimal places.",
+   "fields": [
+    {
+     "id": "d",
+     "label": "$d$",
+     "type": "decimal",
+     "accepted": [
+      "21.65"
+     ]
+    }
+   ],
+   "solution": "$d=33\\cos49^\\circ\\approx21.65$.",
+   "diagramType": "image",
+   "image": "tikzpicture/9b31d9ca2f623b0e7ec2bf1ca3344ed0.png"
+  },
+  {
+   "id": 1134,
+   "text": "Find the length of $e$ in the right-angled triangle. Give your answer to two decimal places.",
+   "fields": [
+    {
+     "id": "e",
+     "label": "$e$",
+     "type": "decimal",
+     "accepted": [
+      "41.04"
+     ]
+    }
+   ],
+   "solution": "$\\sin17^\\circ=\\frac{12}{e}\\implies e=\\frac{12}{\\sin17^\\circ}\\approx41.04$.",
+   "diagramType": "image",
+   "image": "tikzpicture/8c8be30d14f3a34225f4570598c3db5f.png",
+   "review": "Source memo incorrectly multiplies by sine. The diagram identifies e as the hypotenuse, requiring division."
+  },
+  {
+   "id": 1135,
+   "text": "Find the length of $f$ in the right-angled triangle. Give your answer to two decimal places.",
+   "fields": [
+    {
+     "id": "f",
+     "label": "$f$",
+     "type": "decimal",
+     "accepted": [
+      "33.43"
+     ]
+    }
+   ],
+   "solution": "$f=\\frac{31}{\\cos22^\\circ}\\approx33.43$.",
+   "diagramType": "image",
+   "image": "tikzpicture/fc188ebbc801b5194b3ba033e0199004.png"
+  },
+  {
+   "id": 1136,
+   "text": "Find the length of $g$ in the right-angled triangle. Give your answer to two decimal places.",
+   "fields": [
+    {
+     "id": "g",
+     "label": "$g$",
+     "type": "decimal",
+     "accepted": [
+      "29.46"
+     ]
+    }
+   ],
+   "solution": "$g=32\\cos23^\\circ\\approx29.46$.",
+   "diagramType": "image",
+   "image": "tikzpicture/37debad9720fa54e379c46929c17e5c0.png"
+  },
+  {
+   "id": 1137,
+   "text": "Find the length of $h$ in the right-angled triangle. Give your answer to two decimal places.",
+   "fields": [
+    {
+     "id": "h",
+     "label": "$h$",
+     "type": "decimal",
+     "accepted": [
+      "10.00"
+     ]
+    }
+   ],
+   "solution": "$h=20\\sin30^\\circ\\approx10.00$.",
+   "diagramType": "image",
+   "image": "tikzpicture/a7842efdd4a3f3fe68687fc2b07f20fc.png"
+  },
+  {
+   "id": 1138,
+   "text": "Find the length of $x$ in the right-angled triangle. Give your answer to two decimal places.",
+   "fields": [
+    {
+     "id": "x",
+     "label": "$x$",
+     "type": "decimal",
+     "accepted": [
+      "2.87"
+     ]
+    }
+   ],
+   "solution": "$x=\\frac{4.1}{\\tan55^\\circ}\\approx2.87$.",
+   "diagramType": "image",
+   "image": "tikzpicture/21431724d78385cb7fbf08ac17a865bf.png"
+  },
+  {
+   "id": 1139,
+   "text": "Find the length of $x$ in the right-angled triangle. Give your answer to two decimal places.",
+   "fields": [
+    {
+     "id": "x",
+     "label": "$x$",
+     "type": "decimal",
+     "accepted": [
+      "9.07"
+     ]
+    }
+   ],
+   "solution": "$x=4.23\\tan65^\\circ\\approx9.07$.",
+   "diagramType": "image",
+   "image": "tikzpicture/2f00ec5fe9c22503b8a419c243baf55d.png",
+   "review": "Source memo gives 9.06; unrounded evaluation rounds to 9.07."
+  },
+  {
+   "id": 1140,
+   "text": "In the diagram, express $\\sin\\widehat{B}$ as a side ratio in each of the two named triangles. Enter side names (endpoint letters).",
+   "fields": [
+    {
+     "id": "large_numerator",
+     "label": "$\\triangle ABD$ numerator",
+     "type": "text",
+     "accepted": [
+      "AD",
+      "DA"
+     ]
+    },
+    {
+     "id": "large_denominator",
+     "label": "$\\triangle ABD$ denominator",
+     "type": "text",
+     "accepted": [
+      "BD",
+      "DB"
+     ]
+    },
+    {
+     "id": "small_numerator",
+     "label": "$\\triangle ABC$ numerator",
+     "type": "text",
+     "accepted": [
+      "AC",
+      "CA"
+     ]
+    },
+    {
+     "id": "small_denominator",
+     "label": "$\\triangle ABC$ denominator",
+     "type": "text",
+     "accepted": [
+      "AB",
+      "BA"
+     ]
+    }
+   ],
+   "solution": "$\\sin\\widehat{B}=\\frac{AD}{BD}=\\frac{AC}{AB}$.",
+   "diagramType": "image",
+   "image": "tikzpicture/cc1789f2529491e15b88108c7675b896.png"
+  },
+  {
+   "id": 1141,
+   "text": "In the diagram, express $\\cos\\widehat{D}$ as a side ratio in each of the two named triangles. Enter side names (endpoint letters).",
+   "fields": [
+    {
+     "id": "large_numerator",
+     "label": "$\\triangle ABD$ numerator",
+     "type": "text",
+     "accepted": [
+      "AD",
+      "DA"
+     ]
+    },
+    {
+     "id": "large_denominator",
+     "label": "$\\triangle ABD$ denominator",
+     "type": "text",
+     "accepted": [
+      "BD",
+      "DB"
+     ]
+    },
+    {
+     "id": "small_numerator",
+     "label": "$\\triangle ACD$ numerator",
+     "type": "text",
+     "accepted": [
+      "CD",
+      "DC"
+     ]
+    },
+    {
+     "id": "small_denominator",
+     "label": "$\\triangle ACD$ denominator",
+     "type": "text",
+     "accepted": [
+      "AD",
+      "DA"
+     ]
+    }
+   ],
+   "solution": "$\\cos\\widehat{D}=\\frac{AD}{BD}=\\frac{CD}{AD}$.",
+   "diagramType": "image",
+   "image": "tikzpicture/cc1789f2529491e15b88108c7675b896.png"
+  },
+  {
+   "id": 1142,
+   "text": "In the diagram, express $\\tan\\widehat{B}$ as a side ratio in each of the two named triangles. Enter side names (endpoint letters).",
+   "fields": [
+    {
+     "id": "large_numerator",
+     "label": "$\\triangle ABD$ numerator",
+     "type": "text",
+     "accepted": [
+      "AD",
+      "DA"
+     ]
+    },
+    {
+     "id": "large_denominator",
+     "label": "$\\triangle ABD$ denominator",
+     "type": "text",
+     "accepted": [
+      "AB",
+      "BA"
+     ]
+    },
+    {
+     "id": "small_numerator",
+     "label": "$\\triangle ABC$ numerator",
+     "type": "text",
+     "accepted": [
+      "AC",
+      "CA"
+     ]
+    },
+    {
+     "id": "small_denominator",
+     "label": "$\\triangle ABC$ denominator",
+     "type": "text",
+     "accepted": [
+      "BC",
+      "CB"
+     ]
+    }
+   ],
+   "solution": "$\\tan\\widehat{B}=\\frac{AD}{AB}=\\frac{AC}{BC}$.",
+   "diagramType": "image",
+   "image": "tikzpicture/cc1789f2529491e15b88108c7675b896.png"
+  },
+  {
+   "id": 1143,
+   "text": "In $\\triangle MNP$, $\\widehat N=90^\\circ$, $MP=20$ and $\\widehat P=40^\\circ$. Calculate $NP$ and $MN$ to two decimal places.",
+   "fields": [
+    {
+     "id": "np",
+     "label": "$NP$",
+     "type": "decimal",
+     "accepted": [
+      "15.32"
+     ]
+    },
+    {
+     "id": "mn",
+     "label": "$MN$",
+     "type": "decimal",
+     "accepted": [
+      "12.86"
+     ]
+    }
+   ],
+   "solution": "$NP=20\\cos40^\\circ\\approx15.32$. $MN=20\\sin40^\\circ\\approx12.86$.",
+   "review": "Removed unrelated shared introduction and diagram from preceding exercise."
+  },
+  {
+   "id": 1144,
+   "text": "Calculate $x$ and $y$ in the diagram. Round each length to two decimal places.",
+   "fields": [
+    {
+     "id": "x",
+     "label": "$x$",
+     "type": "decimal",
+     "accepted": [
+      "29.82"
+     ]
+    },
+    {
+     "id": "y",
+     "label": "$y$",
+     "type": "decimal",
+     "accepted": [
+      "31.98"
+     ]
+    }
+   ],
+   "solution": "$\\tan38^\\circ=\\frac{23.3}{x}$, so $x=\\frac{23.3}{\\tan38^\\circ}\\approx29.82$. Then $\\tan47^\\circ=\\frac yx$, so $y=x\\tan47^\\circ\\approx31.98$. Use the unrounded $x$ in this calculation.",
+   "diagramType": "image",
+   "image": "tikzpicture/84afb5e5073b789f80c9584dcf0fb2cc.png",
+   "review": "Removed unrelated shared diagram; retained the question-specific diagram. Specified rounding."
+  },
+  {
+   "id": 1145,
+   "text": "Determine $\\alpha$ in the right-angled triangle. Give your answer in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "alpha",
+     "label": "$\\alpha$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "23.96"
+     ]
+    }
+   ],
+   "solution": "$\\tan\\alpha=\\frac49\\implies\\alpha=\\tan^{-1}\\left(\\frac49\\right)\\approx23.96^\\circ$.",
+   "diagramType": "image",
+   "image": "tikzpicture/1ef22417a4f12b8eb1e3c56723119dea.png"
+  },
+  {
+   "id": 1146,
+   "text": "Determine $\\alpha$ in the right-angled triangle. Give your answer in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "alpha",
+     "label": "$\\alpha$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "35.23"
+     ]
+    }
+   ],
+   "solution": "$\\sin\\alpha=\\frac{7.5}{13}\\implies\\alpha=\\sin^{-1}\\left(\\frac{7.5}{13}\\right)\\approx35.23^\\circ$.",
+   "diagramType": "image",
+   "image": "tikzpicture/d9a4d62fb32bbb68d48f1db5dfcef0e7.png"
+  },
+  {
+   "id": 1147,
+   "text": "Determine $\\alpha$ in the right-angled triangle. Give your answer in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "alpha",
+     "label": "$\\alpha$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "39.40"
+     ]
+    }
+   ],
+   "solution": "$\\cos\\alpha=\\frac{1.7}{2.2}\\implies\\alpha=\\cos^{-1}\\left(\\frac{1.7}{2.2}\\right)\\approx39.40^\\circ$.",
+   "diagramType": "image",
+   "image": "tikzpicture/4b94ca60c568319a2bdef4287897e82a.png"
+  },
+  {
+   "id": 1148,
+   "text": "Determine $\\alpha$ in the right-angled triangle. Give your answer in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "alpha",
+     "label": "$\\alpha$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "26.31"
+     ]
+    }
+   ],
+   "solution": "$\\tan\\alpha=\\frac{4.5}{9.1}\\implies\\alpha=\\tan^{-1}\\left(\\frac{4.5}{9.1}\\right)\\approx26.31^\\circ$.",
+   "diagramType": "image",
+   "image": "tikzpicture/ab570bda7ddb06fdd41dc774f5d9c86f.png"
+  },
+  {
+   "id": 1149,
+   "text": "Determine $\\alpha$ in the right-angled triangle. Give your answer in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "alpha",
+     "label": "$\\alpha$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "36.87"
+     ]
+    }
+   ],
+   "solution": "$\\cos\\alpha=\\frac{12}{15}\\implies\\alpha=\\cos^{-1}\\left(\\frac{12}{15}\\right)\\approx36.87^\\circ$.",
+   "diagramType": "image",
+   "image": "tikzpicture/d46bb5bb08855c03db95cdc8399bf327.png"
+  },
+  {
+   "id": 1150,
+   "text": "Determine $\\alpha$ in the right-angled triangle. Give your answer in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "alpha",
+     "label": "$\\alpha$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "45.00"
+     ]
+    }
+   ],
+   "solution": "$\\sin\\alpha=\\frac1{\\sqrt2}\\implies\\alpha=\\sin^{-1}\\left(\\frac1{\\sqrt2}\\right)\\approx45.00^\\circ$.",
+   "diagramType": "image",
+   "image": "tikzpicture/4e23a25feed748d3db87ffae16154e4b.png"
+  },
+  {
+   "id": 1151,
+   "text": "Determine $\\alpha$ in the right-angled triangle. Give your answer in degrees to two decimal places.",
+   "fields": [
+    {
+     "id": "alpha",
+     "label": "$\\alpha$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "30.00"
+     ]
+    }
+   ],
+   "solution": "$\\sin\\alpha=\\frac{3.5}{7}\\implies\\alpha=\\sin^{-1}\\left(\\frac{3.5}{7}\\right)\\approx30.00^\\circ$.",
+   "diagramType": "image",
+   "image": "tikzpicture/a44ab84c27ce121516ec1722d0d655e5.png"
+  },
+  {
+   "id": 1152,
+   "text": "Solve $\\tan\\theta=1.7$ for $0^\\circ<\\theta<90^\\circ$. Give the angle in degrees to one decimal place.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$\\theta$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "59.5"
+     ]
+    }
+   ],
+   "solution": " $\\theta=\\tan^{-1}\\left(1.7\\right)\\approx59.5^\\circ$."
+  },
+  {
+   "id": 1153,
+   "text": "Solve $\\sin\\theta=0.8$ for $0^\\circ<\\theta<90^\\circ$. Give the angle in degrees to one decimal place.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$\\theta$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "53.1"
+     ]
+    }
+   ],
+   "solution": " $\\theta=\\sin^{-1}\\left(0.8\\right)\\approx53.1^\\circ$."
+  },
+  {
+   "id": 1154,
+   "text": "Solve $\\cos\\alpha=0.32$ for $0^\\circ<\\alpha<90^\\circ$. Give the angle in degrees to one decimal place.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$\\alpha$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "71.3"
+     ]
+    }
+   ],
+   "solution": " $\\alpha=\\cos^{-1}\\left(0.32\\right)\\approx71.3^\\circ$."
+  },
+  {
+   "id": 1155,
+   "text": "Solve $\\tan\\beta=4.2$ for $0^\\circ<\\beta<90^\\circ$. Give the angle in degrees to one decimal place.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$\\beta$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "76.6"
+     ]
+    }
+   ],
+   "solution": " $\\beta=\\tan^{-1}\\left(4.2\\right)\\approx76.6^\\circ$."
+  },
+  {
+   "id": 1156,
+   "text": "Solve $\\tan\\theta=5\\frac34$ for $0^\\circ<\\theta<90^\\circ$. Give the angle in degrees to one decimal place.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$\\theta$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "80.1"
+     ]
+    }
+   ],
+   "solution": "Convert the mixed number to $5.75$. $\\theta=\\tan^{-1}\\left(5.75\\right)\\approx80.1^\\circ$."
+  },
+  {
+   "id": 1157,
+   "text": "Solve $\\sin\\theta=\\frac23$ for $0^\\circ<\\theta<90^\\circ$. Give the angle in degrees to one decimal place.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$\\theta$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "41.8"
+     ]
+    }
+   ],
+   "solution": " $\\theta=\\sin^{-1}\\left(\\frac23\\right)\\approx41.8^\\circ$."
+  },
+  {
+   "id": 1158,
+   "text": "Solve $\\cos\\beta=1.2$ for a real angle, or state if there is no real solution.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "no solution",
+      "no real solution",
+      "not possible",
+      "impossible"
+     ]
+    }
+   ],
+   "solution": "Cosine ranges from $-1$ to $1$. Since $1.2>1$, there is no real solution."
+  },
+  {
+   "id": 1159,
+   "text": "Solve $4\\cos\\theta=3$ for $0^\\circ<\\theta<90^\\circ$. Give the angle in degrees to one decimal place.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$\\theta$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "41.4"
+     ]
+    }
+   ],
+   "solution": "Divide both sides by 4: $\\cos\\theta=\\frac34$. $\\theta=\\cos^{-1}\\left(\\frac34\\right)\\approx41.4^\\circ$."
+  },
+  {
+   "id": 1160,
+   "text": "Solve $\\cos4\\theta=0.3$ for $0^\\circ<4\\theta<90^\\circ$. Give the angle in degrees to one decimal place.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$\\theta$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "18.1"
+     ]
+    }
+   ],
+   "solution": "Use the acute value $4\\theta=\\cos^{-1}(0.3)$, then divide by 4. $\\theta=\\frac{\\cos^{-1}\\left(0.3\\right)}{4}\\approx18.1^\\circ$."
+  },
+  {
+   "id": 1161,
+   "text": "Solve $\\sin\\beta+2=2.65$ for $0^\\circ<\\beta<90^\\circ$. Give the angle in degrees to one decimal place.",
+   "fields": [
+    {
+     "id": "angle",
+     "label": "$\\beta$ (degrees)",
+     "type": "decimal",
+     "accepted": [
+      "40.5"
+     ]
+    }
+   ],
+   "solution": "Subtract 2 to obtain $\\sin\\beta=0.65$. $\\beta=\\sin^{-1}\\left(0.65\\right)\\approx40.5^\\circ$."
+  },
+  {
+   "id": 1162,
+   "text": "Solve $2\\sin\\theta+5=0.8$ for a real angle, or state if there is no real solution.",
+   "fields": [
+    {
+     "id": "value",
+     "label": "Answer",
+     "type": "text",
+     "accepted": [
+      "no solution",
+      "no real solution",
+      "not possible",
+      "impossible"
+     ]
+    }
+   ],
+   "solution": "Subtract 5 and divide by 2: $\\sin\\theta=-2.1$. Since sine ranges from $-1$ to $1$, there is no real solution."
   }
  ]
 }
