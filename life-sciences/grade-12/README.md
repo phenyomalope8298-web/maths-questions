@@ -1,21 +1,24 @@
-# Grade 12 Life Sciences — DBE-aligned pilot
+# Grade 12 Life Sciences — DBE-aligned question bank
 
-Academic reference: [DBE Grade 12 Life Sciences Learner Textbook](https://www.education.gov.za/Portals/0/Documents/Manuals/Digital%20Content/Grade%2010-12%20Life%20Science_2020/Grade%2012%20Life%20Sciences_Learner%20Book.pdf), Chapter 1 (printed pages 6–32), and [DBE examination guidelines (2021)](https://www.education.gov.za/Portals/0/CD/2021%20Exam%20Guidelines/Life%20Sciences%20GR%2012%20Exam%20Guidelines%202021%20Eng.pdf). Check subsequent DBE guidance when extending the bank.
+Academic reference: [DBE Grade 12 Life Sciences Learner Textbook](https://www.education.gov.za/Portals/0/Documents/Manuals/Digital%20Content/Grade%2010-12%20Life%20Science_2020/Grade%2012%20Life%20Sciences_Learner%20Book.pdf), Chapters 1–2 (printed pages 6–60), and [DBE examination guidelines (2021)](https://www.education.gov.za/Portals/0/CD/2021%20Exam%20Guidelines/Life%20Sciences%20GR%2012%20Exam%20Guidelines%202021%20Eng.pdf). Check subsequent DBE guidance when extending the bank.
 
 The [WCED ePortal textbook listing](https://wcedeportal.westerncape.gov.za/eresource/gr-12-life-sciences-learner-textbook) identifies the textbook as CC BY-NC-ND. Treat it as an academic reference only: all prompts, invented datasets, diagrams and solutions here are newly authored, not extracted or adapted from the textbook exercises. No DBE endorsement is implied.
 
-## Pilot scope
-- 43 original questions in 7 exercise groups
-- 59 answer fields: text, single choice, multi-select, numeric
-- 2 original diagrams, with text descriptions
-- 43 matching numeric IDs in questions.json and converted.json
-- The actual website server's strict conversion normalizer accepted every entry and both SVGs in a local test. Live automatic marking, mobile layout, deployment and analytics are not yet verified.
+## Current scope
+
+| Chapter | Questions | Answer fields | Exercise groups | Original diagrams |
+|---|---:|---:|---:|---:|
+| 1 — DNA: The Code of Life | 43 | 59 | 7 | 2 |
+| 2 — Meiosis | 53 | 77 | 7 | 7 |
+| Total | 96 | 136 | 14 | 9 |
+
+All questions have matching numeric IDs in questions.json and converted.json, and use text, single-choice, multi-select or numeric answer fields. The website's actual conversion normalizer and marking engine accepted all 96 questions, 136 correct fields and tested answer variants; blank and invalid answers were rejected. All 14 exercise groups were resolved, and marking answers were not exposed in the student payload. Website lint, build, and the Life Sciences unit test passed locally. This does not verify live deployment, live analytics or mobile layout.
 
 ## Full textbook chapter map
 | Chapter | Topic | Printed start page | Status |
 |---|---|---:|---|
-| 1 | DNA: The Code of Life | 6 | Pilot |
-| 2 | Meiosis | 33 | Planned |
+| 1 | DNA: The Code of Life | 6 | Included |
+| 2 | Meiosis | 33 | Included |
 | 3 | Reproductive Strategies in Vertebrates | 61 | Planned |
 | 4 | Human Reproduction | 70 | Planned |
 | 5 | Genetics and Inheritance | 102 | Planned |
@@ -25,5 +28,5 @@ The [WCED ePortal textbook listing](https://wcedeportal.westerncape.gov.za/ereso
 | 9 | Evolution by Natural Selection | 258 | Planned |
 | 10 | Human Evolution | 289 | Planned |
 
-## Deployment dependency
-Do not merge this catalog entry into main until the website has been updated to recognise life-sciences as a separate subject. The previous website catalog reader would incorrectly classify it as Physical Sciences. This PR is a staged pilot, not a deployed or complete Grade 12 bank. Keep Mathematics and Physical Sciences unchanged.
+## Deployment order
+Deploy the companion website update for Chapter 2 exercise metadata and analytics before merging this expansion into main. Chapter 1 entries are unchanged. Mathematics and Physical Sciences are unchanged. This is a staged expansion, not a complete Grade 12 question bank.
